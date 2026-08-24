@@ -1,0 +1,1562 @@
+[
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilket brittiskt band släppte albumet \u0027Abbey Road\u0027?",
+        "answers":  [
+                        "Queen",
+                        "The Beatles",
+                        "The Rolling Stones",
+                        "Pink Floyd"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Abbey Road släpptes av The Beatles 1969."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vem är känd som The King of Rock and Roll?",
+        "answers":  [
+                        "Elvis Presley",
+                        "Johnny Cash",
+                        "Chuck Berry",
+                        "Buddy Holly"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Elvis Presley fick smeknamnet \"The King of Rock and Roll\"."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilken svensk popgrupp står bakom låten \"Dancing Queen\"?",
+        "answers":  [
+                        "Roxette",
+                        "Ace of Base",
+                        "ABBA",
+                        "A-Teens"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "ABBA släppte Dancing Queen 1976."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilken norsk konstnär står bakom låten \"Firestone\"?",
+        "answers":  [
+                        "Kygo",
+                        "Alan Walker",
+                        "Matoma",
+                        "Seeb"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kygo bröt sig internationellt med Firestone."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilken artist släppte albumet \"Thriller\"?",
+        "answers":  [
+                        "Prince",
+                        "Michael Jackson",
+                        "Lionel Richie",
+                        "George Michael"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Thriller är världens mest sålda album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilket instrument har 88 nycklar?",
+        "answers":  [
+                        "Organet",
+                        "Piano",
+                        "Synthesizer",
+                        "Ackordion"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ett vanligt piano har 88 nycklar."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilken norsk grupp släppte \"Take on me\"?",
+        "answers":  [
+                        "a-ha",
+                        "D\u0027Sound",
+                        "M2M",
+                        "Ylvis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Take On Me gjorde a-ha världsberömd."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vad heter gitarristen i Queen?",
+        "answers":  [
+                        "Brian May",
+                        "Jimmy Page",
+                        "Eric Clapton",
+                        "Slash"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Brian May är Queens legendariska gitarrist."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vem sjunger \"Shape of You\"?",
+        "answers":  [
+                        "Ed Sheeran",
+                        "Sam Smith",
+                        "Shawn Mendes",
+                        "Justin Bieber"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Shape of You blev en stor internationell hit."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vad heter huvudsångaren av Queen?",
+        "answers":  [
+                        "Roger Taylor",
+                        "Freddie Mercury",
+                        "Brian May",
+                        "John Deacon"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Freddie Mercury var Queens sångare."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem komponerade \"Eine Kleine Nachtmusik\"?",
+        "answers":  [
+                        "Beethoven",
+                        "Mozart",
+                        "Bach",
+                        "Chopin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mozart komponerade arbetet 1787."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilket band släppte albumet \"The Dark Side of the Moon\"?",
+        "answers":  [
+                        "Pink Floyd",
+                        "Led Zeppelin",
+                        "Queen",
+                        "Genesis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Albumet släpptes 1973."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken konstnär är känd som The Boss?",
+        "answers":  [
+                        "Bruce Springsteen",
+                        "Billy Joel",
+                        "Bob Dylan",
+                        "Bon Jovi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bruce Springsteen har haft smeknamnet i årtionden."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken norsk DJ står bakom \"Faded\"?",
+        "answers":  [
+                        "Kygo",
+                        "Alan Walker",
+                        "Matoma",
+                        "Broiler"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Faded var Alan Walkers internationella genombrott."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem skrev operan \"The Magic Flute\"?",
+        "answers":  [
+                        "Verdi",
+                        "Mozart",
+                        "Puccini",
+                        "Wagner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Magic Flute hade premiär 1791."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilket band släppte \"Back in Black\"?",
+        "answers":  [
+                        "Metallica",
+                        "AC/DC",
+                        "KISS",
+                        "Aerosmith"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Back in Black är ett av de bästsäljande albumen genom tiderna."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem sjunger \"Rolling in the Deep\"?",
+        "answers":  [
+                        "Adele",
+                        "Dua Lipa",
+                        "Amy Winehouse",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Rolling in the Deep var Adeles stora genombrott."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilket band ledde Kurt Cobain som sångare?",
+        "answers":  [
+                        "Pearl Jam",
+                        "Nirvana",
+                        "Soundgarden",
+                        "Foo Fighters"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kurt Cobain var frontman för Nirvana."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem komponerade de fyra säsongerna?",
+        "answers":  [
+                        "Bach",
+                        "Vivaldi",
+                        "Handel",
+                        "Haydn"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Antonio Vivaldi komponerade de fyra säsongerna."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vad heter trummisen i The Beatles?",
+        "answers":  [
+                        "John Lennon",
+                        "Ringo Starr",
+                        "George Harrison",
+                        "Paul McCartney"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ringo Starr var en trummis."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem komponerade soundtracket för Star Wars?",
+        "answers":  [
+                        "Hans Zimmer",
+                        "John Williams",
+                        "Howard Shore",
+                        "James Horner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "John Williams har komponerat musiken för Star Wars-filmerna."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket band släppte albumet \"Master of Puppets\"?",
+        "answers":  [
+                        "Megadeth",
+                        "Metallica",
+                        "Slayer",
+                        "Anthrax"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Master of Puppets släpptes 1986."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem var den första vinnaren av Eurovision Song Contest 1956?",
+        "answers":  [
+                        "Lys Assia",
+                        "ABBA",
+                        "France Gall",
+                        "Domenico Modugno"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Schweiziska Lys Assia vann den första Eurovision finalen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken kompositör blev döv mot slutet av sitt liv?",
+        "answers":  [
+                        "Mozart",
+                        "Beethoven",
+                        "Bach",
+                        "Chopin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ludwig van Beethoven fortsatte att komponera även efter att han förlorat sin hörsel."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter gitarristen i Guns N\u0027 Roses som är känd under scennamnet \"Slash\"?",
+        "answers":  [
+                        "Saul Hudson",
+                        "Dave Mustaine",
+                        "Zakk Wylde",
+                        "Joe Perry"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Slashs riktiga namn är Saul Hudson."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilken konstnär är känd som \"The Material Girl\"?",
+        "answers":  [
+                        "Madonna",
+                        "Cher",
+                        "Cyndi Lauper",
+                        "Whitney Houston"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Madonna har varit känd som \"The Material Girl\" sedan 1980-talet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilken grupp släppte låten \"Mamma Mia\"?",
+        "answers":  [
+                        "ABBA",
+                        "Ace of Base",
+                        "The Corrs",
+                        "Bananarama"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mamma Mia är en av ABBAs största hits."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilket instrument spelas med trummor?",
+        "answers":  [
+                        "Violin",
+                        "Trummor",
+                        "Saxofon",
+                        "Harp"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Trummor spelas vanligen med trummor."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vem sjunger \"Bad Romance\"?",
+        "answers":  [
+                        "Lady Gaga",
+                        "Katy Perry",
+                        "Pink",
+                        "Rihanna"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bad Romance blev en världsomspännande hit för Lady Gaga."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vad heter Norges största musiktävling som väljer Eurovisions inträde?",
+        "answers":  [
+                        "Idol",
+                        "Melodi Grand Prix",
+                        "The Voice",
+                        "Stjernekamp"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Melodi Grand Prix väljer Norges inträde för Eurovision."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken artist släppte albumet 1989?",
+        "answers":  [
+                        "Taylor Swift",
+                        "Adele",
+                        "Billie Eilish",
+                        "Katy Perry"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "1989 släpptes 2014 och var ett stort genombrott för Taylor Swift."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem komponerade operan \"Carmen\"?",
+        "answers":  [
+                        "Giuseppe Verdi",
+                        "Georges Bizet",
+                        "Giacomo Puccini",
+                        "Richard Wagner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bizet\u0027s Carmen är en av världens mest spelade operor."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken artist står bakom albumet \u002721\u0027?",
+        "answers":  [
+                        "Adele",
+                        "Beyoncé",
+                        "Taylor Swift",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "21 är ett av 2000-talets bästsäljande album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vad heter sångaren i U2?",
+        "answers":  [
+                        "Bono",
+                        "Sting",
+                        "Bono Vox",
+                        "The Edge"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bono är stadsnamnet för Paul David Hewson."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken tonsättare skrev Moonlight Sonata?",
+        "answers":  [
+                        "Mozart",
+                        "Beethoven",
+                        "Chopin",
+                        "Schubert"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Moonlight Sonata är en av Beethovens mest kända pianoverk."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem sjunger någon som du?",
+        "answers":  [
+                        "Adele",
+                        "Sia",
+                        "Kelly Clarkson",
+                        "Dua Lipa"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Någon som du blev en av Adele största ballader."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilket band släppte \"Hotel California\"?",
+        "answers":  [
+                        "Eagles",
+                        "Fleetwood Mac",
+                        "Journey",
+                        "Boston"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hotel California släpptes 1976."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vad heter trummisen i Nirvana?",
+        "answers":  [
+                        "Dave Grohl",
+                        "Lars Ulrich",
+                        "Chad Smith",
+                        "Taylor Hawkins"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dave Grohl blev senare Foo Fighters."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem komponerade \"The Nutcracker\"?",
+        "answers":  [
+                        "Tchaikovsky",
+                        "Brahms",
+                        "Liszt",
+                        "Grieg"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nutcracker balletten skrevs av Pyotr Tchaikovsky."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken artist släppte \"Blinding Lights\"?",
+        "answers":  [
+                        "The Weeknd",
+                        "Drake",
+                        "Bruno Mars",
+                        "Post Malone"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Blinding Lights blev en av världens mest strömmade låtar."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket band släppte albumet \"Nevermind\"?",
+        "answers":  [
+                        "Pearl Jam",
+                        "Nirvana",
+                        "Alice in Chains",
+                        "Soundgarden"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "1991 gjorde Aldrig Nirvana världsstjärnor."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem komponerade operan \"La Traviata\"?",
+        "answers":  [
+                        "Verdi",
+                        "Puccini",
+                        "Rossini",
+                        "Bizet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "La Traviata är en av Giuseppe Verdis mest kända operor."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter basspelaren i Red Hot Chili Peppers?",
+        "answers":  [
+                        "Flea",
+                        "Duff McKagan",
+                        "John Paul Jones",
+                        "Krist Novoselic"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Flea är en av rockens mest kända basspelare."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken artist släppte albumet \"Purple Rain\"?",
+        "answers":  [
+                        "Prince",
+                        "Michael Jackson",
+                        "George Michael",
+                        "David Bowie"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Purple Rain från 1984 är ett av Princes mest kända album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken tonsättare skrev \"Boléro\"?",
+        "answers":  [
+                        "Maurice Ravel",
+                        "Claude Debussy",
+                        "Camille Saint-Saëns",
+                        "Erik Satie"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Boléro är Maurice Ravels mest kända orkesterverk."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter gitarristen i Metallica?",
+        "answers":  [
+                        "Kirk Hammett",
+                        "James Hetfield",
+                        "Dave Mustaine",
+                        "Dimebag Darrell"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kirk Hammett har varit gitarrist i Metallica sedan 1983."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem skrev \"Bohemian Rhapsody\"?",
+        "answers":  [
+                        "Brian May",
+                        "Freddie Mercury",
+                        "Roger Taylor",
+                        "John Deacon"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Freddie Mercury skrev Queens mästerverk."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken norsk tonsättare skrev \"I Dovregubbens hall\"?",
+        "answers":  [
+                        "Edvard Grieg",
+                        "Johan Svendsen",
+                        "Ole Bull",
+                        "Halfdan Kjerulf"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Verket är en del av Peer Gynt-musiken."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter festivalen som ägde rum 1969 och blev en symbol för hippierörelsen?",
+        "answers":  [
+                        "Live Aid",
+                        "Woodstock",
+                        "Monterey Pop",
+                        "Isle of Wight"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Woodstock festivalen hölls i augusti 1969."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem komponerade Peer Gynt musik?",
+        "answers":  [
+                        "Jean Sibelius",
+                        "Edvard Grieg",
+                        "Carl Nielsen",
+                        "Franz Liszt"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Edvard Grieg komponerade musiken för Henrik Ibsens Peer Gynt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilken artist är känd för låten \"Poker Face\"?",
+        "answers":  [
+                        "Lady Gaga",
+                        "Kesha",
+                        "Pink",
+                        "Rihanna"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Poker Face blev en av Lady Gagas största hits."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilken norsk konstnär står bakom låten \"Fairytale\"?",
+        "answers":  [
+                        "Alexander Rybak",
+                        "Didrik Solli-Tangen",
+                        "Tix",
+                        "KEiiNO"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Alexander Rybak vann Eurovision 2009 med Fairytale."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilken artist sjunger \"Shake It Off\"?",
+        "answers":  [
+                        "Taylor Swift",
+                        "Ariana Grande",
+                        "Katy Perry",
+                        "Olivia Rodrigo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Shake It Off släpptes 2014."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vad heter gitarristen i U2?",
+        "answers":  [
+                        "The Edge",
+                        "Slash",
+                        "Brian May",
+                        "Carlos Santana"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Edge är U2s signaturgitarrist."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilket instrument spelas med en båge?",
+        "answers":  [
+                        "Violin",
+                        "Gitarr",
+                        "Piano",
+                        "Flute"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Violin spelas vanligen med en båge."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem skrev låten \"Imagine\"?",
+        "answers":  [
+                        "John Lennon",
+                        "Paul McCartney",
+                        "David Bowie",
+                        "Elton John"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Imagine släpptes av John Lennon 1971."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken artist släppte albumet \"25\"?",
+        "answers":  [
+                        "Adele",
+                        "Taylor Swift",
+                        "Beyoncé",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "25 släpptes 2015 och var en stor framgång."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken tonsättare skrev \"Swan Lake\"?",
+        "answers":  [
+                        "Tchaikovsky",
+                        "Mozart",
+                        "Beethoven",
+                        "Debussy"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Swan Lake är en av Tchaikovskys mest kända baletter."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vad heter sångaren i Coldplay?",
+        "answers":  [
+                        "Chris Martin",
+                        "Matt Bellamy",
+                        "Bono",
+                        "Brandon Flowers"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Chris Martin är vokalisten och pianisten Coldplay."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken artist står bakom albumet \"Born in the U.S.A.\"?",
+        "answers":  [
+                        "Bruce Springsteen",
+                        "Bon Jovi",
+                        "Billy Joel",
+                        "Tom Petty"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Albumet släpptes 1984."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vad heter trummisen i Metallica?",
+        "answers":  [
+                        "Lars Ulrich",
+                        "Kirk Hammett",
+                        "James Hetfield",
+                        "Robert Trujillo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Lars Ulrich hjälpte till att starta Metallica."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken artist släppte \"Uptown Funk\" med Mark Ronson?",
+        "answers":  [
+                        "Bruno Mars",
+                        "The Weeknd",
+                        "Justin Timberlake",
+                        "Pharrell Williams"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bruno Mars sjunger på Uptown Funk."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilket band släppte låten \"Nothing Else Matters\"?",
+        "answers":  [
+                        "Metallica",
+                        "Guns N\u0027 Roses",
+                        "Bon Jovi",
+                        "Iron Maiden"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ingenting Else Matters släpptes 1991."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem komponerade \"Canon in D\"?",
+        "answers":  [
+                        "Johann Pachelbel",
+                        "Bach",
+                        "Mozart",
+                        "Vivaldi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Canon i D är Johann Pachelbels mest kända arbete."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken artist sjunger Hello från 2015?",
+        "answers":  [
+                        "Adele",
+                        "Lionel Richie",
+                        "Sam Smith",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hello var Adeles comeback singel 2015."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem komponerade operan \"Figaros äktenskap\"?",
+        "answers":  [
+                        "Mozart",
+                        "Verdi",
+                        "Puccini",
+                        "Rossini"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Figaros äktenskap premiär 1786."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter sångaren i Iron Maiden?",
+        "answers":  [
+                        "Bruce Dickinson",
+                        "Rob Halford",
+                        "Ozzy Osbourne",
+                        "Ronnie James Dio"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bruce Dickinson är Iron Maidens mest kända sångare."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket band släppte albumet \"Rumours\"?",
+        "answers":  [
+                        "Fleetwood Mac",
+                        "The Eagles",
+                        "Chicago",
+                        "Boston"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Rykten från 1977 är ett av världens bästsäljande album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem komponerade \"Symfoni nr 9 från den nya världen\"?",
+        "answers":  [
+                        "Antonín Dvořák",
+                        "Beethoven",
+                        "Brahms",
+                        "Mahler"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Symfonin skrevs av Antonín Dvořák."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken artist släppte albumet \"The Marshall Mathers LP\"?",
+        "answers":  [
+                        "Eminem",
+                        "Dr. Dre",
+                        "50 Cent",
+                        "Snoop Dogg"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Albumet gjorde Eminem till en global superstjärna."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem skrev \"Stairway to heaven\"?",
+        "answers":  [
+                        "Led Zeppelin",
+                        "Deep Purple",
+                        "Pink Floyd",
+                        "Queen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Stairway to Heaven är Led Zeppelins mest kända låt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken tonsättare skrev operan \u0027Aida\u0027?",
+        "answers":  [
+                        "Giuseppe Verdi",
+                        "Puccini",
+                        "Bizet",
+                        "Rossini"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Aida hade premiär i Kairo 1871."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter basspelaren i U2?",
+        "answers":  [
+                        "Adam Clayton",
+                        "Larry Mullen Jr.",
+                        "The Edge",
+                        "Bono"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Adam Clayton har varit basspelaren i U2 sedan början."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken artist släppte albumet \"Jagged Little Pill\"?",
+        "answers":  [
+                        "Alanis Morissette",
+                        "Sheryl Crow",
+                        "Melissa Etheridge",
+                        "Sarah McLachlan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jagged Little Pill från 1995 blev ett av 90-talets största album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem komponerade \"Ride of the Valkyries\"?",
+        "answers":  [
+                        "Richard Wagner",
+                        "Franz Liszt",
+                        "Johannes Brahms",
+                        "Anton Bruckner"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Verket är en del av Wagners opera Die Walküre."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vem sjunger sången \"Happy\"?",
+        "answers":  [
+                        "Bruno Mars",
+                        "Pharrell Williams",
+                        "Justin Timberlake",
+                        "John Legend"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Happy blev en världsomspännande hit för Pharrell Williams."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilket band släppte låten \"We Will Rock You\"?",
+        "answers":  [
+                        "Queen",
+                        "KISS",
+                        "AC/DC",
+                        "Bon Jovi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "We Will Rock You är en av Queens mest kända låtar."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilken konstnär är känd som \"The Queen of Pop\"?",
+        "answers":  [
+                        "Whitney Houston",
+                        "Madonna",
+                        "Cher",
+                        "Celine Dion"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Madonna kallas ofta \"The Queen of Pop\"."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vilket instrument har svarta och vita nycklar?",
+        "answers":  [
+                        "Piano",
+                        "Trumpet",
+                        "Violin",
+                        "Saxofon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ett piano har både svarta och vita nycklar."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Vem sjunger \"Kan inte stoppa känslan!\"",
+        "answers":  [
+                        "Justin Timberlake",
+                        "Ed Sheeran",
+                        "Bruno Mars",
+                        "Shawn Mendes"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Låten släpptes av Justin Timberlake 2016."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilket band släppte albumet \"The Joshua Tree\"?",
+        "answers":  [
+                        "U2",
+                        "R.E.M.",
+                        "Queen",
+                        "Coldplay"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Joshua Tree släpptes 1987."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem komponerade \"Til Elise\"?",
+        "answers":  [
+                        "Ludwig van Beethoven",
+                        "Wolfgang Amadeus Mozart",
+                        "Franz Schubert",
+                        "Johann Sebastian Bach"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Til Elise är en av Beethovens mest kända pianostycken."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vad heter sångaren i AC/DC som tog över från Bon Scott?",
+        "answers":  [
+                        "Brian Johnson",
+                        "Axl Rose",
+                        "Robert Plant",
+                        "Ozzy Osbourne"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Brian Johnson blev vokalist 1980."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem sjunger \"Halo\"?",
+        "answers":  [
+                        "Beyoncé",
+                        "Rihanna",
+                        "Alicia Keys",
+                        "Mariah Carey"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Halo släpptes av Beyoncé 2009."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken norsk grupp står bakom låten \"The Sun Always Shines on T.V.\"?",
+        "answers":  [
+                        "a-ha",
+                        "Röyksopp",
+                        "Secret Garden",
+                        "Kings of Convenience"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Låten släpptes av a-ha 1985."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilket band släppte albumet \"Appetite for Destruction\"?",
+        "answers":  [
+                        "Guns N\u0027 Roses",
+                        "Bon Jovi",
+                        "Def Leppard",
+                        "Skid Row"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Albumet innehåller bland annat Sweet Child O\u0027 Mine."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem komponerade \"Peer Gynt Suite No. 1\"?",
+        "answers":  [
+                        "Edvard Grieg",
+                        "Jean Sibelius",
+                        "Carl Nielsen",
+                        "Johan Svendsen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Sviten är baserad på musiken Grieg skrev för Peer Gynt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vilken artist står bakom albumet \"÷ (Divide)\"?",
+        "answers":  [
+                        "Ed Sheeran",
+                        "Sam Smith",
+                        "Lewis Capaldi",
+                        "George Ezra"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Divide släpptes 2017."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vad heter trummisen i Queen?",
+        "answers":  [
+                        "Roger Taylor",
+                        "Brian May",
+                        "John Deacon",
+                        "Phil Collins"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Roger Taylor var trummisen i Queen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Vem skrev låten \"Your Song\"?",
+        "answers":  [
+                        "Elton John",
+                        "Billy Joel",
+                        "David Bowie",
+                        "George Michael"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Din sång var Elton Johns första stora hit."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken tonsättare skrev \"Carmina Burana\"?",
+        "answers":  [
+                        "Carl Orff",
+                        "Richard Strauss",
+                        "Mahler",
+                        "Brahms"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "O Fortuna är den mest kända rörelsen från Carmina Burana."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket band släppte albumet \"OK Computer\"?",
+        "answers":  [
+                        "Radiohead",
+                        "Muse",
+                        "Blur",
+                        "Oasis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "OK Computer anses vara ett av de bästa albumen genom tiderna."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem komponerade baletten \"The Firebird\"?",
+        "answers":  [
+                        "Igor Stravinsky",
+                        "Tchaikovsky",
+                        "Ravel",
+                        "Prokofiev"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Firebird hade premiär i Paris 1910."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter basspelaren i Queen?",
+        "answers":  [
+                        "John Deacon",
+                        "Roger Taylor",
+                        "Brian May",
+                        "Roger Waters"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "John Deacon var basspelaren i Queen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken artist släppte albumet \"Born to Run\"?",
+        "answers":  [
+                        "Bruce Springsteen",
+                        "Bob Seger",
+                        "Tom Petty",
+                        "John Mellencamp"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Född till Run från 1975 anses Springsteens banbrytande album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem skrev operaen \"The Ring\" (Der Ring des Nibelungen)?",
+        "answers":  [
+                        "Richard Wagner",
+                        "Verdi",
+                        "Puccini",
+                        "Mozart"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Richard Wagner skrev den berömda operacykeln."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket band släppte \"Paranoid\" 1970?",
+        "answers":  [
+                        "Black Sabbath",
+                        "Deep Purple",
+                        "Led Zeppelin",
+                        "Judas Priest"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Paranoid är ett av Black Sabbaths mest kända album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem komponerade \"Also sprach Zarathustra\"?",
+        "answers":  [
+                        "Richard Strauss",
+                        "Mahler",
+                        "Wagner",
+                        "Liszt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Öppningen blev världsberömd genom filmen 2001: A Space Odyssey."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken artist är den vinnande Grammy vinnaren genom tiderna (från 2026)?",
+        "answers":  [
+                        "Beyoncé",
+                        "Quincy Jones",
+                        "Georg Solti",
+                        "Alison Krauss"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Beyoncé håller rekordet för de flesta Grammy utmärkelser."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Vem komponerade musiken till Lord of the Rings filmtrilogi?",
+        "answers":  [
+                        "Howard Shore",
+                        "Hans Zimmer",
+                        "John Williams",
+                        "James Horner"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Howard Shore vann flera Academy Awards för trilogins musik."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vem komponerade baletten Våroffer?",
+        "answers":  [
+                        "Claude Debussy",
+                        "Maurice Ravel",
+                        "Igor Stravinskij",
+                        "Sergej Rachmaninov"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Igor Stravinskij komponerade Våroffer, som uruppfördes i Paris 1913."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vem komponerade Das Wohltemperierte Klavier?",
+        "answers":  [
+                        "Wolfgang Amadeus Mozart",
+                        "Johann Sebastian Bach",
+                        "Ludwig van Beethoven",
+                        "Georg Friedrich Händel"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Johann Sebastian Bach komponerade de två delarna av Das Wohltemperierte Klavier."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken kompositör förknippas starkast med utvecklingen av tolvtonstekniken?",
+        "answers":  [
+                        "Gustav Mahler",
+                        "Claude Debussy",
+                        "Béla Bartók",
+                        "Arnold Schönberg"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Arnold Schönberg utvecklade tolvtonsmetoden under början av 1900-talet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket album från 1959 räknas som ett huvudverk inom modal jazz?",
+        "answers":  [
+                        "Kind of Blue",
+                        "Time Out",
+                        "Giant Steps",
+                        "Mingus Ah Um"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Miles Davis gav ut Kind of Blue 1959, och albumet blev ett huvudverk inom modal jazz."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vem spelade tenorsaxofon och ledde inspelningen av A Love Supreme?",
+        "answers":  [
+                        "Sonny Rollins",
+                        "Wayne Shorter",
+                        "John Coltrane",
+                        "Stan Getz"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "John Coltrane ledde kvartetten och spelade tenorsaxofon på A Love Supreme."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vem producerade The Beatles-albumet Sgt. Pepper\u0027s Lonely Hearts Club Band?",
+        "answers":  [
+                        "Phil Spector",
+                        "George Martin",
+                        "Brian Eno",
+                        "Quincy Jones"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "George Martin producerade Sgt. Pepper\u0027s Lonely Hearts Club Band."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken gitarrist spelar flera av gitarrsolona på David Bowies album Let\u0027s Dance?",
+        "answers":  [
+                        "Eric Clapton",
+                        "Mark Knopfler",
+                        "Jeff Beck",
+                        "Stevie Ray Vaughan"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Stevie Ray Vaughan spelade leadgitarr på flera låtar på Let\u0027s Dance."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket band gav ut albumet Loveless 1991?",
+        "answers":  [
+                        "My Bloody Valentine",
+                        "Slowdive",
+                        "Ride",
+                        "Cocteau Twins"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "My Bloody Valentine gav ut Loveless 1991."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vem komponerade Music for 18 Musicians?",
+        "answers":  [
+                        "Philip Glass",
+                        "Terry Riley",
+                        "Steve Reich",
+                        "John Cage"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Steve Reich komponerade Music for 18 Musicians på 1970-talet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken skivbolagsgrundare startade Motown Records?",
+        "answers":  [
+                        "Ahmet Ertegun",
+                        "Berry Gordy",
+                        "Clive Davis",
+                        "Sam Phillips"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Berry Gordy grundade Motown Records i Detroit 1959."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vem producerade Nirvanas album Nevermind?",
+        "answers":  [
+                        "Steve Albini",
+                        "Rick Rubin",
+                        "Brian Eno",
+                        "Butch Vig"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Butch Vig producerade Nirvanas Nevermind."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket Radiohead-album från 1997 innehåller låten Paranoid Android?",
+        "answers":  [
+                        "OK Computer",
+                        "The Bends",
+                        "Kid A",
+                        "Amnesiac"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Paranoid Android finns på Radioheads album OK Computer från 1997."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vem sjunger huvudsången på Massive Attacks Teardrop?",
+        "answers":  [
+                        "Björk",
+                        "Beth Gibbons",
+                        "Elizabeth Fraser",
+                        "PJ Harvey"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Elizabeth Fraser från Cocteau Twins sjunger huvudsången på Teardrop."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vem komponerade Symfoni nr 9, Från den nya världen?",
+        "answers":  [
+                        "Bedřich Smetana",
+                        "Antonín Dvořák",
+                        "Gustav Mahler",
+                        "Jean Sibelius"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Antonín Dvořák komponerade sin nionde symfoni, Från den nya världen, på 1890-talet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken pianist spelade in det berömda soloalbumet The Köln Concert?",
+        "answers":  [
+                        "Herbie Hancock",
+                        "Chick Corea",
+                        "Bill Evans",
+                        "Keith Jarrett"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Keith Jarrett spelade in The Köln Concert live i Köln 1975."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken elektronisk duo gav ut Music Has the Right to Children 1998?",
+        "answers":  [
+                        "Boards of Canada",
+                        "Autechre",
+                        "The Chemical Brothers",
+                        "Orbital"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Boards of Canada gav ut Music Has the Right to Children 1998."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken är parallelltonarten, alltså den relativa molltonarten, till Ess-dur?",
+        "answers":  [
+                        "ess-moll",
+                        "g-moll",
+                        "c-moll",
+                        "f-moll"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ess-dur och c-moll har samma tonartsförtecken."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken kyrkotonart motsvarar en naturlig mollskala med höjt sjätte steg?",
+        "answers":  [
+                        "Frygisk",
+                        "Dorisk",
+                        "Lydisk",
+                        "Mixolydisk"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Dorisk skala liknar naturlig moll men har höjt sjätte skalsteg."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken kompositör förknippas med den så kallade Tristan-ackordet?",
+        "answers":  [
+                        "Franz Liszt",
+                        "Johannes Brahms",
+                        "Hector Berlioz",
+                        "Richard Wagner"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Tristan-ackordet förknippas berömt med Wagners opera Tristan och Isolde."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken Mozart-opera innehåller arian Der Hölle Rache, ofta kallad Nattens drottnings aria?",
+        "answers":  [
+                        "Trollflöjten",
+                        "Don Giovanni",
+                        "Figaros bröllop",
+                        "Così fan tutte"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Der Hölle Rache sjungs av Nattens drottning i Mozarts Trollflöjten."
+    }
+]

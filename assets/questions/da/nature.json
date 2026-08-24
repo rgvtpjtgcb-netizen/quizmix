@@ -1,0 +1,782 @@
+[
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvad er verdens største landdyr?",
+    "answers": [
+      "afrikansk elefant",
+      "Giraffe",
+      "næsehorn",
+      "Flodhest"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Den afrikanske elefant er det tungeste levende landdyr."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvilket dyr er det hurtigste på land over korte afstande?",
+    "answers": [
+      "Løve",
+      "Cheetah",
+      "Heste",
+      "Strudse"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Geparden kan nå meget høj hastighed i korte sprints."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvad er det største dyr nogensinde kendt?",
+    "answers": [
+      "afrikansk elefant",
+      "Hvalhaj",
+      "Blåhvaler",
+      "stor blæksprutte"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Den blå hval er større end både levende og kendte uddøde dyr."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvilket insekt laver honning?",
+    "answers": [
+      "Sommerfuglen",
+      "Guldsmeden",
+      "Græshoppe",
+      "Honningbi"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Honningbier laver honning af nektar."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvem af disse fugle kan ikke flyve?",
+    "answers": [
+      "Pingvin",
+      "Ørn",
+      "Seagull",
+      "Falcon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pingviner bruger deres vinger som effektive svømmelemmer."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvor lever isbjørnen naturligt?",
+    "answers": [
+      "I Antarktis",
+      "I Arktis",
+      "I Sahara",
+      "I Amazonas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Isbjørnen bor i arktiske områder omkring Nordpolen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvilket land er særligt forbundet med kænguruer?",
+    "answers": [
+      "Indien",
+      "Canada",
+      "Australien",
+      "Norge"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kænguruer findes naturligt i Australien og nærliggende områder."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvad bruger grønne planter deres blade til?",
+    "answers": [
+      "For at lave lyd",
+      "At grave rødder",
+      "Til opbevaring af sten",
+      "Til udførelse af fotosyntese"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bladene fanger lys og veksle gasser til fotosyntese."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvilken dyregruppe tilhører frøen?",
+    "answers": [
+      "Padder",
+      "Pattedyr",
+      "Fugle",
+      "Krebsdyr"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Frøer er padder og udvikler sig ofte fra haletudser."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvad hedder en gruppe løver?",
+    "answers": [
+      "En stime",
+      "En flok",
+      "En sværm",
+      "En skole"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Løver lever ofte i sociale flokke."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvad spiser den store panda mest?",
+    "answers": [
+      "Fisk",
+      "Græshopper",
+      "Bambus",
+      "Nødder"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bambus udgør størstedelen af den gigantiske pandas kost."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvad gemmer kamelen hovedsageligt i pupperne?",
+    "answers": [
+      "Vand",
+      "Luft",
+      "Blod",
+      "Fedt"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kamelens pukkel gemmer fedt som energireserve."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvornår er mange ugler mest aktive?",
+    "answers": [
+      "om natten",
+      "Midt på dagen",
+      "Kun om foråret",
+      "Kun i regnvejr"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mange uglearter er natlige."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvilken gruppe dyr tilhører delfiner?",
+    "answers": [
+      "Fisk",
+      "Pattedyr",
+      "Padder",
+      "Bløddyr"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Delfiner indånder luft og ammer deres unge."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvad kaldes sommerfuglen?",
+    "answers": [
+      "Tadpole",
+      "Nymph altid",
+      "Larva eller pupa",
+      "Fry"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sommerfugle gå gennem en larve scenen før pupa scenen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvad kan de årlige ringe i en træstamme ofte fortælle?",
+    "answers": [
+      "Om smagen af træet",
+      "Hvor højt træet bliver næste år",
+      "Hvor mange blade har den?",
+      "Om træets alder"
+    ],
+    "correctAnswer": 3,
+    "explanation": "En tydelig vækstring svarer normalt til et års vækst."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvor mange arme har en almindelig blæksprutte?",
+    "answers": [
+      "Otte",
+      "Seks",
+      "Ti",
+      "Tolv"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Oktober har otte arme."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvad er verdens højeste levende landdyr?",
+    "answers": [
+      "Elefanten",
+      "Giraffen",
+      "Strudsen",
+      "Elgen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giraffen kan vokse sig over fem meter høj."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvilken dyregruppe tilhører hajer?",
+    "answers": [
+      "Pattedyr",
+      "Krybdyr",
+      "Fisk",
+      "Padder"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hajer er cartilaginous fisk."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hvad er et økosystem?",
+    "answers": [
+      "Kun alle træer i en skov",
+      "Kun vejret i et område",
+      "En enkelt dyreart",
+      "Levende organismer og miljøet de interagerer med"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Et økosystem omfatter både levende og ikke-levende dele og samspillet mellem dem."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvilken familie tilhører dræberhvalen?",
+    "answers": [
+      "Delfinfamilien",
+      "Hajfamilien",
+      "Sælfamilien",
+      "Baleen hvaler"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Morderhvalen er verdens største delfinart."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvilken fugl er kendt for meget lange årlige vandringer mellem Arktis og Antarktis?",
+    "answers": [
+      "guldørn",
+      "Red-billed tern",
+      "House sparrow",
+      "Peacock"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Red- faktureret tern gør en af de længste vandringer i dyreriget."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad er navnet på verdens største tropiske regnskov?",
+    "answers": [
+      "Daintree",
+      "Białowieża",
+      "Amazon Rainforest",
+      "Tongass"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Amazon er den største kontinuerlige tropiske regnskov."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Er koraller planter eller dyr?",
+    "answers": [
+      "Planter",
+      "Svampe",
+      "Mineraler",
+      "Dyr"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Koralpolypperne er små nælder."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad spiser koala mest?",
+    "answers": [
+      "Eucalyptusblade",
+      "Bambus",
+      "Fisk",
+      "Frugt fra palmer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Koala er specialiseret på blade fra eukalyptus træer."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad er axolotten specielt berømt for?",
+    "answers": [
+      "At kunne flyve",
+      "At kunne regenerere kropsdele",
+      "Lever uden vand",
+      "Ændring til varmedundelse"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Den axolotl kan regenerere, blandt andet lemmer og dele af visse organer."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvilket pattedyr lægger æg?",
+    "answers": [
+      "Dolphin",
+      "kænguru",
+      "Dybgang",
+      "Bat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Platypus er et kloak dyr og lægger æg."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad betyder symbiose?",
+    "answers": [
+      "At en art lever helt alene",
+      "At alle dyr i dvale",
+      "At planter mangler rødder",
+      "En tæt sameksistens mellem forskellige arter"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Symbiose er en tæt biologisk interaktion mellem arter."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvilke organismer er vigtige nedbrydere i naturen?",
+    "answers": [
+      "Svampe og bakterier",
+      "Store kødædere",
+      "Fugle og fisk",
+      "Blomsterplanter alene"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Dekompostere frigiver næringsstoffer fra døde organiske stoffer."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad kendetegner en savanna?",
+    "answers": [
+      "Permafrost uden planter",
+      "Græsland med spredte træer",
+      "Tæt nåleskov",
+      "Et koralrev"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Savannas er tropiske eller subtropiske græsarealer med spredt trævegetation."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvorfor kaster mange løvfældende træer deres blade om efteråret?",
+    "answers": [
+      "At tiltrække fisk",
+      "For at øge saltindholdet",
+      "At reducere vandtab og vinterskader",
+      "At gøre nye rødder hver uge"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bladafføring hjælper træer gennem kolde eller tørre perioder."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad kaldes den sociale gruppe, som ulve ofte lever i?",
+    "answers": [
+      "Koloni",
+      "Stime",
+      "Sværm",
+      "Flok"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ulve lever ofte i familiegrupper, der kaldes flokke."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvor kommer mange laks tilbage til yngel?",
+    "answers": [
+      "Til det friske vand, hvor de blev udklækket",
+      "Til den dybeste del af havet",
+      "Til varme koralrev",
+      "Til søer uden indvolde"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mange laksearter vender tilbage til deres hjemlige flod, når de gyder."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad påvirker sex af mange krokodilliske arter under udviklingen?",
+    "answers": [
+      "Fasen af månen",
+      "Temperaturen i reden",
+      "Moderens størrelse",
+      "Æggenes farve"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Inkubationstemperaturen kan bestemme kønsfordelingen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad bruger mange flagermus til at orientere sig i mørket?",
+    "answers": [
+      "Ultraviolet fotosyntese",
+      "Magnetiske vinger",
+      "Ekkolokalisering",
+      "Lugt alene"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Flagermus kan fortolke ekkoer fra høj frekvens lyde."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad spiser termitter hovedsageligt på?",
+    "answers": [
+      "Rock",
+      "Metal",
+      "Saltvand",
+      "Celluloserigt plantemateriale"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Fordøjelsesmikroorganismer hjælper termitter nedbryde cellulose."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad spiser osrotten mest?",
+    "answers": [
+      "Fisk",
+      "Bær",
+      "Insekter",
+      "Græs"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Osbyttet er en rovfugl med speciale i fangst af fisk."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvorfor skifter kamæleoner ofte farve?",
+    "answers": [
+      "Bare for at kopiere enhver baggrund",
+      "Til kommunikation og temperaturregulering",
+      "At blive giftig",
+      "Træk vejret"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Farveændringer bruges bl.a. i signaler og til at regulere varme."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad er bioluminescens?",
+    "answers": [
+      "Lys reflekteret kun fra månen",
+      "Heat fra vulkaner",
+      "Lys produceret af levende organismer",
+      "Elektrisk lys fremstillet af mennesker"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kemiske reaktioner tillader nogle organismer at producere lys."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Hvad betyder biodiversitet?",
+    "answers": [
+      "Antal husdyr på én bedrift",
+      "Kun antallet af træer",
+      "Kun størrelsen af et naturområde",
+      "Variation i gener, arter og økosystemer"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Biodiversitet omfatter variation på flere niveauer i naturen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvem indførte det moderne system med to-dels videnskabelige artsnavne?",
+    "answers": [
+      "Carl von Linné",
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Alfred Wegener"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Linné standardiseret binomial nomenklatur med slægts- og artsnavne."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad kaldes hviletilstand, der gør bjørne meget modstandsdygtige over for ekstreme forhold?",
+    "answers": [
+      "Metamorfose",
+      "Cryptobiose",
+      "Fotosyntese",
+      "Eutrofiering"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ved cryptobiose reduceres metabolismen til et næsten umålbart niveau."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad regulerer CITES-aftalen?",
+    "answers": [
+      "Emissioner fra biler",
+      "Fiskeri i ferskvand",
+      "International handel med truede arter",
+      "Beskyttelse af det ydre rum"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CITES skal sikre, at handelen ikke truer vilde arter."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er mycorrhiza?",
+    "answers": [
+      "En sygdom hos fisk",
+      "Et lag i atmosfæren",
+      "Et insektstadium",
+      "Sameksistensen mellem svampe og planterødder"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Svampen hjælper planten med at absorbere næringsstoffer og får sukker tilbage."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er en nøglestenart i et økosystem?",
+    "answers": [
+      "En art af uforholdsmæssig stor økologisk betydning",
+      "De mest almindelige arter uanset rolle",
+      "Altid det største rovdyr",
+      "En art, der kun lever i fangenskab"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tabet af en vigtig art kan ændre hele økosystemet meget."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvilke bakterier er kendt for kvælstoffiksering i rodknuder af bælgplanter?",
+    "answers": [
+      "Salmonellabakterier",
+      "Rhizobiumbakterier",
+      "Mælkesyrebakterier",
+      "Kolerabakterier"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rhizobium omdanner kvælstof fra luften til forbindelser, planten kan bruge."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvornår åbner CAM-planterne normalt deres stomata?",
+    "answers": [
+      "Midt på dagen",
+      "Kun i tilfælde af frost",
+      "om natten",
+      "Aldrig"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CAM planter bevare vand ved at absorbere kuldioxid om natten."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er verdens største levende fisk?",
+    "answers": [
+      "Den blå hval",
+      "Den hvide haj",
+      "Månefisken",
+      "Hvalhajen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hvalhajen er en fisk, mens den blå hval er et pattedyr."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er Batesian Mimicry?",
+    "answers": [
+      "En harmløs art efterligner en farlig art",
+      "To farlige arter bliver helt forskellige",
+      "Et dyr kopierer sine egne unge",
+      "Planter ændrer farve om natten"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Et harmløst dyr kan opnå beskyttelse ved at ligne en giftig eller farlig art."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er en almindelig hovedårsag til eutrofiering i søer?",
+    "answers": [
+      "For lidt ilt i atmosfæren",
+      "For meget kvælstof og fosfor",
+      "For mange sten",
+      "For lavt saltindhold alene"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Overskud af næringsstoffer kan forårsage kraftig algevækst og iltmangel."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad sker der ofte i koralblegning?",
+    "answers": [
+      "Korallerne bliver til sten straks",
+      "Havet bliver ferskvand",
+      "Korallerne mister symbiotiske alger",
+      "Alle fisk bliver hvide"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Stress, ofte varme, forårsager koraller til at udvise alger, der giver dem en masse energi og farve."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er det store nåleskovsbælte syd for tundra kaldet?",
+    "answers": [
+      "Savanna",
+      "Pampas",
+      "Mangrove",
+      "Taigaworld. kgm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Taigaen er et stort nordligt nåletræ."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad består skaldyr hovedsagelig af?",
+    "answers": [
+      "Keratin",
+      "Calciumcarbonat",
+      "Chitin",
+      "Silicium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Skallerne består af keratin, samme hovedstof som i hår og negle."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er navnet på de nældeceller, der anvendes af vandmænd og andre nælder?",
+    "answers": [
+      "Neuroner",
+      "Cnidocytes",
+      "Chloroplast",
+      "Osteocytter"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cnidocytes indeholder strukturer, der kan skyde giftige filamenter ud."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad bidrager især fuglesækkene med?",
+    "answers": [
+      "Produktion af blodceller",
+      "Indtagelse af frø",
+      "Effektiv og næsten kontinuerlig luftstrøm gennem lungerne",
+      "Dannelse af fjer farve"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Luftsækkene understøtter et meget effektivt åndedrætssystem."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvorfor er hanbier genetisk specielle?",
+    "answers": [
+      "De har altid dobbelt kromosomtal.",
+      "De mangler DNA.",
+      "De er dronningens kloner på alle gener.",
+      "De udvikler fra ugødede æg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hanbier er haploide og udvikler sig normalt fra ugødede æg."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er et lavt biologisk sæt?",
+    "answers": [
+      "Et symbiotisk forhold mellem svamp og alger eller cyanobakterier",
+      "En slags mos alene",
+      "Et mineral",
+      "En insektrede"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Svampen danner strukturen, mens partneren udfører fotosyntese."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvilke organismer er ofte pionerarter på bare sten?",
+    "answers": [
+      "Store egetræer",
+      "Lichen",
+      "Ulve",
+      "Koraller"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lichens kan etablere sig tidligt og bidrage til jorddannelse."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad betyder allelopati?",
+    "answers": [
+      "At dyr efterligner hinanden",
+      "Den fisk indånder luft",
+      "At en plante påvirker andre med kemiske stoffer",
+      "Den svampe laver lys"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nogle planter udskiller stoffer, der hæmmer eller påvirker naboplanter."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er fordelen ved modstrømsprincippet i fiskegælder?",
+    "answers": [
+      "Det gør fisken varmblodig",
+      "Det stopper al vandgennemstrømning",
+      "Det fjerner behovet for blod",
+      "Det giver effektiv optagelse af ilt"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Blod og vand flow i modsatte retninger og opretholde en gunstig diffusion gradient."
+  }
+]

@@ -1,0 +1,782 @@
+[
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vad är världens största landdjur?",
+    "answers": [
+      "Afrikansk elefant",
+      "Giraff",
+      "Noshörning",
+      "Flodhäst"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Den afrikanska elefanten är det tyngsta levande landdjuret."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vilket djur är det snabbaste på marken på korta avstånd?",
+    "answers": [
+      "Lion",
+      "Cheetah",
+      "Häst",
+      "Ostrich"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cheetah kan nå mycket hög hastighet i korta sprintar."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vad är det största djuret någonsin känt?",
+    "answers": [
+      "Afrikansk elefant",
+      "Whale Shark",
+      "Blå val",
+      "Giant squid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Den blå valen är större än både levande och kända utdöda djur."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vilken insekt gör honung?",
+    "answers": [
+      "Fjäril",
+      "Dragonfly",
+      "Gräshoppen",
+      "Honung bi"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Honungsbin gör honung från nektar."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vilken av dessa fåglar kan inte flyga?",
+    "answers": [
+      "Penguin",
+      "Eagle",
+      "Seagull",
+      "Falcon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pingviner använder sina vingar som effektiva simning lemmar."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Var bor isbjörnen naturligt?",
+    "answers": [
+      "I Antarktis",
+      "I Arktis",
+      "I Sahara",
+      "I Amazonas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Polarbjörnen lever i arktiska områden runt Nordpolen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vilket land är särskilt förknippat med känguruer?",
+    "answers": [
+      "Indien",
+      "Kanada",
+      "Australien",
+      "Norge"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kangaroos finns naturligt i Australien och närliggande områden."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vad använder gröna växter sina blad för?",
+    "answers": [
+      "För att göra ljud",
+      "Att gräva rötter",
+      "För att lagra rock",
+      "För att genomföra fotosyntes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bladen fångar ljus och utbyter gaser för fotosyntes."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vilken djurgrupp tillhör grodan?",
+    "answers": [
+      "Amfibier",
+      "Mammaler",
+      "Fåglar",
+      "Crustaceans"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Grodor är amfibier och utvecklas ofta från tadpoles."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vad kallas en grupp lejon?",
+    "answers": [
+      "Ett stim",
+      "En flock",
+      "En svärm",
+      "En skola"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lejon lever ofta i sociala flockar."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vad äter jättepanda mest?",
+    "answers": [
+      "Fisk",
+      "Grasshoppare",
+      "Bambu",
+      "Nötter"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bambu utgör majoriteten av jättepandans diet."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vad lagrar kamelen huvudsakligen i humperna?",
+    "answers": [
+      "Vattenvatten",
+      "Luft",
+      "Blod",
+      "Fet"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Kamelens humps lagra fett som en energireserv."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "När är många ugglor mest aktiva?",
+    "answers": [
+      "På natten",
+      "mitt på dagen",
+      "Endast på våren",
+      "Endast i regnigt väder"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Många uggla arter är nattliga."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vilken grupp djur tillhör delfiner?",
+    "answers": [
+      "Fisk",
+      "Mammaler",
+      "Amfibier",
+      "Molluscs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Delfiner andas luft och sjuksköterska sina unga."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vad kallas en fjärils larv?",
+    "answers": [
+      "Tadpole",
+      "Nymph är alltid",
+      "Larva eller Pupa",
+      "Fry"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Fjärilar går igenom ett larvstadium före pupastadiet."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vad kan de årliga ringarna i en trädstam ofta berätta?",
+    "answers": [
+      "Om trädets smak",
+      "Hur lång trädet blir nästa år",
+      "Hur många lämnar den har",
+      "Om trädets ålder"
+    ],
+    "correctAnswer": 3,
+    "explanation": "En tydlig tillväxtring motsvarar vanligtvis ett år av tillväxt."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Hur många armar har en gemensam bläckfisk?",
+    "answers": [
+      "Åtta",
+      "Six",
+      "Tio",
+      "Tolv"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Octopods har åtta armar."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vad är världens högsta levande landdjur?",
+    "answers": [
+      "Elefanten",
+      "Giraff",
+      "ostrich",
+      "älgen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Giraffen kan växa över fem meter lång."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vilken djurgrupp tillhör hajar?",
+    "answers": [
+      "Mammaler",
+      "Reptiler",
+      "Fisk",
+      "Amfibier"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hajar är kartilaginös fisk."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Vad är ett ekosystem?",
+    "answers": [
+      "Bara alla träd i en skog",
+      "Endast vädret i ett område",
+      "En enda djurart",
+      "Levande organismer och miljön de interagerar med"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ett ekosystem inkluderar både levande och icke-levande delar och interaktionen mellan dem."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vilken familj tillhör mördarvalen?",
+    "answers": [
+      "Delfinfamiljen",
+      "Hajfamiljen",
+      "Sälja familjen",
+      "Baleen valar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Killervalen är världens största delfinarter."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vilken fågel är känd för långa årliga migrationer mellan Arktis och Antarktis?",
+    "answers": [
+      "Gyllene örnen",
+      "Red-billed tern",
+      "House Sparrow",
+      "Peacock"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Röda facket gör en av de längsta migrationerna i djurriket."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad heter världens största tropiska regnskog?",
+    "answers": [
+      "Daintree",
+      "Białowieża",
+      "Amazon regnskog",
+      "Tongass"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Amazonas är den största kontinuerliga tropiska regnskogen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Är koraller växter eller djur?",
+    "answers": [
+      "Växter",
+      "Fungi",
+      "Mineraler",
+      "Djur"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Korallpolyper är små nästlar."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad äter koala huvudsakligen?",
+    "answers": [
+      "Eukalyptus lämnar",
+      "Bambu",
+      "Fisk",
+      "Frukt från palmträd"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Koala är specialiserad på blad från eukalyptusträd."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad är axolotl särskilt känd för?",
+    "answers": [
+      "Att kunna flyga",
+      "Att kunna regenerera kroppsdelar",
+      "Bor utan vatten",
+      "Ändra till varmblodighet"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Axolotl kan regenerera bland annat lemmar och delar av vissa organ."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vilket däggdjur lägger ägg?",
+    "answers": [
+      "Delfin",
+      "Kangaroo",
+      "Platypus",
+      "Bat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Platypus är ett avloppsdjur och lägger ägg."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad betyder symbios?",
+    "answers": [
+      "Att en art lever helt ensam",
+      "att alla djur hibernate",
+      "Att växter saknar rötter",
+      "En nära samexistens mellan olika arter"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Symbios är en nära biologisk interaktion mellan arter."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vilka organismer är viktiga sönderdelare i naturen?",
+    "answers": [
+      "Fungi och bakterier",
+      "Stora köttätare",
+      "Fåglar och fisk",
+      "Blommande växter ensam"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Decomposers frigör näringsämnen från död organisk materia."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad kännetecknar en savanna?",
+    "answers": [
+      "Permafrost utan växter",
+      "Grassland med spridda träd",
+      "Dense barrträdskog",
+      "Ett korallrev"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Savannas är tropiska eller subtropiska gräsmarker med spridd trädvegetation."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Varför kastar många löv i höst?",
+    "answers": [
+      "Attrahera fisk",
+      "Att öka salthalten",
+      "För att minska vattenförlust och vinterskador",
+      "För att göra nya rötter varje vecka"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Leaf shedding hjälper träd genom kalla eller torra perioder."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad kallas den sociala grupp som vargar ofta lever i?",
+    "answers": [
+      "Koloni",
+      "Stim",
+      "Svärm",
+      "Flock"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Vargar lever ofta i familjegrupper som kallas flockar."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Var återvänder många lax till spawn?",
+    "answers": [
+      "Till det färska vattnet där de kläcktes",
+      "Till den djupaste delen av havet",
+      "För att värma korallrev",
+      "Till sjöar utan inlopp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Många laxarter återvänder till sin hemflod när de leker."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad påverkar könet hos många krokodiliska arter under utveckling?",
+    "answers": [
+      "Månens fas",
+      "Temperaturen i boet",
+      "Mammans storlek",
+      "Färgen på äggen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Inkubationstemperaturen kan bestämma könsfördelningen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad använder många fladdermöss för att orientera sig i mörkret?",
+    "answers": [
+      "Ultraviolett fotosyntes",
+      "Magnetiska vingar",
+      "Echolocation",
+      "Smell ensam"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bats kan tolka ekon från högfrekventa ljud."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad matar termiter huvudsakligen på?",
+    "answers": [
+      "Rock",
+      "Metal",
+      "Saltvatten",
+      "Cellulosarikt växtmaterial"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Digestiva mikroorganismer hjälper termiter att bryta ner cellulosa."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad äter osprein huvudsakligen?",
+    "answers": [
+      "Fisk",
+      "Bär",
+      "Insekter",
+      "Grass"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Osprey är en fågel av byte specialiserad på att fånga fisk."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Varför ändrar kameleoner ofta färg?",
+    "answers": [
+      "Bara för att kopiera någon bakgrund",
+      "För kommunikation och temperaturreglering",
+      "Att bli giftig",
+      "Att andas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Färgförändringar används bland annat i signaler och för att reglera värme."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad är bioluminescens?",
+    "answers": [
+      "Ljus reflekteras endast från månen",
+      "Heat från vulkaner",
+      "Ljus som produceras av levande organismer",
+      "Elektriskt ljus gjord av människor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kemiska reaktioner tillåter vissa organismer att producera ljus."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Vad betyder biologisk mångfald?",
+    "answers": [
+      "Antal boskap på en gård",
+      "Endast antalet träd",
+      "Endast storleken på ett naturområde",
+      "Variation i gener, arter och ekosystem"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Biodiversitet inkluderar variation på flera nivåer i naturen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vem introducerade det moderna systemet med tvådelade vetenskapliga artnamn?",
+    "answers": [
+      "Carl von Linné",
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Alfred Wegener"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Linné standardiserade binomial nomenklatur med släkt och artnamn."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad kallas vilotillståndet som gör björnar mycket motståndskraftiga mot extrema förhållanden?",
+    "answers": [
+      "Metamorfos",
+      "Kryptobios",
+      "Fotosyntes",
+      "Eutrofiering"
+    ],
+    "correctAnswer": 1,
+    "explanation": "I kryptobios reduceras metabolismen till en nästan omätbar nivå."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad reglerar CITES-avtalet?",
+    "answers": [
+      "Utsläpp från bilar",
+      "Fiske endast i färskvatten",
+      "Internationell handel med hotade arter",
+      "Skydd av yttre rymd"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CITES måste säkerställa att handeln inte hotar vilda arter."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad är Mycorrhiza?",
+    "answers": [
+      "En sjukdom i fisk",
+      "Ett lager i atmosfären",
+      "Ett insektsstadium",
+      "samexistens mellan svamp och växtrötter"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Svampen hjälper växten att absorbera näringsämnen och får socker tillbaka."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad är en keystone art i ett ekosystem?",
+    "answers": [
+      "En art av oproportionerligt stor ekologisk betydelse",
+      "Den vanligaste arten oavsett roll",
+      "Alltid den största rovdjur",
+      "En art som bara lever i fångenskap"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Förlusten av en nyckelart kan förändra hela ekosystemet kraftigt."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vilka bakterier är kända för kväve fixering i rot noduler av baljväxter?",
+    "answers": [
+      "Salmonella bakterier",
+      "Rhizobium bakterier",
+      "Lactic acid bakterier",
+      "Cholera bakterier"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rhizobium omvandlar kväve från luften till föreningar som anläggningen kan använda."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "När öppnar CAM-växter vanligtvis sin stomata?",
+    "answers": [
+      "mitt på dagen",
+      "Endast vid frost",
+      "På natten",
+      "Aldrig"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CAM-växter sparar vatten genom att absorbera koldioxid på natten."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad är världens största levande fisk?",
+    "answers": [
+      "Den blå valen",
+      "Den vita hajen",
+      "Månfisk",
+      "Valen haj"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Valhajen är en fisk, medan den blå valen är ett däggdjur."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad är Batesian Mimicry?",
+    "answers": [
+      "En ofarlig art imiterar en farlig art",
+      "Två farliga arter blir helt olika",
+      "Ett djur kopierar sin egen unga",
+      "Växter ändrar färg på natten"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ett ofarligt djur kan få skydd genom att likna en giftig eller farlig art."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad är en vanlig huvudorsak till eutrofiering i sjöar?",
+    "answers": [
+      "För lite syre i atmosfären",
+      "För mycket kväve och fosfor",
+      "För många stenar",
+      "För lågt salt innehåll ensam"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Näringsöverskott kan orsaka kraftig algtillväxt och syrebrist."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad händer ofta i korallblekning?",
+    "answers": [
+      "Korallerna vänder sig till sten omedelbart",
+      "Havet blir färskt vatten",
+      "Korallerna förlorar symbiotiska alger",
+      "All fisk vrider vit"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Stress, ofta värme, orsakar koraller för att utvisa algerna som ger dem mycket energi och färg."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad är det stora barrbältet söder om tundran som kallas?",
+    "answers": [
+      "Savanna",
+      "Pampas",
+      "Mangrove",
+      "Taiga"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Taiga är en stor nordlig barrskog biome."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad består skal av skaldjur huvudsakligen av?",
+    "answers": [
+      "Keratin",
+      "Kalciumkarbonat",
+      "Chitin",
+      "Silicon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Skalen består av keratin, samma huvudämne som i hår och naglar."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad är namnet på nässelcellerna som används av geléfish och andra nästlar?",
+    "answers": [
+      "Neuroner",
+      "Cnidocyter",
+      "Chloroplaster",
+      "Osteocyter"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cnidocyter innehåller strukturer som kan skjuta ut giftiga filament."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad bidrar fåglarnas luftsäckar i synnerhet?",
+    "answers": [
+      "Produktion av blodkroppar",
+      "Digestion av frön",
+      "Effektivt och nästan kontinuerligt luftflöde genom lungorna",
+      "Bildning av fjäderfärg"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Luftsäckarna stöder ett mycket effektivt andningsorgan."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Varför är manliga bin genetiskt speciella?",
+    "answers": [
+      "De har alltid dubbel kromosomnummer",
+      "De saknar DNA",
+      "De är kloner av drottningen på alla gener",
+      "De utvecklas från obefruktade ägg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Manliga bin är haploida och utvecklas vanligtvis från obefruktade ägg."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad är en låg biologisk uppsättning?",
+    "answers": [
+      "Ett symbiotiskt förhållande mellan svamp och alger eller cyanobakterium",
+      "En typ av mossa ensam",
+      "Ett mineral",
+      "En insekt bo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Svampen bildar strukturen, medan partnern utför fotosyntes."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vilka organismer är ofta pionjärarter på barsten?",
+    "answers": [
+      "Stora ekträd",
+      "Lichens",
+      "Vargar",
+      "Koraller"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lichens kan etablera sig tidigt och bidra till jordbildning."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad betyder allelopati?",
+    "answers": [
+      "Djuren imiterar varandra",
+      "Fisk andas luft",
+      "Att en växt påverkar andra med kemiska ämnen",
+      "Den svampen gör ljus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Vissa växter hemliga ämnen som hämmar eller påverkar angränsande växter."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Vad är fördelen med den motsatta principen i fiskgillar?",
+    "answers": [
+      "Det gör fisken varmblodig",
+      "Det stoppar allt vattenflöde",
+      "Det tar bort behovet av blod",
+      "Det ger effektivt upptag av syre"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Blod och vattenflöde i motsatta riktningar och bibehålla en gynnsam diffusionsgradient."
+  }
+]

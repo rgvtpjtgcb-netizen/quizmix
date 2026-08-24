@@ -1,0 +1,345 @@
+import 'package:flutter/material.dart';
+
+import '../../services/profile_service.dart';
+import '../../services/app_text.dart';
+import '../../services/level_service.dart';
+import '../../services/avatar_service.dart';
+
+import '../models/game_room.dart';
+import '../models/online_player.dart';
+import '../services/online_service.dart';
+
+import 'room_page.dart';
+
+class LobbyPage extends StatefulWidget {
+  const LobbyPage({super.key});
+
+  @override
+  State<LobbyPage> createState() => _LobbyPageState();
+}
+
+class _LobbyPageState extends State<LobbyPage> {
+  final TextEditingController roomController = TextEditingController();
+
+  bool blitzMode = false;
+
+  String category = "Alle";
+
+  int questionCount = 10;
+
+  String playerName = AppText.get("Spiller", "Player");
+  String avatar = "😀";
+  int xp = 0;
+  int level = 1;
+
+  @override
+  void initState() {
+    super.initState();
+    loadPlayer();
+  }
+
+  Future<void> loadPlayer() async {
+    final profile = ProfileService();
+
+    xp = await profile.getXp();
+
+    level = LevelService.getLevel(xp);
+
+    final avatarId = await AvatarService.getSelectedAvatar();
+
+    const avatars = {
+      "default": "😀",
+      "cool": "😎",
+      "robot": "🤖",
+      "king": "👑",
+      "dragon": "🐉",
+      "ghost": "👻",
+      "fox": "🦊",
+      "panda": "🐼",
+    };
+
+    avatar = avatars[avatarId] ?? "😀";
+
+    if (!mounted) return;
+
+    setState(() {});
+  }
+
+  Future<void> createRoom() async {
+    final player = OnlinePlayer(
+      id: DateTime.now().millisecondsSinceEpoch.toString(),
+      name: playerName,
+      avatar: avatar,
+      xp: xp,
+      level: level,
+    );
+
+    final GameRoom room = await OnlineService.createRoom(
+      host: player,
+      category: category,
+      questionCount: questionCount,
+      blitzMode: blitzMode,
+    );
+
+    if (!mounted) return;
+
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => RoomPage(room: room)),
+    );
+  }
+
+  Future<void> joinRoom() async {
+    final code = roomController.text.trim().toUpperCase();
+
+    if (code.isEmpty) {
+      return;
+    }
+
+    final player = OnlinePlayer(
+      id: DateTime.now().millisecondsSinceEpoch.toString(),
+      name: playerName,
+      avatar: avatar,
+      xp: xp,
+      level: level,
+    );
+
+    final joined = await OnlineService.joinRoom(roomCode: code, player: player);
+
+    if (!mounted) return;
+
+    if (!joined) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(AppText.get("Fant ikke rommet.", "Room not found.")),
+        ),
+      );
+
+      return;
+    }
+
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => RoomPage(room: OnlineService.currentRoom!),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text("Online"), centerTitle: true),
+      body: ListView(
+        padding: const EdgeInsets.all(20),
+        children: [
+          Card(
+            elevation: 8,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(20),
+              child: Column(
+                children: [
+                  Text(
+                    AppText.get("Opprett rom", "Create room"),
+                    style: const TextStyle(
+                      fontSize: 24,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+
+                  const SizedBox(height: 20),
+
+                  DropdownButtonFormField<String>(
+                    initialValue: category,
+                    decoration: InputDecoration(
+                      labelText: AppText.get("Kategori", "Category"),
+                      border: const OutlineInputBorder(),
+                    ),
+                    items: [
+                      DropdownMenuItem(
+                        value: "Alle",
+                        child: Text(AppText.get("Alle", "All")),
+                      ),
+                      DropdownMenuItem(
+                        value: "Geografi",
+                        child: Text(AppText.get("Geografi", "Geography")),
+                      ),
+                      DropdownMenuItem(
+                        value: "Historie",
+                        child: Text(AppText.get("Historie", "History")),
+                      ),
+                      DropdownMenuItem(value: "Sport", child: Text("Sport")),
+                      DropdownMenuItem(
+                        value: "Musikk",
+                        child: Text(AppText.get("Musikk", "Music")),
+                      ),
+                    ],
+                    onChanged: (value) {
+                      setState(() {
+                        category = value!;
+                      });
+                    },
+                  ),
+                  const SizedBox(height: 20),
+
+                  DropdownButtonFormField<int>(
+                    initialValue: questionCount,
+                    decoration: InputDecoration(
+                      labelText: AppText.get(
+                        "Antall spørsmål",
+                        "Number of questions",
+                      ),
+                      border: const OutlineInputBorder(),
+                    ),
+                    items: const [
+                      DropdownMenuItem(value: 10, child: Text("10")),
+                      DropdownMenuItem(value: 20, child: Text("20")),
+                      DropdownMenuItem(value: 30, child: Text("30")),
+                    ],
+                    onChanged: (value) {
+                      setState(() {
+                        questionCount = value!;
+                      });
+                    },
+                  ),
+
+                  const SizedBox(height: 20),
+
+                  SwitchListTile(
+                    value: blitzMode,
+                    title: Text(AppText.get("Blitz-modus", "Blitz mode")),
+                    onChanged: (value) {
+                      setState(() {
+                        blitzMode = value;
+                      });
+                    },
+                  ),
+
+                  const SizedBox(height: 20),
+
+                  SizedBox(
+                    width: double.infinity,
+                    height: 55,
+                    child: ElevatedButton(
+                      onPressed: createRoom,
+                      child: Text(
+                        AppText.get("Opprett rom", "Create room"),
+                        style: const TextStyle(fontSize: 18),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+
+          const SizedBox(height: 30),
+
+          Card(
+            elevation: 8,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(20),
+              child: Column(
+                children: [
+                  Text(
+                    AppText.get("Bli med i rom", "Join room"),
+                    style: const TextStyle(
+                      fontSize: 24,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+
+                  const SizedBox(height: 20),
+
+                  TextField(
+                    controller: roomController,
+                    textCapitalization: TextCapitalization.characters,
+                    decoration: InputDecoration(
+                      labelText: AppText.get("Romkode", "Room code"),
+                      border: const OutlineInputBorder(),
+                    ),
+                  ),
+                  const SizedBox(height: 20),
+
+                  SizedBox(
+                    width: double.infinity,
+                    height: 55,
+                    child: ElevatedButton(
+                      onPressed: joinRoom,
+                      child: Text(
+                        AppText.get("Bli med", "Join"),
+                        style: const TextStyle(fontSize: 18),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+
+          const SizedBox(height: 30),
+
+          Card(
+            color: Colors.blue.shade50,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(20),
+              child: Column(
+                children: [
+                  const Icon(Icons.info_outline, size: 40, color: Colors.blue),
+
+                  const SizedBox(height: 10),
+
+                  const Text(
+                    "Online Beta",
+                    style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+                  ),
+
+                  const SizedBox(height: 10),
+
+                  Text(
+                    AppText.get(
+                      "Opprett eller bli med i et rom for å spille mot andre i sanntid. "
+                          "Firebase er nå koblet til appen, og neste steg er å koble rommene "
+                          "til Cloud Firestore.",
+                      "Create or join a room to play against others in real time. "
+                          "Firebase is connected, and the next step is connecting rooms "
+                          "to Cloud Firestore.",
+                      swedish:
+                          "Skapa eller gå med i ett rum för att spela mot andra i realtid. "
+                          "Firebase är anslutet och nästa steg är att koppla rummen "
+                          "till Cloud Firestore.",
+                      danish:
+                          "Opret eller deltag i et rum for at spille mod andre i realtid. "
+                          "Firebase er tilsluttet, og næste trin er at forbinde rummene "
+                          "med Cloud Firestore.",
+                      german:
+                          "Erstelle einen Raum oder tritt einem bei, um in Echtzeit gegen andere zu spielen. "
+                          "Firebase ist verbunden. Als Nächstes werden die Räume "
+                          "mit Cloud Firestore verknüpft.",
+                    ),
+                    textAlign: TextAlign.center,
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  @override
+  void dispose() {
+    roomController.dispose();
+    super.dispose();
+  }
+}

@@ -1,0 +1,1562 @@
+[
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Norge?",
+        "answers":  [
+                        "Oslo",
+                        "Bergen",
+                        "Trondheim",
+                        "Stavanger"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Oslo er Norges hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Sverige?",
+        "answers":  [
+                        "Stockholm",
+                        "Göteborg",
+                        "Malmö",
+                        "Uppsala"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Stockholm er Sveriges hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Danmark?",
+        "answers":  [
+                        "Odense",
+                        "Aarhus",
+                        "København",
+                        "Aalborg"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "København er Danmarks hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Finland?",
+        "answers":  [
+                        "Helsingfors",
+                        "Turku",
+                        "Tammerfors",
+                        "Oulu"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Helsingfors er Finlands hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Island?",
+        "answers":  [
+                        "Akureyri",
+                        "Reykjavik",
+                        "Keflavik",
+                        "Selfoss"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Reykjavik er Islands hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hvilket land er størst i verden?",
+        "answers":  [
+                        "Canada",
+                        "Russland",
+                        "USA",
+                        "Kina"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Russland er verdens største land målt i areal."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hvilket kontinent ligger Brasil i?",
+        "answers":  [
+                        "Europa",
+                        "Asia",
+                        "Sør-Amerika",
+                        "Afrika"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brasil ligger i Sør-Amerika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hvilket land har formen av en støvel?",
+        "answers":  [
+                        "Spania",
+                        "Italia",
+                        "Hellas",
+                        "Portugal"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Italia er kjent for å ligne en støvel."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hvilket hav ligger mellom Europa og Nord-Amerika?",
+        "answers":  [
+                        "Stillehavet",
+                        "Atlanterhavet",
+                        "Indiahavet",
+                        "Nordishavet"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Atlanterhavet skiller Europa og Nord-Amerika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Frankrike?",
+        "answers":  [
+                        "Lyon",
+                        "Marseille",
+                        "Paris",
+                        "Nice"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Paris er Frankrikes hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Tyskland?",
+        "answers":  [
+                        "Berlin",
+                        "Hamburg",
+                        "München",
+                        "Frankfurt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Berlin er Tysklands hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Spania?",
+        "answers":  [
+                        "Barcelona",
+                        "Madrid",
+                        "Valencia",
+                        "Sevilla"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Madrid er Spanias hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Portugal?",
+        "answers":  [
+                        "Porto",
+                        "Lisboa",
+                        "Faro",
+                        "Braga"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lisboa er Portugals hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Italia?",
+        "answers":  [
+                        "Milano",
+                        "Napoli",
+                        "Roma",
+                        "Torino"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Roma er Italias hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Storbritannia?",
+        "answers":  [
+                        "Manchester",
+                        "Liverpool",
+                        "London",
+                        "Birmingham"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "London er hovedstaden i Storbritannia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilken elv renner gjennom Paris?",
+        "answers":  [
+                        "Rhinen",
+                        "Seinen",
+                        "Donau",
+                        "Themsen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Seinen renner gjennom Paris."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva heter Europas lengste elv?",
+        "answers":  [
+                        "Rhinen",
+                        "Donau",
+                        "Volga",
+                        "Po"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Volga er Europas lengste elv."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva er hovedstaden i Australia?",
+        "answers":  [
+                        "Sydney",
+                        "Melbourne",
+                        "Canberra",
+                        "Perth"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Canberra er Australias hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilket land grenser til flest andre land?",
+        "answers":  [
+                        "Russland",
+                        "Brasil",
+                        "Kina",
+                        "India"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kina grenser til 14 land."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva heter verdens høyeste fjell?",
+        "answers":  [
+                        "K2",
+                        "Mont Blanc",
+                        "Mount Everest",
+                        "Kilimanjaro"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Mount Everest er verdens høyeste fjell."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilket land ligger pyramidene i?",
+        "answers":  [
+                        "Sudan",
+                        "Egypt",
+                        "Jordan",
+                        "Libya"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "De mest kjente pyramidene ligger i Egypt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva er verdens største øy?",
+        "answers":  [
+                        "Madagaskar",
+                        "Grønland",
+                        "Borneo",
+                        "New Guinea"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Grønland er verdens største øy som ikke er et kontinent."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva er verdens største ørken?",
+        "answers":  [
+                        "Sahara",
+                        "Gobi",
+                        "Antarktis",
+                        "Kalahari"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Antarktis er verdens største ørken."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilket hav ligger mellom Afrika og Australia?",
+        "answers":  [
+                        "Atlanterhavet",
+                        "Indiahavet",
+                        "Stillehavet",
+                        "Nordishavet"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Indiahavet ligger mellom Afrika, Asia og Australia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedstaden i Mongolia?",
+        "answers":  [
+                        "Astana",
+                        "Ulaanbaatar",
+                        "Tasjkent",
+                        "Baku"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ulaanbaatar er hovedstaden i Mongolia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedstaden i Kasakhstan?",
+        "answers":  [
+                        "Astana",
+                        "Almaty",
+                        "Bisjkek",
+                        "Tasjkent"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Astana er Kasakhstans hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket land har flest registrerte øyer i verden?",
+        "answers":  [
+                        "Canada",
+                        "Indonesia",
+                        "Sverige",
+                        "Filippinene"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Sverige har over 260 000 registrerte øyer."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter verdens dypeste innsjø?",
+        "answers":  [
+                        "Tanganyikasjøen",
+                        "Baikalsjøen",
+                        "Victoriasjøen",
+                        "Lake Superior"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Baikalsjøen er verdens dypeste innsjø."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket land er helt omgitt av Sør-Afrika?",
+        "answers":  [
+                        "Botswana",
+                        "Lesotho",
+                        "Namibia",
+                        "Eswatini"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lesotho er en enklave helt omgitt av Sør-Afrika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter verdens høyeste fossefall?",
+        "answers":  [
+                        "Niagarafallene",
+                        "Victoriafallene",
+                        "Angel Falls",
+                        "Iguazúfallene"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Angel Falls i Venezuela er verdens høyeste fossefall."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hvilken verdensdel ligger Egypt i?",
+        "answers":  [
+                        "Asia",
+                        "Afrika",
+                        "Europa",
+                        "Sør-Amerika"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Egypt ligger i Afrika, selv om Sinai-halvøya ligger i Asia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hvilken verdensdel ligger Argentina i?",
+        "answers":  [
+                        "Nord-Amerika",
+                        "Afrika",
+                        "Sør-Amerika",
+                        "Asia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Argentina ligger i Sør-Amerika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Canada?",
+        "answers":  [
+                        "Toronto",
+                        "Vancouver",
+                        "Ottawa",
+                        "Montreal"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ottawa er Canadas hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i USA?",
+        "answers":  [
+                        "New York",
+                        "Washington D.C.",
+                        "Los Angeles",
+                        "Chicago"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Washington D.C. er USAs hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Japan?",
+        "answers":  [
+                        "Kyoto",
+                        "Osaka",
+                        "Tokyo",
+                        "Nagoya"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Tokyo er Japans hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Kina?",
+        "answers":  [
+                        "Shanghai",
+                        "Hongkong",
+                        "Beijing",
+                        "Guangzhou"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Beijing er Kinas hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilket fjell skiller Frankrike og Spania?",
+        "answers":  [
+                        "Alpene",
+                        "Pyreneene",
+                        "Karpatene",
+                        "Appenninene"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pyreneene danner mye av grensen mellom Frankrike og Spania."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilken elv renner gjennom London?",
+        "answers":  [
+                        "Themsen",
+                        "Seinen",
+                        "Rhinen",
+                        "Donau"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Themsen renner gjennom London."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva er Afrikas høyeste fjell?",
+        "answers":  [
+                        "Atlas",
+                        "Kilimanjaro",
+                        "Mount Kenya",
+                        "Ruwenzori"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kilimanjaro er Afrikas høyeste fjell."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva er verdens lengste elv ifølge de fleste moderne målinger?",
+        "answers":  [
+                        "Amazonas",
+                        "Nilen",
+                        "Yangtze",
+                        "Mississippi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nyere målinger regner ofte Amazonas som verdens lengste elv, selv om dette har vært omdiskutert."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilket land har den største befolkningen i Afrika?",
+        "answers":  [
+                        "Egypt",
+                        "Nigeria",
+                        "Etiopia",
+                        "Sør-Afrika"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Nigeria har Afrikas største befolkning."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva heter havet mellom Europa og Afrika?",
+        "answers":  [
+                        "Svartehavet",
+                        "Middelhavet",
+                        "Rødehavet",
+                        "Arabiahavet"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Middelhavet ligger mellom Europa og Afrika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilket land er kjent som \u0027Den oppgående sols land\u0027?",
+        "answers":  [
+                        "Thailand",
+                        "Kina",
+                        "Japan",
+                        "Sør-Korea"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Japan omtales ofte som \u0027Den oppgående sols land\u0027."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedstaden i Bhutan?",
+        "answers":  [
+                        "Thimphu",
+                        "Kathmandu",
+                        "Dhaka",
+                        "Colombo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Thimphu er hovedstaden i Bhutan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er verdens største korallrev?",
+        "answers":  [
+                        "Belize Barrier Reef",
+                        "Great Barrier Reef",
+                        "Red Sea Reef",
+                        "Ningaloo Reef"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Great Barrier Reef utenfor Australia er verdens største korallrev."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket land har verdens største regnskog?",
+        "answers":  [
+                        "Peru",
+                        "Brasil",
+                        "Colombia",
+                        "Indonesia"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Størstedelen av Amazonas-regnskogen ligger i Brasil."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedstaden i Madagaskar?",
+        "answers":  [
+                        "Antananarivo",
+                        "Maputo",
+                        "Moroni",
+                        "Port Louis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Antananarivo er hovedstaden på Madagaskar."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket land har verdens største ferskvannsreserve?",
+        "answers":  [
+                        "Canada",
+                        "Russland",
+                        "Brasil",
+                        "USA"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brasil har verdens største fornybare ferskvannsressurser."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken innsjø ligger både i Europa og Asia?",
+        "answers":  [
+                        "Kaspihavet",
+                        "Baikalsjøen",
+                        "Aralsjøen",
+                        "Dødehavet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kaspihavet regnes som verdens største innsjø og ligger mellom Europa og Asia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter verdens sørligste aktive vulkan?",
+        "answers":  [
+                        "Etna",
+                        "Mount Erebus",
+                        "Krakatoa",
+                        "Fuji"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mount Erebus ligger på Antarktis og er verdens sørligste aktive vulkan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Hellas?",
+        "answers":  [
+                        "Athen",
+                        "Thessaloniki",
+                        "Patras",
+                        "Heraklion"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Athen er Hellas\u0027 hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Irland?",
+        "answers":  [
+                        "Cork",
+                        "Galway",
+                        "Dublin",
+                        "Limerick"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Dublin er Irlands hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Nederland?",
+        "answers":  [
+                        "Rotterdam",
+                        "Amsterdam",
+                        "Haag",
+                        "Utrecht"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Amsterdam er Nederlands hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Belgia?",
+        "answers":  [
+                        "Antwerpen",
+                        "Brugge",
+                        "Brussel",
+                        "Gent"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brussel er Belgias hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Østerrike?",
+        "answers":  [
+                        "Salzburg",
+                        "Wien",
+                        "Graz",
+                        "Linz"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Wien er Østerrikes hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hvilken verdensdel ligger India i?",
+        "answers":  [
+                        "Europa",
+                        "Asia",
+                        "Afrika",
+                        "Oseania"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "India ligger i Asia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hvilket land er kjent for pyramider og sfinksen?",
+        "answers":  [
+                        "Marokko",
+                        "Egypt",
+                        "Jordan",
+                        "Algerie"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pyramidene i Giza og Sfinksen ligger i Egypt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er verdens minste kontinent?",
+        "answers":  [
+                        "Europa",
+                        "Antarktis",
+                        "Australia",
+                        "Sør-Amerika"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Australia er det minste kontinentet."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva heter verdens største hav?",
+        "answers":  [
+                        "Atlanterhavet",
+                        "Indiahavet",
+                        "Stillehavet",
+                        "Nordishavet"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Stillehavet er verdens største hav."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hvilket land ligger direkte sør for USA?",
+        "answers":  [
+                        "Canada",
+                        "Mexico",
+                        "Guatemala",
+                        "Cuba"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mexico grenser til USA i sør."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva heter Norges lengste fjord?",
+        "answers":  [
+                        "Hardangerfjorden",
+                        "Sognefjorden",
+                        "Geirangerfjorden",
+                        "Oslofjorden"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sognefjorden er Norges lengste og dypeste fjord."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilket fylke ligger byen Tromsø i?",
+        "answers":  [
+                        "Nordland",
+                        "Finnmark",
+                        "Troms",
+                        "Trøndelag"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Tromsø ligger i Troms fylke."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva er den største øya i Norge?",
+        "answers":  [
+                        "Hitra",
+                        "Senja",
+                        "Spitsbergen",
+                        "Kvaløya"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Spitsbergen er Norges største øy."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva heter fjellkjeden som går gjennom store deler av Norge og Sverige?",
+        "answers":  [
+                        "Alpene",
+                        "Skandinaviske fjell",
+                        "Pyreneene",
+                        "Karpatene"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "De skandinaviske fjellene strekker seg gjennom Norge og Sverige."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilken elv renner gjennom Roma?",
+        "answers":  [
+                        "Po",
+                        "Tiber",
+                        "Arno",
+                        "Adige"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tiber renner gjennom Roma."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva er verdens største halvøy?",
+        "answers":  [
+                        "Skandinavia",
+                        "Arabia",
+                        "Kamtsjatka",
+                        "Balkan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Den arabiske halvøy er verdens største."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilket land har flest tidssoner?",
+        "answers":  [
+                        "Russland",
+                        "USA",
+                        "Frankrike",
+                        "Australia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Frankrike har flest tidssoner når oversjøiske territorier regnes med."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilket land har flest innbyggere i verden?",
+        "answers":  [
+                        "Kina",
+                        "India",
+                        "USA",
+                        "Indonesia"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "India har passert Kina som verdens mest folkerike land."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilket hav ligger mellom Europa og Grønland?",
+        "answers":  [
+                        "Atlanterhavet",
+                        "Norskehavet",
+                        "Grønlandshavet",
+                        "Barentshavet"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Grønlandshavet ligger mellom Grønland, Svalbard og Island."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva er den høyeste vulkanen i Europa?",
+        "answers":  [
+                        "Etna",
+                        "Vesuv",
+                        "Teide",
+                        "Stromboli"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Etna på Sicilia er Europas høyeste aktive vulkan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedstaden i Kirgisistan?",
+        "answers":  [
+                        "Tasjkent",
+                        "Bisjkek",
+                        "Dusjanbe",
+                        "Astana"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bisjkek er hovedstaden i Kirgisistan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter verdens største saltørken?",
+        "answers":  [
+                        "Salar de Uyuni",
+                        "Sahara",
+                        "Atacama",
+                        "Namib"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Salar de Uyuni i Bolivia er verdens største saltørken."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket land har verdens lengste kystlinje?",
+        "answers":  [
+                        "Russland",
+                        "Australia",
+                        "Canada",
+                        "Indonesia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Canada har verdens lengste kystlinje."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter verdens største innlandsdelta?",
+        "answers":  [
+                        "Okavango",
+                        "Nilen",
+                        "Mekong",
+                        "Mississippi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Okavango-deltaet i Botswana er verdens største innlandsdelta."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket land har både Atlanterhavs- og Stillehavskyst?",
+        "answers":  [
+                        "Brasil",
+                        "Mexico",
+                        "Canada",
+                        "Colombia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Canada har kyst mot Atlanterhavet, Stillehavet og Polhavet."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Sveits?",
+        "answers":  [
+                        "Zürich",
+                        "Genève",
+                        "Bern",
+                        "Basel"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bern er Sveits\u0027 hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Polen?",
+        "answers":  [
+                        "Kraków",
+                        "Warszawa",
+                        "Gdańsk",
+                        "Poznań"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Warszawa er Polens hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Tsjekkia?",
+        "answers":  [
+                        "Praha",
+                        "Brno",
+                        "Ostrava",
+                        "Plzeň"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Praha er Tsjekkias hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Ungarn?",
+        "answers":  [
+                        "Budapest",
+                        "Debrecen",
+                        "Szeged",
+                        "Pécs"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Budapest er Ungarns hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Tyrkia?",
+        "answers":  [
+                        "Istanbul",
+                        "Ankara",
+                        "Izmir",
+                        "Antalya"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ankara er Tyrkias hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Sør-Korea?",
+        "answers":  [
+                        "Busan",
+                        "Incheon",
+                        "Seoul",
+                        "Daegu"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Seoul er Sør-Koreas hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i New Zealand?",
+        "answers":  [
+                        "Auckland",
+                        "Christchurch",
+                        "Wellington",
+                        "Hamilton"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Wellington er New Zealands hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedstaden i Sør-Afrika?",
+        "answers":  [
+                        "Cape Town",
+                        "Pretoria",
+                        "Bloemfontein",
+                        "Pretoria, Cape Town og Bloemfontein"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Sør-Afrika har tre hovedsteder: Pretoria (administrativ), Cape Town (lovgivende) og Bloemfontein (rettslig)."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva heter Norges største innsjø?",
+        "answers":  [
+                        "Mjøsa",
+                        "Femunden",
+                        "Røssvatnet",
+                        "Tyrifjorden"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mjøsa er Norges største innsjø."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilken by er verdens nordligste med over én million innbyggere?",
+        "answers":  [
+                        "Reykjavik",
+                        "Murmansk",
+                        "St. Petersburg",
+                        "Oslo"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "St. Petersburg er den nordligste millionbyen i verden."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva er verdens største innlandshav?",
+        "answers":  [
+                        "Kaspihavet",
+                        "Svartehavet",
+                        "Middelhavet",
+                        "Aralsjøen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kaspihavet er verdens største innlandshav."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilken elv renner gjennom Budapest?",
+        "answers":  [
+                        "Volga",
+                        "Donau",
+                        "Rhinen",
+                        "Oder"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Donau renner gjennom Budapest."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva er verdens største øygruppe?",
+        "answers":  [
+                        "Indonesia",
+                        "Filippinene",
+                        "Japan",
+                        "Maldivene"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Indonesia består av over 17 000 øyer."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hva heter den største ørkenen i Afrika (ikke medregnet polarørkener)?",
+        "answers":  [
+                        "Kalahari",
+                        "Namib",
+                        "Sahara",
+                        "Atacama"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Sahara er verdens største varme ørken."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Hvilket land har byen Dubrovnik?",
+        "answers":  [
+                        "Slovenia",
+                        "Kroatia",
+                        "Montenegro",
+                        "Albania"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Dubrovnik ligger i Kroatia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedstaden i Surinam?",
+        "answers":  [
+                        "Paramaribo",
+                        "Georgetown",
+                        "Cayenne",
+                        "Belmopan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Paramaribo er hovedstaden i Surinam."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedstaden i Laos?",
+        "answers":  [
+                        "Luang Prabang",
+                        "Vientiane",
+                        "Phnom Penh",
+                        "Hanoi"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vientiane er hovedstaden i Laos."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedstaden i Namibia?",
+        "answers":  [
+                        "Windhoek",
+                        "Gaborone",
+                        "Lusaka",
+                        "Maputo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Windhoek er Namibias hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er verdens største bukt?",
+        "answers":  [
+                        "Bengalbukta",
+                        "Hudsonbukta",
+                        "Mexicogolfen",
+                        "Persiabukta"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Hudsonbukta i Canada er verdens største bukt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er verdens høyeste aktive vulkan?",
+        "answers":  [
+                        "Etna",
+                        "Ojos del Salado",
+                        "Cotopaxi",
+                        "Mauna Loa"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ojos del Salado på grensen mellom Chile og Argentina er verdens høyeste aktive vulkan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket land har flest naboer i Europa?",
+        "answers":  [
+                        "Tyskland",
+                        "Russland",
+                        "Frankrike",
+                        "Østerrike"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Tyskland grenser til ni land."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter den største innsjøen i Afrika?",
+        "answers":  [
+                        "Tanganyikasjøen",
+                        "Victoriasjøen",
+                        "Malawisjøen",
+                        "Tsjadsjøen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Victoriasjøen er Afrikas største innsjø målt i areal."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedstaden i Papua Ny-Guinea?",
+        "answers":  [
+                        "Port Moresby",
+                        "Suva",
+                        "Apia",
+                        "Honiara"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Port Moresby er hovedstaden i Papua Ny-Guinea."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket land har verdens største sammenhengende regnskog?",
+        "answers":  [
+                        "Brasil",
+                        "Kongo",
+                        "Indonesia",
+                        "Peru"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Amazonas-regnskogen er verdens største sammenhengende regnskog, og størstedelen ligger i Brasil."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter den dypeste havgropen i verden?",
+        "answers":  [
+                        "Tongagropen",
+                        "Marianergropen",
+                        "Java-gropen",
+                        "Peru–Chile-gropen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Marianergropen er den dypeste kjente delen av verdenshavene."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hva er hovedstaden i Mikronesiaføderasjonen?",
+        "answers":  [
+                        "Palikir",
+                        "Majuro",
+                        "Tarawa",
+                        "Ngerulmud"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Palikir er hovedstaden i Mikronesiaføderasjonen."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Ngerulmud er hovedstaden i hvilket land?",
+        "answers":  [
+                        "Palau",
+                        "Kiribati",
+                        "Tuvalu",
+                        "Nauru"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ngerulmud er hovedstaden i øystaten Palau."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "I hvilket land ligger Gangkhar Puensum, ofte omtalt som verdens høyeste ubestegne fjell?",
+        "answers":  [
+                        "Bhutan",
+                        "Nepal",
+                        "India",
+                        "Pakistan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Gangkhar Puensum ligger i Bhutan og regnes ofte som verdens høyeste ubestegne fjell."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket land tilhører den autonome eksklaven Nakhitsjevan?",
+        "answers":  [
+                        "Aserbajdsjan",
+                        "Armenia",
+                        "Georgia",
+                        "Tyrkia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nakhitsjevan er en autonom republikk og eksklave som tilhører Aserbajdsjan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket sund skiller Tierra del Fuego fra det søramerikanske fastlandet?",
+        "answers":  [
+                        "Magellanstredet",
+                        "Drakestredet",
+                        "Beaglestredet",
+                        "Beringstredet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Magellanstredet skiller Tierra del Fuego fra det søramerikanske fastlandet."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket land tilhører eksklaven Cabinda?",
+        "answers":  [
+                        "Angola",
+                        "Republikken Kongo",
+                        "DR Kongo",
+                        "Gabon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Cabinda er en eksklave som tilhører Angola."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "I hvilket land ligger Wakhan-korridoren?",
+        "answers":  [
+                        "Tadsjikistan",
+                        "Pakistan",
+                        "Afghanistan",
+                        "Kirgisistan"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Wakhan-korridoren er en smal landstripe øst i Afghanistan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket land tilhører eksklaven Oecusse-Ambeno?",
+        "answers":  [
+                        "Indonesia",
+                        "Timor-Leste",
+                        "Papua Ny-Guinea",
+                        "Malaysia"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Oecusse-Ambeno er en eksklave som tilhører Timor-Leste."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket land tilhører enklavene Baarle-Hertog?",
+        "answers":  [
+                        "Nederland",
+                        "Luxembourg",
+                        "Tyskland",
+                        "Belgia"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Baarle-Hertog består av belgiske enklaver omgitt av nederlandsk territorium."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket hav avgrenses hovedsakelig av havstrømmer i stedet for land?",
+        "answers":  [
+                        "Sargassohavet",
+                        "Det karibiske hav",
+                        "Arabiahavet",
+                        "Beringhavet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Sargassohavet i Nord-Atlanteren avgrenses av havstrømmer og har ingen vanlig landkyst."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "I hvilket land ligger den autonome regionen Gagauzia?",
+        "answers":  [
+                        "Romania",
+                        "Bulgaria",
+                        "Ukraina",
+                        "Moldova"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Gagauzia er en autonom territoriell enhet i Moldova."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket land administrerer Kerguelenøyene?",
+        "answers":  [
+                        "Australia",
+                        "Sør-Afrika",
+                        "Frankrike",
+                        "Storbritannia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kerguelenøyene er en del av De franske sørterritorier og administreres av Frankrike."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket land tilhører Rapa Nui, også kjent som Påskeøya?",
+        "answers":  [
+                        "Peru",
+                        "Ecuador",
+                        "Argentina",
+                        "Chile"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Rapa Nui, eller Påskeøya, er chilensk territorium i Stillehavet."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket land tilhører øygruppen Sokotra?",
+        "answers":  [
+                        "Oman",
+                        "Somalia",
+                        "Jemen",
+                        "Djibouti"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Sokotraøyene er en del av Jemen."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken hovedstad ligger nær sammenløpet mellom Den hvite Nilen og Den blå Nilen?",
+        "answers":  [
+                        "Juba",
+                        "Kairo",
+                        "Khartoum",
+                        "Kampala"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Den hvite og Den blå Nilen møtes ved Khartoum i Sudan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken europeisk hovedstad ligger høyest over havet?",
+        "answers":  [
+                        "Madrid",
+                        "Bern",
+                        "Andorra la Vella",
+                        "Sofia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Andorra la Vella ligger omtrent 1000 meter over havet og er Europas høyestliggende hovedstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket land har territorium i både nordlig, sørlig, østlig og vestlig halvkule?",
+        "answers":  [
+                        "Indonesia",
+                        "Ecuador",
+                        "Maldivene",
+                        "Kiribati"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Kiribatis øyer ligger på begge sider av ekvator og 180-gradersmeridianen."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket land inneholder den autonome republikken Karakalpakstan?",
+        "answers":  [
+                        "Kasakhstan",
+                        "Turkmenistan",
+                        "Kirgisistan",
+                        "Usbekistan"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Karakalpakstan er en autonom republikk i Usbekistan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket land tilhører eksklaven Llívia, som er omgitt av Frankrike?",
+        "answers":  [
+                        "Andorra",
+                        "Portugal",
+                        "Italia",
+                        "Spania"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Llívia er en spansk eksklave omgitt av fransk territorium."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket land tilhører den autonome og demilitariserte øygruppen Åland?",
+        "answers":  [
+                        "Sverige",
+                        "Estland",
+                        "Norge",
+                        "Finland"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Åland er en autonom og demilitarisert del av Finland."
+    }
+]

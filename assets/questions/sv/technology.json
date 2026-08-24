@@ -1,0 +1,1042 @@
+[
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad står CPU för?",
+        "answers":  [
+                        "Central processorenhet",
+                        "Personlig datorenhet",
+                        "Central kraftenhet",
+                        "Kärnprogramanvändare"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "CPU är datorns centrala bearbetningsenhet."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad används RAM huvudsakligen för?",
+        "answers":  [
+                        "Permanent arkivering i årtionden",
+                        "Tillfällig lagring medan program körs",
+                        "Skriva ut dokument",
+                        "Kylprocessorn"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "RAM håller data som maskinen behöver snabb åtkomst till medan den fungerar."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad är en webbläsare?",
+        "answers":  [
+                        "En typ av skrivare",
+                        "En fysisk nätverkskabel",
+                        "Ett program för att visa webbsidor",
+                        "Ett antivirus på egen hand"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Chrome, Firefox och Edge är exempel på webbläsare."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad används Wi-Fi för?",
+        "answers":  [
+                        "Ladda batterier utan ström",
+                        "Tryck på papper",
+                        "Komprimera filer",
+                        "Trådlös nätverksanslutning"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Wi-Fi ansluter enheter till lokala nätverk med radiovågor."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Är ett tangentbord en ingång eller utgångsenhet?",
+        "answers":  [
+                        "Intern enhet",
+                        "Extern enhet",
+                        "Lagringsenhet",
+                        "Kylenhet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Tangentbordet skickar användarens inmatning till datorn."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad betyder molnlagring?",
+        "answers":  [
+                        "Data lagras i luften",
+                        "Data lagras på externa servrar som är tillgängliga via webben",
+                        "Data kan bara hittas på en USB-minne",
+                        "Data skrivs automatiskt ut"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Cloud storage gör filer tillgängliga via internettjänster."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad är en USB-port som ofta används för?",
+        "answers":  [
+                        "För att mäta temperaturen",
+                        "Att ta emot radiosändningar ensam",
+                        "För att ansluta och överföra data mellan enheter",
+                        "Projektfilm utan utrustning"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "USB används för lagring, tillbehör, data och kraft, bland annat."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vilken av dessa är ett operativsystem för mobiltelefoner?",
+        "answers":  [
+                        "HDMI",
+                        "JPEG",
+                        "Bluetooth",
+                        "Android"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Android är ett operativsystem för smartphones och surfplattor."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vilka två siffror används i det binära talsystemet?",
+        "answers":  [
+                        "0 och 1",
+                        "1 och 2",
+                        "0 och 9",
+                        "2 och 10"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Digitala system representerar grundläggande data med bitvärdena 0 och 1."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vilken karaktär finns vanligtvis i en e-postadress?",
+        "answers":  [
+                        "# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #",
+                        "@ @",
+                        "%",
+                        "och"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Curly alfa skiljer vanligtvis användarnamnet från domänen."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad är en QR-kod?",
+        "answers":  [
+                        "En ljudfil",
+                        "Ett lösenord utan tecken",
+                        "En tvådimensionell kod som kan skannas",
+                        "En typ av skärm"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "QR-koder kan innehålla länkar och annan information."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad är en backup?",
+        "answers":  [
+                        "En raderad originalfil",
+                        "Ett datorvirus",
+                        "En skärm lås",
+                        "En extra kopia av viktiga data"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Backups gör det möjligt att återställa data efter fel eller förluster."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vilka är de typiska egenskaperna hos ett starkt lösenord?",
+        "answers":  [
+                        "Det är lång och unik",
+                        "Det är alltid ditt namn",
+                        "Det är 123456",
+                        "Den används på alla tjänster"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Långa, unika lösenord är svårare att gissa och begränsa skador från läckor."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad är phishing?",
+        "answers":  [
+                        "En metod för att kyla PC",
+                        "Försök att stjäla känslig information",
+                        "Ett programmeringsspråk",
+                        "En typ av bildformat"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Phishing låtsas ofta vara en trovärdig avsändare."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad används Bluetooth ofta för?",
+        "answers":  [
+                        "Långdistans TV via satellit",
+                        "Formatera hårddiskar",
+                        "Trådlös kommunikation på korta avstånd",
+                        "Skapa webbplatser"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bluetooth ansluter hörlurar och tillbehör trådlöst, bland annat."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad upptäcker en pekskärm?",
+        "answers":  [
+                        "Ljud endast",
+                        "Rumstemperatur endast",
+                        "Pappersformat",
+                        "Touch och rörelser på skärmen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Touch-skärmar fungerar både som en skärm och som en intern enhet."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Är en skrivare främst en ingång eller utgångsenhet?",
+        "answers":  [
+                        "Extern enhet",
+                        "Intern enhet",
+                        "Processor",
+                        "Nätverksprotokoll"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Skrivaren ger fysisk utskrift från digitala data."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad används en SSD för?",
+        "answers":  [
+                        "För att visa bilder direkt",
+                        "Permanent datalagring",
+                        "För att mäta internethastighet",
+                        "För att kontrollera muspekaren"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "En SSD lagrar operativsystemet, programmen och filerna utan att flytta skivor."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad gör en router i ett hemnätverk?",
+        "answers":  [
+                        "Cools alla enheter",
+                        "Skapar automatiskt lösenord",
+                        "Direkt trafik mellan enheter och nätverk",
+                        "Brightens skärmen"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Routern skickar datapaket mellan det lokala nätverket och andra nätverk."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Vad står URL för?",
+        "answers":  [
+                        "Universal Router Link",
+                        "Användarläsbart språk",
+                        "Unified Remote Login",
+                        "Uniform Resource Locator"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "En URL är adressen till en resurs på webben."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad står HTTP för?",
+        "answers":  [
+                        "Hypertextöverföringsprotokoll",
+                        "High Transfer Text Program",
+                        "Home Terminal Tracking Process",
+                        "Hyperlink Type Tool Protocol"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "HTTP är ett protokoll för överföring av webbresurser."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad är den största skillnaden mellan HTTP och HTTPS?",
+        "answers":  [
+                        "HTTPS fungerar bara utan internet",
+                        "HTTPS krypterar anslutningen",
+                        "HTTP är alltid snabbare",
+                        "HTTP stöder inte text"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "HTTPS använder TLS för att skydda trafiken mellan klient och server."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad är en IP-adress?",
+        "answers":  [
+                        "Ett grafikformat",
+                        "Ett fysiskt batteri",
+                        "En nätverksadress för en enhet eller ett gränssnitt",
+                        "En lösenord butik"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "IP-adresser används för att identifiera och dirigera trafiken på IP-nätverk."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad gör DNS?",
+        "answers":  [
+                        "Komprimerar bilder",
+                        "Krypterar hårddisken",
+                        "Kontrollerar displayljuset",
+                        "Översätter domännamn till IP-adresser"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "DNS tillåter oss att använda namn som example.com istället för numeriska adresser."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad betyder open source?",
+        "answers":  [
+                        "Källkoden är tillgänglig under en licens som tillåter åtkomst och användning",
+                        "Programmet är alltid gratis utan villkor",
+                        "Programmet saknar säkerhet",
+                        "Alla kan ändra servern direkt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Öppen källkod regleras av licenser som ger specifika rättigheter."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad ger tvåfaktorsautentisering?",
+        "answers":  [
+                        "Två identiska lösenord",
+                        "Ett ytterligare kontrollsteg bortom lösenordet",
+                        "Två gånger så snabbt internet",
+                        "Två användarnamn på samma konto"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "En ytterligare faktor minskar risken för stulna lösenord."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad är datakomprimering?",
+        "answers":  [
+                        "Gör skärmen mindre",
+                        "Öka filstorleken",
+                        "Minska mängden data som behövs",
+                        "Ta bort operativsystemet"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Komprimering kodar data mer utrymmesbesparande, med eller utan kvalitetsförlust."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad är en algoritm?",
+        "answers":  [
+                        "En fysisk datakabel",
+                        "En typ av skärm",
+                        "Ett slumpmässigt lösenord",
+                        "Ett exakt förfarande för att lösa en uppgift"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Program bygger på algoritmer som beskriver steg och beslut."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad är en databas?",
+        "answers":  [
+                        "En strukturerad insamling av data",
+                        "En typ av processor",
+                        "En strömförsörjning",
+                        "Ett bildredigeringsfilter"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Databaser lagrar och organiserar information så att den kan sökas och uppdateras."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Varför används cache eller cache?",
+        "answers":  [
+                        "För att radera alla data",
+                        "För snabbare åtkomst till ofta använda data",
+                        "Att koppla från nätverket",
+                        "För att göra lösenord kortare"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "En cachebutik kopierar närmare användaren eller processorn."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad är GPU speciellt utformad för?",
+        "answers":  [
+                        "Lagra e-post",
+                        "Ansluta ett tangentbord",
+                        "Parallell bearbetning av grafik och många beräkningar",
+                        "Kryptera papper"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "GPU bearbetar många operationer parallellt och används också utanför grafik."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad är en LAN?",
+        "answers":  [
+                        "Ett globalt satellitsystem",
+                        "Ett programmeringsspråk",
+                        "En filtyp",
+                        "Ett lokalt nätverk"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "LAN står för Local Area Network och täcker ett begränsat område."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad gör en VPN-anslutning vanligtvis?",
+        "answers":  [
+                        "Skapar en krypterad tunnel till en annan nätverkspunkt",
+                        "Dubblar alltid internethastighet",
+                        "Eliminerar behovet av lösenord",
+                        "Reparera hårdvara"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "VPN skyddar trafiken på väg till VPN-servern och kan ge tillgång till ett privat nätverk."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad används HTML för?",
+        "answers":  [
+                        "Att stil utseendet ensam",
+                        "Att strukturera innehåll på webbsidor",
+                        "För att kontrollera routern fysiskt",
+                        "För att komprimera videor"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "HTML beskriver element som rubriker, punkter och länkar."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad används CSS huvudsakligen för?",
+        "answers":  [
+                        "För att spara databaser",
+                        "För att skicka e-post",
+                        "För att kontrollera utseende och layout av webbsidor",
+                        "Att bygga processorer"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "CSS beskriver bland annat färger, avstånd och placering."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad är JavaScript vanligen används för på webben?",
+        "answers":  [
+                        "Endast bildkomprimering",
+                        "Ansluta fysiska kablar",
+                        "Ersätter alla HTML",
+                        "Interaktivitet och programlogik"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "JavaScript kan reagera på användaren och uppdatera webbsidor dynamiskt."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad är en API?",
+        "answers":  [
+                        "Ett definierat gränssnitt mellan program",
+                        "Ett antivirusprogram",
+                        "En skärmkontakt",
+                        "En pixel"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "En API beskriver hur programvara kan begära data eller funktioner från en annan komponent."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad används Git för?",
+        "answers":  [
+                        "Bildbehandling",
+                        "Versionskontroll av filer och källkod",
+                        "Videostreaming",
+                        "Temperaturmätning"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Git registrerar förändringar och stöder samarbete mellan utvecklare."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad är en pixel?",
+        "answers":  [
+                        "En ljudkanal",
+                        "Ett nätverkskabel",
+                        "En bildelement i en digital bild eller skärm",
+                        "En krypteringsnyckel"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Digitala rasterbilder och skärmar består av pixlar."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Vad mäts monitorns uppdaterade hastighet in?",
+        "answers":  [
+                        "Byte",
+                        "Volt",
+                        "Decibel",
+                        "Hertz"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "En 60 hertz-skärm kan uppdatera bilden upp till 60 gånger per sekund."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är en nyckelfunktion i TCP?",
+        "answers":  [
+                        "Tillförlitlig och ordnad leverans av en byte stream",
+                        "Ingen anslutningsanläggning",
+                        "Alltid lägsta latens",
+                        "Paket levereras aldrig"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "TCP använder bland annat bekräftelser och vidaresändning för tillförlitlig överföring."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad kännetecknar UDP jämfört med TCP?",
+        "answers":  [
+                        "Det krypterar alltid allt",
+                        "Det är anslutningslöst och garanterar inte leverans",
+                        "Den kan endast användas lokalt",
+                        "Det kräver alltid en webbläsare"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "UDP har lågt protokoll overhead men ingen inbyggd leverans garanti."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Hur många bitar har en IPv6-adress?",
+        "answers":  [
+                        "32",
+                        "64",
+                        "128",
+                        "256"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "IPv6 använder 128-bitars adresser."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är en kryptografisk hashfunktion avsedd för?",
+        "answers":  [
+                        "För att komprimera video utan förlust",
+                        "För att göra nätverket trådlöst",
+                        "För att lagra privata nycklar som tydlig text",
+                        "För att skapa ett fast längd fingeravtryck som är svårt att vända"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Hash-funktioner används bland annat för integritetskontroll och lösenordslagring med rätt tillägg."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad använder asymmetrisk kryptografi?",
+        "answers":  [
+                        "Ett nyckelpar med offentlig och privat nyckel",
+                        "Endast ett delat lösenord utan en nyckel",
+                        "Ingen matematik",
+                        "Två identiska offentliga nycklar"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Vad som krypteras eller undertecknas med en nyckel kontrolleras med den andra enligt algoritmens regler."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är SQL injektion?",
+        "answers":  [
+                        "När en SSD blir full",
+                        "När skadlig ingång påverkar en databasfråga",
+                        "När Wi-Fi förlorar signal",
+                        "När en bild får fel färg"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Parameteriserade frågor är ett viktigt försvar mot SQL-injektion."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad delar vanliga mjukvarucontainrar normalt med värdsystemet?",
+        "answers":  [
+                        "Alla användar lösenord",
+                        "Hela filsystemet utan isolering",
+                        "Operativsystem kärna",
+                        "En separat fysisk CPU"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Behållare isolerar processer men brukar använda värdens kärna."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad gör en hypervisor?",
+        "answers":  [
+                        "Endast sammanställer webbsidor",
+                        "Automatiskt krypterar e-post",
+                        "Kontrollerar en enda USB-port",
+                        "Skapar och hanterar virtuella maskiner"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Hypervisorn fördelar hårdvaruresurser mellan virtuella maskiner."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad beskriver Big O notation?",
+        "answers":  [
+                        "Hur resursanvändning växer med ingångsstorleken",
+                        "Färgen på källkoden",
+                        "Exakt drifttid på alla maskiner",
+                        "Antal fel i ett program"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Big O används för att analysera bland annat tid och minneskomplexitet."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Varför anses RAID ensam inte vara en säkerhetskopia?",
+        "answers":  [
+                        "RAID kan aldrig lagra data",
+                        "Den skyddar inte mot alla typer av radering, skada eller attack.",
+                        "RAID fungerar bara på telefoner",
+                        "RAID kopierar alltid till molnet"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Redundans kan hjälpa vid diskfel, men ersätter inte separata säkerhetskopior."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är huvudsyftet med en CDN?",
+        "answers":  [
+                        "Spara lösenord i webbläsaren",
+                        "Ersätter alla DNS",
+                        "Leverera innehåll från servrar närmare användare",
+                        "Bygga lokala kablar"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ett innehållsleveransnätverk kan minska last och fördröjning."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad betyder latens i ett nätverk?",
+        "answers":  [
+                        "Maximal mängd data per sekund",
+                        "Totalt antal användare",
+                        "Storleken på hårddisken",
+                        "Tidsfördröjningen innan data eller svar anländer"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Låg latens är viktigt för interaktiva tjänster."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad beskriver bandbredd i datornätverk?",
+        "answers":  [
+                        "Kapaciteten att överföra data per tidsenhet",
+                        "Avståndet till skärmen",
+                        "Antal lösenord",
+                        "Temperaturen för processorn"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bandbredd mäts ofta i bitar per sekund."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är 3-2-1-regeln för backup?",
+        "answers":  [
+                        "Tre lösenord på två konton",
+                        "Tre kopior, på två medietyper, varav en är på en annan plats",
+                        "En kopia vart tredje år",
+                        "Tre molnlagringar utan original"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Regeln minskar risken för en händelse som förstör alla kopior."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är en nolldag sårbarhet?",
+        "answers":  [
+                        "En bugg som alltid fixas samma dag",
+                        "Ett tomt lösenord",
+                        "En sårbarhet utan någon fix tillgänglig när den utnyttjas eller görs känd",
+                        "En schemalagd uppdatering"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Noll-dag hot ger försvarare lite eller ingen ledtid."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är Software Sandboxing?",
+        "answers":  [
+                        "Ta bort programmet innan du börjar",
+                        "Att höja alla privilegier",
+                        "Kör utan operativsystem",
+                        "Körkod i en begränsad och isolerad miljö"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "En sandlåda begränsar vilken kod som kan komma åt."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad betyder end-to-end kryptering?",
+        "answers":  [
+                        "Endast slutpunkterna ska kunna läsa innehållet i tydlig text",
+                        "Alla routrar lagra nyckeln",
+                        "Budskapet är offentligt",
+                        "Data krypteras endast på hårddisken"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Intermediate-tjänster kan transportera data utan att kunna dekryptera innehållet."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad används OAuth främst för?",
+        "answers":  [
+                        "Komprimera ljud",
+                        "Delegerad auktorisation",
+                        "Kontrollera processor fans",
+                        "Lokal fil kryptering ensam"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "OAuth tillåter en tjänst att få begränsad åtkomst utan att användarens lösenord till den andra tjänsten."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad gör en kompilator?",
+        "answers":  [
+                        "Spara endast bilder",
+                        "Mäter nätverkskabeln",
+                        "Översätter källkod till en annan form före eller som en del av utförandet",
+                        "Skapar fysiska transistorer"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Sammanställning kan producera maskinkod, bytekod eller någon annan representation."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är huvuduppgiften för TLS på webben?",
+        "answers":  [
+                        "Hitta GPS-position",
+                        "För att komprimera all video",
+                        "För att lagra webbsidor permanent",
+                        "För att skydda konfidentialitet och integritet av anslutningen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "TLS används bland annat av HTTPS för krypterad och autentiserad kommunikation."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken är rätt ordning i TCP:s trevägshandskakning när en anslutning upprättas?",
+        "answers":  [
+                        "ACK, SYN, SYN-ACK",
+                        "SYN, ACK, FIN",
+                        "SYN, SYN-ACK, ACK",
+                        "SYN-ACK, SYN, ACK"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "TCP upprättar normalt en anslutning med SYN, följt av SYN-ACK och sedan ACK."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken port används normalt av DNS för vanliga förfrågningar?",
+        "answers":  [
+                        "25",
+                        "53",
+                        "80",
+                        "443"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "DNS använder normalt port 53, med UDP och i vissa fall TCP."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket matematiskt problem är säkerheten i klassisk RSA särskilt förknippad med?",
+        "answers":  [
+                        "Att hitta primtal genom prövning",
+                        "Det diskreta logaritmproblemet på elliptiska kurvor",
+                        "Att sortera stora datamängder",
+                        "Faktorisering av stora heltal"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "RSA bygger på att det är beräkningsmässigt svårt att faktorisera produkten av två stora primtal."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vad är den huvudsakliga skillnaden mellan symmetrisk och asymmetrisk kryptering?",
+        "answers":  [
+                        "Symmetrisk kryptering använder samma hemliga nyckel för kryptering och dekryptering, medan asymmetrisk använder ett nyckelpar",
+                        "Symmetrisk kryptering använder alltid två publika nycklar",
+                        "Asymmetrisk kryptering kan inte användas på datorer",
+                        "Det finns ingen skillnad"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Asymmetrisk kryptografi använder normalt en offentlig och en privat nyckel."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vad är tidskomplexiteten för binärsökning i en sorterad lista?",
+        "answers":  [
+                        "O(n²)",
+                        "O(n)",
+                        "O(log n)",
+                        "O(2^n)"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Binärsökning halverar sökområdet i varje steg och har därför O(log n) tidskomplexitet."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vad står A:et i databasernas ACID-egenskaper för?",
+        "answers":  [
+                        "Availability",
+                        "Atomicity",
+                        "Authentication",
+                        "Aggregation"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Atomicity innebär att en transaktion behandlas som en helhet: antingen genomförs allt eller inget."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vad är huvudprincipen i RAID 1?",
+        "answers":  [
+                        "Striping utan redundans",
+                        "Paritetsdata över minst tre diskar",
+                        "Filkomprimering",
+                        "Spegling av data"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "RAID 1 lagrar identiska kopior av data på flera diskar."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Hur många bitar innehåller en IPv6-adress?",
+        "answers":  [
+                        "32",
+                        "64",
+                        "128",
+                        "256"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "IPv6-adresser är 128 bitar långa."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "På vilket lager i OSI-modellen sker IP-routing huvudsakligen?",
+        "answers":  [
+                        "Nätverkslagret, lager 3",
+                        "Transportlagret, lager 4",
+                        "Datalänklagret, lager 2",
+                        "Applikationslagret, lager 7"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "IP och routing hör huvudsakligen till nätverkslagret, lager 3."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken CPU-cache-nivå ligger vanligtvis närmast varje processorkärna?",
+        "answers":  [
+                        "L3",
+                        "L1",
+                        "RAM",
+                        "SSD-cache"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "L1-cache är vanligtvis den minsta och snabbaste cachen närmast processorkärnan."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vad betyder Unix-behörigheten 755 normalt för ägare, grupp och andra?",
+        "answers":  [
+                        "Alla kan bara läsa",
+                        "Ägaren kan bara skriva",
+                        "Alla har full åtkomst",
+                        "Ägaren har rwx, grupp och andra har r-x"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "7 motsvarar rwx medan 5 motsvarar r-x."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken HTTP-statuskod betyder normalt permanent omdirigering?",
+        "answers":  [
+                        "301",
+                        "200",
+                        "404",
+                        "503"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "HTTP 301 betyder Moved Permanently."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Hur lång hash producerar SHA-256?",
+        "answers":  [
+                        "64 bit",
+                        "128 bit",
+                        "256 bit",
+                        "512 byte"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "SHA-256 producerar ett hashvärde på 256 bitar."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket värdeintervall har ett 8-bitars heltal med tecken i tvåkomplement?",
+        "answers":  [
+                        "−127 till 127",
+                        "−128 till 127",
+                        "0 till 255",
+                        "−256 till 255"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ett 8-bitars heltal med tecken i tvåkomplement går från −128 till 127."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vad lagrar ett Git-objekt av typen blob?",
+        "answers":  [
+                        "En hel commit-historik",
+                        "Namnet på en GitHub-användare",
+                        "Bara mappstrukturen",
+                        "Innehållet i en fil"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Git-blobs lagrar filinnehåll, medan tree-objekt beskriver mappar och filnamn."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vad är ett page fault i ett system med virtuellt minne?",
+        "answers":  [
+                        "Processorn refererar till en minnessida som inte finns tillgänglig i fysiskt RAM på förväntat sätt",
+                        "Hårddisken tappar ström",
+                        "Ett nätverkspaket går förlorat",
+                        "En CPU-kärna går permanent sönder"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Operativsystemet måste då hantera felet, till exempel genom att läsa in sidan i RAM."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vad säger CAP-teoremet om ett distribuerat system när en nätverkspartition uppstår?",
+        "answers":  [
+                        "Systemet kan alltid garantera alla egenskaper samtidigt",
+                        "Systemet måste stängas av permanent",
+                        "Det måste göras en avvägning mellan konsistens och tillgänglighet medan partitionen består",
+                        "Databasen måste använda SQL"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Vid en nätverkspartition kan ett distribuerat system inte samtidigt garantera både full konsistens och full tillgänglighet."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken blockstorlek använder AES oavsett nyckellängd?",
+        "answers":  [
+                        "64 bit",
+                        "128 bit",
+                        "192 bit",
+                        "256 bit"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "AES använder alltid block på 128 bitar, medan nyckeln kan vara 128, 192 eller 256 bitar."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken datastruktur används ofta för databasindex eftersom den fungerar effektivt med stora datamängder på lagringsmedier?",
+        "answers":  [
+                        "En enkel stack",
+                        "En slumpmässig länkad lista",
+                        "En vanlig kö",
+                        "Ett B-träd eller B+-träd"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "B-träd och B+-träd minskar antalet kostsamma lagringsåtkomster och används ofta i databasindex."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken central funktion har ett digitalt TLS-certifikat på en HTTPS-server?",
+        "answers":  [
+                        "Att binda serverns identitet till en offentlig nyckel genom en digitalt signerad certifikatkedja",
+                        "Att helt dölja serverns IP-adress",
+                        "Att göra alla lösenord omöjliga att stjäla",
+                        "Att komprimera webbplatsen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ett TLS-certifikat används bland annat för att autentisera serverns identitet och förmedla dess offentliga nyckel."
+    }
+]

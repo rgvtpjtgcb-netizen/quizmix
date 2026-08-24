@@ -1,0 +1,1822 @@
+[
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Who directed the movie Titanic (1997)?",
+        "answers":  [
+                        "Steven Spielberg",
+                        "James Cameron",
+                        "Ridley Scott",
+                        "Peter Jackson"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "James Cameron directed Titanic."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the wizard played by Daniel Radcliffe?",
+        "answers":  [
+                        "Harry Potter",
+                        "Ronny Wiltersen",
+                        "Draco Malfang",
+                        "Neville Langballe"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Daniel Radcliffe played Harry Potter in all the films."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which movie features the character Simba?",
+        "answers":  [
+                        "Madagascar",
+                        "The Lion King",
+                        "The Jungle Book",
+                        "Ice Age"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Simba is the main character in The Lion King."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the spaceship in Star Wars that Han Solo flies?",
+        "answers":  [
+                        "Enterprise",
+                        "Millennium Falcon",
+                        "Serenity",
+                        "Galactica"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Han Solo flies the Millennium Falcon."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which superhero is known as \u0027The Dark Knight\u0027?",
+        "answers":  [
+                        "Superman",
+                        "Batman",
+                        "Iron Man",
+                        "Spider-Man"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Batman is nicknamed The Dark Knight."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which animated film is about a snowman named Olaf?",
+        "answers":  [
+                        "Vaiana",
+                        "Frost",
+                        "Shrek",
+                        "Toy Story"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Olaf is the snowman in Frost."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Who played Jack in Titanic?",
+        "answers":  [
+                        "Matt Damon",
+                        "Leonardo DiCaprio",
+                        "Brad Pitt",
+                        "Johnny Depp"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Leonardo DiCaprio played Jack Dawson."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the green giant in Marvel?",
+        "answers":  [
+                        "Thor",
+                        "Hulk",
+                        "Loki",
+                        "Vision"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bruce Banner turns into the Hulk."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which action film series is known for illegal street racing, car stunts, and crime?",
+        "answers":  [
+                        "Transformers",
+                        "Fast \u0026 Furious",
+                        "Cars",
+                        "Need for Speed ​​"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Fast \u0026 Furious series is especially known for action, illegal street racing, car stunts, and crime."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which dinosaur movie did Steven Spielberg direct in 1993?",
+        "answers":  [
+                        "King Kong",
+                        "Jurassic Park",
+                        "Godzilla",
+                        "Avatar"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jurassic Park premiered in 1993."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which film won the Oscar for Best Picture in the 1998 ceremony (1997 films)?",
+        "answers":  [
+                        "Titanic",
+                        "L.A. Confidential",
+                        "Good Will Hunting",
+                        "As Good as It Gets"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Titanic won 11 Academy Awards, including Best Picture."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the ring in The Lord of the Rings?",
+        "answers":  [
+                        "The Golden Ring",
+                        "The Ruler\u0027s Ring",
+                        "The Eternity Ring",
+                        "The Kingdom"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The ring is called the Ruler\u0027s Ring (The One Ring)."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Who directed Avatar?",
+        "answers":  [
+                        "Christopher Nolan",
+                        "James Cameron",
+                        "Peter Jackson",
+                        "George Lucas"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "James Cameron directed Avatar."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which actor plays Iron Man?",
+        "answers":  [
+                        "Chris Evans",
+                        "Robert Downey Jr.",
+                        "Chris Hemsworth",
+                        "Mark Ruffalo"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Robert Downey Jr. played Tony Stark/Iron Man."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the hobbit who carries the ring to Mordor?",
+        "answers":  [
+                        "Bilbo",
+                        "Sam",
+                        "Frodo",
+                        "Merry"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Frodo Lommel is the ring bearer."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which movie begins with the bank robbery carried out by the Joker?",
+        "answers":  [
+                        "Batman Begins",
+                        "The Dark Knight",
+                        "The Batman",
+                        "Joker"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Dark Knight opens with the iconic bank robbery."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which Pixar movie is about feelings inside a girl\u0027s head?",
+        "answers":  [
+                        "Soul",
+                        "Inside Out",
+                        "Coco",
+                        "Luca"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Inside Out is about Riley\u0027s feelings."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the hotel in The Shining?",
+        "answers":  [
+                        "Mountain Hotel",
+                        "Overlook Hotel",
+                        "Snow Lodge",
+                        "Grand View"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Shining takes place at the Overlook Hotel."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which film is about a sinking bus that cannot go below 80 km/h?",
+        "answers":  [
+                        "Heat",
+                        "Speed ​​",
+                        "Rush Hour",
+                        "Drive"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Speed ​​from 1994 has this plot."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Who plays Indiana Jones?",
+        "answers":  [
+                        "Tom Cruise",
+                        "Harrison Ford",
+                        "Mel Gibson",
+                        "Bruce Willis"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Harrison Ford has played Indiana Jones since 1981."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Who directed Pulp Fiction?",
+        "answers":  [
+                        "Martin Scorsese",
+                        "Quentin Tarantino",
+                        "Guy Ritchie",
+                        "David Fincher"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pulp Fiction was directed by Quentin Tarantino."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which film won the Oscar for Best Picture in the 2020 ceremony?",
+        "answers":  [
+                        "1917",
+                        "Parasite",
+                        "Joker",
+                        "Ford v Ferrari"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Parasite became the first non-English language film to win Best Picture."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the planet where Avatar takes place?",
+        "answers":  [
+                        "Pandora",
+                        "Vulcan",
+                        "Arrakis",
+                        "Endor"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Avatar takes place on the moon Pandora."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which film contains the line \u0027Here\u0027s Johnny!\u0027?",
+        "answers":  [
+                        "Psycho",
+                        "The Shining",
+                        "Halloween",
+                        "Misery"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jack Nicholson shouts the famous line in The Shining."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Who composed the music for Star Wars?",
+        "answers":  [
+                        "Hans Zimmer",
+                        "John Williams",
+                        "Howard Shore",
+                        "James Horner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "John Williams has composed the music for the Star Wars films."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which film series is about an archaeologist with a whip and a hat?",
+        "answers":  [
+                        "National Treasure",
+                        "Indiana Jones",
+                        "The Mummy",
+                        "Tomb Raider"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Indiana Jones is the famous archaeologist played by Harrison Ford."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the cowboy in Toy Story?",
+        "answers":  [
+                        "Buzz",
+                        "Woody",
+                        "Jessie",
+                        "Rex"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Woody is the sheriff and main character in Toy Story."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which movie is about a blue fish called Dory?",
+        "answers":  [
+                        "Mission Nemo",
+                        "Luca",
+                        "Vaiana",
+                        "Rio"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dory is one of the main characters in Mission Nemo."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which film series has the character Jack Sparrow?",
+        "answers":  [
+                        "Pirates of the Caribbean",
+                        "Master and Commander",
+                        "The Hobbit",
+                        "Peter Pan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Captain Jack Sparrow is played by Johnny Depp."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which superhero uses the hammer Mjølner?",
+        "answers":  [
+                        "Loki",
+                        "Thor",
+                        "Odin",
+                        "Hulk"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Thor is the god of thunder in the Marvel universe."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Who directed the Lord of the Rings trilogy?",
+        "answers":  [
+                        "Peter Jackson",
+                        "James Cameron",
+                        "Ridley Scott",
+                        "George Lucas"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Peter Jackson directed all three films."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the first movie in the Marvel Cinematic Universe?",
+        "answers":  [
+                        "Iron Man",
+                        "The Incredible Hulk",
+                        "Captain America",
+                        "Thor"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "2008\u0027s Iron Man kicked off the MCU."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which film won the Oscar for Best Picture at the 1995 ceremony?",
+        "answers":  [
+                        "Pulp Fiction",
+                        "Forrest Gump",
+                        "The Shawshank Redemption",
+                        "Braveheart"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Forrest Gump won six Academy Awards."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the alien hiding in a bicycle basket?",
+        "answers":  [
+                        "Yoda",
+                        "E.T.",
+                        "Elf",
+                        "Chewbacca"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "E.T. the Extra-Terrestrial came in 1982."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Who stars in Top Gun: Maverick?",
+        "answers":  [
+                        "Brad Pitt",
+                        "Tom Cruise",
+                        "Matt Damon",
+                        "George Clooney"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tom Cruise plays Pete \u0027Maverick\u0027 Mitchell."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which Pixar film takes place primarily in Mexico during Day of the Dead?",
+        "answers":  [
+                        "Soul",
+                        "Coco",
+                        "Luca",
+                        "Encanto"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Coco is about Miguel and the importance of music."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the wizard who runs Hogwarts?",
+        "answers":  [
+                        "Snape",
+                        "Dumbledore",
+                        "Lupus",
+                        "Hufflepuff"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Albus Dumbledore is headmaster at Hogwarts."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which movie features the character Neo?",
+        "answers":  [
+                        "Blade Runner",
+                        "The Matrix",
+                        "Tron",
+                        "Minority Report"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Neo is the main character in The Matrix."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Who plays the Joker in the movie The Dark Knight?",
+        "answers":  [
+                        "Joaquin Phoenix",
+                        "Heath Ledger",
+                        "Jared Leto",
+                        "Jack Nicholson"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Heath Ledger won an Oscar posthumously for the role."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What movie is about dreams within dreams?",
+        "answers":  [
+                        "Tenet",
+                        "Inception",
+                        "Interstellar",
+                        "Memento"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Inception was directed by Christopher Nolan."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Who directed Schindler\u0027s List?",
+        "answers":  [
+                        "Steven Spielberg",
+                        "Martin Scorsese",
+                        "Roman Polanski",
+                        "Oliver Stone"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Schindler\u0027s List won the Oscar for Best Picture in 1994."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the planet where Luke Skywalker grows up?",
+        "answers":  [
+                        "Naboo",
+                        "Tatooine",
+                        "Hoth",
+                        "Alderaan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Luke grows up on the desert planet of Tatooine."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which film won the Oscar for Best Picture in the 2004 ceremony?",
+        "answers":  [
+                        "Mystic River",
+                        "The Lord of the Rings: The Return of the King",
+                        "Master and Commander",
+                        "Lost in Translation"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Return of the King won all 11 of its Oscar nominations."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Who composed the music for the Lord of the Rings trilogy?",
+        "answers":  [
+                        "Hans Zimmer",
+                        "John Williams",
+                        "Howard Shore",
+                        "Danny Elfman"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Howard Shore composed the music for the trilogy."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the city Batman protects?",
+        "answers":  [
+                        "Star City",
+                        "Central City",
+                        "Gotham City",
+                        "Metropolis"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Batman protects Gotham City."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Who directed Interstellar?",
+        "answers":  [
+                        "Denis Villeneuve",
+                        "Christopher Nolan",
+                        "James Cameron",
+                        "Ridley Scott"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Interstellar premiered in 2014."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which film features the character Maximus Decimus Meridius?",
+        "answers":  [
+                        "Troy",
+                        "Gladiator",
+                        "Kingdom of Heaven",
+                        "Ben-Hur"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Russell Crowe plays Maximus in Gladiator."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the first film in the Lord of the Rings trilogy?",
+        "answers":  [
+                        "Two Towers",
+                        "Another King",
+                        "The Fellowship of the Ring",
+                        "The Hobbit"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Fellowship of the Ring premiered in 2001."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which actor plays Wolverine in the X-Men movies?",
+        "answers":  [
+                        "Hugh Jackman",
+                        "Ryan Reynolds",
+                        "Chris Hemsworth",
+                        "Ben Affleck"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hugh Jackman is strongly associated with the role of Wolverine."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the director behind the Dune films from 2021 and 2024?",
+        "answers":  [
+                        "Ridley Scott",
+                        "Denis Villeneuve",
+                        "Christopher Nolan",
+                        "David Fincher"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Denis Villeneuve directed the modern Dune films."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which movie is about a clown named Pennywise?",
+        "answers":  [
+                        "The Conjuring",
+                        "IT",
+                        "Saw",
+                        "Insidious"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pennywise is the villain in IT, based on Stephen King\u0027s novel."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the talking donkey in Shrek?",
+        "answers":  [
+                        "Donkey",
+                        "Mule",
+                        "Jack",
+                        "Burro"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The donkey is simply called Donkey."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which Disney movie has the character Bambi?",
+        "answers":  [
+                        "Dumbo",
+                        "Bambi",
+                        "Pinocchio",
+                        "Tarzan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bambi came out in 1942."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the snowman in Frost?",
+        "answers":  [
+                        "Kristoff",
+                        "Olaf",
+                        "Sven",
+                        "Hans"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Olaf is the popular snowman."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which film series is about Optimus Prime?",
+        "answers":  [
+                        "Pacific Rim",
+                        "Transformers",
+                        "Terminator",
+                        "Robocop"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Optimus Prime leads the Autobots in Transformers."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Who stars as Forrest Gump?",
+        "answers":  [
+                        "Tom Hanks",
+                        "Robin Williams",
+                        "Kevin Costner",
+                        "Mel Gibson"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Tom Hanks won the Oscar for the role."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the hotel in Home Alone?",
+        "answers":  [
+                        "The Plaza Hotel",
+                        "Hilton",
+                        "Ritz",
+                        "Grand Hotel"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Plaza Hotel in New York is central to Home Alone 2."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which movie features the character Jack Skellington?",
+        "answers":  [
+                        "Corpse Bride",
+                        "The Nightmare Before Christmas",
+                        "Coraline",
+                        "Frankenweenie"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jack Skellington is the main character of the movie."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the artificial intelligence in 2001: A space odyssey?",
+        "answers":  [
+                        "HAL 9000",
+                        "Skynet",
+                        "Jarvis",
+                        "Mother"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "HAL 9000 is the computer on board."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which movie is about the boxer Rocky Balboa?",
+        "answers":  [
+                        "Creed",
+                        "Rocky",
+                        "Southpaw",
+                        "Raging Bull"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sylvester Stallone created the character Rocky."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which actor plays Captain Jack Sparrow?",
+        "answers":  [
+                        "Orlando Bloom",
+                        "Johnny Depp",
+                        "Javier Bardem",
+                        "Geoffrey Rush"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Johnny Depp made the role world famous."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the car in Back to the Future?",
+        "answers":  [
+                        "Mustang",
+                        "DeLorean",
+                        "Corvette",
+                        "Camaro"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The time machine is a DeLorean DMC-12."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What movie is about Pandora and the Na\u0027vi people?",
+        "answers":  [
+                        "John Carter",
+                        "Avatar",
+                        "Valerian",
+                        "Interstellar"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Avatar takes place on Pandora."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the lion who is Simba\u0027s father?",
+        "answers":  [
+                        "Scar",
+                        "Mufasa",
+                        "Zazu",
+                        "Rafiki"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mufasa is the king in The Lion King."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Who directed Oppenheimer?",
+        "answers":  [
+                        "Christopher Nolan",
+                        "Steven Spielberg",
+                        "Denis Villeneuve",
+                        "Martin Scorsese"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Christopher Nolan directed the 2023 film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which film won the Oscar for Best Picture in the 2024 ceremony?",
+        "answers":  [
+                        "Oppenheimer",
+                        "Barbie",
+                        "Poor Things",
+                        "Killers of the Flower Moon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Oppenheimer won the Oscar for Best Picture."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Who directed Fight Club?",
+        "answers":  [
+                        "David Fincher",
+                        "Guy Ritchie",
+                        "Quentin Tarantino",
+                        "Christopher Nolan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Fight Club was directed by David Fincher."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the spaceship in Alien?",
+        "answers":  [
+                        "Prometheus",
+                        "Nostromo",
+                        "Discovery",
+                        "Sulaco"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Alien takes place on board the Nostromo."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which movie features the character Travis Bickle?",
+        "answers":  [
+                        "Heat",
+                        "Taxi Driver",
+                        "Goodfellas",
+                        "Casino"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Robert De Niro plays Travis Bickle."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Who stars in Gladiator?",
+        "answers":  [
+                        "Russell Crowe",
+                        "Joaquin Phoenix",
+                        "Mel Gibson",
+                        "Gerard Butler"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Russell Crowe plays Maximus."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which film won the first Oscar for Best Animated Feature?",
+        "answers":  [
+                        "Toy Story 2",
+                        "Shrek",
+                        "Monsters, Inc.",
+                        "Finding Nemo"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Shrek won the first Academy Award in this category."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the director behind Psycho?",
+        "answers":  [
+                        "Stanley Kubrick",
+                        "Alfred Hitchcock",
+                        "Orson Welles",
+                        "Francis Ford Coppola"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Alfred Hitchcock directed Psycho in 1960."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which film contains the line \u0027May the Force be with you\u0027?",
+        "answers":  [
+                        "Star Trek",
+                        "Star Wars",
+                        "Guardians of the Galaxy",
+                        "Dune"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "This is one of the most famous lines from Star Wars."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the prison in The Shawshank Redemption?",
+        "answers":  [
+                        "Alcatraz",
+                        "Shawshank State Penitentiary",
+                        "Sing Sing",
+                        "San Quentin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The story takes place in Shawshank State Penitentiary."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which actor plays Neo in The Matrix?",
+        "answers":  [
+                        "Keanu Reeves",
+                        "Tom Cruise",
+                        "Brad Pitt",
+                        "Matt Damon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Keanu Reeves plays Neo."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the yellow creature that helps Gru in Despicable Me?",
+        "answers":  [
+                        "Smurf",
+                        "Minion",
+                        "Gremlin",
+                        "Goblin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Minions are Gru\u0027s faithful helpers."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which film series is about toys that come to life?",
+        "answers":  [
+                        "Cars",
+                        "Toy Story",
+                        "Shrek",
+                        "Madagascar"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Toy Story was Pixar\u0027s first full-length animated film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the princess in Aladdin?",
+        "answers":  [
+                        "Ariel",
+                        "Jasmin",
+                        "Belle",
+                        "Elsa"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Princess Jasmin is one of the main characters in Aladdin."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which superhero can climb walls?",
+        "answers":  [
+                        "Batman",
+                        "Spider-Man",
+                        "Flash",
+                        "Superman"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Spider-Man has spider-like abilities."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Which movie is about a green giant with a donkey as a friend?",
+        "answers":  [
+                        "Monsters Inc.",
+                        "Shrek",
+                        "Hercules",
+                        "Rio"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Shrek and Donkey are the main characters in the film series."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Who directed Jaws?",
+        "answers":  [
+                        "Steven Spielberg",
+                        "James Cameron",
+                        "George Lucas",
+                        "Ridley Scott"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jaws premiered in 1975 and was directed by Steven Spielberg."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the first Harry Potter film?",
+        "answers":  [
+                        "Harry Potter and the Chamber of Secrets",
+                        "Harry Potter and the Philosopher\u0027s Stone",
+                        "Harry Potter and the Prisoner of Azkaban",
+                        "Harry Potter and the Goblet of Fire"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The first film came out in 2001."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Who plays Captain America in the Marvel movies?",
+        "answers":  [
+                        "Chris Pratt",
+                        "Chris Evans",
+                        "Chris Hemsworth",
+                        "Sebastian Stan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Chris Evans plays Steve Rogers."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What movie is about a giant shark terrorizing a seaside resort?",
+        "answers":  [
+                        "Deep Blue Sea",
+                        "Jaws",
+                        "The Meg",
+                        "Open Water"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jaws is considered one of history\u0027s most influential thrillers."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the alien who befriends Elliot?",
+        "answers":  [
+                        "Yoda",
+                        "E.T.",
+                        "Alf",
+                        "Wall-E"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "E.T. is the main character in Steven Spielberg\u0027s film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which film won the Oscar for Best Picture in the 2023 ceremony?",
+        "answers":  [
+                        "Top Gun: Maverick",
+                        "Everything Everywhere All at Once",
+                        "Avatar: The Way of Water",
+                        "Elvis"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The film won seven Academy Awards."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the spaceship in the Alien sequel Aliens?",
+        "answers":  [
+                        "Nostromo",
+                        "Sulaco",
+                        "Discovery",
+                        "Prometheus"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "USS Sulaco transports the Marines to LV-426."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Who plays Deadpool?",
+        "answers":  [
+                        "Ryan Reynolds",
+                        "Hugh Jackman",
+                        "Chris Pratt",
+                        "Paul Rudd"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ryan Reynolds is heavily linked with the role."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which movie is about a robot that cleans up an abandoned planet?",
+        "answers":  [
+                        "Big Hero 6",
+                        "WALL-E",
+                        "Robots",
+                        "Astro Boy"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pixar\u0027s WALL-E came in 2008."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Which actor plays James Bond in Casino Royale (2006)?",
+        "answers":  [
+                        "Pierce Brosnan",
+                        "Daniel Craig",
+                        "Timothy Dalton",
+                        "Roger Moore"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Casino Royale was Daniel Craig\u0027s first Bond film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Who directed Blade Runner (1982)?",
+        "answers":  [
+                        "Ridley Scott",
+                        "James Cameron",
+                        "Stanley Kubrick",
+                        "David Lynch"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Blade Runner was directed by Ridley Scott."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which film won the first Oscar for Best Picture in history?",
+        "answers":  [
+                        "Sunrise",
+                        "Wings",
+                        "Metropolis",
+                        "The Jazz Singer"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Wings won at the first Academy Awards in 1929."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the ship in the movie Titanic?",
+        "answers":  [
+                        "RMS Olympic",
+                        "RMS Titanic",
+                        "HMHS Britannic",
+                        "Queen Mary"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The film is about the RMS Titanic."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Who directed Goodfellas?",
+        "answers":  [
+                        "Francis Ford Coppola",
+                        "Martin Scorsese",
+                        "Brian De Palma",
+                        "Oliver Stone"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Goodfellas from 1990 is directed by Martin Scorsese."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which movie features the character Tyler Durden?",
+        "answers":  [
+                        "American Psycho",
+                        "Fight Club",
+                        "Se7en",
+                        "Heat"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tyler Durden is played by Brad Pitt."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the director behind the Godfather trilogy?",
+        "answers":  [
+                        "Martin Scorsese",
+                        "Francis Ford Coppola",
+                        "Brian De Palma",
+                        "Sergio Leone"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Francis Ford Coppola directed the Godfather films."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which film features the character Hannibal Lecter?",
+        "answers":  [
+                        "Seven",
+                        "Night Warmer",
+                        "Saw",
+                        "Zodiac"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Anthony Hopkins played Hannibal Lecter in Night Warmer."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the city Superman protects?",
+        "answers":  [
+                        "Gotham City",
+                        "Metropolis",
+                        "Star City",
+                        "Central City"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Superman protects Metropolis."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which film won the most Oscars along with Ben-Hur and The Lord of the Rings: Once Again?",
+        "answers":  [
+                        "Avatar",
+                        "Titanic",
+                        "Forrest Gump",
+                        "Gladiator"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Titanic won 11 Academy Awards, sharing the record with Ben-Hur and Once Again a King."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Which film contains the famous line \u0027I\u0027ll be back\u0027?",
+        "answers":  [
+                        "Predator",
+                        "Terminator",
+                        "RoboCop",
+                        "Die Hard"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Arnold Schwarzenegger says the iconic line in The Terminator."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who was the cinematographer on Citizen Kane from 1941?",
+        "answers":  [
+                        "James Wong Howe",
+                        "Robert Burks",
+                        "Gregg Toland",
+                        "Sven Nykvist"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Gregg Toland shot Citizen Kane and became famous for the film\u0027s extensive use of deep focus."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who composed the famous string-heavy score for Psycho?",
+        "answers":  [
+                        "Jerry Goldsmith",
+                        "Bernard Herrmann",
+                        "Elmer Bernstein",
+                        "Alex North"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bernard Herrmann composed the score for Alfred Hitchcock\u0027s Psycho."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Which artist designed the creature that became the basis for the xenomorph in Alien?",
+        "answers":  [
+                        "Ralph McQuarrie",
+                        "Syd Mead",
+                        "Carlo Rambaldi",
+                        "H. R. Giger"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Swiss artist H. R. Giger created the biomechanical creature design used in Alien."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who wrote the novel Do Androids Dream of Electric Sheep?, on which Blade Runner is based?",
+        "answers":  [
+                        "Philip K. Dick",
+                        "Isaac Asimov",
+                        "Arthur C. Clarke",
+                        "William Gibson"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Blade Runner is loosely based on Philip K. Dick\u0027s 1968 novel."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Which film won the Palme d\u0027Or at Cannes in 1994?",
+        "answers":  [
+                        "Three Colours: Red",
+                        "The Piano",
+                        "Pulp Fiction",
+                        "Chungking Express"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Quentin Tarantino\u0027s Pulp Fiction won the Palme d\u0027Or at Cannes in 1994."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who directed the 1963 film 8½?",
+        "answers":  [
+                        "Michelangelo Antonioni",
+                        "Federico Fellini",
+                        "Luchino Visconti",
+                        "Roberto Rossellini"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Federico Fellini directed 8½, starring Marcello Mastroianni."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who directed the 1953 Japanese film Tokyo Story?",
+        "answers":  [
+                        "Kenji Mizoguchi",
+                        "Akira Kurosawa",
+                        "Masaki Kobayashi",
+                        "Yasujirō Ozu"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Tokyo Story was directed by Yasujirō Ozu."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who directed the 1979 science-fiction film Stalker?",
+        "answers":  [
+                        "Andrei Tarkovsky",
+                        "Elem Klimov",
+                        "Sergei Eisenstein",
+                        "Alexander Sokurov"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Stalker was directed by Soviet filmmaker Andrei Tarkovsky."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who directed the Italian neorealist film Bicycle Thieves from 1948?",
+        "answers":  [
+                        "Federico Fellini",
+                        "Roberto Rossellini",
+                        "Vittorio De Sica",
+                        "Pier Paolo Pasolini"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bicycle Thieves was directed by Vittorio De Sica."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who directed Breathless, a key film of the French New Wave?",
+        "answers":  [
+                        "François Truffaut",
+                        "Jean-Luc Godard",
+                        "Claude Chabrol",
+                        "Éric Rohmer"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jean-Luc Godard directed Breathless, released in 1960."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who directed The 400 Blows, originally titled Les Quatre Cents Coups?",
+        "answers":  [
+                        "Louis Malle",
+                        "Jean-Pierre Melville",
+                        "Jacques Rivette",
+                        "François Truffaut"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "François Truffaut directed the 1959 film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who directed the 1927 German silent-film classic Metropolis?",
+        "answers":  [
+                        "Fritz Lang",
+                        "F. W. Murnau",
+                        "G. W. Pabst",
+                        "Robert Wiene"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Fritz Lang directed Metropolis."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who directed the 1922 silent film Nosferatu?",
+        "answers":  [
+                        "Robert Wiene",
+                        "Fritz Lang",
+                        "F. W. Murnau",
+                        "Paul Leni"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "F. W. Murnau directed Nosferatu."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who directed the 1966 film The Battle of Algiers?",
+        "answers":  [
+                        "Bernardo Bertolucci",
+                        "Gillo Pontecorvo",
+                        "Francesco Rosi",
+                        "Costa-Gavras"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Gillo Pontecorvo directed The Battle of Algiers."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Which film became the first non-English-language film to win the Academy Award for Best Picture?",
+        "answers":  [
+                        "Roma",
+                        "Crouching Tiger, Hidden Dragon",
+                        "Amour",
+                        "Parasite"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Parasite won the Academy Award for Best Picture at the 2020 ceremony."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who directed Seven Samurai from 1954?",
+        "answers":  [
+                        "Akira Kurosawa",
+                        "Kenji Mizoguchi",
+                        "Hiroshi Teshigahara",
+                        "Nagisa Oshima"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Akira Kurosawa directed Seven Samurai."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Which actor plays the knight Antonius Block in The Seventh Seal?",
+        "answers":  [
+                        "Gunnar Björnstrand",
+                        "Erland Josephson",
+                        "Max von Sydow",
+                        "Victor Sjöström"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Max von Sydow plays Antonius Block in Ingmar Bergman\u0027s film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who composed and performed the distinctive zither music for The Third Man?",
+        "answers":  [
+                        "Miklós Rózsa",
+                        "Anton Karas",
+                        "Max Steiner",
+                        "Erich Wolfgang Korngold"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Anton Karas composed and performed the famous zither score for The Third Man."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Who edited Martin Scorsese\u0027s Raging Bull?",
+        "answers":  [
+                        "Dede Allen",
+                        "Walter Murch",
+                        "Michael Kahn",
+                        "Thelma Schoonmaker"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Thelma Schoonmaker edited Raging Bull and won an Academy Award for her work."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Which two filmmakers are credited as directors of Singin\u0027 in the Rain?",
+        "answers":  [
+                        "Vincente Minnelli and Gene Kelly",
+                        "Stanley Donen and Vincente Minnelli",
+                        "Gene Kelly and Stanley Donen",
+                        "Gene Kelly and George Cukor"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Singin\u0027 in the Rain was directed by Gene Kelly and Stanley Donen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What do you usually watch on a big screen at the cinema?",
+        "answers":  [
+                        "A football match",
+                        "A film",
+                        "A book",
+                        "A board game"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "At the cinema, films are shown on a big screen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is a person who plays a role in a film called?",
+        "answers":  [
+                        "Pilot",
+                        "Referee",
+                        "Actor",
+                        "Baker"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "An actor plays a role or character in a film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is used to record pictures for a film?",
+        "answers":  [
+                        "A camera",
+                        "A toothbrush",
+                        "A football",
+                        "A plate"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "A camera is used to record moving images."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What can a film with drawn or computer-made characters be called?",
+        "answers":  [
+                        "News broadcast",
+                        "Sports film",
+                        "Radio programme",
+                        "Animated film"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "An animated film can be made with drawings, models or computer graphics."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What do we hear when people in a film speak?",
+        "answers":  [
+                        "Only light",
+                        "Sound",
+                        "Only pictures",
+                        "Maps"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Voices, music and sound effects are parts of a film\u0027s sound."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What do you normally do with your eyes when watching a film?",
+        "answers":  [
+                        "Keep them closed",
+                        "Only look at the floor",
+                        "Look at the screen",
+                        "Read a map"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "When watching a film, we normally follow the action on the screen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is the person who leads the actors and decides how many scenes should be filmed called?",
+        "answers":  [
+                        "Cinema attendant",
+                        "Director",
+                        "Chef",
+                        "Model"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The director leads the artistic production of the film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is a screenplay or script in a film?",
+        "answers":  [
+                        "The cinema ticket",
+                        "A film camera",
+                        "A loudspeaker",
+                        "The text describing the story, scenes and dialogue"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "A script describes the story, scenes and what the characters say."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is a film about real people, animals, places or events called?",
+        "answers":  [
+                        "Documentary",
+                        "Musical",
+                        "Cartoon",
+                        "Adventure novel"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "A documentary deals with real subjects or events."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is a second film that continues the story of an earlier film called?",
+        "answers":  [
+                        "Trailer",
+                        "Documentary",
+                        "Sequel",
+                        "Advertisement"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "A sequel continues the story or world of an earlier film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is the music made or selected for a film commonly called?",
+        "answers":  [
+                        "Subtitle",
+                        "Soundtrack",
+                        "Storyboard",
+                        "Costume"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The music associated with a film is commonly called its soundtrack."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What does a stunt performer do in a film?",
+        "answers":  [
+                        "Sells cinema tickets",
+                        "Always writes the music",
+                        "Makes popcorn",
+                        "Performs special or risky actions for the camera"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Stunt performers carry out falls, fight scenes and other demanding actions."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is a film trailer?",
+        "answers":  [
+                        "A short preview of a film",
+                        "The whole film without sound",
+                        "A cinema ticket",
+                        "A film camera"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "A trailer is a short preview showing selected parts of a film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What does CGI stand for in filmmaking?",
+        "answers":  [
+                        "Cinema Graphic Illustration",
+                        "Camera Generated Image",
+                        "Computer-Generated Imagery",
+                        "Creative General Imaging"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "CGI means Computer-Generated Imagery and refers to imagery created or altered digitally."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is a storyboard?",
+        "answers":  [
+                        "A list of cinema tickets",
+                        "A sequence of drawings or images used to plan scenes",
+                        "A soundtrack",
+                        "A type of camera"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "A storyboard visually plans shots or scenes before they are filmed."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What does a film editor do?",
+        "answers":  [
+                        "Builds the cinema",
+                        "Always plays the lead role",
+                        "Designs the cinema ticket",
+                        "Selects and assembles footage into the finished film"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Film editing involves selecting and assembling footage in the desired order and rhythm."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is a green screen often used for?",
+        "answers":  [
+                        "To replace the background digitally",
+                        "To make the sound louder",
+                        "To write the script",
+                        "To sell tickets"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "A green screen allows the green background to be replaced with other images or environments."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is the person mainly responsible for camera work and the visual photography of a film called?",
+        "answers":  [
+                        "Screenwriter",
+                        "Production assistant",
+                        "Cinematographer",
+                        "Stunt performer"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The cinematographer, or director of photography, leads the camera and lighting work."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "What is Foley sound in filmmaking?",
+        "answers":  [
+                        "Music always played over the credits",
+                        "Sound effects created and recorded to match actions on screen",
+                        "A film genre",
+                        "A camera movement"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Foley artists create sounds such as footsteps and other everyday noises synchronized with the picture."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "How many frames per second has long been a common standard for cinema film?",
+        "answers":  [
+                        "10",
+                        "12",
+                        "60",
+                        "24"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "24 frames per second has long been a common frame rate for cinema film."
+    }
+]

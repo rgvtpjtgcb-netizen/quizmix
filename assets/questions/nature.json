@@ -1,0 +1,1562 @@
+[
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hva er verdens største landdyr?",
+        "answers":  [
+                        "Afrikansk elefant",
+                        "Sjiraff",
+                        "Neshorn",
+                        "Flodhest"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Den afrikanske elefanten er det tyngste nålevende landdyret."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hvilket dyr er raskest på land over korte avstander?",
+        "answers":  [
+                        "Løve",
+                        "Gepard",
+                        "Hest",
+                        "Struts"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Geparden kan nå svært høy fart i korte spurter."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hva er det største dyret som noen gang er kjent?",
+        "answers":  [
+                        "Afrikansk elefant",
+                        "Hvalhai",
+                        "Blåhvalen",
+                        "Kjempeblekksprut"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Blåhvalen er større enn både nålevende og kjente utdødde dyr."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hvilket insekt lager honning?",
+        "answers":  [
+                        "Sommerfuglen",
+                        "Øyenstikkeren",
+                        "Gresshoppen",
+                        "Honningbien"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Honningbier lager honning av nektar."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hvilken av disse fuglene kan ikke fly?",
+        "answers":  [
+                        "Pingvin",
+                        "Ørn",
+                        "Måke",
+                        "Falk"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Pingviner bruker vingene som effektive svømmelemmer."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hvor lever isbjørnen naturlig?",
+        "answers":  [
+                        "I Antarktis",
+                        "I Arktis",
+                        "I Sahara",
+                        "I Amazonas"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Isbjørnen lever i arktiske områder rundt Nordpolen."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hvilket land forbindes særlig med kenguruer?",
+        "answers":  [
+                        "India",
+                        "Canada",
+                        "Australia",
+                        "Norge"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kenguruer finnes naturlig i Australia og nærliggende områder."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hva bruker grønne planter bladene til?",
+        "answers":  [
+                        "Å lage lyd",
+                        "Å grave røtter",
+                        "Å lagre stein",
+                        "Å utføre fotosyntese"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Bladene fanger lys og utveksler gasser til fotosyntesen."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hvilken dyregruppe tilhører frosken?",
+        "answers":  [
+                        "Amfibier",
+                        "Pattedyr",
+                        "Fugler",
+                        "Krepsdyr"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Frosker er amfibier og utvikler seg ofte fra rumpetroll."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hva kalles en gruppe løver?",
+        "answers":  [
+                        "En stim",
+                        "En flokk",
+                        "En sverm",
+                        "En skole"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Løver lever ofte i sosiale flokker."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hva spiser kjempepandaen mest av?",
+        "answers":  [
+                        "Fisk",
+                        "Gresshopper",
+                        "Bambus",
+                        "Nøtter"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bambus utgjør mesteparten av kjempepandaens kosthold."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hva lagrer kamelen hovedsakelig i puklene?",
+        "answers":  [
+                        "Vann",
+                        "Luft",
+                        "Blod",
+                        "Fett"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Kamelens pukler lagrer fett som energireserve."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Når er mange ugler mest aktive?",
+        "answers":  [
+                        "Om natten",
+                        "Midt på dagen",
+                        "Bare om våren",
+                        "Bare i regnvær"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mange uglearter er nattaktive."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hvilken dyregruppe tilhører delfiner?",
+        "answers":  [
+                        "Fisk",
+                        "Pattedyr",
+                        "Amfibier",
+                        "Bløtdyr"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Delfiner puster luft og dier ungene sine."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hva kalles larven til en sommerfugl?",
+        "answers":  [
+                        "Rumpetroll",
+                        "Nymfe alltid",
+                        "Larve eller åme",
+                        "Yngel"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Sommerfugler gjennomgår en larvefase før puppestadiet."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hva kan årringene i en trestamme ofte fortelle?",
+        "answers":  [
+                        "Om treets smak",
+                        "Hvor høyt treet blir neste år",
+                        "Hvor mange blader det har",
+                        "Om treets alder"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Én tydelig vekstring tilsvarer vanligvis ett vekstår."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hvor mange armer har en vanlig blekksprut av typen octopus?",
+        "answers":  [
+                        "Åtte",
+                        "Seks",
+                        "Ti",
+                        "Tolv"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Octopoder har åtte armer."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hva er verdens høyeste nålevende landdyr?",
+        "answers":  [
+                        "Elefanten",
+                        "Sjiraffen",
+                        "Strutsen",
+                        "Elgen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sjiraffen kan bli over fem meter høy."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hvilken dyregruppe tilhører haier?",
+        "answers":  [
+                        "Pattedyr",
+                        "Reptiler",
+                        "Fisk",
+                        "Amfibier"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Haier er bruskfisk."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Lett",
+        "question":  "Hva er et økosystem?",
+        "answers":  [
+                        "Bare alle trær i en skog",
+                        "Kun været i et område",
+                        "En enkelt dyreart",
+                        "Levende organismer og miljøet de samspiller med"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Et økosystem omfatter både levende og ikke-levende deler og samspillet mellom dem."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvilken familie tilhører spekkhoggeren?",
+        "answers":  [
+                        "Delfinfamilien",
+                        "Haifamilien",
+                        "Selfamilien",
+                        "Bardehvalene"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Spekkhoggeren er verdens største delfinart."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvilken fugl er kjent for svært lange årlige trekk mellom Arktis og Antarktis?",
+        "answers":  [
+                        "Kongeørnen",
+                        "Rødnebbterna",
+                        "Gråspurven",
+                        "Påfuglen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Rødnebbterna foretar et av de lengste trekkene i dyreriket."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva heter verdens største tropiske regnskog?",
+        "answers":  [
+                        "Daintree",
+                        "Białowieża",
+                        "Amazonasregnskogen",
+                        "Tongass"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Amazonas er den største sammenhengende tropiske regnskogen."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Er koraller planter eller dyr?",
+        "answers":  [
+                        "Planter",
+                        "Sopper",
+                        "Mineraler",
+                        "Dyr"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Korallpolyppene er små nesledyr."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva spiser koalaen hovedsakelig?",
+        "answers":  [
+                        "Eukalyptusblader",
+                        "Bambus",
+                        "Fisk",
+                        "Frukt fra palmer"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Koalaen er spesialisert på blader fra eukalyptustrær."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva er axolotlen spesielt kjent for?",
+        "answers":  [
+                        "Å kunne fly",
+                        "Å kunne regenerere kroppsdeler",
+                        "Å leve uten vann",
+                        "Å skifte til varmblodighet"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Axolotlen kan regenerere blant annet lemmer og deler av enkelte organer."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvilket pattedyr legger egg?",
+        "answers":  [
+                        "Delfin",
+                        "Kenguru",
+                        "Nebbdyr",
+                        "Flaggermus"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Nebbdyr er et kloakkdyr og legger egg."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva betyr symbiose?",
+        "answers":  [
+                        "At en art lever helt alene",
+                        "At alle dyr går i dvale",
+                        "At planter mangler røtter",
+                        "Et nært samliv mellom ulike arter"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Symbiose er et tett biologisk samspill mellom arter."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvilke organismer er viktige nedbrytere i naturen?",
+        "answers":  [
+                        "Sopper og bakterier",
+                        "Store rovdyr",
+                        "Fugler og fisk",
+                        "Blomsterplanter alene"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nedbrytere frigjør næringsstoffer fra dødt organisk materiale."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva kjennetegner en savanne?",
+        "answers":  [
+                        "Evig is uten planter",
+                        "Gressmark med spredte trær",
+                        "Tett barskog",
+                        "Et korallrev"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Savanner er tropiske eller subtropiske gressområder med spredt trevegetasjon."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvorfor feller mange løvtrær bladene om høsten?",
+        "answers":  [
+                        "For å tiltrekke fisk",
+                        "For å øke saltinnholdet",
+                        "For å redusere vanntap og vinterskader",
+                        "For å lage nye røtter hver uke"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bladfelling hjelper trær gjennom kalde eller tørre perioder."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva kalles den sosiale gruppen ulver ofte lever i?",
+        "answers":  [
+                        "Koloni",
+                        "Stim",
+                        "Sverm",
+                        "Flokk"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Ulver lever ofte i familiegrupper som kalles flokker."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvor vender mange lakser tilbake for å gyte?",
+        "answers":  [
+                        "Til ferskvannet der de ble klekket",
+                        "Til den dypeste delen av havet",
+                        "Til varme korallrev",
+                        "Til innsjøer uten tilløp"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mange laksearter finner tilbake til hjemelven ved gyting."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva påvirker kjønnet hos mange krokodillearter under utviklingen?",
+        "answers":  [
+                        "Månens fase",
+                        "Temperaturen i reiret",
+                        "Morens størrelse",
+                        "Fargen på eggene"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Inkubasjonstemperaturen kan bestemme kjønnsfordelingen."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva bruker mange flaggermus til å orientere seg i mørket?",
+        "answers":  [
+                        "Ultrafiolett fotosyntese",
+                        "Magnetiske vinger",
+                        "Ekkolokalisering",
+                        "Lukt alene"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Flaggermus kan tolke ekko fra høyfrekvente lyder."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva lever termitter hovedsakelig av?",
+        "answers":  [
+                        "Stein",
+                        "Metall",
+                        "Saltvann",
+                        "Celluloserikt plantemateriale"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Mikroorganismer i fordøyelsen hjelper termitter å bryte ned cellulose."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva spiser fiskeørnen hovedsakelig?",
+        "answers":  [
+                        "Fisk",
+                        "Bær",
+                        "Insekter",
+                        "Gress"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Fiskeørnen er en rovfugl som er spesialisert på å fange fisk."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvorfor skifter kameleoner ofte farge?",
+        "answers":  [
+                        "Bare for å kopiere enhver bakgrunn",
+                        "For kommunikasjon og temperaturregulering",
+                        "For å bli giftige",
+                        "For å puste"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Fargeskift brukes blant annet i signaler og til å regulere varme."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva er bioluminescens?",
+        "answers":  [
+                        "Lys som bare reflekteres fra månen",
+                        "Varme fra vulkaner",
+                        "Lys produsert av levende organismer",
+                        "Elektrisk lys laget av mennesker"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kjemiske reaksjoner gjør at enkelte organismer kan produsere lys."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva betyr biologisk mangfold?",
+        "answers":  [
+                        "Antall husdyr på én gård",
+                        "Bare antall trær",
+                        "Kun størrelsen på et naturområde",
+                        "Variasjon i gener, arter og økosystemer"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Biologisk mangfold omfatter variasjon på flere nivåer i naturen."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem innførte det moderne systemet med todelte vitenskapelige artsnavn?",
+        "answers":  [
+                        "Carl von Linné",
+                        "Charles Darwin",
+                        "Gregor Mendel",
+                        "Alfred Wegener"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Linné standardiserte binomisk nomenklatur med slektsnavn og artsnavn."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva kalles hviletilstanden som gjør bjørnedyr svært motstandsdyktige mot ekstreme forhold?",
+        "answers":  [
+                        "Metamorfose",
+                        "Kryptobiose",
+                        "Fotosyntese",
+                        "Eutrofiering"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "I kryptobiose reduseres stoffskiftet til et nesten umålbart nivå."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva regulerer CITES-avtalen?",
+        "answers":  [
+                        "Utslipp fra biler",
+                        "Fiske bare i ferskvann",
+                        "Internasjonal handel med truede arter",
+                        "Vern av verdensrommet"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "CITES skal sikre at handel ikke truer ville arter."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er mykorrhiza?",
+        "answers":  [
+                        "En sykdom hos fisk",
+                        "Et lag i atmosfæren",
+                        "Et insektstadium",
+                        "Samliv mellom sopp og planterøtter"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Soppen hjelper planten med næringsopptak og får sukker tilbake."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er en nøkkelart i et økosystem?",
+        "answers":  [
+                        "En art med uforholdsmessig stor økologisk betydning",
+                        "Den vanligste arten uansett rolle",
+                        "Alltid det største rovdyret",
+                        "En art som bare lever i fangenskap"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Tap av en nøkkelart kan endre hele økosystemet kraftig."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilke bakterier er kjent for nitrogenfiksering i rotknoller hos belgplanter?",
+        "answers":  [
+                        "Salmonella-bakterier",
+                        "Rhizobium-bakterier",
+                        "Melkesyrebakterier",
+                        "Kolera-bakterier"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Rhizobium omdanner nitrogen fra lufta til forbindelser planten kan bruke."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Når åpner CAM-planter vanligvis spalteåpningene sine?",
+        "answers":  [
+                        "Midt på dagen",
+                        "Bare ved frost",
+                        "Om natten",
+                        "Aldri"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "CAM-planter sparer vann ved å ta opp karbondioksid om natten."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er verdens største nålevende fisk?",
+        "answers":  [
+                        "Blåhvalen",
+                        "Hvithaien",
+                        "Månefisken",
+                        "Hvalhaien"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Hvalhaien er en fisk, mens blåhvalen er et pattedyr."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er batesisk mimikry?",
+        "answers":  [
+                        "En ufarlig art etterligner en farlig art",
+                        "To farlige arter blir helt ulike",
+                        "Et dyr kopierer sin egen unge",
+                        "Planter skifter farge om natten"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Et ufarlig dyr kan få beskyttelse ved å ligne en giftig eller farlig art."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er en vanlig hovedårsak til eutrofiering i innsjøer?",
+        "answers":  [
+                        "For lite oksygen i atmosfæren",
+                        "For mye nitrogen og fosfor",
+                        "For mange steiner",
+                        "For lavt saltinnhold alene"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Næringsstoffoverskudd kan gi kraftig algevekst og oksygenmangel."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva skjer ofte ved korallbleking?",
+        "answers":  [
+                        "Korallene blir til stein umiddelbart",
+                        "Havet blir ferskvann",
+                        "Korallene mister symbiotiske alger",
+                        "Alle fisk blir hvite"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Stress, ofte varme, gjør at koraller støter ut algene som gir dem mye energi og farge."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva kalles det store barskogbeltet sør for tundraen?",
+        "answers":  [
+                        "Savanne",
+                        "Pampas",
+                        "Mangrove",
+                        "Taiga"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Taigaen er et enormt nordlig barskogbiom."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva består skjellene til skjelldyr hovedsakelig av?",
+        "answers":  [
+                        "Keratin",
+                        "Kalsiumkarbonat",
+                        "Kitin",
+                        "Silisium"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Skjellene består av keratin, samme hovedstoff som i hår og negler."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter neslecellene som brukes av maneter og andre nesledyr?",
+        "answers":  [
+                        "Nevroner",
+                        "Cnidocytter",
+                        "Kloroplaster",
+                        "Osteocytter"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Cnidocytter inneholder strukturer som kan skyte ut giftige tråder."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva bidrar fuglenes luftsekker særlig til?",
+        "answers":  [
+                        "Produksjon av blodceller",
+                        "Fordøyelse av frø",
+                        "Effektiv og nesten kontinuerlig luftstrøm gjennom lungene",
+                        "Danning av fjærfarge"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Luftsekkene støtter et svært effektivt åndedrettssystem."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvorfor er hannbier genetisk spesielle?",
+        "answers":  [
+                        "De har alltid dobbelt kromosomtall",
+                        "De mangler DNA",
+                        "De er kloner av dronningen på alle gener",
+                        "De utvikles fra ubefruktede egg"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Hannbier er haploide og utvikles vanligvis fra ubefruktede egg."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er en lav biologisk sett?",
+        "answers":  [
+                        "Et samliv mellom sopp og alge eller cyanobakterie",
+                        "En type mose alene",
+                        "Et mineral",
+                        "Et insektreir"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Soppen danner strukturen, mens partneren utfører fotosyntese."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilke organismer er ofte pionerarter på naken stein?",
+        "answers":  [
+                        "Store eiketrær",
+                        "Lav",
+                        "Ulver",
+                        "Koraller"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lav kan etablere seg tidlig og bidra til dannelse av jord."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva betyr allelopati?",
+        "answers":  [
+                        "At dyr etterligner hverandre",
+                        "At fisk puster luft",
+                        "At en plante påvirker andre med kjemiske stoffer",
+                        "At sopper lager lys"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Noen planter skiller ut stoffer som hemmer eller påvirker naboplanter."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er fordelen med motstrømsprinsippet i fiskegjeller?",
+        "answers":  [
+                        "Det gjør fisken varmblodig",
+                        "Det stanser all vannstrøm",
+                        "Det fjerner behovet for blod",
+                        "Det gir effektivt opptak av oksygen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Blod og vann strømmer i motsatt retning og opprettholder en gunstig diffusjonsgradient."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva dekker kroppen til de fleste fugler?",
+        "answers":  [
+                        "Pels",
+                        "Fjær",
+                        "Skjell",
+                        "Slim"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "De fleste fugler har fjær som blant annet beskytter kroppen og hjelper dem å holde varmen."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hvilket dyr er kjent for å bygge demninger av greiner og tre?",
+        "answers":  [
+                        "Rev",
+                        "Hare",
+                        "Bever",
+                        "Grevling"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bevere kan bygge demninger i bekker og elver."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva blir et rumpetroll vanligvis til når det vokser opp?",
+        "answers":  [
+                        "En frosk",
+                        "En fisk",
+                        "En fugl",
+                        "En mus"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Rumpetroll er et tidlig livsstadium hos frosker og andre amfibier."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva samler bier ofte fra blomster?",
+        "answers":  [
+                        "Steiner",
+                        "Sand",
+                        "Fjær",
+                        "Nektar"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Bier samler blant annet nektar fra blomster og kan bruke den til å lage honning."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva lagrer ekorn ofte som mat?",
+        "answers":  [
+                        "Skjell",
+                        "Nøtter og frø",
+                        "Fiskegarn",
+                        "Sjøvann"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mange ekorn samler og gjemmer nøtter og frø som de kan spise senere."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hvilket dyr har vanligvis et sneglehus på ryggen?",
+        "answers":  [
+                        "Maur",
+                        "Sommerfugl",
+                        "Snegl",
+                        "Edderkopp"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Mange snegler har et hardt sneglehus som beskytter kroppen."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva kjennetegner pattedyr når de får unger?",
+        "answers":  [
+                        "Alle legger egg",
+                        "Mødrene produserer melk",
+                        "Alle lever i vann",
+                        "Ungene har fjær"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Et viktig kjennetegn hos pattedyr er at hunnene har melkekjertler og kan gi ungene melk."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva betyr det at et dyr er nattaktivt?",
+        "answers":  [
+                        "Det lever bare under vann",
+                        "Det sover hele vinteren",
+                        "Det spiser bare planter",
+                        "Det er mest aktivt om natten"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Nattaktive dyr er hovedsakelig aktive når det er mørkt."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva er hovedpoenget med kamuflasje hos mange dyr?",
+        "answers":  [
+                        "Å gjøre dyret vanskeligere å oppdage",
+                        "Å gjøre dyret tyngre",
+                        "Å få dyret til å vokse raskere",
+                        "Å gjøre dyret varmere enn sola"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kamuflasje kan hjelpe dyr med å skjule seg for rovdyr eller byttedyr."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva kalles dyr som spiser både planter og andre dyr?",
+        "answers":  [
+                        "Planteetere",
+                        "Rovdyr",
+                        "Altetere",
+                        "Nedbrytere"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Altetere kan spise både planteføde og animalsk føde."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva kalles en lang, regelmessig flytting som mange dyr gjør mellom ulike områder?",
+        "answers":  [
+                        "Kamuflasje",
+                        "Migrasjon",
+                        "Dvale",
+                        "Mutasjon"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Migrasjon er regelmessig forflytning, ofte mellom områder for mat, formering eller bedre klima."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hvilke organismer hjelper til med å bryte ned døde planter og dyr?",
+        "answers":  [
+                        "Bare store rovdyr",
+                        "Bare fugler",
+                        "Bare blomsterplanter",
+                        "Nedbrytere som sopp og bakterier"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Sopp og bakterier er viktige nedbrytere som fører næringsstoffer tilbake til økosystemet."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva er et amfibium?",
+        "answers":  [
+                        "Et virveldyr som ofte har livsstadier både i vann og på land",
+                        "Et dyr med seks bein",
+                        "En fisk som bare lever i saltvann",
+                        "En fugl uten fjær"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Frosker og salamandere er eksempler på amfibier."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva skiller virveldyr fra virvelløse dyr?",
+        "answers":  [
+                        "Virveldyr kan alltid fly",
+                        "Virveldyr lever bare på land",
+                        "Virveldyr har en ryggrad",
+                        "Virveldyr har alltid pels"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Virveldyr har en ryggrad som er en del av det indre skjelettet."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva skjer under pollinering hos blomsterplanter?",
+        "answers":  [
+                        "Frøet spirer umiddelbart",
+                        "Pollen overføres til en mottakelig del av blomsten",
+                        "Røttene slutter å vokse",
+                        "Planten blir til en sopp"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pollinering innebærer at pollen overføres, vanligvis til arret hos blomsterplanter."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva er en biologisk tilpasning?",
+        "answers":  [
+                        "Noe et dyr lærer på én dag",
+                        "En tilfeldig skade",
+                        "Et værfenomen",
+                        "En arvelig egenskap som kan øke overlevelse eller formering i et miljø"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Tilpasninger utvikles over generasjoner gjennom evolusjon og naturlig seleksjon."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva betyr bæreevne i et økosystem?",
+        "answers":  [
+                        "Omtrent hvor stor bestand et miljø kan opprettholde over tid",
+                        "Hvor mye et dyr kan løfte",
+                        "Hvor fort en plante kan vokse på én dag",
+                        "Hvor mange arter som kan fly"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bæreevne beskriver omtrent hvor stor bestand et miljø kan støtte over lengre tid med tilgjengelige ressurser."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva kalles et samspill der begge arter har fordel av forholdet?",
+        "answers":  [
+                        "Predasjon",
+                        "Konkurranse",
+                        "Mutualisme",
+                        "Parasittisme"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ved mutualisme får begge artene en fordel av samspillet."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva er en invasiv art?",
+        "answers":  [
+                        "En art som alltid er et rovdyr",
+                        "En fremmed art som sprer seg og kan skade natur eller økosystemer",
+                        "En art som bare lever på øyer",
+                        "En utdødd art"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Invasive arter er fremmede arter som etablerer og sprer seg og kan gi betydelige negative følger."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Barn",
+        "question":  "Hva beskriver et næringsnett?",
+        "answers":  [
+                        "Bare én planteart",
+                        "Bare dyr som lever i havet",
+                        "Bare nedbrytere",
+                        "Flere sammenkoblede næringskjeder i et økosystem"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Et næringsnett viser hvordan mange næringskjeder henger sammen."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvilket pigment gjør at de fleste planter ser grønne ut?",
+        "answers":  [
+                        "Hemoglobin",
+                        "Klorofyll",
+                        "Melanin",
+                        "Keratin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Klorofyll absorberer lys til fotosyntesen og reflekterer mye grønt lys."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva kalles prosessen der en larve forvandles til en voksen sommerfugl?",
+        "answers":  [
+                        "Pollinering",
+                        "Spiring",
+                        "Dvale",
+                        "Metamorfose"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Sommerfugler gjennomgår fullstendig metamorfose fra egg via larve og puppe til voksen."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvilken dyregruppe tilhører edderkopper?",
+        "answers":  [
+                        "Edderkoppdyr",
+                        "Insekter",
+                        "Krepsdyr",
+                        "Bløtdyr"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Edderkopper er edderkoppdyr og har vanligvis åtte bein."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva kalles organismer som lager sin egen næring fra uorganiske stoffer, for eksempel ved fotosyntese?",
+        "answers":  [
+                        "Konsumenter",
+                        "Parasitter",
+                        "Autotrofer",
+                        "Nedbrytere"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Autotrofe organismer kan bygge organiske forbindelser fra uorganiske råstoffer."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva er hovedfunksjonen til xylem i planter?",
+        "answers":  [
+                        "Å produsere pollen",
+                        "Å transportere vann og mineraler",
+                        "Å lage frø",
+                        "Å bryte ned sukker"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Xylem leder hovedsakelig vann og oppløste mineraler fra røttene og oppover i planten."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva kalles perioden der et dyr reduserer aktiviteten kraftig gjennom vinteren?",
+        "answers":  [
+                        "Migrasjon",
+                        "Kamuflasje",
+                        "Pollinering",
+                        "Dvale"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Dvale er en energisparende tilstand hos enkelte dyr i deler av året."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva er en art i biologisk forstand, svært forenklet?",
+        "answers":  [
+                        "En gruppe organismer som normalt kan få fruktbart avkom sammen",
+                        "Alle dyr som lever i samme skog",
+                        "Alle organismer med samme farge",
+                        "Alle planter som blomstrer samtidig"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Det biologiske artsbegrepet bygger blant annet på muligheten for reproduksjon og fruktbart avkom."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvilket stoff transporteres hovedsakelig i floem hos planter?",
+        "answers":  [
+                        "Oksygen fra røttene",
+                        "Kalsiumkarbonat",
+                        "Sukker og andre organiske stoffer",
+                        "Nitrogengass"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Floem transporterer blant annet sukker som er produsert ved fotosyntese."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva kalles et dyr som jakter på og spiser andre dyr?",
+        "answers":  [
+                        "Produsent",
+                        "Predator",
+                        "Nedbryter",
+                        "Pollinator"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "En predator fanger og spiser byttedyr."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva er en viktig funksjon til røttene hos planter?",
+        "answers":  [
+                        "Å lage blomster direkte",
+                        "Å fange insekter hos alle planter",
+                        "Å produsere pollen",
+                        "Å ta opp vann og mineralstoffer"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Røttene tar opp vann og oppløste mineralstoffer fra jorda."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva kalles det når to arter konkurrerer om den samme begrensede ressursen?",
+        "answers":  [
+                        "Interspesifikk konkurranse",
+                        "Mutualisme",
+                        "Fotosyntese",
+                        "Kamuflasje"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Konkurranse mellom individer av forskjellige arter kalles interspesifikk konkurranse."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva skjer vanligvis med energimengden når man beveger seg oppover i en næringskjede?",
+        "answers":  [
+                        "Den dobles hvert nivå",
+                        "Den er alltid identisk",
+                        "Den blir mindre",
+                        "Den blir uendelig stor"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bare en del av energien overføres til neste trofiske nivå, mens mye går tapt blant annet som varme."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva er hovedforskjellen mellom en planteeter og en alteter?",
+        "answers":  [
+                        "Planteetere lever bare i skog",
+                        "Planteetere spiser hovedsakelig planter, mens altetere kan spise både planter og dyr",
+                        "Altetere kan ikke fordøye planter",
+                        "Planteetere er alltid mindre"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Planteetere lever hovedsakelig av plantemateriale, mens altetere bruker både plante- og dyremat."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvilken del av blomsten produserer pollen?",
+        "answers":  [
+                        "Arret",
+                        "Fruktknuten",
+                        "Begerbladet",
+                        "Pollenknappen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Pollen dannes i pollenknappene på støvbærerne."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva beskriver biodiversitet?",
+        "answers":  [
+                        "Variasjonen av liv på ulike nivåer",
+                        "Bare antall store rovdyr",
+                        "Bare antall trær",
+                        "Bare dyr som lever i havet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Biodiversitet omfatter blant annet genetisk variasjon, artsmangfold og variasjon mellom økosystemer."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva er en parasitt?",
+        "answers":  [
+                        "En organisme som alltid dreper verten med en gang",
+                        "En organisme som bare lever i vann",
+                        "En organisme som lever på eller i en vert og får fordel på vertens bekostning",
+                        "En organisme som lager all sin egen næring"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Parasitten får ressurser eller andre fordeler fra verten, som vanligvis blir negativt påvirket."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvorfor er våtmarker viktige for mange arter?",
+        "answers":  [
+                        "De inneholder aldri rovdyr",
+                        "De gir leveområder, mat og yngleplasser",
+                        "De består bare av saltvann",
+                        "De har ingen planter"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Våtmarker kan være svært produktive økosystemer og viktige leveområder for mange organismer."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva er en endemisk art?",
+        "answers":  [
+                        "En art som finnes over hele verden",
+                        "En art som bare lever i havet",
+                        "En art som alltid er utdødd",
+                        "En art som naturlig finnes i et begrenset geografisk område"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Endemiske arter har en naturlig utbredelse som er begrenset til et bestemt område."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hva er en økologisk nisje?",
+        "answers":  [
+                        "En arts rolle, ressursbruk og miljøkrav i økosystemet",
+                        "Bare stedet der dyret sover",
+                        "Et hull i bakken",
+                        "Bare temperaturen i miljøet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "En økologisk nisje beskriver hvordan en art lever og bruker ressursene og forholdene i miljøet."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Middels",
+        "question":  "Hvilket nivå kommer vanligvis rett etter produsenter i en enkel næringskjede?",
+        "answers":  [
+                        "Toppredatorer",
+                        "Nedbrytere",
+                        "Primærkonsumenter",
+                        "Parasitter"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Primærkonsumenter spiser produsenter som planter eller alger."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedfunksjonen til vokslaget, kutikulaen, på blader hos mange landplanter?",
+        "answers":  [
+                        "Å produsere pollen",
+                        "Å redusere vanntap",
+                        "Å absorbere nitrogen fra lufta",
+                        "Å transportere sukker"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kutikulaen begrenser fordamping av vann fra plantens overflate."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket plantehormon forbindes særlig med at skudd bøyer seg mot lys?",
+        "answers":  [
+                        "Etylen",
+                        "Abscisinsyre",
+                        "Auxin",
+                        "Cytokinin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ujevn fordeling av auxin bidrar til fototropisk bøying av skudd."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket plantehormon bidrar sterkt til lukking av spalteåpninger under tørkestress?",
+        "answers":  [
+                        "Gibberellin",
+                        "Auxin",
+                        "Etylen",
+                        "Abscisinsyre"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Abscisinsyre, ABA, er viktig i plantenes respons på vannmangel."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva kalles økologisk suksesjon som starter på et område uten utviklet jord, for eksempel ny lava?",
+        "answers":  [
+                        "Primærsuksesjon",
+                        "Sekundærsuksesjon",
+                        "Mutualisme",
+                        "Biomagnifisering"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Primærsuksesjon begynner der det mangler et etablert jordsmonn og tidligere økosystem."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva kalles overgangssonen mellom to forskjellige økosystemer eller naturtyper?",
+        "answers":  [
+                        "Biom",
+                        "Habitat",
+                        "Økoton",
+                        "Populasjon"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Et økoton er en overgangssone mellom to økologiske samfunn eller naturtyper."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva beskriver biomagnifisering?",
+        "answers":  [
+                        "At dyr blir større for hver generasjon",
+                        "At konsentrasjonen av enkelte miljøgifter øker oppover i næringskjeden",
+                        "At planter vokser raskere i sollys",
+                        "At antallet arter alltid øker"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Stoffer som brytes sakte ned kan hope seg opp og nå høyere konsentrasjoner hos toppredatorer."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er en vanlig årsak til eutrofiering av innsjøer og kystområder?",
+        "answers":  [
+                        "For lite sollys",
+                        "For lite oksygen i atmosfæren",
+                        "For mange steiner",
+                        "For stor tilførsel av næringsstoffer som nitrogen og fosfor"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "For mye nitrogen og fosfor kan gi kraftig algevekst og senere oksygenmangel."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva kalles en indirekte effekt gjennom flere nivåer i en næringskjede, for eksempel når færre rovdyr fører til flere planteetere?",
+        "answers":  [
+                        "Trofisk kaskade",
+                        "Genetisk drift",
+                        "Metamorfose",
+                        "Primærproduksjon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "En trofisk kaskade oppstår når endringer på ett nivå påvirker andre nivåer i næringsnettet."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken dyregruppe har et vannkarsystem som blant annet brukes til bevegelse?",
+        "answers":  [
+                        "Bløtdyr",
+                        "Leddormer",
+                        "Pigghuder",
+                        "Nesledyr"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Pigghuder som sjøstjerner og kråkeboller har et karakteristisk vannkarsystem."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken struktur er karakteristisk for bløtdyr og kan blant annet skille ut skallet?",
+        "answers":  [
+                        "Trakésystemet",
+                        "Kappen",
+                        "Ryggstrengen",
+                        "Neslecellen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kappen er et karakteristisk vev hos bløtdyr og danner ofte materiale til skallet."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket stoff utgjør en viktig del av leddyrenes ytre skjelett?",
+        "answers":  [
+                        "Cellulose",
+                        "Keratin",
+                        "Kollagen",
+                        "Kitin"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Kitin er et polysakkarid og en viktig bestanddel av leddyrenes eksoskjelett."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvor mange hjertekamre har krokodiller?",
+        "answers":  [
+                        "Fire",
+                        "Tre",
+                        "To",
+                        "Fem"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Krokodiller skiller seg fra de fleste andre nålevende krypdyr ved å ha et firekamret hjerte."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er fordelen med motstrømsprinsippet i gjellene hos mange fisk?",
+        "answers":  [
+                        "Det hindrer blodet i å bevege seg",
+                        "Det gjør at fisken kan leve uten oksygen",
+                        "Det opprettholder en diffusjonsgradient og øker oksygenopptaket",
+                        "Det varmer alltid vannet"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Når blod og vann beveger seg i motsatt retning, kan oksygen diffundere over en større del av gjellen."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva registrerer Lorenzinis ampuller hos haier og rokker?",
+        "answers":  [
+                        "Bare lys",
+                        "Svake elektriske felt",
+                        "Bare lyd over vann",
+                        "Lufttrykk"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lorenzinis ampuller er elektroreseptorer som kan registrere svært svake elektriske felt."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "I hvilken del av magen hos drøvtyggere foregår mesteparten av den mikrobielle fermenteringen først?",
+        "answers":  [
+                        "Løpemagen",
+                        "Bladmagen",
+                        "Nettmagen",
+                        "Vomma"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Vomma er det største fermenteringskammeret hos de fleste drøvtyggere."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva brukes sidelinjeorganet hos mange fisk hovedsakelig til?",
+        "answers":  [
+                        "Å registrere bevegelser og trykkendringer i vannet",
+                        "Å produsere gift",
+                        "Å lagre fett",
+                        "Å puste luft"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Sidelinjeorganet registrerer vannbevegelser og vibrasjoner rundt fisken."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er vomeronasalorganet hos mange virveldyr særlig knyttet til?",
+        "answers":  [
+                        "Syn",
+                        "Hørsel",
+                        "Registrering av kjemiske signaler",
+                        "Produksjon av blodceller"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Vomeronasalorganet kan registrere kjemiske signaler, blant annet feromonlignende stoffer hos mange arter."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva beskriver motfarging hos dyr, der oversiden ofte er mørkere enn undersiden?",
+        "answers":  [
+                        "En metode for å holde pusten",
+                        "En form for kamuflasje",
+                        "En type formering",
+                        "En sykdom"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Motfarging kan redusere synlige skygger og gjøre kroppens form vanskeligere å oppdage."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva kalles en evolusjonær gruppe som består av en felles stamfar og alle dens etterkommere?",
+        "answers":  [
+                        "Populasjon",
+                        "Økoton",
+                        "Hybrid",
+                        "Klade"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "En klade er en monofyletisk gruppe med en felles stamfar og alle etterkommerne."
+    },
+    {
+        "category":  "Natur og dyr",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva kalles en egenskap som deles av flere arter fordi den fantes hos deres felles stamfar?",
+        "answers":  [
+                        "Homolog egenskap",
+                        "Analog egenskap",
+                        "Tilfeldig mutasjon",
+                        "Økologisk nisje"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Homologe trekk har samme evolusjonære opphav, selv om funksjonen kan ha blitt forskjellig."
+    }
+]

@@ -1,0 +1,1822 @@
+[
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilket britisk band ga ut albumet \u0027Abbey Road\u0027?",
+        "answers":  [
+                        "Queen",
+                        "The Beatles",
+                        "The Rolling Stones",
+                        "Pink Floyd"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Abbey Road ble utgitt av The Beatles i 1969."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvem er kjent som \u0027The King of Rock and Roll\u0027?",
+        "answers":  [
+                        "Elvis Presley",
+                        "Johnny Cash",
+                        "Chuck Berry",
+                        "Buddy Holly"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Elvis Presley fikk tilnavnet \u0027The King of Rock and Roll\u0027."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilken svensk popgruppe står bak sangen \u0027Dancing Queen\u0027?",
+        "answers":  [
+                        "Roxette",
+                        "Ace of Base",
+                        "ABBA",
+                        "A-Teens"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "ABBA ga ut Dancing Queen i 1976."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilken norsk artist står bak sangen \u0027Firestone\u0027?",
+        "answers":  [
+                        "Kygo",
+                        "Alan Walker",
+                        "Matoma",
+                        "Seeb"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kygo slo internasjonalt gjennom med Firestone."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilken artist ga ut albumet \u0027Thriller\u0027?",
+        "answers":  [
+                        "Prince",
+                        "Michael Jackson",
+                        "Lionel Richie",
+                        "George Michael"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Thriller er verdens mest solgte album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilket instrument har 88 tangenter?",
+        "answers":  [
+                        "Orgel",
+                        "Piano",
+                        "Synthesizer",
+                        "Trekkspill"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Et standard piano har 88 tangenter."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilken norsk gruppe ga ut \u0027Take On Me\u0027?",
+        "answers":  [
+                        "a-ha",
+                        "D\u0027Sound",
+                        "M2M",
+                        "Ylvis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Take On Me gjorde a-ha verdenskjent."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hva heter gitaristen i Queen?",
+        "answers":  [
+                        "Brian May",
+                        "Jimmy Page",
+                        "Eric Clapton",
+                        "Slash"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Brian May er Queens legendariske gitarist."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvem synger \u0027Shape of You\u0027?",
+        "answers":  [
+                        "Ed Sheeran",
+                        "Sam Smith",
+                        "Shawn Mendes",
+                        "Justin Bieber"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Shape of You ble en enorm internasjonal hit."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hva heter forsangeren i Queen?",
+        "answers":  [
+                        "Roger Taylor",
+                        "Freddie Mercury",
+                        "Brian May",
+                        "John Deacon"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Freddie Mercury var Queens vokalist."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem komponerte \u0027Eine kleine Nachtmusik\u0027?",
+        "answers":  [
+                        "Beethoven",
+                        "Mozart",
+                        "Bach",
+                        "Chopin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mozart komponerte verket i 1787."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilket band ga ut albumet \u0027The Dark Side of the Moon\u0027?",
+        "answers":  [
+                        "Pink Floyd",
+                        "Led Zeppelin",
+                        "Queen",
+                        "Genesis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Albumet kom ut i 1973."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken artist er kjent som \u0027The Boss\u0027?",
+        "answers":  [
+                        "Bruce Springsteen",
+                        "Billy Joel",
+                        "Bob Dylan",
+                        "Bon Jovi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bruce Springsteen har hatt kallenavnet i flere tiår."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken norsk DJ står bak \u0027Faded\u0027?",
+        "answers":  [
+                        "Kygo",
+                        "Alan Walker",
+                        "Matoma",
+                        "Broiler"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Faded ble Alan Walkers internasjonale gjennombrudd."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem skrev operaen \u0027Tryllefløyten\u0027?",
+        "answers":  [
+                        "Verdi",
+                        "Mozart",
+                        "Puccini",
+                        "Wagner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tryllefløyten hadde premiere i 1791."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilket band ga ut \u0027Back in Black\u0027?",
+        "answers":  [
+                        "Metallica",
+                        "AC/DC",
+                        "KISS",
+                        "Aerosmith"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Back in Black er et av tidenes mest solgte album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem synger \u0027Rolling in the Deep\u0027?",
+        "answers":  [
+                        "Adele",
+                        "Dua Lipa",
+                        "Amy Winehouse",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Rolling in the Deep ble Adeles store gjennombrudd."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilket band hadde Kurt Cobain som vokalist?",
+        "answers":  [
+                        "Pearl Jam",
+                        "Nirvana",
+                        "Soundgarden",
+                        "Foo Fighters"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kurt Cobain var frontfigur i Nirvana."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem komponerte de fire årstidene?",
+        "answers":  [
+                        "Bach",
+                        "Vivaldi",
+                        "Handel",
+                        "Haydn"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Antonio Vivaldi komponerte De fire årstidene."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hva heter trommeslageren i The Beatles?",
+        "answers":  [
+                        "John Lennon",
+                        "Ringo Starr",
+                        "George Harrison",
+                        "Paul McCartney"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ringo Starr var trommeslager."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem komponerte filmmusikken til Star Wars?",
+        "answers":  [
+                        "Hans Zimmer",
+                        "John Williams",
+                        "Howard Shore",
+                        "James Horner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "John Williams har komponert musikken til Star Wars-filmene."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket band ga ut albumet \u0027Master of Puppets\u0027?",
+        "answers":  [
+                        "Megadeth",
+                        "Metallica",
+                        "Slayer",
+                        "Anthrax"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Master of Puppets kom ut i 1986."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem var den første vinneren av Eurovision Song Contest i 1956?",
+        "answers":  [
+                        "Lys Assia",
+                        "ABBA",
+                        "France Gall",
+                        "Domenico Modugno"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Sveitsiske Lys Assia vant den første Eurovision-finalen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken komponist ble døv mot slutten av livet?",
+        "answers":  [
+                        "Mozart",
+                        "Beethoven",
+                        "Bach",
+                        "Chopin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ludwig van Beethoven fortsatte å komponere selv etter at han mistet hørselen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter gitaristen i Guns N\u0027 Roses som er kjent under artistnavnet \u0027Slash\u0027?",
+        "answers":  [
+                        "Saul Hudson",
+                        "Dave Mustaine",
+                        "Zakk Wylde",
+                        "Joe Perry"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Slash sitt egentlige navn er Saul Hudson."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilken artist er kjent som \u0027The Material Girl\u0027?",
+        "answers":  [
+                        "Madonna",
+                        "Cher",
+                        "Cyndi Lauper",
+                        "Whitney Houston"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Madonna har vært kjent som \u0027The Material Girl\u0027 siden 1980-tallet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilken gruppe ga ut sangen \u0027Mamma Mia\u0027?",
+        "answers":  [
+                        "ABBA",
+                        "Ace of Base",
+                        "The Corrs",
+                        "Bananarama"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mamma Mia er en av ABBAs største hits."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilket instrument spiller man med trommestikker?",
+        "answers":  [
+                        "Fiolin",
+                        "Trommer",
+                        "Saksofon",
+                        "Harpe"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Trommer spilles vanligvis med trommestikker."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvem synger \u0027Bad Romance\u0027?",
+        "answers":  [
+                        "Lady Gaga",
+                        "Katy Perry",
+                        "Pink",
+                        "Rihanna"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bad Romance ble en verdenshit for Lady Gaga."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hva heter Norges største musikkonkurranse som velger Eurovision-bidraget?",
+        "answers":  [
+                        "Idol",
+                        "Melodi Grand Prix",
+                        "The Voice",
+                        "Stjernekamp"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Melodi Grand Prix velger Norges bidrag til Eurovision."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken artist ga ut albumet \u00271989\u0027?",
+        "answers":  [
+                        "Taylor Swift",
+                        "Adele",
+                        "Billie Eilish",
+                        "Katy Perry"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "1989 kom ut i 2014 og var et stort popgjennombrudd for Taylor Swift."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem komponerte operaen \u0027Carmen\u0027?",
+        "answers":  [
+                        "Giuseppe Verdi",
+                        "Georges Bizet",
+                        "Giacomo Puccini",
+                        "Richard Wagner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bizets Carmen er en av verdens mest spilte operaer."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken artist står bak albumet \u002721\u0027?",
+        "answers":  [
+                        "Adele",
+                        "Beyoncé",
+                        "Taylor Swift",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "21 er et av de mest solgte albumene på 2000-tallet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hva heter vokalisten i U2?",
+        "answers":  [
+                        "Bono",
+                        "Sting",
+                        "Bono Vox",
+                        "The Edge"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bono er artistnavnet til Paul David Hewson."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken komponist skrev Måneskinnssonaten?",
+        "answers":  [
+                        "Mozart",
+                        "Beethoven",
+                        "Chopin",
+                        "Schubert"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Måneskinnssonaten er et av Beethovens mest kjente pianoverk."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem synger \u0027Someone Like You\u0027?",
+        "answers":  [
+                        "Adele",
+                        "Sia",
+                        "Kelly Clarkson",
+                        "Dua Lipa"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Someone Like You ble en av Adeles største ballader."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilket band ga ut \u0027Hotel California\u0027?",
+        "answers":  [
+                        "Eagles",
+                        "Fleetwood Mac",
+                        "Journey",
+                        "Boston"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hotel California kom ut i 1976."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hva heter trommeslageren i Nirvana?",
+        "answers":  [
+                        "Dave Grohl",
+                        "Lars Ulrich",
+                        "Chad Smith",
+                        "Taylor Hawkins"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dave Grohl ble senere vokalist i Foo Fighters."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem komponerte \u0027Nøtteknekkeren\u0027?",
+        "answers":  [
+                        "Tsjajkovskij",
+                        "Brahms",
+                        "Liszt",
+                        "Grieg"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Balletten Nøtteknekkeren ble skrevet av Pjotr Tsjajkovskij."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken artist ga ut \u0027Blinding Lights\u0027?",
+        "answers":  [
+                        "The Weeknd",
+                        "Drake",
+                        "Bruno Mars",
+                        "Post Malone"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Blinding Lights ble en av verdens mest strømmede sanger."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket band ga ut albumet \u0027Nevermind\u0027?",
+        "answers":  [
+                        "Pearl Jam",
+                        "Nirvana",
+                        "Alice in Chains",
+                        "Soundgarden"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Nevermind fra 1991 gjorde Nirvana til verdensstjerner."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem komponerte operaen \u0027La Traviata\u0027?",
+        "answers":  [
+                        "Verdi",
+                        "Puccini",
+                        "Rossini",
+                        "Bizet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "La Traviata er en av Giuseppe Verdis mest kjente operaer."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter bassisten i Red Hot Chili Peppers?",
+        "answers":  [
+                        "Flea",
+                        "Duff McKagan",
+                        "John Paul Jones",
+                        "Krist Novoselic"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Flea er en av rockens mest kjente bassister."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken artist ga ut albumet \u0027Purple Rain\u0027?",
+        "answers":  [
+                        "Prince",
+                        "Michael Jackson",
+                        "George Michael",
+                        "David Bowie"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Purple Rain fra 1984 er et av Princes mest kjente album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken komponist skrev \u0027Boléro\u0027?",
+        "answers":  [
+                        "Maurice Ravel",
+                        "Claude Debussy",
+                        "Camille Saint-Saëns",
+                        "Erik Satie"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Boléro er Maurice Ravels mest kjente orkesterverk."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter gitaristen i Metallica?",
+        "answers":  [
+                        "Kirk Hammett",
+                        "James Hetfield",
+                        "Dave Mustaine",
+                        "Dimebag Darrell"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kirk Hammett har vært gitarist i Metallica siden 1983."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem skrev \u0027Bohemian Rhapsody\u0027?",
+        "answers":  [
+                        "Brian May",
+                        "Freddie Mercury",
+                        "Roger Taylor",
+                        "John Deacon"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Freddie Mercury skrev Queens mesterverk."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken norsk komponist skrev \u0027I Dovregubbens hall\u0027?",
+        "answers":  [
+                        "Edvard Grieg",
+                        "Johan Svendsen",
+                        "Ole Bull",
+                        "Halfdan Kjerulf"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Stykket er en del av Peer Gynt-musikken."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter festivalen som fant sted i 1969 og ble et symbol på hippiebevegelsen?",
+        "answers":  [
+                        "Live Aid",
+                        "Woodstock",
+                        "Monterey Pop",
+                        "Isle of Wight"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Woodstock-festivalen ble arrangert i august 1969."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem komponerte Peer Gynt-musikken?",
+        "answers":  [
+                        "Jean Sibelius",
+                        "Edvard Grieg",
+                        "Carl Nielsen",
+                        "Franz Liszt"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Edvard Grieg komponerte musikken til Henrik Ibsens Peer Gynt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilken artist er kjent for sangen \u0027Poker Face\u0027?",
+        "answers":  [
+                        "Lady Gaga",
+                        "Kesha",
+                        "Pink",
+                        "Rihanna"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Poker Face ble en av Lady Gagas største hits."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilken norsk artist står bak sangen \u0027Fairytale\u0027?",
+        "answers":  [
+                        "Alexander Rybak",
+                        "Didrik Solli-Tangen",
+                        "Tix",
+                        "KEiiNO"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Alexander Rybak vant Eurovision i 2009 med Fairytale."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilken artist synger \u0027Shake It Off\u0027?",
+        "answers":  [
+                        "Taylor Swift",
+                        "Ariana Grande",
+                        "Katy Perry",
+                        "Olivia Rodrigo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Shake It Off ble utgitt i 2014."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hva heter gitaristen i U2?",
+        "answers":  [
+                        "The Edge",
+                        "Slash",
+                        "Brian May",
+                        "Carlos Santana"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Edge er U2s karakteristiske gitarist."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilket instrument spiller man med en bue?",
+        "answers":  [
+                        "Fiolin",
+                        "Gitar",
+                        "Piano",
+                        "Fløyte"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Fiolin spilles vanligvis med en bue."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem skrev sangen \u0027Imagine\u0027?",
+        "answers":  [
+                        "John Lennon",
+                        "Paul McCartney",
+                        "David Bowie",
+                        "Elton John"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Imagine ble utgitt av John Lennon i 1971."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken artist ga ut albumet \u002725\u0027?",
+        "answers":  [
+                        "Adele",
+                        "Taylor Swift",
+                        "Beyoncé",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "25 kom ut i 2015 og ble en enorm suksess."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken komponist skrev \u0027Svanesjøen\u0027?",
+        "answers":  [
+                        "Tsjajkovskij",
+                        "Mozart",
+                        "Beethoven",
+                        "Debussy"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Svanesjøen er en av Tsjajkovskijs mest kjente balletter."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hva heter vokalisten i Coldplay?",
+        "answers":  [
+                        "Chris Martin",
+                        "Matt Bellamy",
+                        "Bono",
+                        "Brandon Flowers"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Chris Martin er vokalist og pianist i Coldplay."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken artist står bak albumet \u0027Born in the U.S.A.\u0027?",
+        "answers":  [
+                        "Bruce Springsteen",
+                        "Bon Jovi",
+                        "Billy Joel",
+                        "Tom Petty"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Albumet kom ut i 1984."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hva heter trommeslageren i Metallica?",
+        "answers":  [
+                        "Lars Ulrich",
+                        "Kirk Hammett",
+                        "James Hetfield",
+                        "Robert Trujillo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Lars Ulrich var med på å starte Metallica."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken artist ga ut \u0027Uptown Funk\u0027 sammen med Mark Ronson?",
+        "answers":  [
+                        "Bruno Mars",
+                        "The Weeknd",
+                        "Justin Timberlake",
+                        "Pharrell Williams"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bruno Mars synger på Uptown Funk."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilket band ga ut sangen \u0027Nothing Else Matters\u0027?",
+        "answers":  [
+                        "Metallica",
+                        "Guns N\u0027 Roses",
+                        "Bon Jovi",
+                        "Iron Maiden"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nothing Else Matters ble utgitt i 1991."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem komponerte \u0027Canon in D\u0027?",
+        "answers":  [
+                        "Johann Pachelbel",
+                        "Bach",
+                        "Mozart",
+                        "Vivaldi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Canon in D er Johann Pachelbels mest kjente verk."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken artist synger \u0027Hello\u0027 fra 2015?",
+        "answers":  [
+                        "Adele",
+                        "Lionel Richie",
+                        "Sam Smith",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hello ble Adeles comeback-singel i 2015."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem komponerte operaen \u0027Figaros bryllup\u0027?",
+        "answers":  [
+                        "Mozart",
+                        "Verdi",
+                        "Puccini",
+                        "Rossini"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Figaros bryllup hadde premiere i 1786."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter vokalisten i Iron Maiden?",
+        "answers":  [
+                        "Bruce Dickinson",
+                        "Rob Halford",
+                        "Ozzy Osbourne",
+                        "Ronnie James Dio"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bruce Dickinson er Iron Maidens mest kjente vokalist."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket band ga ut albumet \u0027Rumours\u0027?",
+        "answers":  [
+                        "Fleetwood Mac",
+                        "The Eagles",
+                        "Chicago",
+                        "Boston"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Rumours fra 1977 er et av verdens mest solgte album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem komponerte \u0027Symfoni nr. 9 Fra den nye verden\u0027?",
+        "answers":  [
+                        "Antonín Dvořák",
+                        "Beethoven",
+                        "Brahms",
+                        "Mahler"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Symfonien ble skrevet av Antonín Dvořák."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken artist ga ut albumet \u0027The Marshall Mathers LP\u0027?",
+        "answers":  [
+                        "Eminem",
+                        "Dr. Dre",
+                        "50 Cent",
+                        "Snoop Dogg"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Albumet gjorde Eminem til en global superstjerne."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem skrev \u0027Stairway to Heaven\u0027?",
+        "answers":  [
+                        "Led Zeppelin",
+                        "Deep Purple",
+                        "Pink Floyd",
+                        "Queen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Stairway to Heaven er Led Zeppelins mest kjente sang."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken komponist skrev operaen \u0027Aida\u0027?",
+        "answers":  [
+                        "Giuseppe Verdi",
+                        "Puccini",
+                        "Bizet",
+                        "Rossini"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Aida hadde premiere i Kairo i 1871."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter bassisten i U2?",
+        "answers":  [
+                        "Adam Clayton",
+                        "Larry Mullen Jr.",
+                        "The Edge",
+                        "Bono"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Adam Clayton har vært bassist i U2 siden starten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken artist ga ut albumet \u0027Jagged Little Pill\u0027?",
+        "answers":  [
+                        "Alanis Morissette",
+                        "Sheryl Crow",
+                        "Melissa Etheridge",
+                        "Sarah McLachlan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jagged Little Pill fra 1995 ble et av 90-tallets største album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem komponerte \u0027Ride of the Valkyries\u0027?",
+        "answers":  [
+                        "Richard Wagner",
+                        "Franz Liszt",
+                        "Johannes Brahms",
+                        "Anton Bruckner"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Stykket er en del av Wagners opera Die Walküre."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvem synger sangen \u0027Happy\u0027?",
+        "answers":  [
+                        "Bruno Mars",
+                        "Pharrell Williams",
+                        "Justin Timberlake",
+                        "John Legend"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Happy ble en verdenshit for Pharrell Williams."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilket band ga ut sangen \u0027We Will Rock You\u0027?",
+        "answers":  [
+                        "Queen",
+                        "KISS",
+                        "AC/DC",
+                        "Bon Jovi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "We Will Rock You er en av Queens mest kjente sanger."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilken artist er kjent som \u0027The Queen of Pop\u0027?",
+        "answers":  [
+                        "Whitney Houston",
+                        "Madonna",
+                        "Cher",
+                        "Celine Dion"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Madonna omtales ofte som \u0027The Queen of Pop\u0027."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvilket instrument har svarte og hvite tangenter?",
+        "answers":  [
+                        "Piano",
+                        "Trompet",
+                        "Fiolin",
+                        "Saksofon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Et piano har både svarte og hvite tangenter."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Hvem synger \u0027Can\u0027t Stop the Feeling!\u0027?",
+        "answers":  [
+                        "Justin Timberlake",
+                        "Ed Sheeran",
+                        "Bruno Mars",
+                        "Shawn Mendes"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Sangen ble utgitt av Justin Timberlake i 2016."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilket band ga ut albumet \u0027The Joshua Tree\u0027?",
+        "answers":  [
+                        "U2",
+                        "R.E.M.",
+                        "Queen",
+                        "Coldplay"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Joshua Tree kom ut i 1987."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem komponerte \u0027Til Elise\u0027?",
+        "answers":  [
+                        "Ludwig van Beethoven",
+                        "Wolfgang Amadeus Mozart",
+                        "Franz Schubert",
+                        "Johann Sebastian Bach"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Til Elise er et av Beethovens mest kjente pianostykker."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hva heter vokalisten i AC/DC som overtok etter Bon Scott?",
+        "answers":  [
+                        "Brian Johnson",
+                        "Axl Rose",
+                        "Robert Plant",
+                        "Ozzy Osbourne"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Brian Johnson ble vokalist i 1980."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem synger \u0027Halo\u0027?",
+        "answers":  [
+                        "Beyoncé",
+                        "Rihanna",
+                        "Alicia Keys",
+                        "Mariah Carey"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Halo ble utgitt av Beyoncé i 2009."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken norsk gruppe står bak sangen \u0027The Sun Always Shines on T.V.\u0027?",
+        "answers":  [
+                        "a-ha",
+                        "Röyksopp",
+                        "Secret Garden",
+                        "Kings of Convenience"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Sangen ble utgitt av a-ha i 1985."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilket band ga ut albumet \u0027Appetite for Destruction\u0027?",
+        "answers":  [
+                        "Guns N\u0027 Roses",
+                        "Bon Jovi",
+                        "Def Leppard",
+                        "Skid Row"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Albumet inneholder blant annet Sweet Child O\u0027 Mine."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem komponerte \u0027Peer Gynt Suite nr. 1\u0027?",
+        "answers":  [
+                        "Edvard Grieg",
+                        "Jean Sibelius",
+                        "Carl Nielsen",
+                        "Johan Svendsen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Suiten er basert på musikken Grieg skrev til Peer Gynt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvilken artist står bak albumet \u0027÷ (Divide)\u0027?",
+        "answers":  [
+                        "Ed Sheeran",
+                        "Sam Smith",
+                        "Lewis Capaldi",
+                        "George Ezra"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Divide ble utgitt i 2017."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hva heter trommeslageren i Queen?",
+        "answers":  [
+                        "Roger Taylor",
+                        "Brian May",
+                        "John Deacon",
+                        "Phil Collins"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Roger Taylor var trommeslager i Queen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Hvem skrev sangen \u0027Your Song\u0027?",
+        "answers":  [
+                        "Elton John",
+                        "Billy Joel",
+                        "David Bowie",
+                        "George Michael"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Your Song ble Elton Johns første store hit."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken komponist skrev \u0027Carmina Burana\u0027?",
+        "answers":  [
+                        "Carl Orff",
+                        "Richard Strauss",
+                        "Mahler",
+                        "Brahms"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "O Fortuna er den mest kjente satsen fra Carmina Burana."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket band ga ut albumet \u0027OK Computer\u0027?",
+        "answers":  [
+                        "Radiohead",
+                        "Muse",
+                        "Blur",
+                        "Oasis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "OK Computer regnes som et av tidenes beste album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem komponerte balletten \u0027Ildfuglen\u0027?",
+        "answers":  [
+                        "Igor Stravinskij",
+                        "Tsjajkovskij",
+                        "Ravel",
+                        "Prokofjev"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ildfuglen hadde premiere i Paris i 1910."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva heter bassisten i Queen?",
+        "answers":  [
+                        "John Deacon",
+                        "Roger Taylor",
+                        "Brian May",
+                        "Roger Waters"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "John Deacon var bassist i Queen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken artist ga ut albumet \u0027Born to Run\u0027?",
+        "answers":  [
+                        "Bruce Springsteen",
+                        "Bob Seger",
+                        "Tom Petty",
+                        "John Mellencamp"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Born to Run fra 1975 regnes som Springsteens gjennombruddsalbum."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem skrev operaen \u0027Ringen\u0027 (Der Ring des Nibelungen)?",
+        "answers":  [
+                        "Richard Wagner",
+                        "Verdi",
+                        "Puccini",
+                        "Mozart"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Richard Wagner skrev den berømte operasyklusen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket band ga ut \u0027Paranoid\u0027 i 1970?",
+        "answers":  [
+                        "Black Sabbath",
+                        "Deep Purple",
+                        "Led Zeppelin",
+                        "Judas Priest"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Paranoid er et av Black Sabbaths mest kjente album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem komponerte \u0027Also sprach Zarathustra\u0027?",
+        "answers":  [
+                        "Richard Strauss",
+                        "Mahler",
+                        "Wagner",
+                        "Liszt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Åpningen ble verdenskjent gjennom filmen 2001: En romodyssé."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken artist er tidenes mestvinnende Grammy-vinner (per 2026)?",
+        "answers":  [
+                        "Beyoncé",
+                        "Quincy Jones",
+                        "Georg Solti",
+                        "Alison Krauss"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Beyoncé har rekorden for flest Grammy-priser."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem komponerte musikken til filmtrilogien Ringenes Herre?",
+        "answers":  [
+                        "Howard Shore",
+                        "Hans Zimmer",
+                        "John Williams",
+                        "James Horner"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Howard Shore vant flere Oscar-priser for musikken til trilogien."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem komponerte balletten Vårofferet?",
+        "answers":  [
+                        "Claude Debussy",
+                        "Maurice Ravel",
+                        "Igor Stravinskij",
+                        "Sergej Prokofjev"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Igor Stravinskij komponerte Vårofferet, som hadde premiere i Paris i 1913."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem komponerte Das Wohltemperierte Klavier?",
+        "answers":  [
+                        "Johann Sebastian Bach",
+                        "Georg Friedrich Händel",
+                        "Joseph Haydn",
+                        "Domenico Scarlatti"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Johann Sebastian Bach skrev de to samlingene som utgjør Das Wohltemperierte Klavier."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken komponist forbindes sterkest med utviklingen av tolvtoneteknikken?",
+        "answers":  [
+                        "Anton Webern",
+                        "Alban Berg",
+                        "Gustav Mahler",
+                        "Arnold Schönberg"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Arnold Schönberg utviklet tolvtoneteknikken på begynnelsen av 1920-tallet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket album fra 1959 regnes som et hovedverk innen modal jazz?",
+        "answers":  [
+                        "Time Out",
+                        "Kind of Blue",
+                        "Giant Steps",
+                        "Mingus Ah Um"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Miles Davis ga ut Kind of Blue i 1959."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem spilte tenorsaksofon og ledet innspillingen av A Love Supreme?",
+        "answers":  [
+                        "Sonny Rollins",
+                        "Wayne Shorter",
+                        "John Coltrane",
+                        "Dexter Gordon"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "John Coltrane spilte inn A Love Supreme med kvartetten sin i 1964."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem produserte The Beatles-albumet Sgt. Pepper\u0027s Lonely Hearts Club Band?",
+        "answers":  [
+                        "George Martin",
+                        "Phil Spector",
+                        "Brian Epstein",
+                        "Quincy Jones"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "George Martin produserte albumet sammen med The Beatles."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken gitarist spiller flere av gitarsoloene på David Bowies album Let\u0027s Dance?",
+        "answers":  [
+                        "Jeff Beck",
+                        "Robert Fripp",
+                        "Adrian Belew",
+                        "Stevie Ray Vaughan"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Stevie Ray Vaughan bidro med karakteristisk leadgitar på albumet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket band ga ut albumet Loveless i 1991?",
+        "answers":  [
+                        "Slowdive",
+                        "My Bloody Valentine",
+                        "Ride",
+                        "Cocteau Twins"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "My Bloody Valentine ga ut Loveless i 1991."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem komponerte verket Music for 18 Musicians?",
+        "answers":  [
+                        "Philip Glass",
+                        "Terry Riley",
+                        "Steve Reich",
+                        "John Adams"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Steve Reich komponerte Music for 18 Musicians på 1970-tallet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken plateselskapgrunnlegger startet Motown Records?",
+        "answers":  [
+                        "Berry Gordy",
+                        "Ahmet Ertegun",
+                        "Clive Davis",
+                        "Jerry Wexler"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Berry Gordy grunnla selskapet som ble Motown i Detroit i 1959."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem produserte Nirvanas album Nevermind?",
+        "answers":  [
+                        "Steve Albini",
+                        "Rick Rubin",
+                        "Daniel Lanois",
+                        "Butch Vig"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Butch Vig produserte Nevermind, som kom i 1991."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket Radiohead-album fra 1997 inneholder låten Paranoid Android?",
+        "answers":  [
+                        "The Bends",
+                        "OK Computer",
+                        "Kid A",
+                        "Amnesiac"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Paranoid Android finnes på OK Computer fra 1997."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem synger hovedvokalen på Massive Attacks Teardrop?",
+        "answers":  [
+                        "Björk",
+                        "Tracey Thorn",
+                        "Elizabeth Fraser",
+                        "Beth Gibbons"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Elizabeth Fraser fra Cocteau Twins synger på Teardrop."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem komponerte Symfoni nr. 9 Fra den nye verden?",
+        "answers":  [
+                        "Bedřich Smetana",
+                        "Leoš Janáček",
+                        "Johannes Brahms",
+                        "Antonín Dvořák"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Antonín Dvořák skrev symfonien under oppholdet sitt i USA."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken pianist spilte inn det berømte soloalbumet The Köln Concert?",
+        "answers":  [
+                        "Chick Corea",
+                        "Keith Jarrett",
+                        "Herbie Hancock",
+                        "Bill Evans"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Keith Jarrett spilte konserten i Köln i 1975."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken elektronisk duo ga ut Music Has the Right to Children i 1998?",
+        "answers":  [
+                        "Autechre",
+                        "The Chemical Brothers",
+                        "Boards of Canada",
+                        "Orbital"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Boards of Canada ga ut albumet på Warp Records i 1998."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken toneart er parallelltonearten, altså den relative molltonearten, til Ess-dur?",
+        "answers":  [
+                        "C-moll",
+                        "F-moll",
+                        "Ess-moll",
+                        "G-moll"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ess-dur og C-moll har samme fortegn og er relative tonearter."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken kirketoneart tilsvarer en naturlig mollskala med hevet sjette trinn?",
+        "answers":  [
+                        "Frygisk",
+                        "Lokrisk",
+                        "Miksolydisk",
+                        "Dorisk"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Dorisk modus har liten ters, men stor sekst."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken komponist forbindes med den såkalte Tristan-akkorden?",
+        "answers":  [
+                        "Johannes Brahms",
+                        "Richard Wagner",
+                        "Franz Liszt",
+                        "Anton Bruckner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tristan-akkorden forekommer i åpningen av Wagners Tristan und Isolde."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken Mozart-opera inneholder arien Der Hölle Rache, ofte kalt Nattens dronnings arie?",
+        "answers":  [
+                        "Don Giovanni",
+                        "Figaros bryllup",
+                        "Tryllefløyten",
+                        "Così fan tutte"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Arien synges av Nattens dronning i Tryllefløyten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hvilket instrument spiller man på ved å trykke på svarte og hvite tangenter?",
+        "answers":  [
+                        "Tromme",
+                        "Piano",
+                        "Fiolin",
+                        "Trompet"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Et piano har svarte og hvite tangenter."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hva kalles en person som synger?",
+        "answers":  [
+                        "Danser",
+                        "Dirigent",
+                        "Sanger",
+                        "Maler"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "En person som synger kalles en sanger."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hva bruker man ofte for å slå på en tromme?",
+        "answers":  [
+                        "Trommestikker",
+                        "Blyanter",
+                        "Ski",
+                        "Skjeer"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Trommestikker brukes ofte til å spille på trommer."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hvilket av disse instrumentene spiller man vanligvis med en bue?",
+        "answers":  [
+                        "Trompet",
+                        "Piano",
+                        "Tromme",
+                        "Fiolin"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Fiolin spilles ofte med en bue som strykes over strengene."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hvilket instrument har vanligvis seks strenger?",
+        "answers":  [
+                        "Fløyte",
+                        "Gitar",
+                        "Tromme",
+                        "Trompet"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "En vanlig gitar har som regel seks strenger."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hvilket instrument lager lyd når du blåser luft inn i det?",
+        "answers":  [
+                        "Piano",
+                        "Tromme",
+                        "Trompet",
+                        "Gitar"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "En trompet lager lyd når musikeren blåser luft gjennom instrumentet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hvilken instrumentfamilie tilhører fløyten?",
+        "answers":  [
+                        "Treblåsere",
+                        "Messingblåsere",
+                        "Slagverk",
+                        "Strykere"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Fløyten regnes som et treblåseinstrument, selv om moderne fløyter ofte er laget av metall."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hvilken instrumentfamilie tilhører trompeten?",
+        "answers":  [
+                        "Strykere",
+                        "Slagverk",
+                        "Messingblåsere",
+                        "Tangentinstrumenter"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Trompeten er et messingblåseinstrument."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hva kalles personen som leder et orkester?",
+        "answers":  [
+                        "Solist",
+                        "Dirigent",
+                        "Komiker",
+                        "Danser"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Dirigenten leder orkesteret og viser blant annet tempo og innsatser."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hva kalles en gruppe mennesker som synger sammen?",
+        "answers":  [
+                        "Orkester",
+                        "Band",
+                        "Duo",
+                        "Kor"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "En gruppe sangere som synger sammen kalles et kor."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hvor mange linjer har et vanlig notesystem?",
+        "answers":  [
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Et vanlig notesystem består av fem parallelle linjer."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hva beskriver rytmen i musikk?",
+        "answers":  [
+                        "Mønsteret av slag og tonelengder",
+                        "Fargen på instrumentene",
+                        "Navnet på sangeren",
+                        "Størrelsen på scenen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Rytme handler blant annet om plasseringen og lengden på musikalske slag og toner."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hva hjelper en metronom en musiker med å holde?",
+        "answers":  [
+                        "Toneart",
+                        "Tempo",
+                        "Tekst",
+                        "Volum"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "En metronom lager jevne slag som hjelper musikeren å holde tempoet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hvor mange tangenter har et vanlig moderne piano?",
+        "answers":  [
+                        "61",
+                        "72",
+                        "76",
+                        "88"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Et standard moderne piano har 88 tangenter."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hvor mange fjerdedelsslag er det normalt i hver takt i 4/4-takt?",
+        "answers":  [
+                        "2",
+                        "3",
+                        "4",
+                        "6"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "I 4/4-takt er det fire fjerdedelsslag i hver takt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hva betyr det musikalske uttrykket forte?",
+        "answers":  [
+                        "Sterkt eller høyt",
+                        "Svært langsomt",
+                        "Svært svakt",
+                        "Gradvis raskere"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Forte, ofte skrevet f, betyr at musikken skal spilles sterkt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hva betyr crescendo i musikk?",
+        "answers":  [
+                        "Gradvis svakere",
+                        "Gradvis sterkere",
+                        "Plutselig stopp",
+                        "Dobbelt så raskt"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Crescendo betyr at lydstyrken gradvis skal øke."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hvilken nøkkel brukes ofte til høyere toner, blant annet for høyre hånd på piano?",
+        "answers":  [
+                        "Bassnøkkel",
+                        "Altnøkkel",
+                        "Diskantnøkkel",
+                        "Tenornøkkel"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Diskantnøkkelen brukes ofte til toner i et høyere register."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hva er en oktav?",
+        "answers":  [
+                        "En gruppe på tre musikere",
+                        "En pause på åtte sekunder",
+                        "En sang med åtte vers",
+                        "Avstanden mellom en tone og neste tone med samme navn"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "En oktav går fra en tone til den neste tonen med samme navn, for eksempel fra C til neste C."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Hva kalles det minste vanlige intervallet mellom to nabotoner i det vestlige tolvtone-systemet?",
+        "answers":  [
+                        "Halvtone",
+                        "Oktav",
+                        "Kvint",
+                        "Helnote"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "En halvtone er det minste vanlige trinnet i det vestlige tolvtone-systemet."
+    }
+]

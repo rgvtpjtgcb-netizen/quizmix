@@ -1,0 +1,782 @@
+[
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What is the world's largest land animal?",
+    "answers": [
+      "African elephant",
+      "Giraffe",
+      "Rhinoceros",
+      "Hippopotamus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The African elephant is the heaviest living land animal."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Which animal is the fastest on land over short distances?",
+    "answers": [
+      "Lion",
+      "Cheetah",
+      "Horse",
+      "Ostrich"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The cheetah can reach very high speed in short sprints."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What is the largest animal ever known?",
+    "answers": [
+      "African elephant",
+      "Whale shark",
+      "Blue whale",
+      "Giant squid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The blue whale is larger than both living and known extinct animals."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What insect makes honey?",
+    "answers": [
+      "The butterfly",
+      "The dragonfly",
+      "The grasshopper",
+      "The honey bee"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Honey bees make honey from nectar."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Which of these birds cannot fly?",
+    "answers": [
+      "Penguin",
+      "Eagle",
+      "Seagull",
+      "Falcon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Penguins use their wings as effective swimming limbs."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Where does the polar bear live naturally?",
+    "answers": [
+      "In the Antarctic",
+      "In the Arctic",
+      "In the Sahara",
+      "In the Amazon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The polar bear lives in arctic areas around the North Pole."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Which country is particularly associated with kangaroos?",
+    "answers": [
+      "India",
+      "Canada",
+      "Australia",
+      "Norway"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kangaroos are found naturally in Australia and nearby areas."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What do green plants use their leaves for?",
+    "answers": [
+      "To make sound",
+      "To dig roots",
+      "To store rock",
+      "To carry out photosynthesis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The leaves capture light and exchange gases for photosynthesis."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Which animal group does the frog belong to?",
+    "answers": [
+      "Amphibians",
+      "Mammals",
+      "Birds",
+      "Crustaceans"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Frogs are amphibians and often evolve from tadpoles."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What is a group of lions called?",
+    "answers": [
+      "A shoal",
+      "A pride",
+      "A swarm",
+      "A school"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lions often live in social groups called prides."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What does the giant panda eat the most?",
+    "answers": [
+      "Fish",
+      "Grasshoppers",
+      "Bamboo",
+      "Nuts"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bamboo makes up the majority of the giant panda's diet."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What does the camel mainly store in its humps?",
+    "answers": [
+      "Water",
+      "Air",
+      "Blood",
+      "Fat"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The camel's humps store fat as an energy reserve."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "When are many owls most active?",
+    "answers": [
+      "At night",
+      "In the middle of the day",
+      "Only in spring",
+      "Only in rainy weather"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Many owl species are nocturnal."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What group of animals do dolphins belong to?",
+    "answers": [
+      "Fish",
+      "Mammals",
+      "Amphibians",
+      "Molluscs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Dolphins breathe air and nurse their young."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What is the caterpillar of a butterfly called?",
+    "answers": [
+      "Tadpole",
+      "Nymph always",
+      "Larva or pupa",
+      "Fry"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Butterflies go through a larval stage before the pupa stage."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What can the annual rings in a tree trunk often tell?",
+    "answers": [
+      "About the taste of the tree",
+      "How tall the tree will be next year",
+      "How many leaves it has",
+      "About the age of the tree"
+    ],
+    "correctAnswer": 3,
+    "explanation": "One distinct growth ring usually corresponds to one year of growth."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "How many arms does a common octopus have?",
+    "answers": [
+      "Eight",
+      "Six",
+      "Ten",
+      "Twelve"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Octopods have eight arms."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What is the world's tallest living land animal?",
+    "answers": [
+      "The elephant",
+      "The giraffe",
+      "The ostrich",
+      "The moose"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The giraffe can grow over five meters tall."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What animal group do sharks belong to?",
+    "answers": [
+      "Mammals",
+      "Reptiles",
+      "Fish",
+      "Amphibians"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sharks are cartilaginous fish."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "What is an ecosystem?",
+    "answers": [
+      "Only all trees in a forest",
+      "Only the weather in an area",
+      "A single animal species",
+      "Living organisms and the environment they interact with"
+    ],
+    "correctAnswer": 3,
+    "explanation": "An ecosystem includes both living and non-living parts and the interaction between them."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What family does the killer whale belong to?",
+    "answers": [
+      "The dolphin family",
+      "The shark family",
+      "The seal family",
+      "The baleen whales"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The killer whale is the world's largest dolphin species."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Which bird is known for very long annual migrations between the Arctic and Antarctic?",
+    "answers": [
+      "Golden eagle",
+      "Red-billed tern",
+      "House sparrow",
+      "Peacock"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Red-billed tern makes one of the longest migrations in the animal kingdom."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What is the name of the world's largest tropical rainforest?",
+    "answers": [
+      "Daintree",
+      "Białowieża",
+      "Amazon Rainforest",
+      "Tongass"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Amazon is the largest continuous tropical rainforest."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Are corals plants or animals?",
+    "answers": [
+      "Plants",
+      "Fungi",
+      "Minerals",
+      "Animals"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The coral polyps are small nettles."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What does the koala mainly eat?",
+    "answers": [
+      "Eucalyptus leaves",
+      "Bamboo",
+      "Fish",
+      "Fruit from palm trees"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The koala is specialized on leaves from eucalyptus trees."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What is the axolotl especially famous for?",
+    "answers": [
+      "Being able to fly",
+      "Being able to regenerate body parts",
+      "Living without water",
+      "Changing to warm-bloodedness"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The axolotl can regenerate, among other things, limbs and parts of certain organs."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Which mammal lays eggs?",
+    "answers": [
+      "Dolphin",
+      "Kangaroo",
+      "Platypus",
+      "Bat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Platypus is a sewer animal and lays eggs."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What does symbiosis mean?",
+    "answers": [
+      "That a species lives completely alone",
+      "That all animals hibernate",
+      "That plants lack roots",
+      "A close coexistence between different species"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Symbiosis is a close biological interaction between species."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Which organisms are important decomposers in nature?",
+    "answers": [
+      "Fungi and bacteria",
+      "Large carnivores",
+      "Birds and fish",
+      "Flowering plants alone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Decomposers release nutrients from dead organic matter."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What characterizes a savanna?",
+    "answers": [
+      "Permafrost without plants",
+      "Grassland with scattered trees",
+      "Dense coniferous forest",
+      "A coral reef"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Savannas are tropical or subtropical grasslands with scattered tree vegetation."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Why do many deciduous trees shed their leaves in autumn?",
+    "answers": [
+      "To attract fish",
+      "To increase salinity",
+      "To reduce water loss and winter damage",
+      "To make new roots every week"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Leaf shedding helps trees through cold or dry periods."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What is the social group wolves often live in called?",
+    "answers": [
+      "Colony",
+      "Shoal",
+      "Swarm",
+      "Pack"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Wolves often live in family groups called packs."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Where do many salmon return to spawn?",
+    "answers": [
+      "To the fresh water where they were hatched",
+      "To the deepest part of the ocean",
+      "To warm coral reefs",
+      "To lakes without inlets"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Many salmon species return to their home river when spawning."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What influences the sex of many crocodilian species during development?",
+    "answers": [
+      "The phase of the moon",
+      "The temperature in the nest",
+      "The size of the mother",
+      "The color of the eggs"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The incubation temperature can determine the gender distribution."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What do many bats use to orient themselves in the dark?",
+    "answers": [
+      "Ultraviolet photosynthesis",
+      "Magnetic wings",
+      "Echolocation",
+      "Smell alone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bats can interpret echoes from high-frequency sounds."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What do termites mainly feed on?",
+    "answers": [
+      "Rock",
+      "Metal",
+      "Saltwater",
+      "Cellulose-rich plant material"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Digestive microorganisms help termites break down cellulose."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What does the osprey mainly eat?",
+    "answers": [
+      "Fish",
+      "Berries",
+      "Insects",
+      "Grass"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The osprey is a bird of prey specialized in catching fish."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Why do chameleons often change color?",
+    "answers": [
+      "Just to copy any background",
+      "For communication and temperature regulation",
+      "To become poisonous",
+      "To breathe"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Color changes are used, among other things, in signals and to regulate heat."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What is bioluminescence?",
+    "answers": [
+      "Light reflected only from the moon",
+      "Heat from volcanoes",
+      "Light produced by living organisms",
+      "Electric light made by humans"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chemical reactions allow some organisms to produce light."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "What does biodiversity mean?",
+    "answers": [
+      "Number of livestock on one farm",
+      "Only the number of trees",
+      "Only the size of a natural area",
+      "Variation in genes, species and ecosystems"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Biodiversity includes variation at several levels in nature."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Who introduced the modern system of two-part scientific species names?",
+    "answers": [
+      "Carl von Linné",
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Alfred Wegener"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Linné standardized binomial nomenclature with genus and species names."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What is the state of rest called that makes bears very resistant to extreme conditions?",
+    "answers": [
+      "Metamorphosis",
+      "Cryptobiosis",
+      "Photosynthesis",
+      "Eutrophication"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In cryptobiosis, metabolism is reduced to an almost unmeasurable level."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What does the CITES agreement regulate?",
+    "answers": [
+      "Emissions from cars",
+      "Fishing only in fresh water",
+      "International trade in endangered species",
+      "Protection of outer space"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CITES must ensure that trade does not threaten wild species."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What is mycorrhiza?",
+    "answers": [
+      "A disease in fish",
+      "A layer in the atmosphere",
+      "An insect stage",
+      "Coexistence between fungus and plant roots"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The fungus helps the plant absorb nutrients and gets sugar back."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What is a keystone species in an ecosystem?",
+    "answers": [
+      "A species of disproportionately large ecological importance",
+      "The most common species regardless of role",
+      "Always the largest predator",
+      "A species that lives only in captivity"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The loss of a key species can change the entire ecosystem greatly."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Which bacteria are known for nitrogen fixation in root nodules of legumes?",
+    "answers": [
+      "Salmonella bacteria",
+      "Rhizobium bacteria",
+      "Lactic acid bacteria",
+      "Cholera bacteria"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rhizobium converts nitrogen from the air into compounds the plant can use."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "When do CAM plants usually open their stomata?",
+    "answers": [
+      "In the middle of the day",
+      "Only in case of frost",
+      "At night",
+      "Never"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CAM plants conserve water by absorbing carbon dioxide at night."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What is the world's largest living fish?",
+    "answers": [
+      "The blue whale",
+      "The white shark",
+      "The moonfish",
+      "The whale shark"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The whale shark is a fish, while the blue whale is a mammal."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What is Batesian mimicry?",
+    "answers": [
+      "A harmless species imitates a dangerous species",
+      "Two dangerous species become completely different",
+      "An animal copies its own young",
+      "Plants change color at night"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A harmless animal can gain protection by resembling a poisonous or dangerous species."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What is a common main cause of eutrophication in lakes?",
+    "answers": [
+      "Too little oxygen in the atmosphere",
+      "Too much nitrogen and phosphorus",
+      "Too many rocks",
+      "Too low salt content alone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nutrient excess can cause heavy algae growth and oxygen deficiency."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What often happens in coral bleaching?",
+    "answers": [
+      "The corals turn to stone immediately",
+      "The sea becomes fresh water",
+      "The corals lose symbiotic algae",
+      "All fish turn white"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Stress, often heat, causes corals to expel the algae that give them a lot of energy and color."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What is the large coniferous forest belt south of the tundra called?",
+    "answers": [
+      "Savanna",
+      "Pampas",
+      "Mangrove",
+      "Taiga"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The taiga is a vast northern coniferous forest biome."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What do the shells of shellfish mainly consist of?",
+    "answers": [
+      "Keratin",
+      "Calcium carbonate",
+      "Chitin",
+      "Silicon"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The shells consist of keratin, the same main substance as in hair and nails."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the nettle cells used by jellyfish and other nettles?",
+    "answers": [
+      "Neurons",
+      "Cnidocytes",
+      "Chloroplasts",
+      "Osteocytes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cnidocytes contain structures that can shoot out toxic filaments."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What do birds' air sacs contribute in particular?",
+    "answers": [
+      "Production of blood cells",
+      "Digestion of seeds",
+      "Efficient and almost continuous airflow through the lungs",
+      "Formation of feather color"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The air sacs support a highly efficient respiratory system."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Why are male bees genetically special?",
+    "answers": [
+      "They always have double chromosome number",
+      "They lack DNA",
+      "They are clones of the queen on all genes",
+      "They develop from unfertilized eggs"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Male bees are haploid and usually develop from unfertilized eggs."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What is a low biological set?",
+    "answers": [
+      "A symbiotic relationship between fungus and algae or cyanobacterium",
+      "A type of moss alone",
+      "A mineral",
+      "An insect nest"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The fungus forms the structure, while the partner carries out photosynthesis."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Which organisms are often pioneer species on bare rock?",
+    "answers": [
+      "Large oak trees",
+      "Lichens",
+      "Wolves",
+      "Corals"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lichens can establish themselves early and contribute to soil formation."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What does allelopathy mean?",
+    "answers": [
+      "That animals imitate each other",
+      "That fish breathe air",
+      "That a plant affects others with chemical substances",
+      "That fungi make light"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Some plants secrete substances that inhibit or affect neighboring plants."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "What is the advantage of the countercurrent principle in fish gills?",
+    "answers": [
+      "It makes the fish warm-blooded",
+      "It stops all water flow",
+      "It removes the need for blood",
+      "It provides efficient uptake of oxygen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Blood and water flow in opposite directions and maintain a favorable diffusion gradient."
+  }
+]

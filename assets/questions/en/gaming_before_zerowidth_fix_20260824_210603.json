@@ -1,0 +1,1562 @@
+[
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "Which game company is Mario most strongly associated with?",
+        "answers":  [
+                        "Nintendo",
+                        "Sega",
+                        "Valve",
+                        "Ubisoft"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mario is one of Nintendo\u0027s most famous game characters."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What do you build and dig a lot with in Minecraft?",
+        "answers":  [
+                        "Playing Cards",
+                        "Blocks",
+                        "Chess Pieces",
+                        "Footballs"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Minecraft world is made up of blocks that can be collected and placed."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the hero you usually play as in The Legend of Zelda?",
+        "answers":  [
+                        "Zelda",
+                        "Ganon",
+                        "Link",
+                        "Epona"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Link is the hero, while Zelda is usually the princess."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "Which Pokémon is yellow and known for electric attacks?",
+        "answers":  [
+                        "Bulbasaur",
+                        "Charmander",
+                        "Squirtle",
+                        "Pikachu"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Pikachu is an Electric Pokémon and mascot for the series."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "Which company makes the PlayStation consoles?",
+        "answers":  [
+                        "Sony",
+                        "Microsoft",
+                        "Nintendo",
+                        "Atari"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "PlayStation is Sony\u0027s game console series."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What company makes the Xbox consoles?",
+        "answers":  [
+                        "Sony",
+                        "Microsoft",
+                        "Sega",
+                        "Capcom"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Xbox is Microsoft\u0027s gaming platform."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "Who develops Fortnite?",
+        "answers":  [
+                        "Valve",
+                        "Mojang",
+                        "Epic Games",
+                        "Rockstar Games"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Epic Games develops and publishes Fortnite."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What do you mainly do in Tetris?",
+        "answers":  [
+                        "Drives car",
+                        "Builds cities",
+                        "Catches monsters",
+                        "Places falling tiles to create full lines"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Full lines disappear giving space and points."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "Who is chasing Pac-Man in the classic maze?",
+        "answers":  [
+                        "Ghosts",
+                        "Dragons",
+                        "Robots",
+                        "Dinosaurs"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The four familiar ghosts are trying to catch Pac-Man."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What company is Sonic the Hedgehog associated with?",
+        "answers":  [
+                        "Nintendo",
+                        "Sega",
+                        "Electronic Arts",
+                        "Bethesda"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sonic was created as a central figure for Sega."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "Which company operates the gaming platform Steam?",
+        "answers":  [
+                        "Sony",
+                        "Nintendo",
+                        "Valve",
+                        "Square Enix"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Valve launched and operates Steam."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What is Roblox particularly famous for?",
+        "answers":  [
+                        "Only one linear adventure",
+                        "Only car simulators",
+                        "No multiplayer",
+                        "User-created games and experiences"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "The Roblox platform allows users to create and share experiences."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the hidden saboteur in Among Us?",
+        "answers":  [
+                        "Impostor",
+                        "Builder",
+                        "Ranger",
+                        "Champion"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Impostor tries to eliminate the crew without being detected."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What do you do a lot of in Animal Crossing?",
+        "answers":  [
+                        "Only fights spaceships",
+                        "Builds a home and gets to know animal villagers",
+                        "Plays professional soccer",
+                        "Solves realistic equations"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Animal Crossing is a quiet life simulator with social activities."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "Which sport is Rocket League most similar to?",
+        "answers":  [
+                        "Basketball with bicycles",
+                        "Tennis with airplanes",
+                        "Soccer with cars",
+                        "Golf with boats"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Players use rocket-powered cars to get the ball into the goal."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the green enemy in Minecraft that explodes near the player?",
+        "answers":  [
+                        "Zombie Piglin",
+                        "Enderman",
+                        "Slime",
+                        "Creeper"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "The Creeper sneaks in and explodes."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What kind of game series is The Sims?",
+        "answers":  [
+                        "Life Simulator",
+                        "Car Games",
+                        "Fighting Games",
+                        "Horror Games"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "In The Sims, the player controls virtual people and their homes."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What is a game controller used for?",
+        "answers":  [
+                        "To print the game",
+                        "To control actions in a game",
+                        "To cool the console",
+                        "To create electricity"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The controller\u0027s buttons and levers send the player\u0027s input."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What does NPC mean in games?",
+        "answers":  [
+                        "New power controller",
+                        "Network player code",
+                        "Non-player character",
+                        "Next play challenge"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "An NPC is controlled by the game and not directly by a player."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Lett",
+        "question":  "What is a save point in a game?",
+        "answers":  [
+                        "A place where the console is charged",
+                        "A physical store",
+                        "A level with no enemies",
+                        "A place or time where progress can be saved"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Saving allows the player to continue later without having to start all over again."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Which studio developed the original 1993 Doom?",
+        "answers":  [
+                        "id Software",
+                        "Rare",
+                        "Naughty Dog",
+                        "BioWare"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "id Software developed Doom and was important to the first-person genre."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Which company developed Half-Life?",
+        "answers":  [
+                        "Blizzard",
+                        "Valve",
+                        "Nintendo",
+                        "Konami"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Half-Life was Valve\u0027s debut game."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the kingdom many Zelda games take place in?",
+        "answers":  [
+                        "Tamriel",
+                        "Azeroth",
+                        "Hyrule",
+                        "Rapture"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Hyrule is the most common kingdom in the Zelda series."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the main character in the Halo series?",
+        "answers":  [
+                        "Marcus Fenix â€‹â€‹",
+                        "Duke Nukem",
+                        "Sam Fisher",
+                        "Master Chief"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Master Chief, also known as John-117, is the central super soldier of the series."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Who is the main character in the God of War series?",
+        "answers":  [
+                        "Kratos",
+                        "Atreus always",
+                        "Ares",
+                        "Zeus"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kratos is the main character throughout the main series."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the monster hunter in The Witcher games?",
+        "answers":  [
+                        "Ezio Auditore",
+                        "Geralt of Rivia",
+                        "Arthur Morgan",
+                        "Joel Miller"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Geralt is a witcher who hunts monsters."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Who is the main character in Tomb Raider?",
+        "answers":  [
+                        "Jill Valentine",
+                        "Aloy",
+                        "Lara Croft",
+                        "Chell"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Archaeologist Lara Croft is the main character of the series."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Which studio is behind the Grand Theft Auto series?",
+        "answers":  [
+                        "Mojang",
+                        "Bungie",
+                        "FromSoftware",
+                        "Rockstar Games"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Rockstar Games develops and publishes the GTA series."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Who is associated with the name of the Civilization games?",
+        "answers":  [
+                        "Sid Meier",
+                        "John Carmack",
+                        "Shigeru Miyamoto",
+                        "Gabe Newell"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The series is marketed as Sid Meier\u0027s Civilization."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Which studio developed Dark Souls?",
+        "answers":  [
+                        "Valve",
+                        "FromSoftware",
+                        "Insomniac Games",
+                        "Guerrilla Games"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "FromSoftware is behind the Dark Souls series."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "In which fantasy world is the province of Skyrim located?",
+        "answers":  [
+                        "Hyrule",
+                        "Thedas",
+                        "Tamriel",
+                        "Sanctuary"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Skyrim is a northern province on the continent of Tamriel in The Elder Scrolls."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Which tool does the player use the most in Portal?",
+        "answers":  [
+                        "A Lightsaber",
+                        "A Bow",
+                        "An Excavator",
+                        "A Portal Gun"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "The Portal Gun creates linked portals that are used in the puzzles."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "What game did Counter-Strike originally begin as a modification of?",
+        "answers":  [
+                        "Half-Life",
+                        "Doom",
+                        "Quake III Arena",
+                        "StarCraft"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Counter-Strike started as a mod for Half-Life."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Which company develops League of Legends?",
+        "answers":  [
+                        "Epic Games",
+                        "Riot Games",
+                        "Capcom",
+                        "Sega"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Riot Games launched League of Legends in 2009."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "What genre does Dota 2 mainly belong to?",
+        "answers":  [
+                        "Rally Simulator",
+                        "Platformer",
+                        "MOBA",
+                        "Card Solitaire"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Dota 2 is a team-based multiplayer online battle arena game."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "What company developed Overwatch?",
+        "answers":  [
+                        "Nintendo",
+                        "Remedy",
+                        "CD Projekt Red",
+                        "Blizzard Entertainment"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Blizzard released the first Overwatch in 2016."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Which studio developed Hollow Knight?",
+        "answers":  [
+                        "Team Cherry",
+                        "Supergiant Games",
+                        "Moon Studios",
+                        "Playdead"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Australian studio Team Cherry developed Hollow Knight."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Who essentially created Stardew Valley alone during development?",
+        "answers":  [
+                        "Hideo Kojima",
+                        "Eric Barone",
+                        "Tim Schafer",
+                        "Ken Levine"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Eric Barone, aka ConcernedApe, developed the original game."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "What is random generation of levels while playing called?",
+        "answers":  [
+                        "Manual save",
+                        "Movie sequence",
+                        "Procedural generation",
+                        "Texture filtering"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Algorithms can build new level layouts from rules and random values."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "What does permadeath usually mean?",
+        "answers":  [
+                        "The game can never be paused",
+                        "All enemies are instantly resurrected",
+                        "The player gets infinite life",
+                        "The figure remains dead and the progress with it is lost"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Permadeath makes defeat more permanent than normal revival."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "In what year was the Atari game Pong commercially released?",
+        "answers":  [
+                        "1972",
+                        "1962",
+                        "1982",
+                        "1992"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Atari launched the arcade game Pong in 1972."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the classic Konami code?",
+        "answers":  [
+                        "A, B, A, B, start",
+                        "Up, Up, Down, Down, Left, Right, Left, Right, B, A",
+                        "Left, Left, Right, Up",
+                        "B, B, B, A, Start"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The code became famous through several Konami games, notably Contra."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "In which arcade game did Mario make his debut, then called Jumpman?",
+        "answers":  [
+                        "Mario Bros.",
+                        "Super Mario Bros.",
+                        "Donkey Kong",
+                        "Popeye"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The figure appeared in 1981\u0027s Donkey Kong."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What three characteristics do the Triforce pieces represent in the Zelda series?",
+        "answers":  [
+                        "Fire, Water and Earth",
+                        "Time, Space and Light",
+                        "Strength, Speed â€‹â€‹and Health",
+                        "Power, Wisdom and Courage"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Triforce consists of Power, Wisdom and Courage."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "Which company developed the first Final Fantasy?",
+        "answers":  [
+                        "Square",
+                        "Enix alone",
+                        "Sega",
+                        "Atari"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Square developed and launched the first Final Fantasy in 1987."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the main character in the Metroid series?",
+        "answers":  [
+                        "Zelda Hyrule",
+                        "Samus Aran",
+                        "Joanna Dark",
+                        "Faith Connors"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Samus Aran is the bounty hunter behind the armor."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "Who is the last big boss in the main story of Minecraft?",
+        "answers":  [
+                        "Wither always",
+                        "Elder Guardian",
+                        "Enderdragen",
+                        "Warden"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Enderdragen is found in the dimension The End and is considered the final boss of the game."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "Which three races are playable in classic StarCraft?",
+        "answers":  [
+                        "Human, Orc, and Elf",
+                        "Marine, Alien, and Robot",
+                        "Knight, Mage, and Rogue",
+                        "Terran, Zerg, and Protoss"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "StarCraft\u0027s main asymmetric races are Terran, Zerg, and Protoss."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the underwater city in the first BioShock?",
+        "answers":  [
+                        "Rapture",
+                        "Columbia",
+                        "City 17",
+                        "Midgar"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "BioShock takes place in the decaying underwater city of Rapture."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the main character in Disco Elysium?",
+        "answers":  [
+                        "Kim Kitsuragi",
+                        "Harrier Du Bois",
+                        "Cuno",
+                        "Klaasje Amandou"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The player controls the detective Harrier Du Bois."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the main character in Celeste?",
+        "answers":  [
+                        "Celeste",
+                        "Theo",
+                        "Madeline",
+                        "Granny"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Madeline climbs Celeste Mountain and faces both physical and inner challenges."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the world where World of Warcraft mainly takes place?",
+        "answers":  [
+                        "Tamriel",
+                        "Sanctuary",
+                        "Gaia",
+                        "Azeroth"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Azeroth is the main world of the Warcraft universe."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "Which studio developed the original Age of Empires games?",
+        "answers":  [
+                        "Ensemble Studios",
+                        "Westwood Studios",
+                        "Lionhead Studios",
+                        "Maxis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ensemble Studios developed the series before the studio closed down."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the main character in the Monkey Island series?",
+        "answers":  [
+                        "Manny Calavera",
+                        "Guybrush Threepwood",
+                        "Roger Wilco",
+                        "LeChuck"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Guybrush wants to become a pirate and is the comic protagonist of the series."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "Who do you mainly play as in the first Metal Gear Solid?",
+        "answers":  [
+                        "Big Boss",
+                        "Raiden",
+                        "Solid Snake",
+                        "Revolver Ocelot"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Solid Snake infiltrates Shadow Moses in the 1998 game."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "Which company is associated with the origins of the Silent Hill series?",
+        "answers":  [
+                        "Capcom",
+                        "Square",
+                        "Sega",
+                        "Konami"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "The first Silent Hill was developed by Team Silent under Konami."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What company developed the original Resident Evil series?",
+        "answers":  [
+                        "Capcom",
+                        "Namco",
+                        "Bethesda",
+                        "Rare"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Capcom released the first Resident Evil in 1996."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What does Any% mean in speedrunning?",
+        "answers":  [
+                        "Collecting absolutely everything",
+                        "Completing the game without requiring a specific completion percentage",
+                        "Playing without errors",
+                        "Spending exactly one hour"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Any% usually prioritizes fastest approved path to the end."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What does RNG mean in a gaming context?",
+        "answers":  [
+                        "Real Network Graphics",
+                        "Rapid New Game",
+                        "Random Number Generator",
+                        "Rendered Navigation Grid"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "RNG controls random or pseudo-random events in many games."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Vanskelig",
+        "question":  "What is a hitbox?",
+        "answers":  [
+                        "A chest of points",
+                        "A type of game console",
+                        "A storage format",
+                        "An invisible or visible area used for hit detection"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "The game compares hitboxes to determine if attacks or objects collide."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter den kjente rørleggeren fra Nintendo?",
+        "answers":  [
+                        "Mario",
+                        "Sonic",
+                        "Link",
+                        "Pikachu"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mario er en av de mest kjente spillfigurene i verden."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hvilket spill handler om å bygge med blokker i en stor verden?",
+        "answers":  [
+                        "Minecraft",
+                        "FIFA",
+                        "Tetris",
+                        "Pac-Man"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Minecraft lar spillere bygge og utforske en verden laget av blokker."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter den gule Pokémon-figuren som bruker elektriske angrep?",
+        "answers":  [
+                        "Pikachu",
+                        "Mario",
+                        "Kirby",
+                        "Yoshi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Pikachu er en av de mest kjente Pokémon-figurene."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter Nintendos populære hybridkonsoll?",
+        "answers":  [
+                        "Nintendo Switch",
+                        "PlayStation 5",
+                        "Xbox Series X",
+                        "Game Boy"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nintendo Switch kan brukes både som håndholdt og koblet til TV."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter figuren som samler ringer i Sonic-spill?",
+        "answers":  [
+                        "Sonic",
+                        "Link",
+                        "Steve",
+                        "Kratos"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Sonic er kjent for høy fart og gullringer."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hvilket spill handler om å fange og trene Pokémon?",
+        "answers":  [
+                        "Pokémon",
+                        "Minecraft",
+                        "Fortnite",
+                        "Roblox"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "I Pokémon fanger og trener spillere ulike Pokémon."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter prinsessen Mario ofte redder?",
+        "answers":  [
+                        "Peach",
+                        "Zelda",
+                        "Daisy",
+                        "Rosalina"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Prinsesse Peach er en kjent figur fra Mario-serien."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter konsollen fra Sony?",
+        "answers":  [
+                        "PlayStation",
+                        "Xbox",
+                        "Switch",
+                        "Steam Deck"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "PlayStation er Sonys spillkonsoll."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter konsollen fra Microsoft?",
+        "answers":  [
+                        "Xbox",
+                        "PlayStation",
+                        "Nintendo",
+                        "Atari"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Xbox er Microsoft sin spillkonsoll."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hvilket spill handler om å kjøre gokart med Mario og venner?",
+        "answers":  [
+                        "Mario Kart",
+                        "Minecraft",
+                        "Fortnite",
+                        "Zelda"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mario Kart er et racing-spill med Mario-universet."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter helten i The Legend of Zelda?",
+        "answers":  [
+                        "Link",
+                        "Mario",
+                        "Sonic",
+                        "Bowser"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Link er helten i Zelda-spillene."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter fienden som ofte finnes i Minecraft?",
+        "answers":  [
+                        "Creeper",
+                        "Goomba",
+                        "Koopa",
+                        "Slime"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Creepers er grønne fiender i Minecraft."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter spillet der mange spillere kan lage egne verdener?",
+        "answers":  [
+                        "Roblox",
+                        "Tetris",
+                        "Pac-Man",
+                        "Doom"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Roblox lar spillere lage og spille mange forskjellige spill."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva bruker man ofte for å styre spill på en konsoll?",
+        "answers":  [
+                        "Kontroller",
+                        "Musmatte",
+                        "Skriver",
+                        "Høyttaler"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "En kontroller brukes til å styre spillfigurer."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hvilket spill har figuren Steve?",
+        "answers":  [
+                        "Minecraft",
+                        "Mario Kart",
+                        "FIFA",
+                        "Pokémon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Steve er en kjent figur fra Minecraft."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter spillet med figurer som konkurrerer i mange små spill på Nintendo?",
+        "answers":  [
+                        "Mario Party",
+                        "Halo",
+                        "Fortnite",
+                        "Minecraft"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mario Party består av mange små konkurransespill."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter den lille figuren med sopphatt i Mario-spill?",
+        "answers":  [
+                        "Toad",
+                        "Yoshi",
+                        "Bowser",
+                        "Kirby"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Toad er en kjent figur fra Mario-serien."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hvilket spill handler om å være siste spiller igjen?",
+        "answers":  [
+                        "Fortnite",
+                        "Minecraft",
+                        "Pokémon",
+                        "Mario Kart"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Fortnite har en populær Battle Royale-modus."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva heter Valves digitale spillbutikk for PC?",
+        "answers":  [
+                        "Steam",
+                        "Origin",
+                        "Netflix",
+                        "YouTube"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Steam er en stor plattform for PC-spill."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Barn",
+        "question":  "Hva slags spill er LEGO-spill ofte basert på?",
+        "answers":  [
+                        "Kjente filmer og figurer",
+                        "Bare racing",
+                        "Bare sport",
+                        "Bare puslespill"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mange LEGO-spill er basert på kjente filmer og figurer."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hvilket år ble Minecraft lansert?",
+        "answers":  [
+                        "2011",
+                        "2005",
+                        "2015",
+                        "2020"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hva heter hovedpersonen i God of War-serien?",
+        "answers":  [
+                        "Kratos",
+                        "Atreus",
+                        "Link",
+                        "Mario"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hvilket selskap lager PlayStation?",
+        "answers":  [
+                        "Sony",
+                        "Microsoft",
+                        "Nintendo",
+                        "Sega"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hva heter helten i Halo-serien?",
+        "answers":  [
+                        "Master Chief",
+                        "Marcus Fenix",
+                        "Gordon Freeman",
+                        "Kratos"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hvilket selskap lagde Fortnite?",
+        "answers":  [
+                        "Epic Games",
+                        "Valve",
+                        "Rockstar",
+                        "Ubisoft"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hva heter valutaen i Fortnite?",
+        "answers":  [
+                        "V-Bucks",
+                        "Minecoins",
+                        "Robux",
+                        "Gems"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hvilken spillserie har Lara Croft som hovedperson?",
+        "answers":  [
+                        "Tomb Raider",
+                        "Uncharted",
+                        "Assassin\u0027s Creed",
+                        "Portal"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hva heter hovedpersonen i The Legend of Zelda?",
+        "answers":  [
+                        "Link",
+                        "Zelda",
+                        "Ganon",
+                        "Mario"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hvilket spill er kjent for kartet Verdansk?",
+        "answers":  [
+                        "Call of Duty: Warzone",
+                        "Fortnite",
+                        "Apex Legends",
+                        "PUBG"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hva heter det blå pinnsvinet fra Sega?",
+        "answers":  [
+                        "Sonic",
+                        "Tails",
+                        "Knuckles",
+                        "Kirby"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hvilket selskap lager Xbox?",
+        "answers":  [
+                        "Microsoft",
+                        "Sony",
+                        "Nintendo",
+                        "EA"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hva heter serien hvor man fanger skapninger kalt Pokémon?",
+        "answers":  [
+                        "Pokémon",
+                        "Digimon",
+                        "Monster Hunter",
+                        "Final Fantasy"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hvilken serie har karakteren Master Chief?",
+        "answers":  [
+                        "Halo",
+                        "Doom",
+                        "Half-Life",
+                        "Portal"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hvilket spill kombinerer biler og fotball?",
+        "answers":  [
+                        "Rocket League",
+                        "FIFA",
+                        "Need for Speed",
+                        "Forza"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hvilket selskap lager Grand Theft Auto-serien?",
+        "answers":  [
+                        "Rockstar Games",
+                        "Valve",
+                        "Nintendo",
+                        "Epic Games"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hva heter zombiemodusen i mange Call of Duty-spill?",
+        "answers":  [
+                        "Zombies",
+                        "Undead Mode",
+                        "Night Mode",
+                        "Survival Plus"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hvilket spill bruker en portalgun?",
+        "answers":  [
+                        "Portal",
+                        "Half-Life",
+                        "Doom",
+                        "Control"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hva heter hovedpersonen i Half-Life?",
+        "answers":  [
+                        "Gordon Freeman",
+                        "Alex Mercer",
+                        "Samus",
+                        "Nathan Drake"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hvilket spill handler om å bygge fornøyelsesparker?",
+        "answers":  [
+                        "RollerCoaster Tycoon",
+                        "SimCity",
+                        "The Sims",
+                        "Cities XL"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Middels",
+        "question":  "Hva heter fienden i Minecraft som eksploderer nær spilleren?",
+        "answers":  [
+                        "Creeper",
+                        "Zombie",
+                        "Skeleton",
+                        "Enderman"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på middels nivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket år ble det første Super Mario Bros.-spillet lansert?",
+        "answers":  [
+                        "1985",
+                        "1990",
+                        "1978",
+                        "2001"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket studio utviklet Elden Ring?",
+        "answers":  [
+                        "FromSoftware",
+                        "Valve",
+                        "Nintendo",
+                        "Rockstar"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hva heter spillmotoren brukt i mange Valve-spill som Half-Life 2?",
+        "answers":  [
+                        "Source Engine",
+                        "Unreal Engine",
+                        "Unity",
+                        "Frostbite"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket år ble det første The Legend of Zelda-spillet lansert?",
+        "answers":  [
+                        "1986",
+                        "1995",
+                        "2000",
+                        "1992"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket studio utviklet Mass Effect-serien?",
+        "answers":  [
+                        "BioWare",
+                        "Naughty Dog",
+                        "Bungie",
+                        "Epic Games"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hva heter AI-systemet som hjelper Master Chief i Halo?",
+        "answers":  [
+                        "Cortana",
+                        "GLaDOS",
+                        "EDI",
+                        "Alyx"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket spill vant Game of the Year ved The Game Awards i 2018?",
+        "answers":  [
+                        "God of War",
+                        "Red Dead Redemption 2",
+                        "Fortnite",
+                        "Celeste"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hva heter verdenen i World of Warcraft?",
+        "answers":  [
+                        "Azeroth",
+                        "Tamriel",
+                        "Hyrule",
+                        "Kanto"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket japansk selskap står bak Final Fantasy-serien?",
+        "answers":  [
+                        "Square Enix",
+                        "Sega",
+                        "Capcom",
+                        "Konami"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hva heter hovedpersonen i Metal Gear-serien?",
+        "answers":  [
+                        "Solid Snake",
+                        "Cloud",
+                        "Dante",
+                        "Samus"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket studio utviklet Uncharted-serien?",
+        "answers":  [
+                        "Naughty Dog",
+                        "Valve",
+                        "Ubisoft",
+                        "Bethesda"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken konsoll populariserte CD-formatet i konsollmarkedet på 90-tallet?",
+        "answers":  [
+                        "PlayStation",
+                        "Nintendo 64",
+                        "Xbox",
+                        "Dreamcast"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hva heter hunden/roboten som hjelper Gordon Freeman i Half-Life 2?",
+        "answers":  [
+                        "Dog",
+                        "Scout",
+                        "Atlas",
+                        "P-body"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket spill bruker karakteren GLaDOS?",
+        "answers":  [
+                        "Portal",
+                        "Doom",
+                        "Halo",
+                        "Bioshock"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hva heter hovedpersonen i Doom-serien?",
+        "answers":  [
+                        "Doom Slayer",
+                        "Gordon Freeman",
+                        "Kratos",
+                        "Geralt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket selskap utvikler GeForce-grafikkort?",
+        "answers":  [
+                        "Nvidia",
+                        "AMD",
+                        "Intel",
+                        "Sony"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket selskap står bak Counter-Strike?",
+        "answers":  [
+                        "Valve",
+                        "Nintendo",
+                        "EA",
+                        "Square Enix"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "I hvilket land foregår Assassin\u0027s Creed II hovedsakelig?",
+        "answers":  [
+                        "Italia",
+                        "Frankrike",
+                        "England",
+                        "Japan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket spill fra 2011 regnes som et av de viktigste open-world RPG-spillene?",
+        "answers":  [
+                        "The Elder Scrolls V: Skyrim",
+                        "Fallout 4",
+                        "Mass Effect 2",
+                        "Diablo III"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    },
+    {
+        "category":  "Gaming",
+        "difficulty":  "Ekspert",
+        "question":  "Hva heter utviklingsverktøyet mange spillutviklere bruker for Unreal-spill?",
+        "answers":  [
+                        "Unreal Editor",
+                        "Game Maker",
+                        "RPG Maker",
+                        "Visual Studio Code"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dette er et Gaming-spørsmål på ekspertnivå."
+    }
+]

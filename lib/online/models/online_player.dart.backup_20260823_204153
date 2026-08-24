@@ -1,0 +1,77 @@
+class OnlinePlayer {
+  final String id;
+  final String name;
+  final String avatar;
+  final int xp;
+  final int level;
+  final int score;
+  final bool ready;
+  final bool host;
+
+  const OnlinePlayer({
+    required this.id,
+    required this.name,
+    required this.avatar,
+    required this.xp,
+    required this.level,
+    this.score = 0,
+    this.ready = false,
+    this.host = false,
+  });
+
+  OnlinePlayer copyWith({
+    String? id,
+    String? name,
+    String? avatar,
+    int? xp,
+    int? level,
+    int? score,
+    bool? ready,
+    bool? host,
+  }) {
+    return OnlinePlayer(
+      id: id ?? this.id,
+      name: name ?? this.name,
+      avatar: avatar ?? this.avatar,
+      xp: xp ?? this.xp,
+      level: level ?? this.level,
+      score: score ?? this.score,
+      ready: ready ?? this.ready,
+      host: host ?? this.host,
+    );
+  }
+
+  Map<String, dynamic> toMap() {
+    return {
+      "id": id,
+      "name": name,
+      "avatar": avatar,
+      "xp": xp,
+      "level": level,
+      "score": score,
+      "ready": ready,
+      "host": host,
+    };
+  }
+
+  Map<String, dynamic> toJson() {
+    return toMap();
+  }
+
+  factory OnlinePlayer.fromMap(Map<String, dynamic> map) {
+    return OnlinePlayer(
+      id: map["id"] ?? "",
+      name: map["name"] ?? "",
+      avatar: map["avatar"] ?? "\u{1F600}",
+      xp: map["xp"] ?? 0,
+      level: map["level"] ?? 1,
+      score: map["score"] ?? 0,
+      ready: map["ready"] ?? false,
+      host: map["host"] ?? false,
+    );
+  }
+
+  factory OnlinePlayer.fromJson(Map<String, dynamic> json) {
+    return OnlinePlayer.fromMap(json);
+  }
+}

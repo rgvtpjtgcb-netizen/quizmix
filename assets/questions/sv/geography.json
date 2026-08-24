@@ -1,0 +1,1822 @@
+[
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Norges huvudstad?",
+        "answers":  [
+                        "Oslo",
+                        "Bergen",
+                        "Trondheim",
+                        "Stavanger"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Oslo är Norges huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Sveriges huvudstad?",
+        "answers":  [
+                        "Stockholm",
+                        "Göteborg",
+                        "Malmö",
+                        "Uppsala"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Stockholm är Sveriges huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Danmarks huvudstad?",
+        "answers":  [
+                        "Odense",
+                        "Århus",
+                        "Köpenhamn",
+                        "Aalborg"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Köpenhamn är Danmarks huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Finlands huvudstad?",
+        "answers":  [
+                        "Helsingfors",
+                        "Åbo",
+                        "Tammerfors",
+                        "Oulu"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Helsingfors är Finlands huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Islands huvudstad?",
+        "answers":  [
+                        "Akureyri",
+                        "Reykjavik",
+                        "Keflavik",
+                        "Selfoss"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Reykjavik är Islands huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vilket land är det största i världen?",
+        "answers":  [
+                        "Kanada",
+                        "Ryssland",
+                        "USA",
+                        "Kina"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ryssland är världens största land när det gäller området."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vilken kontinent är Brasilien i?",
+        "answers":  [
+                        "Europa",
+                        "Asien",
+                        "Sydamerika",
+                        "Afrika"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brasilien ligger i Sydamerika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vilket land formas som en stövel?",
+        "answers":  [
+                        "Spanien",
+                        "Italien",
+                        "Grekland",
+                        "Portugal"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Italien är känt för att se ut som en stövel."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vilket hav ligger mellan Europa och Nordamerika?",
+        "answers":  [
+                        "Stilla havet",
+                        "Atlanten Ocean",
+                        "Indiska oceanen",
+                        "Arctic Ocean"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Atlanten skiljer Europa och Nordamerika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Frankrikes huvudstad?",
+        "answers":  [
+                        "Lyon",
+                        "Marseille",
+                        "Paris",
+                        "Trevlig"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Paris är Frankrikes huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Tysklands huvudstad?",
+        "answers":  [
+                        "Berlin",
+                        "Hamburg",
+                        "München",
+                        "Frankfurt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Berlin är Tysklands huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Spaniens huvudstad?",
+        "answers":  [
+                        "Barcelona",
+                        "Madrid",
+                        "Valencia",
+                        "Sevilla"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Madrid är Spaniens huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är huvudstaden i Portugal?",
+        "answers":  [
+                        "Porto",
+                        "Lissabon",
+                        "Faro",
+                        "Braga"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lissabon är huvudstad i Portugal."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Italiens huvudstad?",
+        "answers":  [
+                        "Milano",
+                        "Neapel",
+                        "Rom",
+                        "Turin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Rom är Italiens huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är huvudstaden i Storbritannien?",
+        "answers":  [
+                        "Manchester",
+                        "Liverpool",
+                        "London",
+                        "Birmingham"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "London är Storbritanniens huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilken flod flödar genom Paris?",
+        "answers":  [
+                        "Rhen",
+                        "Seine",
+                        "Donau",
+                        "Themsen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Seine flyter genom Paris."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad heter Europas längsta flod?",
+        "answers":  [
+                        "Rhen",
+                        "Donau",
+                        "Volga",
+                        "Po"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Volga är Europas längsta flod."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad är huvudstaden i Australien?",
+        "answers":  [
+                        "Sydney",
+                        "Melbourne",
+                        "Canberra",
+                        "Perth"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Canberra är huvudstad i Australien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilket land gränsar till de flesta andra länder?",
+        "answers":  [
+                        "Ryssland",
+                        "Brasilien",
+                        "Kina",
+                        "Indien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kina gränsar till 14 länder."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad är namnet på världens högsta berg?",
+        "answers":  [
+                        "K2",
+                        "Mont Blanc",
+                        "Mount Everest",
+                        "Kilimanjaro"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Mount Everest är världens högsta berg."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilket land är pyramiderna i?",
+        "answers":  [
+                        "Sudan",
+                        "Egypten",
+                        "Jordan",
+                        "Libyen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "De mest kända pyramiderna ligger i Egypten."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad är världens största ö?",
+        "answers":  [
+                        "Madagascar",
+                        "Grönland",
+                        "Borneo",
+                        "Nya Guinea"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Grönland är världens största ö som inte är en kontinent."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad är världens största öken?",
+        "answers":  [
+                        "Sahara",
+                        "Gobi",
+                        "Antarktis",
+                        "Kalahari"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Antarktis är världens största öken."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilket hav ligger mellan Afrika och Australien?",
+        "answers":  [
+                        "Atlanten Ocean",
+                        "Indiska oceanen",
+                        "Stilla havet",
+                        "Arctic Ocean"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Indiska oceanen ligger mellan Afrika, Asien och Australien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är huvudstaden i Mongoliet?",
+        "answers":  [
+                        "Astana",
+                        "Ulaanbaatar",
+                        "Tashkent",
+                        "Baku"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ulaanbaatar är huvudstad i Mongoliet."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är Kazakstans huvudstad?",
+        "answers":  [
+                        "Astana",
+                        "Almaty",
+                        "Bishkek",
+                        "Tashkent"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Astana är Kazakstans huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket land har världens mest registrerade öar?",
+        "answers":  [
+                        "Kanada",
+                        "Indonesien",
+                        "Sverige",
+                        "Filippinerna"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Sverige har över 260 000 registrerade öar."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter världens djupaste sjö?",
+        "answers":  [
+                        "Lake Tanganyika",
+                        "Lake Baikal",
+                        "Lake Victoria",
+                        "Lake Superior"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lake Baikal är världens djupaste sjö."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket land är helt omgivet av Sydafrika?",
+        "answers":  [
+                        "Botswana",
+                        "Lesotho",
+                        "Namibia",
+                        "Eswatini"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lesotho är en enklav helt omgiven av Sydafrika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är namnet på världens högsta vattenfall?",
+        "answers":  [
+                        "Niagarafallen",
+                        "Victoria faller",
+                        "Ängel faller",
+                        "Iguazú faller"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Angel Falls i Venezuela är världens högsta vattenfall."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vilken del av världen är Egypten i?",
+        "answers":  [
+                        "Asien",
+                        "Afrika",
+                        "Europa",
+                        "Sydamerika"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Egypten är i Afrika, även om Sinaihalvön är i Asien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vilken del av världen är Argentina i?",
+        "answers":  [
+                        "Nordamerika",
+                        "Afrika",
+                        "Sydamerika",
+                        "Asien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Argentina ligger i Sydamerika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är huvudstaden i Kanada?",
+        "answers":  [
+                        "Toronto",
+                        "Vancouver",
+                        "Ottawa",
+                        "Montreal"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ottawa är Kanadas huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är USA:s huvudstad?",
+        "answers":  [
+                        "New York",
+                        "Washington D.C.",
+                        "Los Angeles",
+                        "Chicago"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Washington DC är USA:s huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Japans huvudstad?",
+        "answers":  [
+                        "Kyoto",
+                        "Osaka",
+                        "Tokyo",
+                        "Nagoya"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Tokyo är Japans huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Kinas huvudstad?",
+        "answers":  [
+                        "Shanghai",
+                        "Hong Kong",
+                        "Peking",
+                        "Guangzhou"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Peking är Kinas huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilket berg skiljer Frankrike och Spanien?",
+        "answers":  [
+                        "Alperna",
+                        "Pyrenéerna",
+                        "Karpaterna",
+                        "Apenninerna"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pyrenéerna utgör en stor del av gränsen mellan Frankrike och Spanien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilken flod går genom London?",
+        "answers":  [
+                        "Themsen",
+                        "Seine",
+                        "Rhen",
+                        "Donau"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Themsen flyter genom London."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad är Afrikas högsta berg?",
+        "answers":  [
+                        "Atlas",
+                        "Kilimanjaro",
+                        "Mount Kenya",
+                        "Ruwenzori"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kilimanjaro är Afrikas högsta berg."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad är världens längsta flod enligt de flesta moderna mätningar?",
+        "answers":  [
+                        "Amazon",
+                        "Nilen",
+                        "Yangtze",
+                        "Mississippi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nya mätningar räknar ofta Amazonas som världens längsta flod, även om detta har diskuterats."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilket land har den största befolkningen i Afrika?",
+        "answers":  [
+                        "Egypten",
+                        "Nigeria",
+                        "Etiopien",
+                        "Sydafrika"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Nigeria har Afrikas största befolkning."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad heter havet mellan Europa och Afrika?",
+        "answers":  [
+                        "Svarta havet",
+                        "Medelhavet",
+                        "Röda havet",
+                        "Arabiska havet"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Medelhavet ligger mellan Europa och Afrika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilket land är känt som \"Stigande solens land\"?",
+        "answers":  [
+                        "Thailand",
+                        "Kina",
+                        "Japan",
+                        "Sydkorea"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Japan kallas ofta \"Land of the Rising Sun\"."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är huvudstaden i Bhutan?",
+        "answers":  [
+                        "Thimphu",
+                        "Kathmandu",
+                        "Dhaka",
+                        "Colombo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Thimphu är huvudstad i Bhutan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är världens största korallrev?",
+        "answers":  [
+                        "Belize Barrier Reef",
+                        "Great Barrier Reef",
+                        "Röda havet Reef",
+                        "Ningaloo Reef"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Great Barrier Reef från Australien är världens största korallrev."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket land har världens största regnskog?",
+        "answers":  [
+                        "Peru",
+                        "Brasilien",
+                        "Colombia",
+                        "Indonesien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Majoriteten av Amazonas regnskog är i Brasilien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är huvudstaden i Madagascar?",
+        "answers":  [
+                        "Antananarivo",
+                        "Maputo",
+                        "Moroni",
+                        "Port Louis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Antananarivo är huvudstad i Madagascar."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket land har världens största färskvattenreserv?",
+        "answers":  [
+                        "Kanada",
+                        "Ryssland",
+                        "Brasilien",
+                        "USA"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brasilien har världens största förnybara sötvattenresurser."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken sjö ligger i både Europa och Asien?",
+        "answers":  [
+                        "Kaspiska havet",
+                        "Lake Baikal",
+                        "Aral Sea",
+                        "Döda havet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kaspiska havet anses vara världens största sjö och ligger mellan Europa och Asien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter världens sydligaste aktiva vulkan?",
+        "answers":  [
+                        "Etna",
+                        "Mount Erebus",
+                        "Krakatoa",
+                        "Fuji"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mount Erebus ligger i Antarktis och är världens sydligaste aktiva vulkan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Greklands huvudstad?",
+        "answers":  [
+                        "Aten",
+                        "Thessaloniki",
+                        "Patras",
+                        "Heraklion"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Aten är Greklands huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är huvudstaden i Irland?",
+        "answers":  [
+                        "Cork",
+                        "Galway",
+                        "Dublin",
+                        "Limerick"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Dublin är Irlands huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Nederländernas huvudstad?",
+        "answers":  [
+                        "Rotterdam",
+                        "Amsterdam",
+                        "Haag",
+                        "Utrecht"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Amsterdam är Nederländernas huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är huvudstaden i Belgien?",
+        "answers":  [
+                        "Antwerpen",
+                        "Bruges",
+                        "Bryssel",
+                        "Ghent"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bryssel är Belgiens huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Österrikes huvudstad?",
+        "answers":  [
+                        "Salzburg",
+                        "Wien",
+                        "Graz",
+                        "Linz"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Wien är Österrikes huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "I vilken kontinent ligger Indien?",
+        "answers":  [
+                        "Europa",
+                        "Asien",
+                        "Afrika",
+                        "Oceanien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Indien ligger i Asien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vilket land är känt för pyramider och sphinx?",
+        "answers":  [
+                        "Marocko",
+                        "Egypten",
+                        "Jordan",
+                        "Algeriet"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pyramiderna i Giza och Sfinx ligger i Egypten."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är världens minsta kontinent?",
+        "answers":  [
+                        "Europa",
+                        "Antarktis",
+                        "Australien",
+                        "Sydamerika"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Australien är den minsta kontinenten."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad heter världens största hav?",
+        "answers":  [
+                        "Atlanten Ocean",
+                        "Indiska oceanen",
+                        "Stilla havet",
+                        "Arctic Ocean"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Stilla havet är världens största hav."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vilket land ligger direkt söder om USA?",
+        "answers":  [
+                        "Kanada",
+                        "Mexiko",
+                        "Guatemala",
+                        "Kuba"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mexiko gränsar till USA i söder."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad heter Norges längsta fjord?",
+        "answers":  [
+                        "Hardangerfjorden",
+                        "Sognefjorden",
+                        "Geirangerfjorden",
+                        "Oslofjorden"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sognefjorden är Norges längsta och djupaste fjord."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "I vilket län ligger staden Tromsø?",
+        "answers":  [
+                        "Nordland",
+                        "Finnmark",
+                        "Troms",
+                        "Trøndelag"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Tromsø är i Troms County."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad är den största ön i Norge?",
+        "answers":  [
+                        "Hitra",
+                        "Senja",
+                        "Spitsbergen",
+                        "Kvaløya"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Spitsbergen är Norges största ö."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad heter bergskedjan som går genom stora delar av Norge och Sverige?",
+        "answers":  [
+                        "Alperna",
+                        "Skandinaviska berg",
+                        "Pyrenéerna",
+                        "Karpaterna"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "De skandinaviska bergen sträcker sig genom Norge och Sverige."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilken flod flödar genom Rom?",
+        "answers":  [
+                        "Po",
+                        "Tiber",
+                        "Arno",
+                        "Adige"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tiber flyter genom Rom."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad är världens största halvön?",
+        "answers":  [
+                        "Skandinavien",
+                        "Arabien",
+                        "Kamchatka",
+                        "Balkan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Arabiska halvön är världens största."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilket land har flest tidszoner?",
+        "answers":  [
+                        "Ryssland",
+                        "USA",
+                        "Frankrike",
+                        "Australien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Frankrike har flest tidszoner när utomeuropeiska territorier beaktas."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilket land har flest invånare i världen?",
+        "answers":  [
+                        "Kina",
+                        "Indien",
+                        "USA",
+                        "Indonesien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Indien har passerat Kina som världens folkrikaste land."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilket hav ligger mellan Europa och Grönland?",
+        "answers":  [
+                        "Atlanten Ocean",
+                        "Norska havet",
+                        "Grönlandshavet",
+                        "Barents Sea"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Grönlandshavet ligger mellan Grönland, Svalbard och Island."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad är den högsta vulkanen i Europa?",
+        "answers":  [
+                        "Etna",
+                        "Vesuvius",
+                        "Teide",
+                        "Stromboli"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Etna på Sicilien är Europas högsta aktiva vulkan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är huvudstaden i Kirgizistan?",
+        "answers":  [
+                        "Tashkent",
+                        "Bishkek",
+                        "Dushanbe",
+                        "Astana"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bishkek är huvudstad i Kirgizistan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är namnet på världens största saltök?",
+        "answers":  [
+                        "Salar de Uyuni",
+                        "Sahara",
+                        "Atacama",
+                        "Namib"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Salar de Uyuni i Bolivia är världens största saltök."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket land har världens längsta kust?",
+        "answers":  [
+                        "Ryssland",
+                        "Australien",
+                        "Kanada",
+                        "Indonesien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kanada har världens längsta kust."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter världens största inland delta?",
+        "answers":  [
+                        "Okavango",
+                        "Nilen",
+                        "Mekong",
+                        "Mississippi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Okavango Delta i Botswana är världens största inland delta."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket land har både Atlantiska och Stillahavskusten?",
+        "answers":  [
+                        "Brasilien",
+                        "Mexiko",
+                        "Kanada",
+                        "Colombia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kanada har kustlinjer på Atlanten, Stilla havet och Arktis."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är huvudstaden i Schweiz?",
+        "answers":  [
+                        "Zürich",
+                        "Genève",
+                        "Bern",
+                        "Basel"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bern är Schweiz huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Polens huvudstad?",
+        "answers":  [
+                        "Kraków",
+                        "Warszawa",
+                        "Gdańsk",
+                        "Poznań"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Warszawa är Polens huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Tjeckiens huvudstad?",
+        "answers":  [
+                        "Prag",
+                        "Brno",
+                        "Ostrava",
+                        "Plzeň"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Prag är Tjeckiens huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Ungerns huvudstad?",
+        "answers":  [
+                        "Budapest",
+                        "Debrecen",
+                        "Szeged",
+                        "Pécs"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Budapest är Ungerns huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Turkiets huvudstad?",
+        "answers":  [
+                        "Istanbul",
+                        "Ankara",
+                        "Izmir",
+                        "Antalya"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ankara är huvudstad i Turkiet."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är Sydkoreas huvudstad?",
+        "answers":  [
+                        "Busan",
+                        "Incheon",
+                        "Seoul",
+                        "Daegu"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Seoul är Sydkoreas huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är huvudstaden i Nya Zeeland?",
+        "answers":  [
+                        "Auckland",
+                        "Christchurch",
+                        "Wellington",
+                        "Hamilton"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Wellington är huvudstad i Nya Zeeland."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Vad är huvudstaden i Sydafrika?",
+        "answers":  [
+                        "Kapstaden",
+                        "Pretoria",
+                        "Bloemfontein",
+                        "Pretoria, Kapstaden och Bloemfontein"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Sydafrika har tre huvudstäder: Pretoria (administrativ), Kapstaden (lagstiftning) och Bloemfontein (rättsliga)."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad heter Norges största sjö?",
+        "answers":  [
+                        "Mjøsa",
+                        "Femunden",
+                        "Røssvatnet",
+                        "Tyrifjorden"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mjøsa är Norges största sjö."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilken stad är världens nordligaste med över en miljon invånare?",
+        "answers":  [
+                        "Reykjavik",
+                        "Murmansk",
+                        "St Petersburg",
+                        "Oslo"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "St Petersburg är den nordligaste miljonstaden i världen."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad är världens största inlandshav?",
+        "answers":  [
+                        "Kaspiska havet",
+                        "Svarta havet",
+                        "Medelhavet",
+                        "Aral Sea"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kaspiska havet är världens största inlandshav."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilken flod flyter genom Budapest?",
+        "answers":  [
+                        "Volga",
+                        "Donau",
+                        "Rhen",
+                        "Oder"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Donau flyter genom Budapest."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad är världens största skärgård?",
+        "answers":  [
+                        "Indonesien",
+                        "Filippinerna",
+                        "Japan",
+                        "Maldiverna"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Indonesien består av över 17 000 öar."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vad heter den största öknen i Afrika (inte bland annat polaröknar)?",
+        "answers":  [
+                        "Kalahari",
+                        "Namib",
+                        "Sahara",
+                        "Atacama"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Sahara är världens största heta öken."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Vilket land har staden Dubrovnik?",
+        "answers":  [
+                        "Slovenien",
+                        "Kroatien",
+                        "Montenegro",
+                        "Albanien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Dubrovnik ligger i Kroatien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är huvudstaden i Surinam?",
+        "answers":  [
+                        "Paramaribo",
+                        "Georgetown",
+                        "Cayenne",
+                        "Belmopan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Paramaribo är Surinams huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är huvudstaden i Laos?",
+        "answers":  [
+                        "Luang Prabang",
+                        "Vientiane",
+                        "Phnom Penh",
+                        "Hanoi"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vientiane är Laos huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är Namibias huvudstad?",
+        "answers":  [
+                        "Windhoek",
+                        "Gaborone",
+                        "Lusaka",
+                        "Maputo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Windhoek är Namibias huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är världens största vik?",
+        "answers":  [
+                        "Bay of Bengal",
+                        "Hudson Bay",
+                        "Mexikanska golfen",
+                        "Persiska viken"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Hudson Bay i Kanada är världens största vik."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är världens högsta aktiva vulkan?",
+        "answers":  [
+                        "Etna",
+                        "Ojos del Salado",
+                        "Cotopaxi",
+                        "Mauna Loa"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ojos del Salado på gränsen mellan Chile och Argentina är världens högsta aktiva vulkan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket land har flest grannar i Europa?",
+        "answers":  [
+                        "Tyskland",
+                        "Ryssland",
+                        "Frankrike",
+                        "Österrike"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Tyskland gränsar till nio länder"
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter den största sjön i Afrika?",
+        "answers":  [
+                        "Lake Tanganyika",
+                        "Lake Victoria",
+                        "Lake Malawi",
+                        "Lake Chad"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Victoriasjön är Afrikas största sjö när det gäller området."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är huvudstaden i Papua Nya Guinea?",
+        "answers":  [
+                        "Port Moresby",
+                        "Suva",
+                        "Apia",
+                        "Honiara"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Port Moresby är huvudstad i Papua Nya Guinea."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket land har världens största kontinuerliga regnskog?",
+        "answers":  [
+                        "Brasilien",
+                        "Kongo",
+                        "Indonesien",
+                        "Peru"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Amazonas regnskog är världens största kontinuerliga regnskog, och det mesta är i Brasilien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad heter den djupaste havsgropen i världen?",
+        "answers":  [
+                        "Tonga Trench",
+                        "Mariana Trench",
+                        "Java Trench",
+                        "Peru-Chile Trench"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mariana Trench är den djupaste kända delen av världens hav."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vad är huvudstaden i Mikronesiens federerade stater?",
+        "answers":  [
+                        "Palikir",
+                        "Majuro",
+                        "Tarawa",
+                        "Ngerulmud"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Palikir är huvudstaden i Mikronesiens federerade stater."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Ngerulmud är huvudstad i vilket land?",
+        "answers":  [
+                        "Palau",
+                        "Kiribati",
+                        "Tuvalu",
+                        "Nauru"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ngerulmud är huvudstaden i önationen Palau."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "I vilket land ligger Gangkhar Puensum, ofta beskrivet som världens högsta obestigna berg?",
+        "answers":  [
+                        "Bhutan",
+                        "Nepal",
+                        "Indien",
+                        "Pakistan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Gangkhar Puensum ligger i Bhutan och räknas ofta som världens högsta obestigna berg."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket land tillhör den autonoma exklaven Nachitjevan?",
+        "answers":  [
+                        "Azerbajdzjan",
+                        "Armenien",
+                        "Georgien",
+                        "Turkiet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nachitjevan är en autonom republik och exklav som tillhör Azerbajdzjan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket sund skiljer Tierra del Fuego från Sydamerikas fastland?",
+        "answers":  [
+                        "Magellans sund",
+                        "Drakesundet",
+                        "Beaglekanalen",
+                        "Berings sund"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Magellans sund skiljer Tierra del Fuego från Sydamerikas fastland."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket land tillhör exklaven Cabinda?",
+        "answers":  [
+                        "Angola",
+                        "Republiken Kongo",
+                        "DR Kongo",
+                        "Gabon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Cabinda är en exklav som tillhör Angola."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "I vilket land ligger Wakhankorridoren?",
+        "answers":  [
+                        "Tadzjikistan",
+                        "Pakistan",
+                        "Afghanistan",
+                        "Kirgizistan"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Wakhankorridoren är en smal landremsa i östra Afghanistan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket land tillhör exklaven Oecusse-Ambeno?",
+        "answers":  [
+                        "Indonesien",
+                        "Timor-Leste",
+                        "Papua Nya Guinea",
+                        "Malaysia"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Oecusse-Ambeno är en exklav som tillhör Timor-Leste."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket land tillhör enklaverna Baarle-Hertog?",
+        "answers":  [
+                        "Nederländerna",
+                        "Luxemburg",
+                        "Tyskland",
+                        "Belgien"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Baarle-Hertog består av belgiska enklaver omgivna av nederländskt territorium."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket hav avgränsas huvudsakligen av havsströmmar i stället för land?",
+        "answers":  [
+                        "Sargassohavet",
+                        "Karibiska havet",
+                        "Arabiska havet",
+                        "Berings hav"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Sargassohavet i Nordatlanten avgränsas av havsströmmar och saknar en vanlig landkust."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "I vilket land ligger den autonoma regionen Gagauzien?",
+        "answers":  [
+                        "Rumänien",
+                        "Bulgarien",
+                        "Ukraina",
+                        "Moldavien"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Gagauzien är en autonom territoriell enhet i Moldavien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket land administrerar Kerguelenöarna?",
+        "answers":  [
+                        "Australien",
+                        "Sydafrika",
+                        "Frankrike",
+                        "Storbritannien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kerguelenöarna ingår i de franska sydterritorierna och administreras av Frankrike."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket land tillhör Rapa Nui, även känt som Påskön?",
+        "answers":  [
+                        "Peru",
+                        "Ecuador",
+                        "Argentina",
+                        "Chile"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Rapa Nui, eller Påskön, är chilenskt territorium i Stilla havet."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket land tillhör ögruppen Sokotra?",
+        "answers":  [
+                        "Oman",
+                        "Somalia",
+                        "Jemen",
+                        "Djibouti"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ögruppen Sokotra är en del av Jemen."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken huvudstad ligger nära sammanflödet mellan Vita Nilen och Blå Nilen?",
+        "answers":  [
+                        "Juba",
+                        "Kairo",
+                        "Khartoum",
+                        "Kampala"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Vita Nilen och Blå Nilen möts vid Khartoum i Sudan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken europeisk huvudstad ligger högst över havet?",
+        "answers":  [
+                        "Madrid",
+                        "Bern",
+                        "Andorra la Vella",
+                        "Sofia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Andorra la Vella ligger omkring 1 000 meter över havet och är Europas högst belägna huvudstad."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket land har territorium på norra, södra, östra och västra halvklotet?",
+        "answers":  [
+                        "Indonesien",
+                        "Ecuador",
+                        "Maldiverna",
+                        "Kiribati"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Kiribatis öar ligger på båda sidor om ekvatorn och 180-gradersmeridianen."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket land innehåller den autonoma republiken Karakalpakstan?",
+        "answers":  [
+                        "Kazakstan",
+                        "Turkmenistan",
+                        "Kirgizistan",
+                        "Uzbekistan"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Karakalpakstan är en autonom republik inom Uzbekistan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket land tillhör exklaven Llívia, som är omgiven av Frankrike?",
+        "answers":  [
+                        "Andorra",
+                        "Portugal",
+                        "Italien",
+                        "Spanien"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Llívia är en spansk exklav omgiven av franskt territorium."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket land tillhör den autonoma och demilitariserade ögruppen Åland?",
+        "answers":  [
+                        "Sverige",
+                        "Estland",
+                        "Norge",
+                        "Finland"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Åland är en autonom och demilitariserad del av Finland."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad heter planeten vi bor på?",
+        "answers":  [
+                        "Mars",
+                        "Jorden",
+                        "Jupiter",
+                        "Månen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vi bor på planeten Jorden."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vilken färg används vanligtvis för hav på kartor?",
+        "answers":  [
+                        "Röd",
+                        "Gul",
+                        "Blå",
+                        "Lila"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Hav och sjöar visas vanligtvis med blått på kartor."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vilket väderstreck är motsatsen till norr?",
+        "answers":  [
+                        "Söder",
+                        "Öster",
+                        "Väster",
+                        "Nordost"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Söder är motsatt väderstreck till norr."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad kallas land som är omgivet av vatten på alla sidor?",
+        "answers":  [
+                        "Dal",
+                        "Berg",
+                        "Halvö",
+                        "Ö"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "En ö är omgiven av vatten på alla sidor."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad kallas ett mycket stort område med saltvatten?",
+        "answers":  [
+                        "Flod",
+                        "Hav",
+                        "Damm",
+                        "Bäck"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ett hav är ett mycket stort område med saltvatten."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "I vilket väderstreck går solen vanligtvis upp?",
+        "answers":  [
+                        "Norr",
+                        "Söder",
+                        "Öster",
+                        "Väster"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Solen går upp ungefär i öster."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vilken är den största världsdelen?",
+        "answers":  [
+                        "Asien",
+                        "Europa",
+                        "Afrika",
+                        "Australien"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Asien är världens största världsdel."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad visar en kompassros på en karta?",
+        "answers":  [
+                        "Temperaturen",
+                        "Avståndet till solen",
+                        "Befolkningen",
+                        "Väderstrecken"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "En kompassros visar bland annat norr, söder, öster och väster."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad kallas ett lågt område mellan berg eller kullar?",
+        "answers":  [
+                        "Platå",
+                        "Dal",
+                        "Ö",
+                        "Kust"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ett lågt område mellan berg eller kullar kallas en dal."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad kallas ett landområde med vatten på tre sidor?",
+        "answers":  [
+                        "Ö",
+                        "Dal",
+                        "Halvö",
+                        "Slätt"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "En halvö har vatten på tre sidor och sitter ihop med fastlandet."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad kallas platsen där en flod börjar?",
+        "answers":  [
+                        "Källa",
+                        "Mynning",
+                        "Delta",
+                        "Kanal"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "En flods början kallas dess källa."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad kallas platsen där en flod rinner ut i havet eller en sjö?",
+        "answers":  [
+                        "Källa",
+                        "Bergspass",
+                        "Platå",
+                        "Mynning"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Platsen där en flod rinner ut kallas mynningen."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad kallas en grupp med många öar?",
+        "answers":  [
+                        "Kontinent",
+                        "Ögrupp",
+                        "Halvö",
+                        "Dal"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "En samling av många öar kallas en ögrupp eller arkipelag."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad berättar skalan på en karta?",
+        "answers":  [
+                        "Hur gammal kartan är",
+                        "Hur varmt området är",
+                        "Förhållandet mellan avstånd på kartan och i verkligheten",
+                        "Hur många länder kartan visar"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Skalan visar hur verkliga avstånd har förminskats på kartan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad heter breddgraden vid 0 grader?",
+        "answers":  [
+                        "Ekvatorn",
+                        "Nollmeridianen",
+                        "Polcirkeln",
+                        "Datumlinjen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ekvatorn ligger på 0 graders bredd."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad heter längdgraden vid 0 grader som går genom Greenwich?",
+        "answers":  [
+                        "Ekvatorn",
+                        "Vändkretsen",
+                        "Datumlinjen",
+                        "Nollmeridianen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Nollmeridianen genom Greenwich är 0 graders längd."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad kallas linjerna på en jordglob som går runt jorden från öster till väster?",
+        "answers":  [
+                        "Längdgrader",
+                        "Breddgrader",
+                        "Tidszoner",
+                        "Höjdkurvor"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Breddgrader går öst-väst och mäter hur långt norr eller söder en plats ligger."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad kallas linjerna som går från Nordpolen till Sydpolen på en jordglob?",
+        "answers":  [
+                        "Breddgrader",
+                        "Höjdkurvor",
+                        "Längdgrader",
+                        "Vändkretsar"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Längdgrader går mellan polerna och används för att mäta position öster eller väster."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad är ett floddelta?",
+        "answers":  [
+                        "Ett område vid flodmynningen där floden ofta delar sig i flera grenar",
+                        "Ett berg där en flod börjar",
+                        "En mycket djup sjö",
+                        "En kanal mellan två hav"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ett delta bildas ofta vid en flodmynning när sediment avsätts och floden delar sig."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Barn",
+        "question":  "Vad visar höjdkurvor på en topografisk karta?",
+        "answers":  [
+                        "Språk",
+                        "Tidszoner",
+                        "Årsnederbörd",
+                        "Höjden och terrängens form"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Höjdkurvor binder samman punkter på samma höjd och visar terrängens form."
+    }
+]

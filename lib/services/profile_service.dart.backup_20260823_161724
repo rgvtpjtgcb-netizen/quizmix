@@ -1,0 +1,50 @@
+import 'package:shared_preferences/shared_preferences.dart';
+
+class ProfileService {
+  static const String xpKey = 'xp';
+  static const String quizzesKey = 'quizzes_completed';
+
+  Future<int> getXp() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getInt(xpKey) ?? 0;
+  }
+
+  Future<void> addXp(int amount) async {
+    final prefs = await SharedPreferences.getInstance();
+    final currentXp = prefs.getInt(xpKey) ?? 0;
+    await prefs.setInt(xpKey, currentXp + amount);
+  }
+
+  Future<int> getCompletedQuizzes() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getInt(quizzesKey) ?? 0;
+  }
+
+  Future<void> quizCompleted() async {
+    final prefs = await SharedPreferences.getInstance();
+    final completed = prefs.getInt(quizzesKey) ?? 0;
+    await prefs.setInt(quizzesKey, completed + 1);
+  }
+
+  Future<void> resetProfile() async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.remove(xpKey);
+    await prefs.remove(quizzesKey);
+  }
+
+  int getLevel(int xp) {
+    return (xp ~/ 500) + 1;
+  }
+
+  int getXpIntoLevel(int xp) {
+    return xp % 500;
+  }
+
+  double getLevelProgress(int xp) {
+    return (xp % 500) / 500;
+  }
+
+  int getXpNeeded(int xp) {
+    return 500 - (xp % 500);
+  }
+}

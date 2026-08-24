@@ -1,0 +1,461 @@
+import 'package:flutter/material.dart';
+
+import '../../services/app_text.dart';
+import '../../services/avatar_service.dart';
+import '../../services/level_service.dart';
+import '../../services/profile_service.dart';
+
+import '../models/game_room.dart';
+import '../models/online_player.dart';
+import '../services/online_service.dart';
+
+import 'room_page.dart';
+
+class LobbyPage extends StatefulWidget {
+  const LobbyPage({super.key});
+
+  @override
+  State<LobbyPage> createState() => _LobbyPageState();
+}
+
+class _LobbyPageState extends State<LobbyPage> {
+  final TextEditingController roomController = TextEditingController();
+
+  OnlineGameMode selectedMode = OnlineGameMode.duel;
+
+  bool blitzMode = false;
+  String category = "Alle";
+  int questionCount = 10;
+
+  String playerName = AppText.get("Spiller", "Player");
+  String avatar = "\u{1F600}";
+  int xp = 0;
+  int level = 1;
+
+  @override
+  void initState() {
+    super.initState();
+    loadPlayer();
+  }
+
+  Future<void> loadPlayer() async {
+    final profile = ProfileService();
+
+    xp = await profile.getXp();
+    level = LevelService.getLevel(xp);
+
+    final avatarId = await AvatarService.getSelectedAvatar();
+    avatar = await AvatarService.getAvatarEmoji(avatarId);
+
+    if (!mounted) return;
+
+    setState(() {});
+  }
+
+  String modeTitle(OnlineGameMode mode) {
+    switch (mode) {
+      case OnlineGameMode.duel:
+        return AppText.get("1 mot 1", "1 vs 1");
+
+      case OnlineGameMode.multiplayer:
+        return "Multiplayer";
+
+      case OnlineGameMode.solo:
+        return AppText.get("Online solo", "Online solo");
+    }
+  }
+
+  String modeDescription(OnlineGameMode mode) {
+    switch (mode) {
+      case OnlineGameMode.duel:
+        return AppText.get(
+          "Direkte duell mellom 2 spillere",
+          "Direct duel between 2 players",
+        );
+
+      case OnlineGameMode.multiplayer:
+        return AppText.get(
+          "Quizrom for 2–8 spillere",
+          "Quiz room for 2–8 players",
+        );
+
+      case OnlineGameMode.solo:
+        return AppText.get(
+          "Spill alene med online-poeng",
+          "Play alone with online scoring",
+        );
+    }
+  }
+
+  IconData modeIcon(OnlineGameMode mode) {
+    switch (mode) {
+      case OnlineGameMode.duel:
+        return Icons.sports_mma;
+
+      case OnlineGameMode.multiplayer:
+        return Icons.groups;
+
+      case OnlineGameMode.solo:
+        return Icons.public;
+    }
+  }
+
+  Future<void> createRoom() async {
+    final player = OnlinePlayer(
+      id: DateTime.now().microsecondsSinceEpoch.toString(),
+      name: playerName,
+      avatar: avatar,
+      xp: xp,
+      level: level,
+    );
+
+    final room = await OnlineService.createRoom(
+      host: player,
+      category: category,
+      questionCount: questionCount,
+      blitzMode: blitzMode,
+      gameMode: selectedMode,
+    );
+
+    if (!mounted) return;
+
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => RoomPage(room: room)),
+    );
+  }
+
+  Future<void> joinRoom() async {
+    final code = roomController.text.trim().toUpperCase();
+
+    if (code.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            AppText.get("Skriv inn en romkode.", "Enter a room code."),
+          ),
+        ),
+      );
+
+      return;
+    }
+
+    final player = OnlinePlayer(
+      id: DateTime.now().microsecondsSinceEpoch.toString(),
+      name: playerName,
+      avatar: avatar,
+      xp: xp,
+      level: level,
+    );
+
+    final joined = await OnlineService.joinRoom(roomCode: code, player: player);
+
+    if (!mounted) return;
+
+    if (!joined) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            AppText.get(
+              "Kunne ikke bli med. Rommet finnes ikke, er fullt eller spillet har startet.",
+              "Could not join. The room does not exist, is full, or the game has started.",
+            ),
+          ),
+        ),
+      );
+
+      return;
+    }
+
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => RoomPage(room: OnlineService.currentRoom!),
+      ),
+    );
+  }
+
+  Widget modeCard(OnlineGameMode mode) {
+    final selected = selectedMode == mode;
+
+    return Card(
+      elevation: selected ? 8 : 2,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(18),
+        side: BorderSide(
+          color: selected
+              ? Theme.of(context).colorScheme.primary
+              : Colors.transparent,
+          width: 3,
+        ),
+      ),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(18),
+        onTap: () {
+          setState(() {
+            selectedMode = mode;
+          });
+        },
+        child: Padding(
+          padding: const EdgeInsets.all(18),
+          child: Row(
+            children: [
+              CircleAvatar(radius: 27, child: Icon(modeIcon(mode), size: 29)),
+              const SizedBox(width: 16),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      modeTitle(mode),
+                      style: const TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(modeDescription(mode)),
+                  ],
+                ),
+              ),
+              if (selected)
+                const Icon(Icons.check_circle, color: Colors.green, size: 28),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text("Online"), centerTitle: true),
+      body: ListView(
+        padding: const EdgeInsets.all(20),
+        children: [
+          Text(
+            AppText.get("Velg spillemodus", "Choose game mode"),
+            style: const TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
+          ),
+
+          const SizedBox(height: 12),
+
+          modeCard(OnlineGameMode.duel),
+          modeCard(OnlineGameMode.multiplayer),
+          modeCard(OnlineGameMode.solo),
+
+          const SizedBox(height: 25),
+
+          Card(
+            elevation: 6,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(20),
+              child: Column(
+                children: [
+                  Text(
+                    modeTitle(selectedMode),
+                    style: const TextStyle(
+                      fontSize: 24,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+
+                  const SizedBox(height: 20),
+
+                  DropdownButtonFormField<String>(
+                    initialValue: category,
+                    decoration: InputDecoration(
+                      labelText: AppText.get("Kategori", "Category"),
+                      border: const OutlineInputBorder(),
+                    ),
+                    items: [
+                      DropdownMenuItem(
+                        value: "Alle",
+                        child: Text(AppText.get("Alle", "All")),
+                      ),
+                      DropdownMenuItem(
+                        value: "Geografi",
+                        child: Text(AppText.get("Geografi", "Geography")),
+                      ),
+                      DropdownMenuItem(
+                        value: "Historie",
+                        child: Text(AppText.get("Historie", "History")),
+                      ),
+                      const DropdownMenuItem(
+                        value: "Sport",
+                        child: Text("Sport"),
+                      ),
+                      DropdownMenuItem(
+                        value: "Musikk",
+                        child: Text(AppText.get("Musikk", "Music")),
+                      ),
+                    ],
+                    onChanged: (value) {
+                      if (value == null) return;
+
+                      setState(() {
+                        category = value;
+                      });
+                    },
+                  ),
+
+                  const SizedBox(height: 20),
+
+                  DropdownButtonFormField<int>(
+                    initialValue: questionCount,
+                    decoration: InputDecoration(
+                      labelText: AppText.get(
+                        "Antall spørsmål",
+                        "Number of questions",
+                      ),
+                      border: const OutlineInputBorder(),
+                    ),
+                    items: const [
+                      DropdownMenuItem(value: 10, child: Text("10")),
+                      DropdownMenuItem(value: 20, child: Text("20")),
+                      DropdownMenuItem(value: 30, child: Text("30")),
+                    ],
+                    onChanged: (value) {
+                      if (value == null) return;
+
+                      setState(() {
+                        questionCount = value;
+                      });
+                    },
+                  ),
+
+                  const SizedBox(height: 10),
+
+                  SwitchListTile(
+                    contentPadding: EdgeInsets.zero,
+                    value: blitzMode,
+                    title: Text(AppText.get("Blitz-modus", "Blitz mode")),
+                    subtitle: Text(
+                      AppText.get(
+                        "Raskere spørsmål og høyere tempo",
+                        "Faster questions and higher pace",
+                      ),
+                    ),
+                    onChanged: (value) {
+                      setState(() {
+                        blitzMode = value;
+                      });
+                    },
+                  ),
+
+                  const SizedBox(height: 15),
+
+                  SizedBox(
+                    width: double.infinity,
+                    height: 58,
+                    child: ElevatedButton.icon(
+                      onPressed: createRoom,
+                      icon: const Icon(Icons.play_arrow),
+                      label: Text(
+                        selectedMode == OnlineGameMode.solo
+                            ? AppText.get(
+                                "Start online solo",
+                                "Start online solo",
+                              )
+                            : AppText.get("Opprett rom", "Create room"),
+                        style: const TextStyle(fontSize: 18),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+
+          if (selectedMode != OnlineGameMode.solo) ...[
+            const SizedBox(height: 30),
+
+            Card(
+              elevation: 6,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(20),
+              ),
+              child: Padding(
+                padding: const EdgeInsets.all(20),
+                child: Column(
+                  children: [
+                    Text(
+                      AppText.get("Bli med i rom", "Join room"),
+                      style: const TextStyle(
+                        fontSize: 24,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+
+                    const SizedBox(height: 20),
+
+                    TextField(
+                      controller: roomController,
+                      textCapitalization: TextCapitalization.characters,
+                      decoration: InputDecoration(
+                        labelText: AppText.get("Romkode", "Room code"),
+                        border: const OutlineInputBorder(),
+                      ),
+                    ),
+
+                    const SizedBox(height: 20),
+
+                    SizedBox(
+                      width: double.infinity,
+                      height: 55,
+                      child: ElevatedButton.icon(
+                        onPressed: joinRoom,
+                        icon: const Icon(Icons.login),
+                        label: Text(
+                          AppText.get("Bli med", "Join"),
+                          style: const TextStyle(fontSize: 18),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ],
+
+          const SizedBox(height: 30),
+
+          Card(
+            color: Colors.blue.shade50,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(20),
+            ),
+            child: const Padding(
+              padding: EdgeInsets.all(20),
+              child: Column(
+                children: [
+                  Icon(Icons.public, size: 40, color: Colors.blue),
+                  SizedBox(height: 10),
+                  Text(
+                    "Quizmix Online",
+                    style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+                  ),
+                  SizedBox(height: 8),
+                  Text(
+                    "1 mot 1 • Multiplayer opptil 8 • Online solo",
+                    textAlign: TextAlign.center,
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  @override
+  void dispose() {
+    roomController.dispose();
+    super.dispose();
+  }
+}

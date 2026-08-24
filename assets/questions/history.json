@@ -1,0 +1,1822 @@
+[
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvem var Norges første konge?",
+        "answers":  [
+                        "Harald Hårfagre",
+                        "Olav Tryggvason",
+                        "Magnus den gode",
+                        "Håkon den gode"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Harald Hårfagre regnes som Norges første konge."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "I hvilket år startet andre verdenskrig?",
+        "answers":  [
+                        "1938",
+                        "1939",
+                        "1940",
+                        "1941"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Andre verdenskrig startet i 1939 da Tyskland invaderte Polen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvem oppdaget Amerika i 1492?",
+        "answers":  [
+                        "Leiv Eiriksson",
+                        "Christopher Columbus",
+                        "Marco Polo",
+                        "Ferdinand Magellan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Christopher Columbus nådde Amerika i 1492."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvilket land bygde pyramidene i Giza?",
+        "answers":  [
+                        "Hellas",
+                        "Persia",
+                        "Egypt",
+                        "Roma"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Pyramidene ble bygget i oldtidens Egypt."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hva het skipet som sank i 1912?",
+        "answers":  [
+                        "Britannic",
+                        "Titanic",
+                        "Lusitania",
+                        "Olympic"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Titanic sank natt til 15. april 1912."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvilken mur falt i 1989?",
+        "answers":  [
+                        "Hadrians mur",
+                        "Berlinmuren",
+                        "Den kinesiske mur",
+                        "Jerikomuren"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Berlinmuren falt i 1989 og markerte slutten på den kalde krigen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvem var den første mannen på månen?",
+        "answers":  [
+                        "Buzz Aldrin",
+                        "Yuri Gagarin",
+                        "Neil Armstrong",
+                        "Alan Shepard"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Neil Armstrong gikk på månen 20. juli 1969."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvilket land invaderte Norge 9. april 1940?",
+        "answers":  [
+                        "Sovjetunionen",
+                        "Storbritannia",
+                        "Tyskland",
+                        "Sverige"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Tyskland invaderte Norge 9. april 1940."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hva het dronningen av Storbritannia som satt lengst på tronen?",
+        "answers":  [
+                        "Victoria",
+                        "Elizabeth II",
+                        "Mary",
+                        "Anne"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Elizabeth II regjerte fra 1952 til 2022."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvem skrev grunnloven på Eidsvoll i 1814?",
+        "answers":  [
+                        "112 representanter",
+                        "Stortinget",
+                        "Kong Karl Johan",
+                        "Harald Hårfagre"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "112 representanter vedtok Grunnloven på Eidsvoll."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den romerske keiseren som ble myrdet i år 44 f.Kr.?",
+        "answers":  [
+                        "Augustus",
+                        "Julius Cæsar",
+                        "Nero",
+                        "Caligula"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Julius Cæsar ble myrdet på Idus Martiae."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket år ble FN opprettet?",
+        "answers":  [
+                        "1943",
+                        "1945",
+                        "1947",
+                        "1950"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "FN ble opprettet i 1945 etter andre verdenskrig."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het skipet Roald Amundsen brukte til Sydpolen?",
+        "answers":  [
+                        "Fram",
+                        "Gjøa",
+                        "Maud",
+                        "Endurance"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Fram ble brukt på ekspedisjonen til Sydpolen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket år gikk Norge ut av unionen med Sverige?",
+        "answers":  [
+                        "1814",
+                        "1885",
+                        "1905",
+                        "1914"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Unionen med Sverige ble oppløst i 1905."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvem ledet Sovjetunionen under store deler av andre verdenskrig?",
+        "answers":  [
+                        "Lenin",
+                        "Stalin",
+                        "Khrusjtsjov",
+                        "Gorbatsjov"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Josef Stalin ledet Sovjetunionen under krigen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket land var vikingene opprinnelig fra?",
+        "answers":  [
+                        "Danmark, Norge og Sverige",
+                        "Island",
+                        "Finland",
+                        "Tyskland"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Vikingene kom fra dagens Norge, Sverige og Danmark."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den første romerske keiseren?",
+        "answers":  [
+                        "Julius Cæsar",
+                        "Augustus",
+                        "Nero",
+                        "Trajan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Augustus var Romerrikets første keiser."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket år ble Bastillen stormet?",
+        "answers":  [
+                        "1776",
+                        "1789",
+                        "1812",
+                        "1848"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Stormingen av Bastillen i 1789 startet den franske revolusjonen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket skip seilte Charles Darwin med?",
+        "answers":  [
+                        "Beagle",
+                        "Victory",
+                        "Endeavour",
+                        "Discovery"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Darwin seilte med HMS Beagle."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den første presidenten i USA?",
+        "answers":  [
+                        "Thomas Jefferson",
+                        "George Washington",
+                        "John Adams",
+                        "Abraham Lincoln"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "George Washington var USAs første president."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "I hvilket år falt Konstantinopel?",
+        "answers":  [
+                        "1453",
+                        "1492",
+                        "1415",
+                        "1517"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Konstantinopel falt til osmanerne i 1453."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het den egyptiske dronningen som hadde forhold til Julius Cæsar?",
+        "answers":  [
+                        "Nefertiti",
+                        "Hatshepsut",
+                        "Cleopatra",
+                        "Meritaten"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Cleopatra VII var den siste aktive faraoen i Egypt."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem ledet Frankrike under slaget ved Waterloo?",
+        "answers":  [
+                        "Ludvig XVI",
+                        "Napoleon Bonaparte",
+                        "Charles de Gaulle",
+                        "Robespierre"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Napoleon tapte slaget ved Waterloo i 1815."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het avtalen som avsluttet første verdenskrig med Tyskland?",
+        "answers":  [
+                        "Versaillestraktaten",
+                        "Wienerkongressen",
+                        "Parisavtalen",
+                        "Yaltaavtalen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Versaillestraktaten ble undertegnet i 1919."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket år ble Romerriket delt i et østlig og et vestlig rike?",
+        "answers":  [
+                        "395",
+                        "410",
+                        "476",
+                        "527"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Romerriket ble permanent delt i år 395."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvilket skip brukte Roald Amundsen da han seilte gjennom Nordvestpassasjen?",
+        "answers":  [
+                        "Fram",
+                        "Gjøa",
+                        "Maud",
+                        "Endurance"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Roald Amundsen gjennomførte ferden med Gjøa mellom 1903 og 1906."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hva heter Norges nasjonaldag?",
+        "answers":  [
+                        "7. juni",
+                        "17. mai",
+                        "8. mai",
+                        "23. juni"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "17. mai markerer vedtaket av Grunnloven i 1814."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvilken by ble delt av Berlinmuren?",
+        "answers":  [
+                        "München",
+                        "Berlin",
+                        "Hamburg",
+                        "Leipzig"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Berlin var delt mellom Øst- og Vest-Berlin fra 1961 til 1989."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hva het det berømte passasjerskipet som sank på sin jomfrutur?",
+        "answers":  [
+                        "Titanic",
+                        "Britannic",
+                        "Queen Mary",
+                        "Olympic"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Titanic sank i Atlanterhavet i 1912."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvem var den første kvinnen som fikk to Nobelpriser?",
+        "answers":  [
+                        "Marie Curie",
+                        "Rosalind Franklin",
+                        "Ada Lovelace",
+                        "Florence Nightingale"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Marie Curie fikk Nobelprisen i både fysikk og kjemi."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den engelske kongen som hadde seks koner?",
+        "answers":  [
+                        "Henrik VII",
+                        "Henrik VIII",
+                        "Richard III",
+                        "Edvard VI"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Henrik VIII er kjent for sine seks ekteskap."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvem ledet den indiske uavhengighetsbevegelsen med ikke-vold?",
+        "answers":  [
+                        "Jawaharlal Nehru",
+                        "Mahatma Gandhi",
+                        "Indira Gandhi",
+                        "Subhas Chandra Bose"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mahatma Gandhi ble et symbol på fredelig motstand."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "I hvilket år ble Berlinmuren bygget?",
+        "answers":  [
+                        "1949",
+                        "1956",
+                        "1961",
+                        "1968"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Berlinmuren ble reist i 1961."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het vikingen som grunnla bosetning på Grønland?",
+        "answers":  [
+                        "Leiv Eiriksson",
+                        "Erik Raude",
+                        "Harald Hardråde",
+                        "Olav den hellige"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Erik Raude grunnla de første norrøne bosetningene på Grønland."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvem var britisk statsminister under store deler av andre verdenskrig?",
+        "answers":  [
+                        "Neville Chamberlain",
+                        "Winston Churchill",
+                        "Clement Attlee",
+                        "Margaret Thatcher"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Winston Churchill ledet Storbritannia fra 1940."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilken norsk konge falt i slaget på Stiklestad?",
+        "answers":  [
+                        "Olav den hellige",
+                        "Harald Hårfagre",
+                        "Magnus Lagabøte",
+                        "Håkon Håkonsson"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Olav Haraldsson falt ved Stiklestad i 1030."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het romernes arena for gladiatorkamper i Roma?",
+        "answers":  [
+                        "Pantheon",
+                        "Forum Romanum",
+                        "Colosseum",
+                        "Circus Maximus"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Colosseum er verdens mest kjente amfiteater."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilken hendelse startet første verdenskrig?",
+        "answers":  [
+                        "Bombingen av London",
+                        "Attentatet i Sarajevo",
+                        "Den russiske revolusjonen",
+                        "Invasjonen av Polen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Attentatet på erkehertug Franz Ferdinand i 1914 utløste krigen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den norske motstandsorganisasjonen under andre verdenskrig?",
+        "answers":  [
+                        "Milorg",
+                        "Gestapo",
+                        "NATO",
+                        "Quisling"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Milorg var den største militære motstandsorganisasjonen i Norge."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvem var Sovjetunionens siste leder?",
+        "answers":  [
+                        "Josef Stalin",
+                        "Leonid Bresjnev",
+                        "Mikhail Gorbatsjov",
+                        "Vladimir Lenin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Mikhail Gorbatsjov var Sovjetunionens siste leder."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het den engelske seieren over den spanske armadaen i 1588?",
+        "answers":  [
+                        "Slaget ved Trafalgar",
+                        "Nederlaget til den spanske armada",
+                        "Slaget ved Hastings",
+                        "Hundreårskrigen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Den spanske armada ble slått tilbake i 1588."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken avtale delte Tyskland etter andre verdenskrig?",
+        "answers":  [
+                        "Versaillestraktaten",
+                        "Potsdamavtalen",
+                        "Schengenavtalen",
+                        "Roma-traktaten"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Potsdamkonferansen la grunnlaget for delingen av Tyskland."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het den bysantinske keiseren da Konstantinopel falt?",
+        "answers":  [
+                        "Justinian I",
+                        "Konstantin XI",
+                        "Theodosius I",
+                        "Alexios I"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Konstantin XI var den siste bysantinske keiseren."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem grunnla Mongolriket?",
+        "answers":  [
+                        "Kublai Khan",
+                        "Djengis Khan",
+                        "Attila",
+                        "Tamerlan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Djengis Khan samlet de mongolske stammene og grunnla Mongolriket."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "I hvilket år ble Magna Carta undertegnet?",
+        "answers":  [
+                        "1066",
+                        "1215",
+                        "1314",
+                        "1415"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Magna Carta ble undertegnet i England i 1215."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket slag i 1066 endret Englands historie?",
+        "answers":  [
+                        "Slaget ved Waterloo",
+                        "Slaget ved Hastings",
+                        "Slaget ved Agincourt",
+                        "Slaget ved Crécy"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vilhelm Erobreren vant slaget ved Hastings i 1066."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het den første kinesiske keiseren?",
+        "answers":  [
+                        "Qin Shi Huang",
+                        "Kublai Khan",
+                        "Sun Yat-sen",
+                        "Mao Zedong"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Qin Shi Huang samlet Kina til ett rike."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem ledet Sør-Afrika fram til demokratiske valg i 1994 etter apartheid?",
+        "answers":  [
+                        "Nelson Mandela",
+                        "Desmond Tutu",
+                        "F.W. de Klerk",
+                        "Begge Mandela og de Klerk spilte avgjørende roller"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Nelson Mandela og president F.W. de Klerk samarbeidet om overgangen til demokrati."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het den norske erkebiskopen som ledet motstanden mot reformasjonen?",
+        "answers":  [
+                        "Olav Engelbrektsson",
+                        "Absalon Pederssøn",
+                        "Hans Egede",
+                        "Peder Claussøn Friis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Olav Engelbrektsson var den siste katolske erkebiskopen i Norge."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket år ble Sovjetunionen oppløst?",
+        "answers":  [
+                        "1989",
+                        "1990",
+                        "1991",
+                        "1992"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Sovjetunionen ble formelt oppløst i 1991."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvem var den første keiseren i Frankrike?",
+        "answers":  [
+                        "Ludvig XIV",
+                        "Napoleon Bonaparte",
+                        "Karl den store",
+                        "Filip II"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Napoleon Bonaparte ble keiser av Frankrike i 1804."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hva het den norske politikeren som ledet Nasjonal Samling under andre verdenskrig?",
+        "answers":  [
+                        "Johan Nygaardsvold",
+                        "Vidkun Quisling",
+                        "Einar Gerhardsen",
+                        "Haakon Lie"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vidkun Quisling samarbeidet med den tyske okkupasjonsmakten."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvilket land var hjemlandet til samuraiene?",
+        "answers":  [
+                        "Kina",
+                        "Japan",
+                        "Mongolia",
+                        "Sør-Korea"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Samuraiene var den militære adelsklassen i Japan."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hva het den første romferden med mennesker om bord?",
+        "answers":  [
+                        "Apollo 11",
+                        "Vostok 1",
+                        "Mercury-Atlas 6",
+                        "Sputnik 1"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Yuri Gagarin fløy med Vostok 1 i 1961."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvem var den første kvinnelige statsministeren i Storbritannia?",
+        "answers":  [
+                        "Theresa May",
+                        "Margaret Thatcher",
+                        "Liz Truss",
+                        "Angela Merkel"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Margaret Thatcher var statsminister fra 1979 til 1990."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket år ble NATO opprettet?",
+        "answers":  [
+                        "1945",
+                        "1949",
+                        "1955",
+                        "1961"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "NATO ble grunnlagt i 1949."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het skipet til Ferdinand Magellan på jordomseilingen?",
+        "answers":  [
+                        "Victoria",
+                        "Santa Maria",
+                        "Endeavour",
+                        "Golden Hind"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Victoria var det eneste skipet som fullførte jordomseilingen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilken norsk konge regjerte under unionsoppløsningen i 1905?",
+        "answers":  [
+                        "Haakon VII",
+                        "Oscar II",
+                        "Olav V",
+                        "Harald V"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Oscar II var konge av Sverige og Norge frem til unionsoppløsningen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den første norske kongen etter unionsoppløsningen?",
+        "answers":  [
+                        "Olav V",
+                        "Harald V",
+                        "Haakon VII",
+                        "Carl XV"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Haakon VII ble valgt til konge i 1905."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilken by var hovedstad i Østromerriket?",
+        "answers":  [
+                        "Roma",
+                        "Athen",
+                        "Konstantinopel",
+                        "Alexandria"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Konstantinopel var hovedstaden i Det bysantinske riket."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvem var den første tsaren i Russland?",
+        "answers":  [
+                        "Peter den store",
+                        "Ivan den grusomme",
+                        "Nikolaj II",
+                        "Aleksander I"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ivan IV (\u0027den grusomme\u0027) var den første som tok tittelen tsar."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den første engelske kolonien i Nord-Amerika?",
+        "answers":  [
+                        "Jamestown",
+                        "Boston",
+                        "Plymouth",
+                        "New York"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jamestown ble grunnlagt i 1607."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket år ble den amerikanske uavhengighetserklæringen undertegnet?",
+        "answers":  [
+                        "1776",
+                        "1783",
+                        "1789",
+                        "1812"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Uavhengighetserklæringen ble vedtatt 4. juli 1776."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den siste russiske tsaren?",
+        "answers":  [
+                        "Peter den store",
+                        "Aleksander III",
+                        "Nikolaj II",
+                        "Ivan IV"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Nikolaj II ble avsatt under revolusjonen i 1917."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket år ble den franske revolusjonen innledet?",
+        "answers":  [
+                        "1776",
+                        "1789",
+                        "1799",
+                        "1815"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Den franske revolusjonen startet i 1789."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem ledet normannerne i slaget ved Hastings?",
+        "answers":  [
+                        "Richard Løvehjerte",
+                        "Vilhelm Erobreren",
+                        "Henrik VIII",
+                        "Harald Hardråde"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vilhelm Erobreren vant slaget ved Hastings i 1066."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het hovedstaden i Inkariket?",
+        "answers":  [
+                        "Machu Picchu",
+                        "Cusco",
+                        "Lima",
+                        "Quito"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Cusco var hovedstaden i Inkariket."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken romersk keiser gjorde kristendommen lovlig?",
+        "answers":  [
+                        "Nero",
+                        "Konstantin den store",
+                        "Augustus",
+                        "Trajan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Milano-ediktet i 313 ble utstedt av Konstantin den store."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het den portugisiske sjøfareren som fant sjøveien til India?",
+        "answers":  [
+                        "Vasco da Gama",
+                        "Bartolomeu Dias",
+                        "Magellan",
+                        "Cabral"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Vasco da Gama nådde India sjøveien i 1498."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken norsk konge grunnla Oslo ifølge tradisjonen?",
+        "answers":  [
+                        "Harald Hardråde",
+                        "Olav Tryggvason",
+                        "Magnus Lagabøte",
+                        "Sverre Sigurdsson"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Harald Hardråde regnes tradisjonelt som Oslos grunnlegger rundt 1050."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket år ble den amerikanske borgerkrigen avsluttet?",
+        "answers":  [
+                        "1863",
+                        "1865",
+                        "1867",
+                        "1870"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Borgerkrigen tok slutt i 1865."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het dronningen som regjerte under den engelske gullalderen på 1500-tallet?",
+        "answers":  [
+                        "Elizabeth I",
+                        "Victoria",
+                        "Mary I",
+                        "Anne"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Elizabeth I regjerte fra 1558 til 1603."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken fredsavtale avsluttet trettiårskrigen?",
+        "answers":  [
+                        "Westfalenfreden",
+                        "Versaillestraktaten",
+                        "Wienerkongressen",
+                        "Utrecht-traktaten"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Westfalenfreden i 1648 avsluttet trettiårskrigen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem var farao da Tutankhamon levde?",
+        "answers":  [
+                        "Ramses II",
+                        "Tutankhamon",
+                        "Akhenaton",
+                        "Khufu"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tutankhamon var selv farao i Egypt."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het den første europeeren som nådde India sjøveien fra Europa?",
+        "answers":  [
+                        "Christopher Columbus",
+                        "Vasco da Gama",
+                        "Ferdinand Magellan",
+                        "James Cook"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vasco da Gama nådde India i 1498."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvilket år ble Norge medlem av FN?",
+        "answers":  [
+                        "1945",
+                        "1947",
+                        "1949",
+                        "1952"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Norge var et av de opprinnelige medlemslandene da FN ble opprettet i 1945."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvem var USAs president under den amerikanske borgerkrigen?",
+        "answers":  [
+                        "George Washington",
+                        "Abraham Lincoln",
+                        "Theodore Roosevelt",
+                        "Ulysses S. Grant"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Abraham Lincoln var president fra 1861 til 1865."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvilket skip seilte Leiv Eiriksson med til Vinland?",
+        "answers":  [
+                        "Knarr",
+                        "Drakkar",
+                        "Det er ikke kjent",
+                        "Fram"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kildene oppgir ikke navnet på skipet."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hva het den første romerske republikken sitt øverste embete?",
+        "answers":  [
+                        "Konsul",
+                        "Keiser",
+                        "Prefekt",
+                        "Senator"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Republikken ble ledet av to konsuler."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Hvilket år ble den norske Grunnloven vedtatt?",
+        "answers":  [
+                        "1812",
+                        "1814",
+                        "1818",
+                        "1821"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Grunnloven ble vedtatt 17. mai 1814."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den siste faraoen i Egypt?",
+        "answers":  [
+                        "Ramses II",
+                        "Cleopatra VII",
+                        "Tutankhamon",
+                        "Akhenaton"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Cleopatra VII regnes som den siste aktive faraoen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket år ble den første moderne olympiaden arrangert?",
+        "answers":  [
+                        "1896",
+                        "1900",
+                        "1904",
+                        "1912"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "De første moderne olympiske leker ble arrangert i Athen i 1896."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilken norsk konge ble kjent som \u0027Magnus Lagabøte\u0027?",
+        "answers":  [
+                        "Magnus VI",
+                        "Magnus den gode",
+                        "Magnus Barfot",
+                        "Magnus Erlingsson"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Magnus VI fikk tilnavnet Lagabøte på grunn av lovreformene sine."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den italienske kunstneren som malte taket i Det sixtinske kapell?",
+        "answers":  [
+                        "Leonardo da Vinci",
+                        "Michelangelo",
+                        "Raphael",
+                        "Donatello"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Michelangelo malte taket mellom 1508 og 1512."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket år ble den russiske revolusjonen gjennomført?",
+        "answers":  [
+                        "1905",
+                        "1914",
+                        "1917",
+                        "1922"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Den russiske revolusjonen fant sted i 1917."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den første norske statsministeren etter 1905?",
+        "answers":  [
+                        "Christian Michelsen",
+                        "Johan Sverdrup",
+                        "Einar Gerhardsen",
+                        "Otto Blehr"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Christian Michelsen ledet regjeringen ved unionsoppløsningen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilken sjøfarer var den første som seilte rundt Afrika?",
+        "answers":  [
+                        "Bartolomeu Dias",
+                        "Vasco da Gama",
+                        "Magellan",
+                        "Cabral"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bartolomeu Dias rundet Kapp det gode håp i 1488."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket land startet reformasjonen med Martin Luther?",
+        "answers":  [
+                        "Frankrike",
+                        "England",
+                        "Tyskland",
+                        "Italia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Martin Luther virket i det som i dag er Tyskland."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hva het den første europeiske bosetningen i Amerika grunnlagt av vikinger?",
+        "answers":  [
+                        "Vinland",
+                        "L\u0027Anse aux Meadows",
+                        "Grønland",
+                        "Markland"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "L\u0027Anse aux Meadows på Newfoundland er den eneste bekreftede norrøne bosetningen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Hvilket år ble EU opprettet?",
+        "answers":  [
+                        "1989",
+                        "1991",
+                        "1993",
+                        "1995"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "EU ble opprettet gjennom Maastricht-traktaten i 1993."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het slaget der Napoleon led sitt endelige nederlag?",
+        "answers":  [
+                        "Austerlitz",
+                        "Borodino",
+                        "Waterloo",
+                        "Leipzig"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Napoleon tapte ved Waterloo i 1815."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem grunnla Perserriket?",
+        "answers":  [
+                        "Dareios I",
+                        "Kyros den store",
+                        "Xerxes I",
+                        "Artaxerxes I"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kyros den store grunnla Akamenide-riket."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het fredsavtalen som avsluttet Napoleonskrigene?",
+        "answers":  [
+                        "Versaillestraktaten",
+                        "Wienerkongressen",
+                        "Westfalenfreden",
+                        "Paristraktaten"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Wienerkongressen (1814–1815) omorganiserte Europa etter Napoleonskrigene."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem var den første romerske keiseren som gjorde kristendommen til statsreligion?",
+        "answers":  [
+                        "Konstantin den store",
+                        "Theodosius I",
+                        "Justinian I",
+                        "Augustus"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Theodosius I gjorde kristendommen til statsreligion i 380."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken norsk by ble grunnlagt av Olav Kyrre?",
+        "answers":  [
+                        "Oslo",
+                        "Trondheim",
+                        "Bergen",
+                        "Stavanger"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Olav Kyrre regnes som grunnleggeren av Bergen i 1070."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het den greske historikeren som ofte kalles \u0027historiens far\u0027?",
+        "answers":  [
+                        "Thukydid",
+                        "Herodot",
+                        "Platon",
+                        "Sokrates"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Herodot regnes tradisjonelt som historiens far."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "I hvilket år falt Vestromerriket?",
+        "answers":  [
+                        "395",
+                        "410",
+                        "476",
+                        "527"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Vestromerriket falt i år 476."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem ledet ekspedisjonen som først nådde Sydpolen?",
+        "answers":  [
+                        "Robert Falcon Scott",
+                        "Roald Amundsen",
+                        "Ernest Shackleton",
+                        "Fridtjof Nansen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Roald Amundsen nådde Sydpolen 14. desember 1911."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva het den første kinesiske dynastiet som samlet Kina?",
+        "answers":  [
+                        "Han",
+                        "Tang",
+                        "Qin",
+                        "Ming"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Qin-dynastiet samlet Kina i 221 f.Kr."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken avtale avsluttet den kalde krigen?",
+        "answers":  [
+                        "Det finnes ingen enkelt avtale",
+                        "Versaillestraktaten",
+                        "Maastricht-traktaten",
+                        "Helsinkiavtalen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Den kalde krigen tok slutt gradvis og ble ikke avsluttet med én formell fredsavtale."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken fredsavtale avsluttet trettiårskrigen i 1648?",
+        "answers":  [
+                        "Freden i Utrecht",
+                        "Westfalenfreden",
+                        "Freden i Augsburg",
+                        "Freden i Tilsit"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Westfalenfreden i 1648 avsluttet trettiårskrigen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken hendelse i 1618 regnes som en utløsende faktor for trettiårskrigen?",
+        "answers":  [
+                        "Stormingen av Bastillen",
+                        "Slaget ved Lepanto",
+                        "Defenestrasjonen i Praha",
+                        "Boston Tea Party"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Defenestrasjonen i Praha i 1618 bidro til å utløse trettiårskrigen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "I hvilket slag i 1071 led Det bysantinske riket et stort nederlag mot seldsjukkene?",
+        "answers":  [
+                        "Manzikert",
+                        "Hastings",
+                        "Tours",
+                        "Nikopolis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bysantinerne ble beseiret av seldsjukkene ved Manzikert i 1071."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket sjøslag i 1571 endte med seier for Den hellige liga over den osmanske flåten?",
+        "answers":  [
+                        "Trafalgar",
+                        "Salamis",
+                        "Jyllandsslaget",
+                        "Lepanto"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Den hellige liga beseiret den osmanske flåten ved Lepanto i 1571."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken fransk konge utstedte Nantes-ediktet i 1598?",
+        "answers":  [
+                        "Ludvig XIV",
+                        "Henrik IV",
+                        "Frans I",
+                        "Karl IX"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Henrik IV utstedte Nantes-ediktet og ga franske protestanter betydelige rettigheter."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken engelsk konge beseglet Magna Carta i 1215?",
+        "answers":  [
+                        "Henrik II",
+                        "Richard Løvehjerte",
+                        "Johan",
+                        "Edvard I"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kong Johan beseglet Magna Carta ved Runnymede i 1215."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken østerriksk statsmann var en sentral arkitekt bak Wienerkongressen?",
+        "answers":  [
+                        "Klemens von Metternich",
+                        "Otto von Bismarck",
+                        "Talleyrand",
+                        "Giuseppe Mazzini"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Klemens von Metternich var en av de viktigste skikkelsene ved Wienerkongressen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "I hvilket år begynte Meiji-restaurasjonen i Japan?",
+        "answers":  [
+                        "1853",
+                        "1877",
+                        "1894",
+                        "1868"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Meiji-restaurasjonen startet i 1868 og gjenopprettet keiserlig styre."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hva ble indiske soldater i Det britiske ostindiske kompaniets hærer ofte kalt?",
+        "answers":  [
+                        "Janitsjarer",
+                        "Sepoyer",
+                        "Husarer",
+                        "Kosakker"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "De indiske soldatene ble ofte kalt sepoyer og sto sentralt i opprøret i 1857."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem ledet frankerne i slaget ved Tours i 732?",
+        "answers":  [
+                        "Karl den store",
+                        "Klodvig I",
+                        "Karl Martell",
+                        "Pipin den lille"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Karl Martell ledet frankerne i slaget ved Tours."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Under hvilken bysantinsk keiser ble Hagia Sofia fullført i 537?",
+        "answers":  [
+                        "Justinian I",
+                        "Konstantin XI",
+                        "Herakleios",
+                        "Basileios II"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hagia Sofia ble fullført under keiser Justinian I i 537."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken osmansk sultan erobret Konstantinopel i 1453?",
+        "answers":  [
+                        "Süleyman I",
+                        "Selim I",
+                        "Murad II",
+                        "Mehmed II"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Mehmed II erobret Konstantinopel i 1453."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket kongepar kom til makten i England etter den ærerike revolusjonen i 1688?",
+        "answers":  [
+                        "Henrik VIII og Katarina",
+                        "Vilhelm III og Maria II",
+                        "Georg I og Sofia",
+                        "Karl II og Katarina"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vilhelm III og Maria II overtok tronen etter den ærerike revolusjonen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilke to europeiske riker delte innflytelsessfærer utenfor Europa gjennom Tordesillas-traktaten i 1494?",
+        "answers":  [
+                        "England og Frankrike",
+                        "Frankrike og Nederland",
+                        "Spania og Portugal",
+                        "Portugal og England"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Tordesillas-traktaten delte nye innflytelsessfærer mellom Spania og Portugal."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilke to stormakter var Napoleons hovedmotstandere ved Austerlitz i 1805?",
+        "answers":  [
+                        "Storbritannia og Preussen",
+                        "Spania og Portugal",
+                        "Preussen og Sverige",
+                        "Russland og Østerrike"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Napoleon beseiret en kombinert russisk-østerriksk hær ved Austerlitz."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket oldtidsrike forbindes med lovsamlingen til Hammurabi?",
+        "answers":  [
+                        "Babylon",
+                        "Assyria",
+                        "Perserriket",
+                        "Makedonia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hammurabi var konge av Babylon og er kjent for sin lovsamling."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken avtale i januar 1814 bestemte at Danmark skulle avstå Norge til Sverige?",
+        "answers":  [
+                        "Mossekonvensjonen",
+                        "Roskilde-freden",
+                        "Kielfreden",
+                        "Freden i Brömsebro"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kielfreden i januar 1814 innebar at Danmark skulle avstå Norge til Sverige."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken dronning var den sentrale drivkraften bak etableringen av Kalmarunionen i 1397?",
+        "answers":  [
+                        "Kristina av Sverige",
+                        "Margrete I",
+                        "Blanka av Namur",
+                        "Sofia av Mecklenburg"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Margrete I samlet Danmark, Norge og Sverige under Kalmarunionen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken norsk konge falt i slaget på Stiklestad i 1030?",
+        "answers":  [
+                        "Harald Hardråde",
+                        "Håkon den gode",
+                        "Olav Tryggvason",
+                        "Olav Haraldsson"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Olav Haraldsson, senere kjent som Olav den hellige, falt på Stiklestad i 1030."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken fredsavtale fra 1713 var en sentral del av avslutningen på den spanske arvefølgekrigen?",
+        "answers":  [
+                        "Freden i Paris",
+                        "Westfalenfreden",
+                        "Freden i Utrecht",
+                        "Freden i Aachen"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Freden i Utrecht i 1713 var en sentral del av fredsoppgjøret etter den spanske arvefølgekrigen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hva kalte man sjøfarere fra Norden som levde for over tusen år siden?",
+        "answers":  [
+                        "Cowboyer",
+                        "Vikinger",
+                        "Samuraier",
+                        "Astronauter"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vikingene levde i Norden i vikingtiden."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hva brukte riddere på hodet for å beskytte seg?",
+        "answers":  [
+                        "Solbriller",
+                        "Krone",
+                        "Hjelm",
+                        "Skjerf"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Riddere brukte hjelmer som en del av rustningen."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hvilket gammelt folk bygde de store pyramidene i Egypt?",
+        "answers":  [
+                        "Egypterne",
+                        "Vikingene",
+                        "Romerne",
+                        "Aztekerne"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "De store pyramidene ble bygget i oldtidens Egypt."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hva brukte folk ofte til å lyse opp rom før elektriske lyspærer?",
+        "answers":  [
+                        "Mobiltelefoner",
+                        "Fjernsyn",
+                        "Lommelykter",
+                        "Stearinlys"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Lys og oljelamper ble brukt lenge før elektrisk belysning."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hva kalles en stor gammel bygning der en konge eller dronning kan bo?",
+        "answers":  [
+                        "Fabrikk",
+                        "Slott",
+                        "Garasje",
+                        "Stasjon"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Konger og dronninger har ofte bodd i slott."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hva heter en person som styrer et kongerike og er mann?",
+        "answers":  [
+                        "Pilot",
+                        "Doktor",
+                        "Konge",
+                        "Baker"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "En mannlig hersker over et kongerike kalles en konge."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hvilken by var sentrum i Romerriket?",
+        "answers":  [
+                        "Athen",
+                        "Roma",
+                        "Paris",
+                        "London"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Roma var hovedbyen og sentrum i Romerriket."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hvilke tre land forbindes særlig med vikingenes hjemland?",
+        "answers":  [
+                        "Norge, Sverige og Danmark",
+                        "Spania, Italia og Hellas",
+                        "USA, Canada og Mexico",
+                        "India, Kina og Japan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Vikingtiden forbindes særlig med Norge, Sverige og Danmark."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hva kalles skriftsystemet som gamle egyptere brukte på monumenter og graver?",
+        "answers":  [
+                        "Morsekode",
+                        "Blindeskrift",
+                        "Hieroglyfer",
+                        "Runer"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "De gamle egypterne brukte hieroglyfer."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hvem var det første mennesket som gikk på månen?",
+        "answers":  [
+                        "Jurij Gagarin",
+                        "Buzz Aldrin",
+                        "John Glenn",
+                        "Neil Armstrong"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Neil Armstrong gikk på månen under Apollo 11 i 1969."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hva heter stedet i Norge der Grunnloven ble vedtatt i 1814?",
+        "answers":  [
+                        "Bergen",
+                        "Eidsvoll",
+                        "Trondheim",
+                        "Tromsø"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Den norske Grunnloven ble vedtatt på Eidsvoll i 1814."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hvem forbindes med oppfinnelsen av trykkpressen med bevegelige metalltyper i Europa på 1400-tallet?",
+        "answers":  [
+                        "Johannes Gutenberg",
+                        "Isaac Newton",
+                        "Galileo Galilei",
+                        "James Watt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Johannes Gutenberg forbindes med utviklingen av den europeiske trykkpressen med bevegelige metalltyper."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hva var et langskip?",
+        "answers":  [
+                        "En romersk vei",
+                        "Et middelalderslott",
+                        "Et vikingskip",
+                        "En egyptisk grav"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Langskip var raske skip som ble brukt av vikinger."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "I hvilket år ble den norske Grunnloven vedtatt?",
+        "answers":  [
+                        "1776",
+                        "1789",
+                        "1814",
+                        "1905"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Grunnloven ble vedtatt 17. mai 1814."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "I hvilket år begynte den franske revolusjonen?",
+        "answers":  [
+                        "1776",
+                        "1789",
+                        "1815",
+                        "1848"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Den franske revolusjonen begynte i 1789."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "I hvilket land startet den industrielle revolusjonen først?",
+        "answers":  [
+                        "Storbritannia",
+                        "Frankrike",
+                        "USA",
+                        "Japan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Den industrielle revolusjonen startet i Storbritannia på 1700-tallet."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hvilken reformator forbindes med de 95 tesene fra 1517?",
+        "answers":  [
+                        "Galileo Galilei",
+                        "Leonardo da Vinci",
+                        "Christopher Columbus",
+                        "Martin Luther"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Martin Luther offentliggjorde de 95 tesene i 1517."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "I hvilket år sluttet første verdenskrig?",
+        "answers":  [
+                        "1914",
+                        "1916",
+                        "1918",
+                        "1920"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Første verdenskrig sluttet i 1918."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hva heter dokumentet fra 1215 som begrenset den engelske kongens makt?",
+        "answers":  [
+                        "Domesday Book",
+                        "Magna Carta",
+                        "Bill of Rights",
+                        "Mayflower Compact"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Magna Carta ble beseglet i England i 1215."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Hvem ble den første romerske keiseren?",
+        "answers":  [
+                        "Augustus",
+                        "Julius Cæsar",
+                        "Nero",
+                        "Marcus Aurelius"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Augustus regnes som Romerrikets første keiser."
+    }
+]

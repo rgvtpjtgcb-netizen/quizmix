@@ -1,0 +1,227 @@
+﻿import 'package:flutter/material.dart';
+
+import '../services/avatar_service.dart';
+import '../services/coin_service.dart';
+import '../services/developer_service.dart';
+import '../services/level_service.dart';
+import '../services/profile_service.dart';
+
+import '../theme/quiz_colors.dart';
+
+import '../widgets/coin_counter.dart';
+import '../widgets/developer_menu.dart';
+import '../widgets/home_menu.dart';
+import '../widgets/profile_card.dart';
+
+import '../online/pages/lobby_page.dart';
+
+class HomePage extends StatefulWidget {
+  const HomePage({super.key});
+
+  @override
+  State<HomePage> createState() =>
+      _HomePageState();
+}
+
+class _HomePageState
+    extends State<HomePage> {
+  int xp = 0;
+  int quizzes = 0;
+  int coins = 0;
+
+  String avatar = "ðŸ˜€";
+
+  bool developerMode = false;
+  int logoTaps = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    loadProfile();
+  }
+
+  Future<void> loadProfile() async {
+    final profile = ProfileService();
+
+    xp = await profile.getXp();
+    quizzes =
+        await profile.getCompletedQuizzes();
+    coins = await CoinService().getCoins();
+
+    developerMode =
+        await DeveloperService.isEnabled();
+
+    final avatarId =
+        await AvatarService.getSelectedAvatar();
+
+    const avatars = {
+      "default": "ðŸ˜€",
+      "cool": "ðŸ˜Ž",
+      "robot": "ðŸ¤–",
+      "king": "ðŸ‘‘",
+      "dragon": "ðŸ‰",
+      "ghost": "ðŸ‘»",
+      "fox": "ðŸ¦Š",
+      "panda": "ðŸ¼",
+    };
+
+    avatar = avatars[avatarId] ?? "ðŸ˜€";
+
+    if (!context.mounted) return;
+
+    setState(() {});
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        centerTitle: true,
+        elevation: 0,
+        title: const SizedBox.shrink(),
+        actions: const [
+          Padding(
+            padding: EdgeInsets.only(
+              right: 12,
+            ),
+            child: CoinCounter(),
+          ),
+        ],
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(20),
+        children: [
+          Center(
+            child: GestureDetector(
+              onTap: () async {
+                logoTaps++;
+
+                if (logoTaps >= 10) {
+                  logoTaps = 0;
+
+                  await DeveloperService.toggle();
+
+                  developerMode =
+                      await DeveloperService
+                          .isEnabled();
+
+                  if (!context.mounted) return;
+
+                  setState(() {});
+
+                  ScaffoldMessenger.of(
+                    context,
+                  ).showSnackBar(
+                    SnackBar(
+                      content: Text(
+                        developerMode
+                            ? "ðŸ›  Developer Mode aktivert"
+                            : "Developer Mode deaktivert",
+                      ),
+                    ),
+                  );
+                }
+              },
+              child: Image.asset(
+                "assets/images/logo.png",
+                width: 280,
+                fit: BoxFit.contain,
+              ),
+            ),
+          ),
+
+          const SizedBox(height: 10),
+
+          const Center(
+            child: Text(
+              "Test kunnskapen din",
+              style: TextStyle(
+                color:
+                    QuizColors.textSecondary,
+                fontSize: 22,
+                fontWeight:
+                    FontWeight.w600,
+                letterSpacing: 0.5,
+              ),
+            ),
+          ),
+
+          const SizedBox(height: 35),
+
+          ProfileCard(
+            xp: xp,
+            level: LevelService.getLevel(xp),
+            quizzes: quizzes,
+            coins: coins,
+            avatar: avatar,
+          ),
+
+          const SizedBox(height: 25),
+
+          SizedBox(
+            height: 60,
+            child: ElevatedButton.icon(
+              icon: const Icon(
+                Icons.public,
+              ),
+              label: const Text(
+                "Online Multiplayer",
+                style: TextStyle(
+                  fontSize: 20,
+                ),
+              ),
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) =>
+                        const LobbyPage(),
+                  ),
+                );
+              },
+            ),
+          ),
+
+          if (developerMode) ...[
+            const SizedBox(height: 20),
+
+            SizedBox(
+              width: double.infinity,
+              child: ElevatedButton.icon(
+                icon: const Icon(
+                  Icons.developer_mode,
+                ),
+                label: const Text(
+                  "Developer Tools",
+                ),
+                style:
+                    ElevatedButton.styleFrom(
+                  backgroundColor:
+                      Colors.deepOrange,
+                  foregroundColor:
+                      Colors.white,
+                ),
+                onPressed: () {
+                  showDeveloperTools(
+                    context,
+                    loadProfile,
+                  );
+                },
+              ),
+            ),
+          ],
+
+          const SizedBox(height: 30),
+
+          HomeMenu(
+            onReturn: loadProfile,
+          ),
+
+          const SizedBox(height: 30),
+        ],
+      ),
+    );
+  }
+}
+
+

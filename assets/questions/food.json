@@ -1,0 +1,1562 @@
+﻿[
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hvilket land forbindes pizza sterkest med?",
+        "answers":  [
+                        "Italia",
+                        "Japan",
+                        "Mexico",
+                        "India"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Den moderne pizzaen utviklet seg særlig i Napoli i Italia."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hvilket land kommer sushi fra?",
+        "answers":  [
+                        "Spania",
+                        "Japan",
+                        "Brasil",
+                        "Hellas"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sushi er en japansk mattradisjon basert på krydret ris."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedingrediensen i guacamole?",
+        "answers":  [
+                        "Potet",
+                        "Agurk",
+                        "Avokado",
+                        "Eple"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Guacamole lages hovedsakelig av most avokado."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedingrediensen i hummus?",
+        "answers":  [
+                        "Linser",
+                        "Mais",
+                        "Ris",
+                        "Kikerter"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Hummus lages vanligvis av kikerter, tahini, sitron og hvitløk."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hvilken råvare brukes til å lage sjokolade?",
+        "answers":  [
+                        "Kakaobønner",
+                        "Kaffebønner",
+                        "Vaniljerøtter",
+                        "Te-blader"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Sjokolade lages av frøene i kakaofrukten."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hva lages tradisjonell ost hovedsakelig av?",
+        "answers":  [
+                        "Mel",
+                        "Melk",
+                        "Fruktjuice",
+                        "Kaffe"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ost oppstår når proteiner og fett i melk koaguleres og bearbeides."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hva er rosiner?",
+        "answers":  [
+                        "Tørkede plommer",
+                        "Ristede nøtter",
+                        "Tørkede druer",
+                        "Syltede bær"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Rosiner er druer som er tørket."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hva er hovedingrediensen i en omelett?",
+        "answers":  [
+                        "Ris",
+                        "Poteter",
+                        "Havre",
+                        "Egg"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "En omelett lages av sammenpiskede egg som stekes."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hva lages tofu av?",
+        "answers":  [
+                        "Soyabønner",
+                        "Kokos",
+                        "Hvete",
+                        "Mandler"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Tofu lages ved å koagulere soyamelk."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hvilket korn brukes til popcorn?",
+        "answers":  [
+                        "Hvete",
+                        "Mais",
+                        "Bygg",
+                        "Rug"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Popcorn er en maissort som sprekker når vannet i kjernen blir til damp."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hva er kaffebønner botanisk sett?",
+        "answers":  [
+                        "Røtter",
+                        "Blader",
+                        "Frø",
+                        "Bark"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kaffebønnen er frøet inni kaffefrukten."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hvilken plante kommer vanlig svart og grønn te fra?",
+        "answers":  [
+                        "Coffea arabica",
+                        "Mentha spicata",
+                        "Theobroma cacao",
+                        "Camellia sinensis"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Svart, grønn og hvit te kommer fra samme teplante, men behandles forskjellig."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hvilken del av gulrotplanten spiser vi vanligvis?",
+        "answers":  [
+                        "Roten",
+                        "Blomsten",
+                        "Frøskallet",
+                        "Barken"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Gulroten er en oppsvulmet lagringsrot."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Er tomat botanisk sett en frukt eller grønnsak?",
+        "answers":  [
+                        "Rotgrønnsak",
+                        "Frukt",
+                        "Nøtt",
+                        "Korn"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tomaten utvikles fra blomstens fruktknute og inneholder frø."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hvilken del av planten kommer kanel fra?",
+        "answers":  [
+                        "Bladene",
+                        "Røttene",
+                        "Barken",
+                        "Blomstene"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kanel er tørket bark fra trær i slekten Cinnamomum."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hva presses for å lage olivenolje?",
+        "answers":  [
+                        "Druer",
+                        "Sitroner",
+                        "Mandler",
+                        "Oliven"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Olivenolje utvinnes fra frukten på oliventreet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hvilken syre gir sitron mye av den sure smaken?",
+        "answers":  [
+                        "Sitronsyre",
+                        "Melkesyre",
+                        "Eddiksyre",
+                        "Smørsyre"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Sitronsyre finnes naturlig i sitrusfrukter."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hva gjør gjær i vanlig brøddeig?",
+        "answers":  [
+                        "Gjør deigen frossen",
+                        "Produserer gass som får deigen til å heve",
+                        "Fjerner alt vann",
+                        "Farger brødet blått"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Gjæren omdanner sukker og danner blant annet karbondioksid."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hvilket meieriprodukt lages ved å kinne fløte?",
+        "answers":  [
+                        "Yoghurt",
+                        "Ost",
+                        "Smør",
+                        "Iskrem"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kinning samler fettkulene i fløten til smør."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Hva er en smoothie vanligvis?",
+        "answers":  [
+                        "Et tørket brød",
+                        "En klar kjøttkraft",
+                        "En type ost",
+                        "En tykk drikk av most frukt eller grønnsaker"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Smoothier mikses ofte av frukt, bær, grønnsaker og væske."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva kalles den femte grunnsmaken ved siden av søtt, surt, salt og bittert?",
+        "answers":  [
+                        "Umami",
+                        "Aroma",
+                        "Sterk",
+                        "Krydret"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Umami forbindes særlig med glutamat og gir en fyldig smak."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva betyr al dente om pasta?",
+        "answers":  [
+                        "Kokt helt i oppløsning",
+                        "Kokt med litt tyggemotstand",
+                        "Servert iskald",
+                        "Fritert"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Al dente betyr bokstavelig omtrent til tannen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva er fermentering?",
+        "answers":  [
+                        "Mat fryses svært raskt",
+                        "Mat tørkes uten kjemiske endringer",
+                        "Mikroorganismer omdanner stoffer i maten",
+                        "Mat kuttes i terninger"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Gjær eller bakterier kan omdanne sukker og utvikle smak, syre eller alkohol."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva er gluten?",
+        "answers":  [
+                        "Et sukker i melk",
+                        "Fettet i oliven",
+                        "Et mineral i salt",
+                        "Proteiner i blant annet hvete"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Gluten gir deig elastisitet og struktur."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva er laktose?",
+        "answers":  [
+                        "Melkesukker",
+                        "Fruktsyre",
+                        "Et planteprotein",
+                        "Koffein"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Laktose er et karbohydrat som finnes naturlig i melk."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva er formålet med pasteurisering?",
+        "answers":  [
+                        "Å fryse maten",
+                        "Å redusere skadelige mikroorganismer med kontrollert varme",
+                        "Å gjøre maten sterkere",
+                        "Å fjerne alle næringsstoffer"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pasteurisering øker matsikkerhet og holdbarhet uten full sterilisering."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hvilken ristype brukes ofte til risotto?",
+        "answers":  [
+                        "Basmatiris",
+                        "Jasminris",
+                        "Arborioris",
+                        "Villris"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Arborioris frigir stivelse og gir risotto en kremet konsistens."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hvilket land forbindes paella med?",
+        "answers":  [
+                        "Tyskland",
+                        "Thailand",
+                        "Canada",
+                        "Spania"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Paella har sitt utspring i Valencia-regionen i Spania."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hvordan tilberedes fisk i ceviche tradisjonelt?",
+        "answers":  [
+                        "Den marineres i sitrusjuice",
+                        "Den bakes i brød",
+                        "Den røykes i flere måneder",
+                        "Den kokes i melk"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Syren endrer proteinene og gir fisken en fast, kokt-lignende tekstur."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hvilket land forbindes kimchi med?",
+        "answers":  [
+                        "Italia",
+                        "Sør-Korea",
+                        "Egypt",
+                        "Peru"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kimchi er en koreansk tradisjon med fermenterte grønnsaker."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hvilken urt er sentral i klassisk pesto genovese?",
+        "answers":  [
+                        "Persille",
+                        "Dill",
+                        "Basilikum",
+                        "Rosmarin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Pesto genovese lages blant annet av basilikum, pinjekjerner, ost og olivenolje."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva lages tradisjonell miso hovedsakelig av?",
+        "answers":  [
+                        "Kokte poteter",
+                        "Kakaobønner",
+                        "Tørket mais",
+                        "Fermenterte soyabønner"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Miso er en japansk fermentert pasta, ofte av soya og koji."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva er couscous tradisjonelt laget av?",
+        "answers":  [
+                        "Små korn av durumhvetegryn",
+                        "Knust ris",
+                        "Potetmel",
+                        "Soyabønner"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Couscous lages vanligvis av semule fra durumhvete."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva er en roux?",
+        "answers":  [
+                        "En rå fiskerett",
+                        "En blanding av fett og mel brukt til jevning",
+                        "En type ost",
+                        "En søt fruktpuré"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Roux kokes og brukes som grunnlag for mange sauser og supper."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva betyr å blanchere en råvare?",
+        "answers":  [
+                        "Å steke den i flere timer",
+                        "Å tørke den i sollys",
+                        "Å koke den kort og ofte kjøle den raskt ned",
+                        "Å salte den i en måned"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Blansjering brukes blant annet til grønnsaker før videre behandling."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva slags blanding er majones?",
+        "answers":  [
+                        "En tørr krydderblanding",
+                        "En gelé uten væske",
+                        "En gjærdeig",
+                        "En emulsjon"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Majones holder olje finfordelt i en vannfase ved hjelp av emulgatorer i eggeplommen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva betyr heving av en gjærdeig?",
+        "answers":  [
+                        "At gass utvider deigen før steking",
+                        "At deigen fryses",
+                        "At alt melet fjernes",
+                        "At brødet skjæres opp"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Gjærens karbondioksid fanges i deigens struktur."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva gir Maillard-reaksjonen ofte?",
+        "answers":  [
+                        "Blå farge i rå mat",
+                        "Bruning og komplekse aromaer",
+                        "Frysing uten kulde",
+                        "Bare sur smak"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Aminosyrer og reduserende sukker reagerer ved varme og danner smak og farge."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hvilket stoff gir chili mye av styrken?",
+        "answers":  [
+                        "Koffein",
+                        "Gluten",
+                        "Capsaicin",
+                        "Pektin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Capsaicin aktiverer varmereseptorer i munnen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hva er forskjellen mellom natron og bakepulver?",
+        "answers":  [
+                        "Natron inneholder alltid gjær",
+                        "Bakepulver er bare sukker",
+                        "Det finnes ingen forskjell",
+                        "Bakepulver inneholder både base og syrekomponent"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Natron trenger syre i oppskriften, mens bakepulver vanligvis har syre innebygd."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva består en klassisk hollandaisesaus hovedsakelig av?",
+        "answers":  [
+                        "Eggeplomme og klaret smør",
+                        "Tomat og basilikum",
+                        "Melk og mel",
+                        "Soyasaus og riseddik"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hollandaise er en varm emulsjon av eggeplomme, smør og syre."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva betyr sous vide?",
+        "answers":  [
+                        "Steking direkte i flamme",
+                        "Tilberedning vakuumpakket ved nøye kontrollert temperatur",
+                        "Tørking i sol",
+                        "Råservering uten temperaturkontroll"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sous vide gir jevn temperatur og presis tilberedning."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva betyr confit i klassisk matlaging?",
+        "answers":  [
+                        "Rask grilling uten fett",
+                        "Koking i rent vann",
+                        "Langsom tilberedning og konservering i fett eller sukkerlake",
+                        "Frysetørking"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Andeconfit er et kjent eksempel på langsom tilberedning i fett."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvor kommer gelatin hovedsakelig fra?",
+        "answers":  [
+                        "Stivelse",
+                        "Gluten",
+                        "Sitronsyre",
+                        "Kollagen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Gelatin dannes når kollagen fra animalsk bindevev behandles."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken del av safrankrokusen brukes som krydder?",
+        "answers":  [
+                        "Arrene i blomsten",
+                        "Røttene",
+                        "Bladene",
+                        "Frøskallet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Safran består av tørkede røde arr og må høstes for hånd."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken tangtype er viktig i japansk dashi?",
+        "answers":  [
+                        "Nori alene",
+                        "Kombu",
+                        "Wakame alene",
+                        "Spirulina"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kombu bidrar med mye naturlig glutamat og umamismak."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvorfor tempereres sjokolade?",
+        "answers":  [
+                        "For å fjerne all kakao",
+                        "For å gjøre den salt",
+                        "For å starte gjæring",
+                        "For å danne stabile kakaosmørkrystaller"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Riktig temperering gir glans, knekk og stabilitet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva betyr denaturering av proteiner i mat?",
+        "answers":  [
+                        "Proteinstrukturen endres av for eksempel varme eller syre",
+                        "Protein blir til sukker",
+                        "Alle atomene forsvinner",
+                        "Maten fryser automatisk"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Denaturering bidrar blant annet til at egg stivner."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er røykpunktet til en matolje?",
+        "answers":  [
+                        "Temperaturen der oljen fryser",
+                        "Temperaturen der oljen begynner å ryke tydelig",
+                        "Oljens kokepunkt i vakuum",
+                        "Når oljen blir søt"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ved røykpunktet brytes oljen raskere ned og danner synlig røyk."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva betyr brunoise i klassisk knivteknikk?",
+        "answers":  [
+                        "Lange, tykke strimler",
+                        "Hele uskrelte grønnsaker",
+                        "Svært små, jevne terninger",
+                        "Knuste krydder"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brunoise er en presis kuttemetode for små terninger."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva består en klassisk fransk mirepoix vanligvis av?",
+        "answers":  [
+                        "Tomat, chili og lime",
+                        "Potet, kål og purre",
+                        "Ris, hvete og bygg",
+                        "Løk, gulrot og selleri"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Mirepoix brukes som aromatisk base i kraft, supper og gryter."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er agar-agar?",
+        "answers":  [
+                        "Et geleringsmiddel fra rødalger",
+                        "Et melkeprotein",
+                        "Et animalsk fett",
+                        "En type eddik"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Agar brukes som plantebasert alternativ til gelatin."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er aquafaba?",
+        "answers":  [
+                        "Saft fra druer",
+                        "Kokevæsken fra kikerter eller andre belgfrukter",
+                        "Smeltet smør",
+                        "Kokosolje"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Aquafaba kan piskes og brukes som eggehviteerstatning i enkelte oppskrifter."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva gjør løype ved osteproduksjon?",
+        "answers":  [
+                        "Farger osten blå",
+                        "Fjerner alt fett",
+                        "Koagulerer melkeproteinene",
+                        "Gjør melken søtere"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Enzymer i løype får melken til å danne ostemasse."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken bakterie forbindes med botulisme?",
+        "answers":  [
+                        "Lactobacillus bulgaricus",
+                        "Rhizobium",
+                        "Streptococcus thermophilus",
+                        "Clostridium botulinum"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Bakterien kan produsere et svært potent giftstoff under ugunstig matlagring."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er nixtamalisering?",
+        "answers":  [
+                        "Behandling av mais i en alkalisk løsning",
+                        "Fermentering av melk",
+                        "Røyking av fisk",
+                        "Frysing av frukt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Prosessen forbedrer deigegenskaper og gjør blant annet niacin mer tilgjengelig."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket stoff er særlig knyttet til umamismak?",
+        "answers":  [
+                        "Sukrose",
+                        "Kapsaicin",
+                        "Glutamat",
+                        "Mentol"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Glutamat binder seg til reseptorer som bidrar til umamiopplevelsen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvorfor ble Michelinguiden opprinnelig laget?",
+        "answers":  [
+                        "For å selge kjøkkenkniver",
+                        "For å rangere bare fransk vin",
+                        "For å lære opp kokker",
+                        "For å oppmuntre bilister til å reise og bruke dekk"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Dekkprodusenten Michelin laget guiden som hjelp og inspirasjon for bilreiser."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilke stoffgrupper reagerer hovedsakelig med hverandre i Maillard-reaksjonen?",
+        "answers":  [
+                        "Fett og vann",
+                        "Stivelse og salt",
+                        "Reduserende sukkerarter og aminogrupper",
+                        "Alkohol og mineraler"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Maillard-reaksjonen skjer mellom reduserende sukkerarter og aminogrupper fra blant annet aminosyrer og proteiner."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket enzym er hovedansvarlig for enzymatisk bruning i oppskåret eple?",
+        "answers":  [
+                        "Amylase",
+                        "Polyfenoloksidase",
+                        "Laktase",
+                        "Pepsin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Polyfenoloksidase katalyserer oksidasjon av fenolforbindelser når plantevevet skades og utsettes for oksygen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket proteinspaltende enzym i løpe brukes tradisjonelt til å koagulere melk ved osteproduksjon?",
+        "answers":  [
+                        "Laktase",
+                        "Lipase",
+                        "Amylase",
+                        "Kymosin"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Kymosin spalter blant annet kappa-kasein og gjør at kaseinmicellene kan koagulere."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hva beskriver vannaktivitet, aw, i en matvare?",
+        "answers":  [
+                        "Hvor tilgjengelig vannet er for kjemiske reaksjoner og mikrobiell vekst",
+                        "Den totale massen av vann alene",
+                        "Hvor mye maten veier etter koking",
+                        "Vannets kokepunkt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Vannaktivitet sier mer om tilgjengeligheten av vann enn bare totalt vanninnhold og er viktig for holdbarhet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilke to hovedproteiner danner glutennettverket i hvetedeig?",
+        "answers":  [
+                        "Kasein og albumin",
+                        "Myosin og aktin",
+                        "Gliadin og glutenin",
+                        "Kollagen og elastin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Gliadin bidrar blant annet til strekkbarhet, mens glutenin bidrar sterkt til elastisitet og styrke."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket stoff i eggeplomme fungerer som en viktig emulgator i majones?",
+        "answers":  [
+                        "Koffein",
+                        "Lecitin",
+                        "Pektin",
+                        "Gluten"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Fosfolipider som lecitin i eggeplommen bidrar til å stabilisere emulsjonen mellom olje og vannfase."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hva skjer ved gelatinisering av stivelse?",
+        "answers":  [
+                        "Stivelsen blir til protein",
+                        "Alt vann fordamper umiddelbart",
+                        "Stivelsen spaltes alltid fullstendig til glukose",
+                        "Stivelseskorn tar opp vann, sveller og mister mye av sin ordnede struktur ved oppvarming"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Oppvarming av stivelse i vann fører til svelling og økt viskositet når stivelseskornene gelatiniserer."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken forbindelse er særlig kjent for å gi chilipepper den brennende følelsen?",
+        "answers":  [
+                        "Capsaicin",
+                        "Mentol",
+                        "Vanillin",
+                        "Kinin"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Capsaicin aktiverer blant annet TRPV1-reseptorer som normalt reagerer på varme og smerte."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hva dannes gelatin hovedsakelig fra ved behandling av animalsk bindevev?",
+        "answers":  [
+                        "Keratin",
+                        "Hemoglobin",
+                        "Kollagen",
+                        "Stivelse"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Gelatin fremstilles ved delvis nedbrytning av kollagen fra bindevev."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket enzym spalter laktose til glukose og galaktose?",
+        "answers":  [
+                        "Maltase",
+                        "Laktase",
+                        "Pepsin",
+                        "Lipase"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Laktase hydrolyserer melkesukkeret laktose til glukose og galaktose."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hva omdannes eplesyre hovedsakelig til under malolaktisk gjæring i vin?",
+        "answers":  [
+                        "Eddiksyre",
+                        "Sitronsyre",
+                        "Svovelsyre",
+                        "Melkesyre"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Ved malolaktisk gjæring omdannes skarpere eplesyre til mildere melkesyre og karbondioksid."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hva måler grader Brix hovedsakelig i en væske som fruktjuice?",
+        "answers":  [
+                        "Konsentrasjonen av løselige faste stoffer, ofte dominert av sukker",
+                        "Mengden protein alene",
+                        "Mengden oksygen",
+                        "Antallet bakterier"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Brix brukes ofte som et mål på løselige faste stoffer og gir i mange fruktprodukter et godt anslag på sukkerinnhold."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hva kjennetegner karamellisering sammenlignet med Maillard-reaksjonen?",
+        "answers":  [
+                        "Karamellisering krever alltid protein",
+                        "Karamellisering skjer bare under frysing",
+                        "Karamellisering er termisk nedbrytning og omdanning av sukker uten krav om aminogrupper",
+                        "De er nøyaktig samme prosess"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Karamellisering involverer hovedsakelig oppvarming og omdanning av sukker, mens Maillard-reaksjonen også krever aminoforbindelser."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken aminosyre er særlig kjent for å bidra sterkt til umamismak gjennom glutamat?",
+        "answers":  [
+                        "Glysin",
+                        "Glutaminsyre",
+                        "Leucin",
+                        "Tryptofan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Glutamat, som er den ioniserte formen av glutaminsyre, er en viktig bidragsyter til umamismak."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hva er hovedfunksjonen til temperering av sjokolade?",
+        "answers":  [
+                        "Å fjerne alt kakaofett",
+                        "Å øke vanninnholdet",
+                        "Å bryte ned alt sukker",
+                        "Å fremme en stabil krystallform i kakaosmøret"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Riktig temperering favoriserer særlig stabile kakaosmørkrystaller som gir glans, godt knekk og bedre motstand mot fettblomst."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hva skjer med proteinstrukturen under denaturering ved oppvarming?",
+        "answers":  [
+                        "Proteinets høyere ordens struktur endres eller foldes ut uten at peptidbindingene nødvendigvis brytes",
+                        "Alle aminosyrene blir til sukker",
+                        "Proteinet fordamper",
+                        "Alle peptidbindinger brytes umiddelbart"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ved denaturering endres proteinets tredimensjonale struktur, noe som kan påvirke tekstur og funksjon i mat."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hva er hovedrollen til gjær i en vanlig brøddeig?",
+        "answers":  [
+                        "Å produsere gluten",
+                        "Å gjøre deigen kaldere",
+                        "Å fermentere sukker og produsere blant annet karbondioksid",
+                        "Å fjerne alt vann"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Gjær produserer karbondioksid under fermentering, og gassen bidrar til at deigen hever."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hva beskriver HACCP-begrepet kritisk kontrollpunkt?",
+        "answers":  [
+                        "Et tilfeldig sted på kjøkkenet",
+                        "Et trinn der kontroll kan brukes for å forebygge, eliminere eller redusere en vesentlig matfare til akseptabelt nivå",
+                        "Temperaturen i fryseren uansett risiko",
+                        "Et punkt der maten alltid skal serveres"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Et kritisk kontrollpunkt er et trinn der styring er avgjørende for å kontrollere en vesentlig mattrygghetsfare."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket pigment er særlig viktig for den røde fargen i ferskt kjøtt?",
+        "answers":  [
+                        "Klorofyll",
+                        "Karoten",
+                        "Melanin",
+                        "Myoglobin"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Myoglobin er det viktigste oksygenbindende pigmentet som påvirker kjøttets farge."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Hva gjør transglutaminase i matproteiner?",
+        "answers":  [
+                        "Katalyserer kryssbinding mellom bestemte aminosyrerester i proteiner",
+                        "Bryter alt protein ned til glukose",
+                        "Gjør proteinene radioaktive",
+                        "Fjerner alt nitrogen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Transglutaminase kan danne kryssbindinger mellom proteiner og dermed endre blant annet struktur og tekstur."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er den viktigste hevemekanismen i vannbakkels, pâte à choux?",
+        "answers":  [
+                        "Gjær",
+                        "Bakepulver",
+                        "Vanndamp",
+                        "Melkesyrebakterier"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Vannet i deigen blir til damp under steking og blåser opp deigen innen strukturen stivner."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er beurre manié i klassisk matlaging?",
+        "answers":  [
+                        "Smeltet smør og fløte",
+                        "Mykt smør knadd sammen med mel",
+                        "Egg og olje",
+                        "Brunet smør og sukker"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Beurre manié er en blanding av mykt smør og mel som kan brukes til å jevne sauser."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva fjernes hovedsakelig når smør klarnes?",
+        "answers":  [
+                        "Alt melkefett",
+                        "Alt salt uansett type smør",
+                        "Alle fettsyrer",
+                        "Vann og melkefaststoffer"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Klaret smør består hovedsakelig av melkefett etter at vann og mye av melkefaststoffene er fjernet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva skjer med mye av kollagenet i seigt kjøtt ved langvarig tilberedning med fuktig varme?",
+        "answers":  [
+                        "Det omdannes gradvis til gelatin",
+                        "Det blir til stivelse",
+                        "Det fordamper fullstendig",
+                        "Det omdannes til sukker"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Langvarig fuktig varme kan bryte ned kollagen til gelatin og gjøre bindevevsrikt kjøtt mørere."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvorfor kan litt syre, som sitronsaft, bidra til å stabilisere eggehviteskum?",
+        "answers":  [
+                        "Den tilfører gluten",
+                        "Den fjerner alt vann",
+                        "Den påvirker proteinene slik at skummet blir mer stabilt",
+                        "Den omdanner eggehvite til fett"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Syre senker pH og påvirker eggehviteproteinene slik at skummet lettere kan holde en stabil struktur."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilke sukkerarter dannes når sukrose hydrolyseres til invertsukker?",
+        "answers":  [
+                        "Laktose og maltose",
+                        "Glukose og fruktose",
+                        "Galaktose og stivelse",
+                        "Glukose og cellulose"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sukrose består av glukose og fruktose, som frigjøres ved hydrolyse."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva krever tradisjonelt høy-methoxyl-pektin vanligvis for å danne en god gel?",
+        "answers":  [
+                        "Bare salt",
+                        "Bare protein",
+                        "Kun høy temperatur",
+                        "Tilstrekkelig sukker og lav nok pH"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Høy-methoxyl-pektin danner typisk gel best ved relativt høy sukkerkonsentrasjon og sur pH."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken prosess bidrar vesentlig til at brød blir fastere og oppleves som gammelt etter lagring?",
+        "answers":  [
+                        "Retrogradering av stivelse",
+                        "Karamellisering ved romtemperatur",
+                        "Fermentering av alt gluten",
+                        "Fordamping av alt fett"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Når gelatinisert stivelse reorganiserer seg under lagring, bidrar det til at brødsmulen blir fastere."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilket enzym i fersk ananas kan bryte ned proteiner og påvirke kjøttets tekstur?",
+        "answers":  [
+                        "Laktase",
+                        "Amylase",
+                        "Bromelain",
+                        "Kymosin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bromelain er en gruppe proteinnedbrytende enzymer i ananas."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilke mikroorganismer finnes typisk sammen i en aktiv surdeigskultur?",
+        "answers":  [
+                        "Bare muggsopp",
+                        "Gjær og melkesyrebakterier",
+                        "Bare virus",
+                        "Bare alger"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Surdeig inneholder vanligvis både gjær og melkesyrebakterier som fermenterer deigen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken mikroorganisme brukes tradisjonelt som koji-kultur ved produksjon av blant annet miso og soyasaus?",
+        "answers":  [
+                        "Saccharomyces cerevisiae",
+                        "Lactobacillus bulgaricus",
+                        "Penicillium roqueforti",
+                        "Aspergillus oryzae"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Aspergillus oryzae brukes til koji og produserer enzymer som bryter ned blant annet stivelse og proteiner."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken muggsopp brukes blant annet til modning av mange blåmuggoster?",
+        "answers":  [
+                        "Penicillium roqueforti",
+                        "Aspergillus oryzae",
+                        "Saccharomyces cerevisiae",
+                        "Rhizobium leguminosarum"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Penicillium roqueforti bidrar til karakteristisk farge, aroma og smak i mange blåmuggoster."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilke forbindelser fra humle bidrar særlig til bitterheten i øl etter koking?",
+        "answers":  [
+                        "Melkesyre",
+                        "Koffein",
+                        "Iso-alfasyrer",
+                        "Laktose"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Humlas alfasyrer isomeriseres under koking til iso-alfasyrer som gir mye av ølets bitterhet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvor kommer en stor del av tanninene i rødvin typisk fra?",
+        "answers":  [
+                        "Bare gjæren",
+                        "Drueskall og kjerner, og noen ganger eik",
+                        "Bare vannet",
+                        "Karbondioksid"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tanniner ekstraheres særlig fra skall og kjerner under vinmaking og kan også komme fra eikelagring."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva betyr kanalering, eller channeling, ved espressobrygging?",
+        "answers":  [
+                        "At kaffen fryses før brygging",
+                        "At alle kaffepartiklene ekstraheres helt likt",
+                        "At maskinen lager to espressoer samtidig",
+                        "At vannet finner ujevne veier gjennom kaffepucken og gir ujevn ekstraksjon"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Kanalering oppstår når vannet strømmer lettere gjennom enkelte områder av kaffepucken enn andre."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva betyr carryover cooking?",
+        "answers":  [
+                        "At temperaturen inne i maten kan fortsette å stige etter at den er tatt bort fra varmekilden",
+                        "At maten må tilberedes to ganger",
+                        "At maten alltid serveres kald",
+                        "At varme bare beveger seg fra innsiden og ut"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Varme fra de ytre delene fortsetter å bevege seg innover etter at maten er tatt av varmen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvordan påvirkes jevningsevnen til en roux vanligvis når den kokes stadig mørkere?",
+        "answers":  [
+                        "Den øker ubegrenset",
+                        "Den er alltid helt uendret",
+                        "Den blir vanligvis svakere",
+                        "Den blir til gelatin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Lang varmebehandling bryter ned noe av stivelsens evne til å tykne, så mørkere roux jevner vanligvis mindre."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er xanthan gum?",
+        "answers":  [
+                        "Et animalsk protein",
+                        "Et polysakkarid produsert ved mikrobiell fermentering",
+                        "Et mineralsalt",
+                        "En type koffein"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Xanthan er et polysakkarid som brukes som fortyknings- og stabiliseringsmiddel i mange matvarer."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedhensikten med å klarne en consommé med en såkalt raft?",
+        "answers":  [
+                        "Å tilføre mye fett",
+                        "Å fryse suppen",
+                        "Å gjøre den sterkere krydret",
+                        "Å fange opp partikler og urenheter slik at kraften blir klar"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Proteinene i raft-blandingen koagulerer og binder partikler som ellers ville gjøre consomméen uklar."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva beskriver synerese i en gel eller fermentert melkevare?",
+        "answers":  [
+                        "At væske skilles ut fra gelstrukturen",
+                        "At alt vann fryser",
+                        "At sukker blir til protein",
+                        "At produktet absorberer ubegrenset med vann"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Synerese er sammentrekning av en gelstruktur som fører til at væske presses ut."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er hovedfunksjonen til salt i en tradisjonell saltlake ved konservering?",
+        "answers":  [
+                        "Å øke pH til 14",
+                        "Å produsere oksygen",
+                        "Å redusere vannaktiviteten og hemme mange mikroorganismer",
+                        "Å gjøre maten steril under alle forhold"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Salt gjør mindre vann tilgjengelig for mikrobiell vekst og bidrar derfor til konservering."
+    },
+    {
+        "category":  "food",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er Maillard-reaksjonen?",
+        "answers":  [
+                        "En kjemisk reaksjon mellom aminosyrer og reduserende sukkerarter som gir brun farge og smak ved oppvarming",
+                        "Gjæring av melkesukker",
+                        "Nedbrytning av fett ved oksygen",
+                        "Enzymatisk nedbrytning av proteiner"
+                    ],
+        "explanation":  "Maillard-reaksjonen skjer mellom aminosyrer og sukker ved oppvarming og gir mange av smakene og fargene i stekt mat.",
+        "correctAnswer":  0
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilken frukt har frøene sine på utsiden?",
+        "answers":  [
+                        "Eple",
+                        "Jordbær",
+                        "Pære",
+                        "Appelsin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jordbær har mange små frø synlige på utsiden av frukten."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilken grønnsak brukes vanligvis til å lage pommes frites?",
+        "answers":  [
+                        "Gulrot",
+                        "Løk",
+                        "Potet",
+                        "Agurk"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Pommes frites lages vanligvis av poteter som skjæres i staver og stekes."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilken frukt tørkes for å lage rosiner?",
+        "answers":  [
+                        "Druer",
+                        "Plommer",
+                        "Epler",
+                        "Pærer"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Rosiner er tørkede druer."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hva lages guacamole hovedsakelig av?",
+        "answers":  [
+                        "Tomat",
+                        "Potet",
+                        "Agurk",
+                        "Avokado"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Avokado er hovedingrediensen i guacamole."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hva lager bier som mennesker ofte bruker som søtning?",
+        "answers":  [
+                        "Sirup",
+                        "Salt",
+                        "Honning",
+                        "Smør"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bier lager honning av nektar fra blomster."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilken grønnsak kan få øynene til å renne når du skjærer i den?",
+        "answers":  [
+                        "Gulrot",
+                        "Løk",
+                        "Salat",
+                        "Brokkoli"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Når løk skjæres, frigjøres stoffer som kan irritere øynene."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilken gul og buet frukt må vanligvis skrelles før den spises?",
+        "answers":  [
+                        "Banan",
+                        "Eple",
+                        "Pære",
+                        "Appelsin"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bananer er ofte gule og buede og har et skall som fjernes før de spises."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilket meieriprodukt lages ved å kjerne fløte?",
+        "answers":  [
+                        "Ost",
+                        "Yoghurt",
+                        "Melk",
+                        "Smør"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Når fløte kjernes, samler fettet seg og blir til smør."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilken ingrediens hjelper vanlig brøddeig med å heve?",
+        "answers":  [
+                        "Salt",
+                        "Sukker",
+                        "Gjær",
+                        "Olje"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Gjær lager gass i deigen slik at brødet hever."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilken matvare lages hovedsakelig av soyabønner?",
+        "answers":  [
+                        "Ris",
+                        "Tofu",
+                        "Brød",
+                        "Ost"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tofu lages hovedsakelig av soyabønner."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilket krydder kommer fra barken på et tre?",
+        "answers":  [
+                        "Pepper",
+                        "Paprika",
+                        "Vanilje",
+                        "Kanel"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Kanel lages av bark fra trær i kanelslekten."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilken nøtt brukes ofte til å lage marsipan?",
+        "answers":  [
+                        "Mandel",
+                        "Hasselnøtt",
+                        "Peanøtt",
+                        "Valnøtt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Marsipan lages vanligvis av malte mandler og sukker."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilken sitrusfrukt er vanligvis gul og svært syrlig?",
+        "answers":  [
+                        "Lime",
+                        "Appelsin",
+                        "Sitron",
+                        "Grapefrukt"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Sitroner er gule og har en tydelig syrlig smak."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hva heter den lange, tynne typen pasta?",
+        "answers":  [
+                        "Penne",
+                        "Spagetti",
+                        "Fusilli",
+                        "Lasagne"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Spagetti er lange, tynne pastastrenger."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilket korn brukes til å lage havregrøt?",
+        "answers":  [
+                        "Havre",
+                        "Ris",
+                        "Mais",
+                        "Hvete"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Havregrøt lages av havre."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hva er hovedingrediensen i hummus?",
+        "answers":  [
+                        "Linser",
+                        "Bønner",
+                        "Erter",
+                        "Kikerter"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Tradisjonell hummus lages hovedsakelig av kikerter."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hva kalles maiskorn som blåser seg opp når de varmes?",
+        "answers":  [
+                        "Cornflakes",
+                        "Tortilla",
+                        "Popcorn",
+                        "Polenta"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Popcorn lages av spesielle maiskorn som sprekker når de varmes."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilken frukt er hovedingrediensen i eplemos?",
+        "answers":  [
+                        "Pære",
+                        "Eple",
+                        "Banan",
+                        "Fersken"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Eplemos lages hovedsakelig av kokte eller moste epler."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hva er hovedingrediensen i potetmos?",
+        "answers":  [
+                        "Poteter",
+                        "Ris",
+                        "Gulrøtter",
+                        "Pasta"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Potetmos lages hovedsakelig av kokte og moste poteter."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Hvilket produkt lages når melk fermenteres med bakteriekultur?",
+        "answers":  [
+                        "Fløte",
+                        "Smør",
+                        "Ost",
+                        "Yoghurt"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Yoghurt lages når bestemte bakteriekulturer fermenterer melk."
+    }
+]

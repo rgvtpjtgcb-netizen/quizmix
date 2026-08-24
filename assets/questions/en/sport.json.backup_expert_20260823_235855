@@ -1,0 +1,1302 @@
+[
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Which country won the men's soccer world cup in 2022?",
+    "answers": [
+      "France",
+      "Argentina",
+      "Brazil",
+      "Croatia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Argentina won the World Cup in Qatar after beating France on penalties."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "How many players are on the field at the same time in a football team?",
+    "answers": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A soccer team has 11 players on the field."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Which sport is associated with Wimbledon?",
+    "answers": [
+      "Golf",
+      "Tennis",
+      "Cricket",
+      "Badminton"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Wimbledon is the world's oldest and most prestigious tennis tournament."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "In which sport is a puck used?",
+    "answers": [
+      "Handball",
+      "Ice hockey",
+      "Basketball",
+      "Volleyball"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In ice hockey, a puck is used."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "What color is the leader's jersey in the Tour de France?",
+    "answers": [
+      "Green",
+      "Yellow",
+      "Red",
+      "White"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The yellow jersey is worn by the leader overall."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Where will the 2026 Olympic Winter Games be held?",
+    "answers": [
+      "Oslo",
+      "Milano–Cortina",
+      "Vancouver",
+      "Salt Lake City"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The 2026 Winter Olympics will be held in Milan and Cortina d'Ampezzo."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "What sport does Viktor Hovland play?",
+    "answers": [
+      "Tennis",
+      "Golf",
+      "Athletics",
+      "Handball"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Viktor Hovland is one of the world's best golfers."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "How many holes are normally played in a round of golf?",
+    "answers": [
+      "9",
+      "12",
+      "18",
+      "24"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A standard round of golf consists of 18 holes."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "What is the name of the world's most famous car racing class?",
+    "answers": [
+      "IndyCar",
+      "NASCAR",
+      "Formula 1",
+      "Rallycross"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Formula 1 is considered the highest class in international track racing."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "How many points is a goal worth in handball?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A goal in handball gives one point."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Which country has won the most WC titles in men's football?",
+    "answers": [
+      "Germany",
+      "Italy",
+      "Argentina",
+      "Brazil"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Brazil has won the World Cup five times."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "How many rounds does a professional boxing match for a World Championship title normally consist of?",
+    "answers": [
+      "8",
+      "10",
+      "12",
+      "15"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Modern World Cup matches last a maximum of 12 rounds."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What are the tennis court's four Grand Slam tournaments called?",
+    "answers": [
+      "Australian Open, Roland-Garros, Wimbledon and US Open",
+      "Miami Open, Wimbledon, US Open and ATP Finals",
+      "Roland-Garros, Monte-Carlo, Wimbledon and US Open",
+      "Australian Open, Indian Wells, Wimbledon and US Open"
+    ],
+    "correctAnswer": 0,
+    "explanation": "These are the four Grand Slam tournaments."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Which country invented basketball?",
+    "answers": [
+      "USA",
+      "Canada",
+      "England",
+      "Australia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Basketball was developed in the USA by James Naismith."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the highest score that can be achieved with one throw in darts?",
+    "answers": [
+      "100",
+      "140",
+      "180",
+      "200"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Three triple-20s give 180 points."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "How many players are on the court at the same time on a basketball team?",
+    "answers": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Each team has five players on the court."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the name of the trophy won in the NHL playoffs?",
+    "answers": [
+      "Stanley Cup",
+      "World Cup",
+      "Presidents Trophy",
+      "Memorial Cup"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Stanley Cup is the trophy for the NHL champion."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Where is the Indianapolis 500 held?",
+    "answers": [
+      "Daytona",
+      "Austin",
+      "Indianapolis",
+      "Las Vegas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The race is run at the Indianapolis Motor Speedway."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Which Norwegian woman has won the most Olympic gold in cross-country skiing?",
+    "answers": [
+      "Marit Bjørgen",
+      "Therese Johaug",
+      "Bente Skari",
+      "Astrid Uhrenholdt Jacobsen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Marit Bjørgen has the most Olympic gold medals in cross-country skiing."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "How many periods is an ice hockey game played over?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "An ordinary ice hockey match consists of three periods."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Who won the very first soccer world cup in 1930?",
+    "answers": [
+      "Brazil",
+      "Argentina",
+      "Uruguay",
+      "Italy"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Uruguay won the first World Cup on home soil."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the golf tournament held at Augusta National each year?",
+    "answers": [
+      "US Open",
+      "The Open",
+      "The Masters",
+      "PGA Championship"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Masters is played every year at Augusta National."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which Formula 1 driver has won the most WC titles (shared record)?",
+    "answers": [
+      "Ayrton Senna",
+      "Lewis Hamilton",
+      "Sebastian Vettel",
+      "Alain Prost"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lewis Hamilton shares the record of seven World Championship titles with Michael Schumacher."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which city hosted the first modern Olympic Games in 1896?",
+    "answers": [
+      "Paris",
+      "Athens",
+      "London",
+      "Rome"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The first modern Olympic Games were held in Athens."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "What are all four Grand Slam titles won in the same calendar year called?",
+    "answers": [
+      "Golden Slam",
+      "Super Slam",
+      "Calendar Grand Slam",
+      "Masters Slam"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Winning all four Grand Slam tournaments in the same calendar year is called a Calendar Grand Slam."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "What sport is Johannes Thingnes Bø known for?",
+    "answers": [
+      "Cross-country skiing",
+      "Biathlon",
+      "Alpine skiing",
+      "Ski jumping"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Johannes Thingnes Bø is one of history's best biathletes."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "How many laps does a Formula 1 race usually consist of?",
+    "answers": [
+      "It varies from track to track",
+      "50",
+      "60",
+      "70"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The number of laps varies so that the race distance is approximately 305 km."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "What is the name of the trophy awarded to the winner of the football World Cup?",
+    "answers": [
+      "Champions Cup",
+      "FIFA World Cup Trophy",
+      "Henri Delaunay Trophy",
+      "Ballon d'Or"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The winner of the World Cup receives the FIFA World Cup Trophy."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "How many sets must usually be won in a men's Grand Slam tennis match?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Men's matches in the Grand Slam are best played in five sets, i.e. first to three."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "What sport does Karsten Warholm play?",
+    "answers": [
+      "Athletics",
+      "Rowing",
+      "Cycling",
+      "Swimming"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Karsten Warholm competes in the 400 meter hurdles."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "How many players are on the court at the same time on a volleyball team?",
+    "answers": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Each volleyball team has six players on the court."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the name of the highest league in English football?",
+    "answers": [
+      "Championship",
+      "Premier League",
+      "League One",
+      "FA League"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Premier League is the top level of English football."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "How many holes does a professional golf tournament normally consist of?",
+    "answers": [
+      "36",
+      "54",
+      "72",
+      "90"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Four rounds of 18 holes give a total of 72 holes."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Which Norwegian athlete set a world record in the 400 meter hurdles at the Olympics in Tokyo?",
+    "answers": [
+      "Jakob Ingebrigtsen",
+      "Karsten Warholm",
+      "Filip Ingebrigtsen",
+      "Pål Haugen Lillefosse"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Karsten Warholm set the world record with 45.94 seconds."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the name of the world's biggest bicycle race?",
+    "answers": [
+      "Giro d'Italia",
+      "Tour de France",
+      "Vuelta a España",
+      "Paris–Roubaix"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tour de France is the world's most prestigious cycling race."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "How many meters is a marathon?",
+    "answers": [
+      "40 km",
+      "41 km",
+      "42.195 km",
+      "43 km"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A marathon is exactly 42.195 kilometers."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Which nation has won the most Olympic gold medals overall?",
+    "answers": [
+      "Soviet Union",
+      "United States",
+      "China",
+      "Great Britain"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The United States has won the most Olympic gold medals of all time."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the name of the most prestigious tournament in European club football?",
+    "answers": [
+      "Europa League",
+      "Champions League",
+      "Conference League",
+      "Super Cup"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The UEFA Champions League is the biggest club tournament in Europe."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Which sport uses the term 'birdie'?",
+    "answers": [
+      "Baseball",
+      "Golf",
+      "Cricket",
+      "Tennis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A birdie means one stroke under par on a hole."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the maximum score in figure skating not fixed?",
+    "answers": [
+      "6.0",
+      "10.0",
+      "100",
+      "No fixed maximum score"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The modern ISU scoring system has no fixed upper score limit."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which golfer has won the most men's majors?",
+    "answers": [
+      "Tiger Woods",
+      "Jack Nicklaus",
+      "Arnold Palmer",
+      "Gary Player"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jack Nicklaus won 18 major tournaments."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which Formula 1 circuit hosts the Monaco Grand Prix?",
+    "answers": [
+      "Circuit Paul Ricard",
+      "Circuit de Monaco",
+      "Monza",
+      "Spa-Francorchamps"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Monaco Grand Prix is ​​run at the Circuit de Monaco."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which woman has the most Grand Slam titles in tennis in the open era?",
+    "answers": [
+      "Serena Williams",
+      "Steffi Graf",
+      "Martina Navrátilová",
+      "Chris Evert"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Serena Williams won 23 Grand Slam singles titles in the Open Era."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Who won the first edition of the Tour de France in 1903?",
+    "answers": [
+      "Maurice Garin",
+      "Eddy Merckx",
+      "Jacques Anquetil",
+      "Fausto Coppi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Maurice Garin won the first Tour de France."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which athlete has won the most Olympic gold medals of all time?",
+    "answers": [
+      "Usain Bolt",
+      "Michael Phelps",
+      "Carl Lewis",
+      "Larisa Latynina"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Michael Phelps has won 23 Olympic gold medals."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the oldest tennis tournament in the world?",
+    "answers": [
+      "US Open",
+      "Roland-Garros",
+      "Australian Open",
+      "Wimbledon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Wimbledon was first held in 1877."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which country won the first official ice hockey world championship?",
+    "answers": [
+      "Canada",
+      "Sweden",
+      "Czechoslovakia",
+      "Great Britain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Canada dominated the first World Ice Hockey Championships."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "What is the men's 100m world record (as of 2026)?",
+    "answers": [
+      "9.63",
+      "9.69",
+      "9.58",
+      "9.72"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Usain Bolt set the world record of 9.58 seconds in 2009."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Who won the Ballon d'Or in 2023?",
+    "answers": [
+      "Erling Haaland",
+      "Kylian Mbappé",
+      "Lionel Messi",
+      "Kevin De Bruyne"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Lionel Messi won the Ballon d'Or in 2023."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which Norwegian club has won the most league championships in men's football?",
+    "answers": [
+      "Rosenborg",
+      "Viking",
+      "Molde",
+      "Brann"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rosenborg is the winningest club in the Eliteserien."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "What sport does Casper Ruud play?",
+    "answers": [
+      "Golf",
+      "Tennis",
+      "Squash",
+      "Badminton"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Casper Ruud is one of Norway's best tennis players of all time."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "What is the name of the top league in Norwegian football for men?",
+    "answers": [
+      "OBOS league",
+      "Eliteserien",
+      "PostNord league",
+      "1st division"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Eliteserien is the highest level in Norwegian men's football."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Which sport uses a club and a shuttlecock?",
+    "answers": [
+      "Tennis",
+      "Badminton",
+      "Squash",
+      "Table tennis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Badminton is played with a racket and shuttlecock."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "What is a perfect score in bowling called?",
+    "answers": [
+      "200",
+      "250",
+      "300",
+      "350"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A perfect streak in bowling is 300 points."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Which sport is associated with the Tour de Ski?",
+    "answers": [
+      "Biathlon",
+      "Cross-country",
+      "Alpine",
+      "Combined"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tour de Ski is a prestigious competition in cross-country skiing."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "How many players are on the field at the same time in a rugby union team?",
+    "answers": [
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A rugby union team has 15 players on the field."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the name of the highest league in American baseball?",
+    "answers": [
+      "NFL",
+      "NBA",
+      "MLB",
+      "NHL"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Major League Baseball (MLB) is the top league."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "In which sport is Magnus Carlsen world champion?",
+    "answers": [
+      "Bridge",
+      "Poker",
+      "Chess",
+      "Go"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Magnus Carlsen has been world champion in chess."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Where is the Le Mans 24 hour race held?",
+    "answers": [
+      "Italy",
+      "Spain",
+      "France",
+      "Germany"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The race is run every year in Le Mans in France."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Which swimming distance is the longest in the Olympic pool?",
+    "answers": [
+      "400 meters",
+      "800 meters",
+      "1500 meters",
+      "3000 meters"
+    ],
+    "correctAnswer": 2,
+    "explanation": "1500 meters freestyle is the longest individual pool exercise."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is a hole-in-one called in golf?",
+    "answers": [
+      "Albatross",
+      "Eagle",
+      "The ball goes straight into the hole from the tee",
+      "Birdie"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A hole-in-one means that the ball goes straight into the hole from the tee."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "How many points does a regular shot inside the three-point line in basketball score?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A normal shot gives two points."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the name of the biggest tournament in rugby union for national teams?",
+    "answers": [
+      "Rugby World Cup",
+      "Six Nations",
+      "Champions Cup",
+      "Commonwealth Cup"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Rugby World Cup is held every four years."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Who holds the record for most goals in men's national team football (official matches)?",
+    "answers": [
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Ali Daei",
+      "Pelé"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cristiano Ronaldo holds the record for most national team goals."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the standard height of a basketball goal?",
+    "answers": [
+      "2.75 meters",
+      "3.05 meters",
+      "3.25 meters",
+      "3.50 meters"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The basket is 3.05 meters above the floor."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Who won the first official European Football Championship in 1960?",
+    "answers": [
+      "Soviet Union",
+      "Spain",
+      "Italy",
+      "West Germany"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Soviet Union won the first European Championship in 1960."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the oldest major golf tournament?",
+    "answers": [
+      "US Open",
+      "The Open Championship",
+      "The Masters",
+      "PGA Championship"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Open Championship was first held in 1860."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which nation won the first rugby union world cup?",
+    "answers": [
+      "New Zealand",
+      "Australia",
+      "South Africa",
+      "England"
+    ],
+    "correctAnswer": 0,
+    "explanation": "New Zealand won the first Rugby World Cup in 1987."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the Formula 1 circuit in Belgium known for Eau Rouge?",
+    "answers": [
+      "Zandvoort",
+      "Spa-Francorchamps",
+      "Monza",
+      "Silverstone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Spa-Francorchamps is famous for Eau Rouge/Raidillon."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Who was the first man to run 100 meters under 10 seconds with electronic timing?",
+    "answers": [
+      "Carl Lewis",
+      "Jim Hines",
+      "Usain Bolt",
+      "Donovan Bailey"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jim Hines ran 9.95 seconds in 1968."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which country has won the most WC gold in men's ice hockey?",
+    "answers": [
+      "Canada",
+      "Sweden",
+      "Russia/Soviet Union",
+      "Czech Republic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Soviet Union and later Russia top the overall statistics."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which sport uses the term 'scrum'?",
+    "answers": [
+      "Cricket",
+      "Rugby",
+      "Lacrosse",
+      "Baseball"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Scrum is a central part of rugby union."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the highest individual award in international football awarded by FIFA?",
+    "answers": [
+      "Golden Boot",
+      "The Best FIFA Men's Player",
+      "Ballon d'Or",
+      "Golden Ball"
+    ],
+    "correctAnswer": 1,
+    "explanation": "FIFA awards 'The Best FIFA Men's Player'."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which Norwegian club won the Cup Winners' Cup in football in 1997?",
+    "answers": [
+      "Rosenborg",
+      "Brann",
+      "No Norwegian club has won it",
+      "Vålerenga"
+    ],
+    "correctAnswer": 2,
+    "explanation": "No Norwegian club has won the Cup Winners' Cup."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which swimmer has the most Olympic medals of all time?",
+    "answers": [
+      "Mark Spitz",
+      "Michael Phelps",
+      "Ian Thorpe",
+      "Caeleb Dressel"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Michael Phelps has the most Olympic medals of any athlete."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "What sport does Jakob Ingebrigtsen play?",
+    "answers": [
+      "Cross-country skiing",
+      "Athletics",
+      "Cycling",
+      "Biathlon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jakob Ingebrigtsen is a middle-distance runner in athletics."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "How many points does a team get for a win in most modern football leagues?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A win gives three points."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Which country is tennis star Novak Djokovic from?",
+    "answers": [
+      "Croatia",
+      "Serbia",
+      "Slovenia",
+      "Romania"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Novak Djokovic is from Serbia."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Which sport is Ole Einar Bjørndalen best known for?",
+    "answers": [
+      "Cross-country",
+      "Biathlon",
+      "Alpine",
+      "Combined"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ole Einar Bjørndalen is considered one of the best biathletes of all time."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "How many players are there on the court at the same time on a handball team?",
+    "answers": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A handball team has six outfield players and one goalkeeper."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the name of the highest league in American basketball?",
+    "answers": [
+      "WNBA",
+      "NBA",
+      "EuroLeague",
+      "NCAA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The NBA is the world's strongest basketball league."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Who won the men's singles at Wimbledon the most times in the open era?",
+    "answers": [
+      "Roger Federer",
+      "Rafael Nadal",
+      "Pete Sampras",
+      "Novak Djokovic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Roger Federer has won Wimbledon eight times."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Which Norwegian footballer plays for Manchester City (2026)?",
+    "answers": [
+      "Martin Ødegaard",
+      "Erling Haaland",
+      "Alexander Sørloth",
+      "Kristoffer Ajer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Erling Braut Haaland plays for Manchester City."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the length of an Olympic swimming course?",
+    "answers": [
+      "25 meters",
+      "33 meters",
+      "50 meters",
+      "100 meters"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Olympic pools are 50 meters long."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Which nation has won the most WC titles in women's handball?",
+    "answers": [
+      "Norway",
+      "Russia",
+      "France",
+      "Denmark"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Norway is among the winningest nations in women's handball."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What sports do you compete in during the X Games?",
+    "answers": [
+      "Extreme sports",
+      "Athletics",
+      "Volleyball",
+      "Swimming"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The X Games is the world's biggest competition for extreme sports."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What is the name of the trophy awarded to the Stanley Cup winner?",
+    "answers": [
+      "Stanley Cup",
+      "Conn Smythe Trophy",
+      "Presidents Trophy",
+      "Hart Trophy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Stanley Cup is both the name of the tournament and the trophy."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "How many players does a team start with in baseball?",
+    "answers": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A baseball team has nine players on the field."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "What does 'par' mean in golf?",
+    "answers": [
+      "Course length",
+      "Expected number of strokes on a hole",
+      "Hole number",
+      "Starting location"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Par is the number of strokes a skilled player is expected to use."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Where is the US Open in tennis held?",
+    "answers": [
+      "Los Angeles",
+      "New York",
+      "Chicago",
+      "Boston"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The US Open is played in New York."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which Formula 1 driver won his first World Championship in 2021?",
+    "answers": [
+      "Lewis Hamilton",
+      "Max Verstappen",
+      "Charles Leclerc",
+      "Lando Norris"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Max Verstappen won his first World Championship in 2021."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which country won the first European women's handball championship?",
+    "answers": [
+      "Denmark",
+      "Norway",
+      "Germany",
+      "Russia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Denmark won the first European Championship for women in 1994."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Who set the men's pole vault world record by over six meters and ushered the sport into a new era?",
+    "answers": [
+      "Armand Duplantis",
+      "Renaud Lavillenie",
+      "Sergej Bubka",
+      "Thiago Braz"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Armand Duplantis has set a number of world records in the pole vault."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which golfer is often called 'The Golden Bear'?",
+    "answers": [
+      "Tiger Woods",
+      "Jack Nicklaus",
+      "Arnold Palmer",
+      "Gary Player"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jack Nicklaus is known as 'The Golden Bear'."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the oldest cycle race of the five monuments?",
+    "answers": [
+      "Milano–Sanremo",
+      "Paris–Roubaix",
+      "Liège–Bastogne–Liège",
+      "Flanders around"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Liège–Bastogne–Liège was first organized in 1892."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which sport is often called 'The Sport of Kings'?",
+    "answers": [
+      "Polo",
+      "Horse Racing",
+      "Fencing",
+      "Golf"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Horse racing has long been nicknamed 'The Sport of Kings'."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the highest individual award in ice hockey NHL?",
+    "answers": [
+      "Hart Memorial Trophy",
+      "Stanley Cup",
+      "Conn Smythe Trophy",
+      "Norris Trophy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hart Memorial Trophy goes to the league's most valuable player."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "How many meters is an Olympic hurdle in the 400 meter hurdles?",
+    "answers": [
+      "84 cm (women) and 91.4 cm (men)",
+      "100 cm for all",
+      "76 cm for all",
+      "106.7 cm for all"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The hurdle height is different for women and men in the 400 meter hurdles."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Which nation won the first men's basketball world championship?",
+    "answers": [
+      "USA",
+      "Argentina",
+      "Soviet Union",
+      "Brazil"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Argentina won the first FIBA ​​World Cup in 1950."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the International Olympic Committee in English?",
+    "answers": [
+      "International Olympic Committee",
+      "International Sports Committee",
+      "World Olympic Federation",
+      "Olympic World Committee"
+    ],
+    "correctAnswer": 0,
+    "explanation": "IOC stands for International Olympic Committee."
+  }
+]

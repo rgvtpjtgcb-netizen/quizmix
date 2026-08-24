@@ -1,0 +1,145 @@
+import 'online_player.dart';
+import 'online_question.dart';
+
+enum GameStatus {
+  waiting,
+  countdown,
+  playing,
+  finished,
+}
+
+class GameRoom {
+  final String roomCode;
+  final String hostId;
+  final List<OnlinePlayer> players;
+
+  final String category;
+  final int questionCount;
+  final bool blitzMode;
+
+  final GameStatus status;
+
+  final int currentQuestion;
+  final int secondsLeft;
+
+  final List<OnlineQuestion> questions;
+
+  const GameRoom({
+    required this.roomCode,
+    required this.hostId,
+    required this.players,
+    required this.category,
+    required this.questionCount,
+    required this.blitzMode,
+    this.status = GameStatus.waiting,
+    this.currentQuestion = 0,
+    this.secondsLeft = 10,
+    this.questions = const [],
+  });
+
+  bool get isFull => players.length >= 2;
+
+  GameRoom copyWith({
+    String? roomCode,
+    String? hostId,
+    List<OnlinePlayer>? players,
+    String? category,
+    int? questionCount,
+    bool? blitzMode,
+    GameStatus? status,
+    int? currentQuestion,
+    int? secondsLeft,
+    List<OnlineQuestion>? questions,
+  }) {
+    return GameRoom(
+      roomCode: roomCode ?? this.roomCode,
+      hostId: hostId ?? this.hostId,
+      players: players ?? this.players,
+      category: category ?? this.category,
+      questionCount: questionCount ?? this.questionCount,
+      blitzMode: blitzMode ?? this.blitzMode,
+      status: status ?? this.status,
+      currentQuestion: currentQuestion ?? this.currentQuestion,
+      secondsLeft: secondsLeft ?? this.secondsLeft,
+      questions: questions ?? this.questions,
+    );
+  }
+
+  Map<String, dynamic> toMap() {
+    return {
+      "roomCode": roomCode,
+      "hostId": hostId,
+      "players": players
+          .map((player) => player.toMap())
+          .toList(),
+      "category": category,
+      "questionCount": questionCount,
+      "blitzMode": blitzMode,
+      "status": status.name,
+      "currentQuestion": currentQuestion,
+      "secondsLeft": secondsLeft,
+      "questions": questions
+          .map(
+            (question) => {
+              "question": question.question,
+              "answers": question.answers,
+              "correctIndex": question.correctIndex,
+            },
+          )
+          .toList(),
+    };
+  }
+
+  Map<String, dynamic> toJson() {
+    return toMap();
+  }
+
+  factory GameRoom.fromMap(
+    Map<String, dynamic> map,
+  ) {
+    final questionsData =
+        map["questions"] as List<dynamic>? ?? [];
+
+    return GameRoom(
+      roomCode: map["roomCode"] ?? "",
+      hostId: map["hostId"] ?? "",
+      players:
+          (map["players"] as List<dynamic>? ?? [])
+              .map(
+                (e) => OnlinePlayer.fromMap(
+                  Map<String, dynamic>.from(e),
+                ),
+              )
+              .toList(),
+      category: map["category"] ?? "Alle",
+      questionCount: map["questionCount"] ?? 10,
+      blitzMode: map["blitzMode"] ?? false,
+      status: GameStatus.values.firstWhere(
+        (e) => e.name == map["status"],
+        orElse: () => GameStatus.waiting,
+      ),
+      currentQuestion:
+          map["currentQuestion"] ?? 0,
+      secondsLeft:
+          map["secondsLeft"] ?? 10,
+      questions: questionsData
+          .map(
+            (e) => OnlineQuestion(
+              question: e["question"] ?? "",
+              answers: List<String>.from(
+                e["answers"] ?? [],
+              ),
+              correctIndex:
+                  e["correctIndex"] ?? 0,
+            ),
+          )
+          .toList(),
+    );
+  }
+
+  factory GameRoom.fromJson(
+    Map<String, dynamic> json,
+  ) {
+    return GameRoom.fromMap(json);
+  }
+}

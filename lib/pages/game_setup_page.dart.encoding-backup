@@ -1,0 +1,329 @@
+﻿import 'package:flutter/material.dart';
+
+import '../data/question_repository.dart';
+import '../models/quiz_settings.dart';
+import '../theme/quiz_colors.dart';
+import 'quiz_page.dart';
+
+class GameSetupPage extends StatefulWidget {
+  const GameSetupPage({super.key});
+
+  @override
+  State<GameSetupPage> createState() => _GameSetupPageState();
+}
+
+class _GameSetupPageState extends State<GameSetupPage> {
+  String category = "Alle";
+  String mode = "Klassisk";
+  String difficulty = "Middels";
+
+  int questionCount = 20;
+  int seconds = 20;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Spilloppsett"),
+        centerTitle: true,
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(20),
+        children: [
+          buildCard(
+            "Kategori",
+            DropdownButton<String>(
+              value: category,
+              isExpanded: true,
+              items: const [
+                DropdownMenuItem(
+                  value: "Alle",
+                  child: Text("Alle"),
+                ),
+                DropdownMenuItem(
+                  value: "Geografi",
+                  child: Text("ðŸŒ Geografi"),
+                ),
+                DropdownMenuItem(
+                  value: "Historie",
+                  child: Text("ðŸ“œ Historie"),
+                ),
+                DropdownMenuItem(
+                  value: "Sport",
+                  child: Text("âš½ Sport"),
+                ),
+                DropdownMenuItem(
+                  value: "Film",
+                  child: Text("ðŸŽ¬ Film"),
+                ),
+                DropdownMenuItem(
+                  value: "Musikk",
+                  child: Text("ðŸŽµ Musikk"),
+                ),
+                DropdownMenuItem(
+                  value: "Vitenskap",
+                  child: Text("ðŸ”¬ Vitenskap"),
+                ),
+              ],
+              onChanged: (value) {
+                if (value == null) {
+                  return;
+                }
+
+                setState(() {
+                  category = value;
+                });
+              },
+            ),
+          ),
+
+          buildCard(
+            "Spillmodus",
+            RadioGroup<String>(
+              groupValue: mode,
+              onChanged: (value) {
+                if (value == null) {
+                  return;
+                }
+
+                setState(() {
+                  mode = value;
+                });
+              },
+              child: const Column(
+                children: [
+                  RadioListTile<String>(
+                    title: Text("Klassisk"),
+                    value: "Klassisk",
+                  ),
+                  RadioListTile<String>(
+                    title: Text("Tidsmodus"),
+                    value: "Tidsmodus",
+                  ),
+                  RadioListTile<String>(
+                    title: Text("Blitz"),
+                    value: "Blitz",
+                  ),
+                ],
+              ),
+            ),
+          ),
+
+          buildCard(
+            "Antall spÃ¸rsmÃ¥l",
+            DropdownButton<int>(
+              value: questionCount,
+              isExpanded: true,
+              items: const [
+                DropdownMenuItem(
+                  value: 10,
+                  child: Text("10"),
+                ),
+                DropdownMenuItem(
+                  value: 20,
+                  child: Text("20"),
+                ),
+                DropdownMenuItem(
+                  value: 50,
+                  child: Text("50"),
+                ),
+                DropdownMenuItem(
+                  value: 100,
+                  child: Text("100"),
+                ),
+              ],
+              onChanged: (value) {
+                if (value == null) {
+                  return;
+                }
+
+                setState(() {
+                  questionCount = value;
+                });
+              },
+            ),
+          ),
+
+          if (mode != "Klassisk")
+            buildCard(
+              "Tid per spÃ¸rsmÃ¥l",
+              DropdownButton<int>(
+                value: seconds,
+                isExpanded: true,
+                items: const [
+                  DropdownMenuItem(
+                    value: 5,
+                    child: Text("5 sek"),
+                  ),
+                  DropdownMenuItem(
+                    value: 10,
+                    child: Text("10 sek"),
+                  ),
+                  DropdownMenuItem(
+                    value: 15,
+                    child: Text("15 sek"),
+                  ),
+                  DropdownMenuItem(
+                    value: 20,
+                    child: Text("20 sek"),
+                  ),
+                  DropdownMenuItem(
+                    value: 30,
+                    child: Text("30 sek"),
+                  ),
+                  DropdownMenuItem(
+                    value: 60,
+                    child: Text("60 sek"),
+                  ),
+                ],
+                onChanged: (value) {
+                  if (value == null) {
+                    return;
+                  }
+
+                  setState(() {
+                    seconds = value;
+                  });
+                },
+              ),
+            ),
+
+          buildCard(
+            "Vanskelighetsgrad",
+            DropdownButton<String>(
+              value: difficulty,
+              isExpanded: true,
+              items: const [
+                DropdownMenuItem(
+                  value: "Lett",
+                  child: Text("Lett"),
+                ),
+                DropdownMenuItem(
+                  value: "Middels",
+                  child: Text("Middels"),
+                ),
+                DropdownMenuItem(
+                  value: "Vanskelig",
+                  child: Text("Vanskelig"),
+                ),
+              ],
+              onChanged: (value) {
+                if (value == null) {
+                  return;
+                }
+
+                setState(() {
+                  difficulty = value;
+                });
+              },
+            ),
+          ),
+
+          const SizedBox(height: 30),
+
+          SizedBox(
+            height: 60,
+            child: ElevatedButton.icon(
+              style: ElevatedButton.styleFrom(
+                backgroundColor: Colors.white,
+                foregroundColor: QuizColors.primary,
+              ),
+              icon: const Icon(Icons.play_arrow),
+              label: const Text(
+                "START QUIZ",
+                style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+              onPressed: () async {
+                try {
+                  final settings = QuizSettings(
+                    category: category,
+                    mode: mode,
+                    difficulty: difficulty,
+                    questionCount: questionCount,
+                    secondsPerQuestion: seconds,
+                  );
+
+                  final questions =
+                      await QuestionRepository.getQuiz(
+                    category: settings.category == "Alle"
+                        ? "Blandet"
+                        : settings.category,
+                    difficulty: settings.difficulty,
+                    amount: settings.questionCount,
+                  );
+
+                  if (!context.mounted) {
+                    return;
+                  }
+
+                  if (questions.isEmpty) {
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      const SnackBar(
+                        content: Text(
+                          "Ingen spÃ¸rsmÃ¥l finnes med disse valgene.",
+                        ),
+                      ),
+                    );
+                    return;
+                  }
+
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => QuizPage(
+                        questions: questions,
+                        settings: settings,
+                        timed: settings.hasTimer,
+                      ),
+                    ),
+                  );
+                } catch (e, stackTrace) {
+                  debugPrint("QUIZ ERROR: $e");
+                  debugPrintStack(stackTrace: stackTrace);
+
+                  if (!context.mounted) {
+                    return;
+                  }
+
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    SnackBar(
+                      content: Text("Feil: $e"),
+                    ),
+                  );
+                }
+              },
+            ),
+          ),
+
+          const SizedBox(height: 30),
+        ],
+      ),
+    );
+  }
+
+  Widget buildCard(String title, Widget child) {
+    return Card(
+      margin: const EdgeInsets.only(bottom: 18),
+      child: Padding(
+        padding: const EdgeInsets.all(18),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              title,
+              style: const TextStyle(
+                fontSize: 20,
+                fontWeight: FontWeight.bold,
+              ),
+            ),
+            const SizedBox(height: 15),
+            child,
+          ],
+        ),
+      ),
+    );
+  }
+}

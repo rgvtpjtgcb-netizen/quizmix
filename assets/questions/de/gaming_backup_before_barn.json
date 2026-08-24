@@ -1,0 +1,782 @@
+[
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Mit welcher Spielefirma ist Mario am stärksten verbunden?",
+    "answers": [
+      "Nintendo",
+      "Sega",
+      "Valve",
+      "Ubisoft"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mario ist einer der berühmtesten Spielcharaktere von Nintendo."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Womit bauen und graben Sie viel in Minecraft?",
+    "answers": [
+      "Spielkarten",
+      "Blöcke",
+      "Schachstücke",
+      "Fußbälle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Die Minecraft-Welt besteht aus Blöcken, die gesammelt und platziert werden können."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Wie heißt der Held, den Sie normalerweise in The Legend of Zelda spielen?",
+    "answers": [
+      "Zelda",
+      "Ganon",
+      "Link",
+      "Epona"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Link ist der Held, während Zelda normalerweise die Prinzessin ist."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Welches Pokémon ist gelb und für elektrische Angriffe bekannt?",
+    "answers": [
+      "Bulbasaur",
+      "Charmander",
+      "Squirtle",
+      "Pikachu"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Pikachu ist ein elektrisches Pokémon und Maskottchen für die Serie."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Welches Unternehmen stellt die PlayStation-Konsolen her?",
+    "answers": [
+      "Sony",
+      "Microsoft",
+      "Nintendo",
+      "Atari"
+    ],
+    "correctAnswer": 0,
+    "explanation": "PlayStation ist Sonys Konsolenserie."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Welches Unternehmen macht die Xbox-Konsolen?",
+    "answers": [
+      "Sony",
+      "Microsoft",
+      "Sega",
+      "Capcom"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Xbox ist die Gaming-Plattform von Microsoft."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Wer entwickelt Fortnite?",
+    "answers": [
+      "Valve",
+      "Mojang",
+      "Epic Games",
+      "Rockstar Games"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Epic Games entwickelt und veröffentlicht Fortnite."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Was machst du hauptsächlich in Tetris?",
+    "answers": [
+      "Drives Auto",
+      "Städte bauen",
+      "Monster fangen",
+      "Orte fallende Fliesen, um vollständige Linien zu erstellen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Volle Linien verschwinden und geben Raum und Punkte."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Wer jagt Pac-Man im klassischen Labyrinth?",
+    "answers": [
+      "Geister",
+      "Drachen",
+      "Robots",
+      "Dinosaurier"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Die vier bekannten Geister versuchen, Pac-Man zu fangen."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Mit welchem Unternehmen ist Sonic the Hedgehog verbunden?",
+    "answers": [
+      "Nintendo",
+      "Sega",
+      "Electronic Arts",
+      "Bethesda"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sonic wurde als zentrale Figur für Sega geschaffen."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Welches Unternehmen betreibt die Gaming-Plattform Steam?",
+    "answers": [
+      "Sony",
+      "Nintendo",
+      "Valve",
+      "Square Enix"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Valve startete und betreibt Steam."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Wofür ist Roblox besonders berühmt?",
+    "answers": [
+      "Nur ein lineares Abenteuer",
+      "Nur Autosimulatoren",
+      "Kein Multiplayer",
+      "Von Benutzern erstellte Spiele und Erlebnisse"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Die Roblox-Plattform ermöglicht es Benutzern, Erfahrungen zu erstellen und zu teilen."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Wie heißt der versteckte Saboteur in Among Us?",
+    "answers": [
+      "Betrüger",
+      "Bauherr",
+      "Rangier",
+      "Champion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Der Betrüger versucht, die Besatzung zu eliminieren, ohne entdeckt zu werden."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Was machst du viel in Animal Crossing?",
+    "answers": [
+      "Kämpfe nur gegen Raumschiffe",
+      "Baut ein Haus und lernt Tierdorfbewohner kennen",
+      "Profifußball spielen",
+      "Löst realistische Gleichungen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Animal Crossing ist ein ruhiger Lebenssimulator mit sozialen Aktivitäten."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Welcher Sportart ist Rocket League am ähnlichsten?",
+    "answers": [
+      "Basketball mit Fahrrädern",
+      "Tennis mit Flugzeugen",
+      "Fußball mit Autos",
+      "Golf mit Booten"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Spieler verwenden raketengetriebene Autos, um den Ball ins Ziel zu bringen."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Wie heißt der grüne Feind in Minecraft, der in der Nähe des Spielers explodiert?",
+    "answers": [
+      "Zombie Piglin",
+      "Enderman",
+      "Slime",
+      "Creeper"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Der Creeper schleicht sich ein und explodiert."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Welche Art von Spielserie sind Die Sims?",
+    "answers": [
+      "Lebenssimulator",
+      "Autospiele",
+      "Kampfspiele",
+      "Horrorspiele"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In Die Sims kontrolliert der Spieler virtuelle Personen und ihre Häuser."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Wofür wird ein Game Controller verwendet?",
+    "answers": [
+      "Um das Spiel zu drucken",
+      "Um Aktionen in einem Spiel zu steuern",
+      "Um die Konsole zu kühlen",
+      "Stromerzeugung"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Die Knöpfe und Hebel des Controllers senden die Eingabe des Spielers."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Was bedeutet NPC in Spielen?",
+    "answers": [
+      "Neuer Power Controller",
+      "Netzwerkplayer-Code",
+      "Nichtspielercharakter",
+      "Nächste Play Challenge"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ein NPC wird vom Spiel und nicht direkt von einem Spieler gesteuert."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Lett",
+    "question": "Was ist ein Save Point in einem Spiel?",
+    "answers": [
+      "Ein Ort, an dem die Konsole geladen ist",
+      "Ein physisches Geschäft",
+      "Ein Level ohne Feinde",
+      "Ein Ort oder eine Zeit, an dem der Fortschritt gerettet werden kann"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Durch das Sparen kann der Spieler später fortfahren, ohne noch einmal von vorne beginnen zu müssen."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Welches Studio entwickelte 1993 das Original Doom?",
+    "answers": [
+      "id Software",
+      "Rare",
+      "Naughty Dog",
+      "BioWare"
+    ],
+    "correctAnswer": 0,
+    "explanation": "id Software entwickelte Doom und war wichtig für das First-Person-Genre."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Welches Unternehmen hat Half-Life entwickelt?",
+    "answers": [
+      "Blizzard",
+      "Valve",
+      "Nintendo",
+      "Konami"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Half-Life war Valves Debütspiel."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Wie heißt das Königreich, in dem viele Zelda-Spiele stattfinden?",
+    "answers": [
+      "Tamriel",
+      "Azeroth",
+      "Hyrule",
+      "Rapture"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hyrule ist das häufigste Königreich in der Zelda-Serie."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Wie heißt die Hauptfigur in der Halo-Serie?",
+    "answers": [
+      "Marcus Fenix",
+      "Duke Nukem",
+      "Sam Fisher",
+      "Master Chief"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Master Chief, auch bekannt als John-117, ist der zentrale Supersoldat der Serie."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Wer ist die Hauptfigur in der God of War-Serie?",
+    "answers": [
+      "Kratos",
+      "Atreus immer",
+      "Ares",
+      "Zeus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kratos ist die Hauptfigur in der Hauptserie."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Wie heißt der Monsterjäger in The Witcher-Spielen?",
+    "answers": [
+      "Ezio Auditore",
+      "Geralt of Rivia",
+      "Arthur Morgan",
+      "Joel Miller"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Geralt ist ein Hexer, der Monster jagt."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Wer ist die Hauptfigur in Tomb Raider?",
+    "answers": [
+      "Jill Valentine",
+      "Aloy",
+      "Lara Croft",
+      "Chell"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Die Archäologin Lara Croft ist die Hauptfigur der Serie."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Welches Studio steckt hinter der Grand Theft Auto-Serie?",
+    "answers": [
+      "Mojang",
+      "Bungie",
+      "FromSoftware",
+      "Rockstar Games"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Rockstar Games entwickelt und veröffentlicht die GTA-Serie."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Wer ist mit dem Namen der Civilization-Spiele verbunden?",
+    "answers": [
+      "Sid Meier",
+      "John Carmack",
+      "Shigeru Miyamoto",
+      "Gabe Newell"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Die Serie wird als Sid Meier's Civilization vermarktet."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Welches Studio hat Dark Souls entwickelt?",
+    "answers": [
+      "Valve",
+      "FromSoftware",
+      "Insomniac Games",
+      "Guerrilla Games"
+    ],
+    "correctAnswer": 1,
+    "explanation": "FromSoftware steht hinter der Dark Souls Serie."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "In welcher Fantasiewelt befindet sich die Provinz Skyrim?",
+    "answers": [
+      "Hyrule",
+      "Thedas",
+      "Tamriel",
+      "Sanctuary"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Skyrim ist eine nördliche Provinz auf dem Kontinent Tamriel in The Elder Scrolls."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Welches Tool nutzt der Spieler am meisten im Portal?",
+    "answers": [
+      "Ein Lichtschwert",
+      "A Bogen",
+      "Ein Excavator",
+      "Ein Portal Gun"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Die Portal Gun erstellt verknüpfte Portale, die in den Puzzles verwendet werden."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Welches Spiel hat Counter-Strike ursprünglich als Modifikation begonnen?",
+    "answers": [
+      "Half-Life",
+      "Doom",
+      "Quake III Arena",
+      "StarCraft"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Counter-Strike begann als Mod für Half-Life."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Welches Unternehmen entwickelt League of Legends?",
+    "answers": [
+      "Epic Games",
+      "Riot Games",
+      "Capcom",
+      "Sega"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Riot Games startete League of Legends im Jahr 2009."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Zu welchem Genre gehört Dota 2 hauptsächlich?",
+    "answers": [
+      "Rally Simulator",
+      "Bahnsteig",
+      "MOBA",
+      "Karte Solitär"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Dota 2 ist ein teambasiertes Multiplayer-Online-Kampfspiel."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Welches Unternehmen hat Overwatch entwickelt?",
+    "answers": [
+      "Nintendo",
+      "Remedy",
+      "CD Projekt Red",
+      "Blizzard Entertainment"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Blizzard veröffentlichte 2016 die erste Overwatch."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Welches Studio hat Hollow Knight entwickelt?",
+    "answers": [
+      "Team Cherry",
+      "Supergiant Games",
+      "Moon Studios",
+      "Playdead"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Das australische Studioteam Cherry entwickelte Hollow Knight."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Wer hat Stardew Valley während der Entwicklung allein geschaffen?",
+    "answers": [
+      "Hideo Kojima",
+      "Eric Barone",
+      "Tim Schafer",
+      "Ken Levine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Eric Barone, alias ConcernedApe, entwickelte das Originalspiel."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Was ist die zufällige Generierung von Levels beim Spielen?",
+    "answers": [
+      "Manuelle Speicherung",
+      "Filmsequenz",
+      "Generierung von Verfahren",
+      "Texturfilterung"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Algorithmen können neue Level-Layouts aus Regeln und Zufallswerten erstellen."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Middels",
+    "question": "Was bedeutet Permadeath normalerweise?",
+    "answers": [
+      "Das Spiel kann niemals pausiert werden",
+      "Alle Feinde werden sofort wiederbelebt",
+      "Der Spieler bekommt unendliches Leben",
+      "Die Figur bleibt tot und der Fortschritt mit ihr ist verloren"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Permadeath macht die Niederlage dauerhafter als die normale Wiederbelebung."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "In welchem Jahr wurde das Atari-Spiel Pong kommerziell veröffentlicht?",
+    "answers": [
+      "1972",
+      "1962",
+      "1982",
+      "1992"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Atari startete das Arcade-Spiel Pong im Jahr 1972."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Was ist der klassische Konami-Code?",
+    "answers": [
+      "A, B, A, B, Start",
+      "Up, Up, Down, Down, Left, Right, Left, Right, B, A",
+      "Links, links, rechts, oben",
+      "B, B, B, A, Start"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Der Code wurde durch mehrere Konami-Spiele, insbesondere Contra, berühmt."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "In welchem Arcade-Spiel gab Mario sein Debüt, dann Jumpman?",
+    "answers": [
+      "Mario Bros.",
+      "Super Mario Bros.",
+      "Donkey Kong",
+      "Popeye"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Die Figur erschien 1981 in Donkey Kong."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Welche drei Eigenschaften repräsentieren die Triforce-Stücke in der Zelda-Serie?",
+    "answers": [
+      "Feuer, Wasser und Erde",
+      "Zeit, Raum und Licht",
+      "Stärke, Speed und Gesundheit",
+      "Kraft, Weisheit und Mut"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Triforce besteht aus Macht, Weisheit und Mut."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Welches Unternehmen hat die erste Final Fantasy entwickelt?",
+    "answers": [
+      "Square",
+      "Enix allein",
+      "Sega",
+      "Atari"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Square entwickelte und startete 1987 die erste Final Fantasy."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Wie heißt die Hauptfigur in der Metroid-Serie?",
+    "answers": [
+      "Zelda Hyrule",
+      "Samus Aran",
+      "Joanna Dark",
+      "Faith Connors"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Samus Aran ist der Kopfgeldjäger hinter der Rüstung."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Wer ist der letzte große Chef in der Hauptgeschichte von Minecraft?",
+    "answers": [
+      "Immer mit",
+      "Elder Guardian",
+      "Enderdragen",
+      "Warden"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Enderdragen findet sich in der Dimension The End und gilt als letzter Boss des Spiels."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Welche drei Rennen sind im klassischen StarCraft spielbar?",
+    "answers": [
+      "Mensch, Orc und Elf",
+      "Marine, Alien und Roboter",
+      "Knight, Mage und Rogue",
+      "Terran, Zerg, and Protoss"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Die wichtigsten asymmetrischen Rennen von StarCraft sind Terran, Zerg und Protoss."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Wie heißt die Unterwasserstadt im ersten BioShock?",
+    "answers": [
+      "Rapture",
+      "Columbia",
+      "City 17",
+      "Midgar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "BioShock findet in der verfallenden Unterwasserstadt Rapture statt."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Wie heißt die Hauptfigur in Disco Elysium?",
+    "answers": [
+      "Kim Kitsuragi",
+      "Harrier Du Bois",
+      "Cuno",
+      "Klaasje Amandou"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Der Spieler kontrolliert den Detektiv Harrier Du Bois."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Wie heißt die Hauptfigur in Celeste?",
+    "answers": [
+      "Celeste",
+      "Theo",
+      "Madeline",
+      "Granny"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Madeline erklimmt den Celeste Mountain und steht sowohl physischen als auch inneren Herausforderungen gegenüber."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Wie heißt die Welt, in der World of Warcraft hauptsächlich stattfindet?",
+    "answers": [
+      "Tamriel",
+      "Sanctuary",
+      "Gaia",
+      "Azeroth"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Azeroth ist die Hauptwelt des Warcraft-Universums."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Welches Studio hat die ursprünglichen Age of Empires-Spiele entwickelt?",
+    "answers": [
+      "Ensemble Studios",
+      "Westwood Studios",
+      "Lionhead Studios",
+      "Maxis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ensemble Studios entwickelte die Serie, bevor das Studio geschlossen wurde."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Wie heißt die Hauptfigur in der Monkey Island-Serie?",
+    "answers": [
+      "Manny Calavera",
+      "Guybrush Threepwood",
+      "Roger Wilco",
+      "LeChuck"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Guybrush will Pirat werden und ist der Comic-Protagonist der Serie."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Wen spielst du hauptsächlich wie im ersten Metal Gear Solid?",
+    "answers": [
+      "Big Boss",
+      "Raiden",
+      "Solid Snake",
+      "Revolver Ocelot"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Solid Snake infiltriert Shadow Moses im Spiel 1998."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Welches Unternehmen ist mit den Ursprüngen der Silent Hill-Serie verbunden?",
+    "answers": [
+      "Capcom",
+      "Square",
+      "Sega",
+      "Konami"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Der erste Silent Hill wurde von Team Silent unter Konami entwickelt."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Welches Unternehmen hat die ursprüngliche Resident Evil-Serie entwickelt?",
+    "answers": [
+      "Capcom",
+      "Namco",
+      "Bethesda",
+      "Rare"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Capcom veröffentlichte 1996 das erste Resident Evil."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Was bedeutet Any% im Speedrunning?",
+    "answers": [
+      "Sammeln absolut alles",
+      "Abschluss des Spiels, ohne dass ein bestimmter Fertigstellungsprozentsatz erforderlich ist",
+      "Spielen ohne Fehler",
+      "Verbringen Sie genau eine Stunde"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Any% priorisiert normalerweise den schnellsten genehmigten Pfad bis zum Ende."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Was bedeutet RNG in einem Gaming-Kontext?",
+    "answers": [
+      "Echte Netzwerkgrafiken",
+      "Schnelles neues Spiel",
+      "Zufallszahlengenerator",
+      "Rendered Navigation Grid"
+    ],
+    "correctAnswer": 2,
+    "explanation": "RNG steuert zufällige oder pseudo-zufällige Ereignisse in vielen Spielen."
+  },
+  {
+    "category": "Gaming",
+    "difficulty": "Vanskelig",
+    "question": "Was ist eine Hitbox?",
+    "answers": [
+      "Eine Truhe von Punkten",
+      "Eine Art Spielkonsole",
+      "Speicherformat",
+      "Unsichtbarer oder sichtbarer Bereich zur Treffererkennung"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Das Spiel vergleicht Hitboxen, um festzustellen, ob Angriffe oder Objekte kollidieren."
+  }
+]

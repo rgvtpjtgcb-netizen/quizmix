@@ -1,0 +1,1822 @@
+[
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welche britische Band hat das Album \"Abbey Road\" veröffentlicht?",
+        "answers":  [
+                        "Queen",
+                        "The Beatles",
+                        "The Rolling Stones",
+                        "Pink Floyd"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Abbey Road wurde 1969 von The Beatles veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Wer ist bekannt als \"The King of Rock and Roll\"?",
+        "answers":  [
+                        "Elvis Presley",
+                        "Johnny Cash",
+                        "Chuck Berry",
+                        "Buddy Holly"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Elvis Presley wurde \"The King of Rock and Roll\" genannt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welche schwedische Popgruppe steckt hinter dem Song \u0027Dancing Queen\u0027?",
+        "answers":  [
+                        "Roxette",
+                        "Ace of Base",
+                        "ABBA",
+                        "A-Teens"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "ABBA veröffentlicht Dancing Queen im Jahr 1976."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welcher norwegische Künstler steckt hinter dem Song \u0027Firestone\u0027?",
+        "answers":  [
+                        "Kygo",
+                        "Alan Walker",
+                        "Matoma",
+                        "Seeb"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kygo durchbrach international mit Firestone."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welcher Künstler hat das Album \"Thriller\" veröffentlicht?",
+        "answers":  [
+                        "Prince",
+                        "Michael Jackson",
+                        "Lionel Richie",
+                        "George Michael"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Thriller ist das meistverkaufte Album der Welt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welches Instrument hat 88 Tasten?",
+        "answers":  [
+                        "Organ",
+                        "Klavier",
+                        "Synthesizer",
+                        "Übereinstimmung"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein Standardpiano hat 88 Tasten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welche norwegische Gruppe hat \"Take On Me\" veröffentlicht?",
+        "answers":  [
+                        "a-ha",
+                        "D\u0027Sound",
+                        "M2M",
+                        "Ylvis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Take On Me machte a-ha weltberühmt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Wie heißt der Gitarrist in Queen?",
+        "answers":  [
+                        "Brian May",
+                        "Jimmy Page",
+                        "Eric Clapton",
+                        "Slash"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Brian May ist der legendäre Gitarrist von Queen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Wer singt \"Shape Of You\"?",
+        "answers":  [
+                        "Ed Sheeran",
+                        "Sam Smith",
+                        "Shawn Mendes",
+                        "Justin Bieber"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Shape of You wurde zu einem großen internationalen Hit."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Wie heißt der Sänger von Queen?",
+        "answers":  [
+                        "Roger Taylor",
+                        "Freddie Mercury",
+                        "Brian May",
+                        "John Deacon"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Freddie Mercury war der Sänger von Queen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer hat \"Eine kleine Nachtmusik\" komponiert?",
+        "answers":  [
+                        "Beethoven",
+                        "Mozart",
+                        "Bach",
+                        "Chopin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mozart komponierte das Werk 1787."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welche Band hat das Album \"The Dark Side of the Moon\" veröffentlicht?",
+        "answers":  [
+                        "Pink Floyd",
+                        "Led Zeppelin",
+                        "Queen",
+                        "Genesis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Album wurde 1973 veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher Künstler ist als \"The Boss\" bekannt?",
+        "answers":  [
+                        "Bruce Springsteen",
+                        "Billy Joel",
+                        "Bob Dylan",
+                        "Bon Jovi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bruce Springsteen hat den Spitznamen seit Jahrzehnten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher norwegische DJ steckt hinter \u0027Faded\u0027?",
+        "answers":  [
+                        "Kygo",
+                        "Alan Walker",
+                        "Matoma",
+                        "Broiler"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Faded war der internationale Durchbruch von Alan Walker."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer hat die Oper \"The Magic Flute\" geschrieben?",
+        "answers":  [
+                        "Verdi",
+                        "Mozart",
+                        "Puccini",
+                        "Wagner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Zauberflöte wurde 1791 uraufgeführt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welche Band hat \"Back in Black\" veröffentlicht?",
+        "answers":  [
+                        "Metallica",
+                        "AC/DC",
+                        "KISS",
+                        "Aerosmith"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Back in Black ist eines der meistverkauften Alben aller Zeiten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer singt \"Rolling in the Deep\"?",
+        "answers":  [
+                        "Adele",
+                        "Dua Lipa",
+                        "Amy Winehouse",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Rolling in the Deep war der große Durchbruch von Adele."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welche Band führte Kurt Cobain als Sängerin?",
+        "answers":  [
+                        "Pearl Jam",
+                        "Nirvana",
+                        "Soundgarden",
+                        "Foo Fighters"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kurt Cobain war der Frontmann von Nirvana."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer hat die vier Jahreszeiten komponiert?",
+        "answers":  [
+                        "Bach",
+                        "Vivaldi",
+                        "Handel",
+                        "Haydn"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Antonio Vivaldi komponierte Die vier Jahreszeiten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt der Drummer in The Beatles?",
+        "answers":  [
+                        "John Lennon",
+                        "Ringo Starr",
+                        "George Harrison",
+                        "Paul McCartney"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ringo Starr war ein Schlagzeuger."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer hat den Soundtrack für Star Wars komponiert?",
+        "answers":  [
+                        "Hans Zimmer",
+                        "John Williams",
+                        "Howard Shore",
+                        "James Horner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "John Williams hat die Musik für die Star Wars Filme komponiert."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Band hat das Album \"Master of Puppets\" veröffentlicht?",
+        "answers":  [
+                        "Megadeth",
+                        "Metallica",
+                        "Slayer",
+                        "ZXQPHRASE0381QX"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Master of Puppets wurde 1986 veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer war 1956 der erste Gewinner des Eurovision Song Contest?",
+        "answers":  [
+                        "Lys Assia",
+                        "ABBA",
+                        "France Gall",
+                        "Domenico Modugno"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Der Schweizer Lys Assia gewann das erste Eurovisionsfinale."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Komponist wurde gegen Ende seines Lebens taub?",
+        "answers":  [
+                        "Mozart",
+                        "Beethoven",
+                        "Bach",
+                        "Chopin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ludwig van Beethoven komponierte weiter, auch nachdem er sein Gehör verloren hatte."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt der Gitarrist in Guns N\u0027 Roses, der unter dem Künstlernamen \u0027Slash\u0027 bekannt ist?",
+        "answers":  [
+                        "Saul Hudson",
+                        "Dave Mustaine",
+                        "Zakk Wylde",
+                        "Joe Perry"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Der richtige Name von Slash lautet Saul Hudson."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welcher Künstler ist bekannt als \"The Material Girl\"?",
+        "answers":  [
+                        "Madonna",
+                        "Cher",
+                        "Cyndi Lauper",
+                        "Whitney Houston"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Madonna ist seit den 1980er Jahren als \"The Material Girl\" bekannt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welche Gruppe hat den Song \"Mamma Mia\" veröffentlicht?",
+        "answers":  [
+                        "ABBA",
+                        "Ace of Base",
+                        "The Corrs",
+                        "Bananarama"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mamma Mia ist einer der größten Hits von ABBA."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welches Instrument wird mit Drumsticks gespielt?",
+        "answers":  [
+                        "Violine",
+                        "Trommeln",
+                        "Saxophon",
+                        "Harfe"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Trommeln werden normalerweise mit Drumsticks gespielt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Wer singt \"Bad Romance\"?",
+        "answers":  [
+                        "Lady Gaga",
+                        "Katy Perry",
+                        "Pink",
+                        "Rihanna"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bad Romance wurde zu einem weltweiten Hit für Lady Gaga."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Wie heißt Norwegens größter Musikwettbewerb, der den Eurovision-Eintrag auswählt?",
+        "answers":  [
+                        "Idol",
+                        "Melodi Grand Prix",
+                        "The Voice",
+                        "Stjernekamp"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Melodi Grand Prix wählt Norwegens Eintritt für Eurovision."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher Künstler veröffentlichte das Album \u00271989\u0027?",
+        "answers":  [
+                        "Taylor Swift",
+                        "Adele",
+                        "Billie Eilish",
+                        "Katy Perry"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "1989 wurde 2014 veröffentlicht und war ein großer Durchbruch für Taylor Swift."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer hat die Oper \"Carmen\" komponiert?",
+        "answers":  [
+                        "Giuseppe Verdi",
+                        "Georges Bizet",
+                        "ZXQPHRASE0079QX",
+                        "Richard Wagner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Carmen von Bizet ist eine der meistgespielten Opern der Welt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher Künstler steckt hinter dem Album \u002721\u0027?",
+        "answers":  [
+                        "Adele",
+                        "Beyoncé",
+                        "Taylor Swift",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "21 ist eines der meistverkauften Alben der 2000er Jahre."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt der Sänger in U2?",
+        "answers":  [
+                        "ZXQPHRASE0481QX",
+                        "Sting",
+                        "Bono Vox",
+                        "The Edge"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bono ist der Künstlername von Paul David Hewson."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher Komponist hat die Moonlight Sonate geschrieben?",
+        "answers":  [
+                        "Mozart",
+                        "Beethoven",
+                        "Chopin",
+                        "Schubert"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Moonlight Sonate ist eines der berühmtesten Klavierwerke von Beethoven."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer singt \"Someone Like You\"?",
+        "answers":  [
+                        "Adele",
+                        "Sia",
+                        "Kelly Clarkson",
+                        "Dua Lipa"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Someone Like You wurde eine der größten Balladen von Adele."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welche Band hat \"Hotel California\" veröffentlicht?",
+        "answers":  [
+                        "Eagles",
+                        "Fleetwood Mac",
+                        "Journey",
+                        "Boston"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Hotel California wurde 1976 veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt der Drummer in Nirvana?",
+        "answers":  [
+                        "Dave Grohl",
+                        "Lars Ulrich",
+                        "Chad Smith",
+                        "Taylor Hawkins"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dave Grohl wurde später Sänger von Foo Fighters."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer hat \"The Nutcracker\" komponiert?",
+        "answers":  [
+                        "Tchaikovsky",
+                        "Brahms",
+                        "Liszt",
+                        "Grieg"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Nussknackerballett wurde von Pyotr Tchaikovsky geschrieben."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher Künstler hat \"Blinding Lights\" veröffentlicht?",
+        "answers":  [
+                        "The Weeknd",
+                        "ZXQPHRASE0470QX",
+                        "Bruno Mars",
+                        "Post Malone"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Blinding Lights wurde zu einem der meistgestreamten Songs der Welt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Band hat das Album \"Nevermind\" veröffentlicht?",
+        "answers":  [
+                        "Pearl Jam",
+                        "Nirvana",
+                        "Alice in Chains",
+                        "Soundgarden"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "1991 Nevermind machte Nirvana Weltstars."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer hat die Oper \"La Traviata\" komponiert?",
+        "answers":  [
+                        "Verdi",
+                        "Puccini",
+                        "Rossini",
+                        "Bizet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "La Traviata ist eine der berühmtesten Opern von Giuseppe Verdi."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt der Bassist in den Red Hot Chili Peppers?",
+        "answers":  [
+                        "Flea",
+                        "Duff McKagan",
+                        "John Paul Jones",
+                        "Krist Novoselic"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Flea ist einer der berühmtesten Bassisten des Rock."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Künstler hat das Album \"Purple Rain\" veröffentlicht?",
+        "answers":  [
+                        "Prince",
+                        "Michael Jackson",
+                        "George Michael",
+                        "David Bowie"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Purple Rain von 1984 ist eines der berühmtesten Alben von Prince."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Komponist schrieb \"Boléro\"?",
+        "answers":  [
+                        "Maurice Ravel",
+                        "Claude Debussy",
+                        "Camille Saint-Saëns",
+                        "Erik Satie"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Boléro ist das berühmteste Orchesterwerk von Maurice Ravel."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt der Gitarrist in Metallica?",
+        "answers":  [
+                        "Kirk Hammett",
+                        "James Hetfield",
+                        "Dave Mustaine",
+                        "Dimebag Darrell"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kirk Hammett ist seit 1983 Gitarrist in Metallica."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer hat \"Bohemian Rhapsody\" geschrieben?",
+        "answers":  [
+                        "Brian May",
+                        "Freddie Mercury",
+                        "Roger Taylor",
+                        "John Deacon"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Freddie Mercury schrieb das Meisterwerk von Queen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher norwegische Komponist schrieb \"I Dovregubbens Hall\"?",
+        "answers":  [
+                        "Edvard Grieg",
+                        "Johan Svendsen",
+                        "Ole Bull",
+                        "Halfdan Kjerulf"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Stück ist Teil der Peer Gynt Musik."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt das Festival, das 1969 stattfand und zum Symbol der Hippie-Bewegung wurde?",
+        "answers":  [
+                        "Live Aid",
+                        "ZXQPHRASE0301QX",
+                        "Monterey Pop",
+                        "Isle of Wight"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Das Woodstock Festival fand im August 1969 statt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer hat die Peer Gynt Musik komponiert?",
+        "answers":  [
+                        "Jean Sibelius",
+                        "Edvard Grieg",
+                        "Carl Nielsen",
+                        "Franz Liszt"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Edvard Grieg komponierte die Musik für Henrik Ibsens Peer Gynt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welcher Künstler ist berühmt für den Song \"Poker Face\"?",
+        "answers":  [
+                        "Lady Gaga",
+                        "Kesha",
+                        "Pink",
+                        "Rihanna"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Poker Face wurde einer der größten Hits von Lady Gaga."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welcher norwegische Künstler steckt hinter dem Song \u0027Fairytale\u0027?",
+        "answers":  [
+                        "Alexander Rybak",
+                        "Didrik Solli-Tangen",
+                        "Tix",
+                        "KEiiNO"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Alexander Rybak gewann die Eurovision 2009 mit Fairytale."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welcher Künstler singt \"Shake It Off\"?",
+        "answers":  [
+                        "Taylor Swift",
+                        "Ariana Grande",
+                        "Katy Perry",
+                        "Olivia Rodrigo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Shake It Off wurde 2014 veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Wie heißt der Gitarrist in U2?",
+        "answers":  [
+                        "The Edge",
+                        "Slash",
+                        "Brian May",
+                        "Carlos Santana"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Edge ist der Signature Gitarrist von U2."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welches Instrument wird mit einem Bogen gespielt?",
+        "answers":  [
+                        "Violine",
+                        "Gitarre",
+                        "Klavier",
+                        "Flute"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Violine wird normalerweise mit einem Bogen gespielt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer hat den Song \u0027Imagine\u0027 geschrieben?",
+        "answers":  [
+                        "John Lennon",
+                        "Paul McCartney",
+                        "David Bowie",
+                        "Elton John"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Imagine wurde 1971 von John Lennon veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher Künstler hat das Album \u002725\u0027 veröffentlicht?",
+        "answers":  [
+                        "Adele",
+                        "Taylor Swift",
+                        "Beyoncé",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "25 wurde 2015 veröffentlicht und war ein großer Erfolg."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher Komponist schrieb \"Swan Lake\"?",
+        "answers":  [
+                        "Tchaikovsky",
+                        "Mozart",
+                        "Beethoven",
+                        "Debussy"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Swan Lake ist eines der berühmtesten Ballette von Tchaikovsky."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt der Sänger in Coldplay?",
+        "answers":  [
+                        "Chris Martin",
+                        "Matt Bellamy",
+                        "ZXQPHRASE0481QX",
+                        "Brandon Flowers"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Chris Martin ist Sänger und Pianist von Coldplay."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher Künstler steckt hinter dem Album \u0027Born in the U.S.A.\u0027?",
+        "answers":  [
+                        "Bruce Springsteen",
+                        "Bon Jovi",
+                        "Billy Joel",
+                        "Tom Petty"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Album wurde 1984 veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt der Drummer in Metallica?",
+        "answers":  [
+                        "Lars Ulrich",
+                        "Kirk Hammett",
+                        "James Hetfield",
+                        "Robert Trujillo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Lars Ulrich half beim Start von Metallica."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher Künstler veröffentlichte \"Uptown Funk\" mit Mark Ronson?",
+        "answers":  [
+                        "Bruno Mars",
+                        "The Weeknd",
+                        "Justin Timberlake",
+                        "Pharrell Williams"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bruno Mars singt auf Uptown Funk."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welche Band hat den Song \"Nothing Else Matters\" veröffentlicht?",
+        "answers":  [
+                        "Metallica",
+                        "Guns N\u0027 Roses",
+                        "Bon Jovi",
+                        "Iron Maiden"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nothing Else Matters erschien 1991."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer hat \"Canon in D\" komponiert?",
+        "answers":  [
+                        "Johann Pachelbel",
+                        "Bach",
+                        "Mozart",
+                        "Vivaldi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Canon in D ist das berühmteste Werk von Johann Pachelbel."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher Künstler singt \"Hello\" von 2015?",
+        "answers":  [
+                        "Adele",
+                        "Lionel Richie",
+                        "Sam Smith",
+                        "Sia"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hallo war die Comeback-Single von Adele im Jahr 2015."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer komponierte die Oper \"Die Ehe des Figaro\"?",
+        "answers":  [
+                        "Mozart",
+                        "Verdi",
+                        "Puccini",
+                        "Rossini"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Hochzeit des Figaro wurde 1786 uraufgeführt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt der Sänger in Iron Maiden?",
+        "answers":  [
+                        "Bruce Dickinson",
+                        "Rob Halford",
+                        "Ozzy Osbourne",
+                        "Ronnie James Dio"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bruce Dickinson ist der berühmteste Sänger von Iron Maiden."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Band hat das Album \"Rumours\" veröffentlicht?",
+        "answers":  [
+                        "Fleetwood Mac",
+                        "The Eagles",
+                        "Chicago",
+                        "Boston"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Gerüchte von 1977 sind eines der meistverkauften Alben der Welt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer komponierte \"Symphonie Nr. 9 aus der Neuen Welt\"?",
+        "answers":  [
+                        "Antonín Dvořák",
+                        "Beethoven",
+                        "Brahms",
+                        "Mahler"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Symphonie wurde von Antonín Dvořák geschrieben."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Künstler veröffentlichte das Album \"The Marshall Mathers LP\"?",
+        "answers":  [
+                        "Eminem",
+                        "Dr. Dre",
+                        "50 Cent",
+                        "Snoop Dogg"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Album machte Eminem zu einem globalen Superstar."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer schrieb \"Stairway to Heaven\"?",
+        "answers":  [
+                        "Led Zeppelin",
+                        "Deep Purple",
+                        "Pink Floyd",
+                        "Queen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Stairway to Heaven ist der berühmteste Song von Led Zeppelin."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Komponist hat die Oper \"Aida\" geschrieben?",
+        "answers":  [
+                        "Giuseppe Verdi",
+                        "Puccini",
+                        "Bizet",
+                        "Rossini"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Aida wurde 1871 in Kairo uraufgeführt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt der Bassist in U2?",
+        "answers":  [
+                        "Adam Clayton",
+                        "Larry Mullen Jr.",
+                        "The Edge",
+                        "ZXQPHRASE0481QX"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Adam Clayton war von Anfang an der Bassist in U2."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Künstler veröffentlichte das Album \"Jagged Little Pill\"?",
+        "answers":  [
+                        "Alanis Morissette",
+                        "Sheryl Crow",
+                        "Melissa Etheridge",
+                        "Sarah McLachlan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jagged Little Pill von 1995 wurde eines der größten Alben der 90er Jahre."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer hat \"Ride of the Valkyries\" komponiert?",
+        "answers":  [
+                        "Richard Wagner",
+                        "Franz Liszt",
+                        "Johannes Brahms",
+                        "Anton Bruckner"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Stück ist Teil der Oper Die Walküre von Wagner."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Wer singt das Lied \"Happy\"?",
+        "answers":  [
+                        "Bruno Mars",
+                        "Pharrell Williams",
+                        "Justin Timberlake",
+                        "John Legend"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Happy wurde zu einem weltweiten Hit für Pharrell Williams."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welche Band hat den Song \"We Will Rock You\" veröffentlicht?",
+        "answers":  [
+                        "Queen",
+                        "KISS",
+                        "AC/DC",
+                        "Bon Jovi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "We Will Rock You ist einer der berühmtesten Songs von Queen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welcher Künstler ist bekannt als \"The Queen of Pop\"?",
+        "answers":  [
+                        "Whitney Houston",
+                        "Madonna",
+                        "Cher",
+                        "Celine Dion"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Madonna wird oft als \"The Queen of Pop\" bezeichnet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Welches Instrument hat schwarze und weiße Tasten?",
+        "answers":  [
+                        "Klavier",
+                        "Trompete",
+                        "Violine",
+                        "Saxophon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ein Klavier hat schwarze und weiße Tasten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Lett",
+        "question":  "Wer singt \"Can\u0027t Stop The Feeling!\"?",
+        "answers":  [
+                        "Justin Timberlake",
+                        "Ed Sheeran",
+                        "Bruno Mars",
+                        "Shawn Mendes"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Der Song wurde 2016 von Justin Timberlake veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welche Band hat das Album \"The Joshua Tree\" veröffentlicht?",
+        "answers":  [
+                        "U2",
+                        "R.E.M.",
+                        "Queen",
+                        "Coldplay"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Der Joshua Tree wurde 1987 veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer hat \"Til Elise\" komponiert?",
+        "answers":  [
+                        "Ludwig van Beethoven",
+                        "Wolfgang Amadeus Mozart",
+                        "ZXQPHRASE0097QX",
+                        "Johann Sebastian Bach"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Til Elise ist eines der berühmtesten Klavierstücke von Beethoven."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt der Sänger in AC/DC, der Bon Scott übernommen hat?",
+        "answers":  [
+                        "Brian Johnson",
+                        "Axl Rose",
+                        "Robert Plant",
+                        "Ozzy Osbourne"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Brian Johnson wurde 1980 Sänger."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer singt \"Halo\"?",
+        "answers":  [
+                        "Beyoncé",
+                        "Rihanna",
+                        "Alicia Keys",
+                        "Mariah Carey"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Halo wurde 2009 von Beyoncé veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welche norwegische Gruppe steckt hinter dem Song \u0027The Sun Always Shines on T.V.\u0027?",
+        "answers":  [
+                        "a-ha",
+                        "Röyksopp",
+                        "Secret Garden",
+                        "Kings of Convenience"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Der Song wurde 1985 von a-ha veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welche Band hat das Album \"Appetite for Destruction\" veröffentlicht?",
+        "answers":  [
+                        "Guns N\u0027 Roses",
+                        "Bon Jovi",
+                        "Def Leppard",
+                        "Skid Row"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Album enthält unter anderem Sweet Child O\u0027 Mine."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer hat \"Peer Gynt Suite No. 1\" komponiert?",
+        "answers":  [
+                        "Edvard Grieg",
+                        "Jean Sibelius",
+                        "Carl Nielsen",
+                        "Johan Svendsen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Suite basiert auf der Musik, die Grieg für Peer Gynt geschrieben hat."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Welcher Künstler steckt hinter dem Album \u0027÷ (Divide)\u0027?",
+        "answers":  [
+                        "Ed Sheeran",
+                        "Sam Smith",
+                        "Lewis Capaldi",
+                        "George Ezra"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Divide wurde 2017 veröffentlicht."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt der Drummer in Queen?",
+        "answers":  [
+                        "Roger Taylor",
+                        "Brian May",
+                        "John Deacon",
+                        "Phil Collins"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Roger Taylor war der Schlagzeuger in Queen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Middels",
+        "question":  "Wer hat den Song \"Your Song\" geschrieben?",
+        "answers":  [
+                        "Elton John",
+                        "Billy Joel",
+                        "David Bowie",
+                        "George Michael"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dein Song war der erste große Hit von Elton John."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Komponist schrieb \"Carmina Burana\"?",
+        "answers":  [
+                        "Carl Orff",
+                        "Richard Strauss",
+                        "Mahler",
+                        "Brahms"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "O Fortuna ist das berühmteste Uhrwerk von Carmina Burana."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Band hat das Album \"OK Computer\" veröffentlicht?",
+        "answers":  [
+                        "Radiohead",
+                        "Muse",
+                        "Blur",
+                        "Oasis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "OK Computer gilt als eines der besten Alben aller Zeiten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer hat das Ballett \"The Firebird\" komponiert?",
+        "answers":  [
+                        "Igor Stravinsky",
+                        "Tchaikovsky",
+                        "Ravel",
+                        "Prokofiev"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Firebird wurde 1910 in Paris uraufgeführt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt der Bassist in Queen?",
+        "answers":  [
+                        "John Deacon",
+                        "Roger Taylor",
+                        "Brian May",
+                        "Roger Waters"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "John Deacon war der Bassist in Queen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Künstler hat das Album \"Born to Run\" veröffentlicht?",
+        "answers":  [
+                        "Bruce Springsteen",
+                        "Bob Seger",
+                        "Tom Petty",
+                        "John Mellencamp"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Born to Run von 1975 gilt als Springsteens bahnbrechendes Album."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer schrieb die Oper \"Der Ring des Nibelungen\"?",
+        "answers":  [
+                        "Richard Wagner",
+                        "Verdi",
+                        "Puccini",
+                        "Mozart"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Richard Wagner schrieb den berühmten Opernzyklus."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Band veröffentlichte \"Paranoid\" 1970?",
+        "answers":  [
+                        "Black Sabbath",
+                        "Deep Purple",
+                        "Led Zeppelin",
+                        "Judas Priest"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Paranoid ist eines der berühmtesten Alben von Black Sabbath."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer komponierte \"Also sprechen Zarathustra\"?",
+        "answers":  [
+                        "Richard Strauss",
+                        "Mahler",
+                        "Wagner",
+                        "Liszt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Eröffnung wurde weltberühmt durch den Film 2001: A Space Odyssey."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Künstler ist der Gewinner des Grammys aller Zeiten (Stand 2026)?",
+        "answers":  [
+                        "Beyoncé",
+                        "Quincy Jones",
+                        "Georg Solti",
+                        "Alison Krauss"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Beyoncé hält den Rekord für die meisten Grammy Awards."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer hat die Musik für die Herr der Ringe Filmtrilogie komponiert?",
+        "answers":  [
+                        "Howard Shore",
+                        "Hans Zimmer",
+                        "John Williams",
+                        "James Horner"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Howard Shore gewann mehrere Academy Awards für die Musik der Trilogie."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Wer komponierte das Ballett Le Sacre du printemps?",
+        "answers":  [
+                        "Claude Debussy",
+                        "Maurice Ravel",
+                        "Igor Strawinsky",
+                        "Sergei Rachmaninow"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Igor Strawinsky komponierte Le Sacre du printemps, das 1913 in Paris uraufgeführt wurde."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Wer komponierte Das Wohltemperierte Klavier?",
+        "answers":  [
+                        "Wolfgang Amadeus Mozart",
+                        "Johann Sebastian Bach",
+                        "Ludwig van Beethoven",
+                        "Georg Friedrich Händel"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Johann Sebastian Bach komponierte die beiden Teile des Wohltemperierten Klaviers."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welcher Komponist wird am stärksten mit der Entwicklung der Zwölftontechnik verbunden?",
+        "answers":  [
+                        "Gustav Mahler",
+                        "Claude Debussy",
+                        "Béla Bartók",
+                        "Arnold Schönberg"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Arnold Schönberg entwickelte die Zwölftonmethode im frühen 20. Jahrhundert."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Album von 1959 gilt als Meilenstein des Modal Jazz?",
+        "answers":  [
+                        "Kind of Blue",
+                        "Time Out",
+                        "Giant Steps",
+                        "Mingus Ah Um"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Miles Davis veröffentlichte Kind of Blue 1959; es wurde zu einem Meilenstein des Modal Jazz."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Wer spielte Tenorsaxofon und leitete die Aufnahme von A Love Supreme?",
+        "answers":  [
+                        "Sonny Rollins",
+                        "Wayne Shorter",
+                        "John Coltrane",
+                        "Stan Getz"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "John Coltrane leitete das Quartett und spielte Tenorsaxofon auf A Love Supreme."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Wer produzierte das Beatles-Album Sgt. Pepper\u0027s Lonely Hearts Club Band?",
+        "answers":  [
+                        "Phil Spector",
+                        "George Martin",
+                        "Brian Eno",
+                        "Quincy Jones"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "George Martin produzierte Sgt. Pepper\u0027s Lonely Hearts Club Band."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welcher Gitarrist spielte mehrere Gitarrensoli auf David Bowies Album Let\u0027s Dance?",
+        "answers":  [
+                        "Eric Clapton",
+                        "Mark Knopfler",
+                        "Jeff Beck",
+                        "Stevie Ray Vaughan"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Stevie Ray Vaughan spielte auf mehreren Titeln von Let\u0027s Dance Leadgitarre."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Band veröffentlichte 1991 das Album Loveless?",
+        "answers":  [
+                        "My Bloody Valentine",
+                        "Slowdive",
+                        "Ride",
+                        "Cocteau Twins"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "My Bloody Valentine veröffentlichte Loveless 1991."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Wer komponierte Music for 18 Musicians?",
+        "answers":  [
+                        "Philip Glass",
+                        "Terry Riley",
+                        "Steve Reich",
+                        "John Cage"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Steve Reich komponierte Music for 18 Musicians in den 1970er-Jahren."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welcher Plattenlabel-Gründer gründete Motown Records?",
+        "answers":  [
+                        "Ahmet Ertegun",
+                        "Berry Gordy",
+                        "Clive Davis",
+                        "Sam Phillips"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Berry Gordy gründete Motown Records 1959 in Detroit."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Wer produzierte Nirvanas Album Nevermind?",
+        "answers":  [
+                        "Steve Albini",
+                        "Rick Rubin",
+                        "Brian Eno",
+                        "Butch Vig"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Butch Vig produzierte Nirvanas Nevermind."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Radiohead-Album von 1997 enthält den Song Paranoid Android?",
+        "answers":  [
+                        "OK Computer",
+                        "The Bends",
+                        "Kid A",
+                        "Amnesiac"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Paranoid Android erschien auf Radioheads Album OK Computer von 1997."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Wer singt die Hauptstimme auf Massive Attacks Teardrop?",
+        "answers":  [
+                        "Björk",
+                        "Beth Gibbons",
+                        "Elizabeth Fraser",
+                        "PJ Harvey"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Elizabeth Fraser von Cocteau Twins singt die Hauptstimme auf Teardrop."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Wer komponierte die 9. Sinfonie Aus der Neuen Welt?",
+        "answers":  [
+                        "Bedřich Smetana",
+                        "Antonín Dvořák",
+                        "Gustav Mahler",
+                        "Jean Sibelius"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Antonín Dvořák komponierte seine 9. Sinfonie Aus der Neuen Welt in den 1890er-Jahren."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welcher Pianist nahm das berühmte Soloalbum The Köln Concert auf?",
+        "answers":  [
+                        "Herbie Hancock",
+                        "Chick Corea",
+                        "Bill Evans",
+                        "Keith Jarrett"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Keith Jarrett nahm The Köln Concert 1975 live in Köln auf."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welches elektronische Duo veröffentlichte 1998 Music Has the Right to Children?",
+        "answers":  [
+                        "Boards of Canada",
+                        "Autechre",
+                        "The Chemical Brothers",
+                        "Orbital"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Boards of Canada veröffentlichten Music Has the Right to Children 1998."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Molltonart ist die Paralleltonart zu Es-Dur?",
+        "answers":  [
+                        "es-Moll",
+                        "g-Moll",
+                        "c-Moll",
+                        "f-Moll"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Es-Dur und c-Moll haben dieselben Vorzeichen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welcher Kirchenton entspricht einer natürlichen Molltonleiter mit erhöhter sechster Stufe?",
+        "answers":  [
+                        "Phrygisch",
+                        "Dorisch",
+                        "Lydisch",
+                        "Mixolydisch"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Dorisch ähnelt der natürlichen Molltonleiter, besitzt aber eine erhöhte sechste Stufe."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welcher Komponist wird mit dem sogenannten Tristan-Akkord verbunden?",
+        "answers":  [
+                        "Franz Liszt",
+                        "Johannes Brahms",
+                        "Hector Berlioz",
+                        "Richard Wagner"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Der Tristan-Akkord ist besonders mit Wagners Oper Tristan und Isolde verbunden."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Mozart-Oper enthält die Arie Der Hölle Rache, oft als Arie der Königin der Nacht bezeichnet?",
+        "answers":  [
+                        "Die Zauberflöte",
+                        "Don Giovanni",
+                        "Die Hochzeit des Figaro",
+                        "Così fan tutte"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Der Hölle Rache wird von der Königin der Nacht in Mozarts Zauberflöte gesungen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Welches Instrument spielt man, indem man schwarze und weiße Tasten drückt?",
+        "answers":  [
+                        "Trommel",
+                        "Klavier",
+                        "Violine",
+                        "Trompete"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein Klavier hat schwarze und weiße Tasten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Wie nennt man eine Person, die singt?",
+        "answers":  [
+                        "Tänzer",
+                        "Dirigent",
+                        "Sänger",
+                        "Maler"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Eine Person, die singt, nennt man Sänger."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Womit schlägt man häufig auf eine Trommel?",
+        "answers":  [
+                        "Trommelstöcke",
+                        "Bleistifte",
+                        "Skier",
+                        "Löffel"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Trommelstöcke werden häufig zum Spielen von Trommeln benutzt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Welches dieser Instrumente spielt man normalerweise mit einem Bogen?",
+        "answers":  [
+                        "Trompete",
+                        "Klavier",
+                        "Trommel",
+                        "Violine"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Eine Violine wird häufig mit einem Bogen über die Saiten gespielt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Welches Instrument hat normalerweise sechs Saiten?",
+        "answers":  [
+                        "Flöte",
+                        "Gitarre",
+                        "Trommel",
+                        "Trompete"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Eine gewöhnliche Gitarre hat normalerweise sechs Saiten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Welches Instrument erzeugt einen Ton, wenn man hineinbläst?",
+        "answers":  [
+                        "Klavier",
+                        "Trommel",
+                        "Trompete",
+                        "Gitarre"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Eine Trompete erzeugt einen Ton, wenn Luft durch das Instrument geblasen wird."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Zu welcher Instrumentenfamilie gehört die Flöte?",
+        "answers":  [
+                        "Holzbläser",
+                        "Blechbläser",
+                        "Schlaginstrumente",
+                        "Streicher"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Flöte gehört zu den Holzblasinstrumenten, obwohl moderne Flöten oft aus Metall bestehen."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Zu welcher Instrumentenfamilie gehört die Trompete?",
+        "answers":  [
+                        "Streicher",
+                        "Schlaginstrumente",
+                        "Blechbläser",
+                        "Tasteninstrumente"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Trompete ist ein Blechblasinstrument."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Wie nennt man die Person, die ein Orchester leitet?",
+        "answers":  [
+                        "Solist",
+                        "Dirigent",
+                        "Komiker",
+                        "Tänzer"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Dirigent leitet das Orchester und zeigt unter anderem Tempo und Einsätze an."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Wie nennt man eine Gruppe von Menschen, die gemeinsam singt?",
+        "answers":  [
+                        "Orchester",
+                        "Band",
+                        "Duo",
+                        "Chor"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Eine Gruppe von Sängern, die gemeinsam singt, nennt man Chor."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Wie viele Linien hat ein gewöhnliches Notensystem?",
+        "answers":  [
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ein gewöhnliches Notensystem besteht aus fünf parallelen Linien."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Was beschreibt der Rhythmus in der Musik?",
+        "answers":  [
+                        "Das Muster aus Schlägen und Tondauern",
+                        "Die Farbe der Instrumente",
+                        "Der Name des Sängers",
+                        "Die Größe der Bühne"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Rhythmus beschreibt unter anderem Anordnung und Dauer musikalischer Schläge und Töne."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Was hilft ein Metronom einem Musiker einzuhalten?",
+        "answers":  [
+                        "Tonart",
+                        "Tempo",
+                        "Liedtext",
+                        "Lautstärke"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein Metronom erzeugt gleichmäßige Schläge und hilft dabei, das Tempo zu halten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Wie viele Tasten hat ein gewöhnliches modernes Klavier?",
+        "answers":  [
+                        "61",
+                        "72",
+                        "76",
+                        "88"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Ein gewöhnliches modernes Klavier hat 88 Tasten."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Wie viele Viertelschläge enthält ein Takt im 4/4-Takt normalerweise?",
+        "answers":  [
+                        "2",
+                        "3",
+                        "4",
+                        "6"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Im 4/4-Takt gibt es vier Viertelschläge pro Takt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Was bedeutet der musikalische Ausdruck forte?",
+        "answers":  [
+                        "Laut oder kräftig",
+                        "Sehr langsam",
+                        "Sehr leise",
+                        "Allmählich schneller"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Forte, oft mit f abgekürzt, bedeutet, dass die Musik laut gespielt werden soll."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Was bedeutet crescendo in der Musik?",
+        "answers":  [
+                        "Allmählich leiser",
+                        "Allmählich lauter",
+                        "Plötzlicher Stopp",
+                        "Doppelt so schnell"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Crescendo bedeutet, dass die Lautstärke allmählich zunimmt."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Welcher Notenschlüssel wird häufig für höhere Töne verwendet, zum Beispiel für die rechte Hand am Klavier?",
+        "answers":  [
+                        "Bassschlüssel",
+                        "Altschlüssel",
+                        "Violinschlüssel",
+                        "Tenorschlüssel"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Der Violinschlüssel wird häufig für Töne in höheren Lagen verwendet."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Was ist eine Oktave?",
+        "answers":  [
+                        "Eine Gruppe von drei Musikern",
+                        "Eine Pause von acht Sekunden",
+                        "Ein Lied mit acht Strophen",
+                        "Der Abstand zwischen einem Ton und dem nächsten Ton gleichen Namens"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Eine Oktave reicht von einem Ton bis zum nächsten Ton gleichen Namens, zum Beispiel von C zum nächsten C."
+    },
+    {
+        "category":  "Musikk",
+        "difficulty":  "Barn",
+        "question":  "Wie nennt man das kleinste übliche Intervall zwischen benachbarten Tönen im westlichen Zwölftonsystem?",
+        "answers":  [
+                        "Halbton",
+                        "Oktave",
+                        "Quinte",
+                        "Ganze Note"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ein Halbton ist der kleinste übliche Schritt im westlichen Zwölftonsystem."
+    }
+]

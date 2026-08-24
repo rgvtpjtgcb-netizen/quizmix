@@ -1,0 +1,246 @@
+﻿import 'package:flutter/material.dart';
+
+import '../data/question_repository.dart';
+import '../models/quiz_settings.dart';
+import 'quiz_page.dart';
+
+class SoloGamePage extends StatefulWidget {
+  const SoloGamePage({super.key});
+
+  @override
+  State<SoloGamePage> createState() => _SoloGamePageState();
+}
+
+class _SoloGamePageState extends State<SoloGamePage> {
+  String selectedCategory = "Blandet";
+  String selectedDifficulty = "Middels";
+  int selectedQuestions = 10;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Spill alene"),
+        centerTitle: true,
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(20),
+        children: [
+          const Row(
+            children: [
+              Icon(Icons.category, color: Colors.deepPurple),
+              SizedBox(width: 8),
+              Text(
+                "Kategori",
+                style: TextStyle(
+                  fontSize: 22,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ],
+          ),
+
+          const SizedBox(height: 10),
+
+          DropdownButtonFormField<String>(
+            initialValue: selectedCategory,
+            decoration: InputDecoration(
+              border: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(15),
+              ),
+              filled: true,
+            ),
+            items: const [
+              DropdownMenuItem(
+                value: "Blandet",
+                child: Text("Blandet"),
+              ),
+              DropdownMenuItem(
+                value: "Geografi",
+                child: Text("Geografi"),
+              ),
+              DropdownMenuItem(
+                value: "Sport",
+                child: Text("Sport"),
+              ),
+              DropdownMenuItem(
+                value: "Film",
+                child: Text("Film"),
+              ),
+              DropdownMenuItem(
+                value: "Musikk",
+                child: Text("Musikk"),
+              ),
+              DropdownMenuItem(
+                value: "Historie",
+                child: Text("Historie"),
+              ),
+            ],
+            onChanged: (value) {
+              setState(() {
+                selectedCategory = value!;
+              });
+            },
+          ),
+
+          const SizedBox(height: 30),
+
+          const Row(
+            children: [
+              Icon(Icons.speed, color: Colors.orange),
+              SizedBox(width: 8),
+              Text(
+                "Vanskelighetsgrad",
+                style: TextStyle(
+                  fontSize: 22,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ],
+          ),
+
+          const SizedBox(height: 10),
+
+          DropdownButtonFormField<String>(
+            initialValue: selectedDifficulty,
+            decoration: InputDecoration(
+              border: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(15),
+              ),
+              filled: true,
+            ),
+            items: const [
+              DropdownMenuItem(
+                value: "Lett",
+                child: Text("Lett"),
+              ),
+              DropdownMenuItem(
+                value: "Middels",
+                child: Text("Middels"),
+              ),
+              DropdownMenuItem(
+                value: "Vanskelig",
+                child: Text("Vanskelig"),
+              ),
+            ],
+            onChanged: (value) {
+              setState(() {
+                selectedDifficulty = value!;
+              });
+            },
+          ),
+
+          const SizedBox(height: 30),
+
+          const Row(
+            children: [
+              Icon(Icons.quiz, color: Colors.blue),
+              SizedBox(width: 8),
+              Text(
+                "Antall spÃ¸rsmÃ¥l",
+                style: TextStyle(
+                  fontSize: 22,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+            ],
+          ),
+
+          const SizedBox(height: 10),
+
+          DropdownButtonFormField<int>(
+            initialValue: selectedQuestions,
+            decoration: InputDecoration(
+              border: OutlineInputBorder(
+                borderRadius: BorderRadius.circular(15),
+              ),
+              filled: true,
+            ),
+            items: const [
+              DropdownMenuItem(
+                value: 5,
+                child: Text("5"),
+              ),
+              DropdownMenuItem(
+                value: 10,
+                child: Text("10"),
+              ),
+              DropdownMenuItem(
+                value: 20,
+                child: Text("20"),
+              ),
+            ],
+            onChanged: (value) {
+              setState(() {
+                selectedQuestions = value!;
+              });
+            },
+          ),
+
+          const SizedBox(height: 45),
+
+          SizedBox(
+            height: 65,
+            child: ElevatedButton.icon(
+              icon: const Icon(Icons.play_arrow),
+              style: ElevatedButton.styleFrom(
+                backgroundColor: Colors.deepPurple,
+                foregroundColor: Colors.white,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(18),
+                ),
+                elevation: 6,
+              ),
+              label: const Text(
+                "Start Quiz",
+                style: TextStyle(
+                  fontSize: 22,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+                            onPressed: () async {
+                final questions = await QuestionRepository.getQuiz(
+                  category: selectedCategory,
+                  difficulty: selectedDifficulty,
+                  amount: selectedQuestions,
+                );
+
+                if (!context.mounted) return;
+
+                if (questions.isEmpty) {
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    const SnackBar(
+                      content: Text(
+                        "Ingen spÃ¸rsmÃ¥l finnes med disse valgene.",
+                      ),
+                    ),
+                  );
+                  return;
+                }
+
+                final settings = QuizSettings(
+                  category: selectedCategory,
+                  mode: "Klassisk",
+                  difficulty: selectedDifficulty,
+                  questionCount: selectedQuestions,
+                  secondsPerQuestion: 20,
+                );
+
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => QuizPage(
+                      questions: questions,
+                      timed: false,
+                      settings: settings,
+                    ),
+                  ),
+                );
+              },
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

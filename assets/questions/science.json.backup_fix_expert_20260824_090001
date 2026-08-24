@@ -1,0 +1,1055 @@
+[
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hvilken planet er størst i solsystemet?",
+        "answers":  [
+                        "Jupiter",
+                        "Mars",
+                        "Venus",
+                        "Saturn"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jupiter er den største planeten i solsystemet."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hva er den kjemiske formelen for vann?",
+        "answers":  [
+                        "CO2",
+                        "H2O",
+                        "O2",
+                        "NaCl"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Et vannmolekyl består av to hydrogenatomer og ett oksygenatom."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hvilken kraft trekker gjenstander mot jorden?",
+        "answers":  [
+                        "Magnetisme",
+                        "Friksjon",
+                        "Tyngdekraften",
+                        "Elektrisitet"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Tyngdekraften gjør at gjenstander faller mot bakken."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hvilken planet kalles den røde planeten?",
+        "answers":  [
+                        "Merkur",
+                        "Jupiter",
+                        "Neptun",
+                        "Mars"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Jernoksid i overflaten gir Mars den rødlige fargen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hvilket organ bruker vi hovedsakelig til å puste?",
+        "answers":  [
+                        "Lungene",
+                        "Nyrene",
+                        "Leveren",
+                        "Magesekken"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Lungene tar opp oksygen og skiller ut karbondioksid."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hva ligger i sentrum av et atom?",
+        "answers":  [
+                        "Elektronet",
+                        "Atomkjernen",
+                        "Molekylet",
+                        "Cellekjernen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Atomkjernen inneholder protoner og nøytroner."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Ved hvilken temperatur koker rent vann ved havnivå?",
+        "answers":  [
+                        "0 °C",
+                        "50 °C",
+                        "100 °C",
+                        "200 °C"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ved normalt lufttrykk koker rent vann ved 100 grader Celsius."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hva heter prosessen der planter bruker sollys til å lage næring?",
+        "answers":  [
+                        "Fordøyelse",
+                        "Fordamping",
+                        "Gjæring",
+                        "Fotosyntese"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "I fotosyntesen omdanner planter lysenergi til kjemisk energi."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hvilken gass trenger mennesker for å puste?",
+        "answers":  [
+                        "Oksygen",
+                        "Helium",
+                        "Hydrogen",
+                        "Metan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Cellene våre bruker oksygen i celleåndingen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hva heter jordens naturlige satellitt?",
+        "answers":  [
+                        "Solen",
+                        "Månen",
+                        "Mars",
+                        "Titan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Månen går i bane rundt jorden."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hva er den grunnleggende enheten i alt levende?",
+        "answers":  [
+                        "Atomet",
+                        "Organet",
+                        "Cellen",
+                        "Vevet"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Alle kjente levende organismer består av én eller flere celler."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hvilket organ pumper blod rundt i kroppen?",
+        "answers":  [
+                        "Hjernen",
+                        "Lungen",
+                        "Leveren",
+                        "Hjertet"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Hjertet driver blodsirkulasjonen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hvilken stjerne er nærmest jorden?",
+        "answers":  [
+                        "Solen",
+                        "Sirius",
+                        "Polaris",
+                        "Betelgeuse"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Solen er stjernen i sentrum av solsystemet vårt."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hva måler et termometer?",
+        "answers":  [
+                        "Masse",
+                        "Temperatur",
+                        "Lengde",
+                        "Lysstyrke"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Et termometer brukes til å måle temperatur."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hvilket metall er flytende ved vanlig romtemperatur?",
+        "answers":  [
+                        "Jern",
+                        "Aluminium",
+                        "Kvikksølv",
+                        "Kobber"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kvikksølv er flytende ved vanlig romtemperatur."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hvilket vitamin kan huden danne ved hjelp av sollys?",
+        "answers":  [
+                        "Vitamin C",
+                        "Vitamin B12",
+                        "Vitamin K",
+                        "Vitamin D"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "UVB-stråling bidrar til at huden produserer vitamin D."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hva kjennetegner et virveldyr?",
+        "answers":  [
+                        "Det har ryggrad",
+                        "Det har seks bein",
+                        "Det lever i vann",
+                        "Det kan fly"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Virveldyr har en ryggsøyle som beskytter ryggmargen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hva er det kjemiske symbolet for oksygen?",
+        "answers":  [
+                        "Ox",
+                        "O",
+                        "Og",
+                        "Ok"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Grunnstoffet oksygen har symbolet O."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Hvilken tilstandsform har is?",
+        "answers":  [
+                        "Flytende form",
+                        "Gassform",
+                        "Fast form",
+                        "Plasma"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Is er vann i fast form."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Kan lyd bevege seg gjennom et perfekt vakuum?",
+        "answers":  [
+                        "Ja, alltid",
+                        "Bare om natten",
+                        "Bare i kulde",
+                        "Nei"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Lyd trenger et stoff som luft, vann eller et fast materiale å bevege seg gjennom."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hvor mange grunnstoffer har det moderne periodesystemet?",
+        "answers":  [
+                        "118",
+                        "92",
+                        "100",
+                        "120"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Periodesystemet har 118 bekreftede grunnstoffer."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hvilken pH-verdi har en nøytral løsning omtrent?",
+        "answers":  [
+                        "0",
+                        "7",
+                        "3",
+                        "14"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Rent vann er omtrent nøytralt med pH 7."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hvilken celledel kalles ofte cellens kraftverk?",
+        "answers":  [
+                        "Ribosomet",
+                        "Cellemembranen",
+                        "Mitokondriet",
+                        "Lysosomet"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Mitokondriene produserer mesteparten av cellens ATP."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hva er lysets hastighet i vakuum omtrent?",
+        "answers":  [
+                        "30 000 km/s",
+                        "3 000 km/s",
+                        "3 millioner km/s",
+                        "300 000 km/s"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Lyset beveger seg omtrent 299 792 kilometer per sekund i vakuum."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hva står forkortelsen DNA for på norsk?",
+        "answers":  [
+                        "Deoksyribonukleinsyre",
+                        "Dynamisk nukleær analyse",
+                        "Dobbel nitrogenakse",
+                        "Digital naturarv"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "DNA er molekylet som bærer mye av arvestoffet."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hvilken gass utgjør størstedelen av jordens atmosfære?",
+        "answers":  [
+                        "Oksygen",
+                        "Nitrogen",
+                        "Karbondioksid",
+                        "Argon"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Omtrent 78 prosent av atmosfæren er nitrogen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hvilken elektrisk ladning har et elektron?",
+        "answers":  [
+                        "Positiv",
+                        "Nøytral",
+                        "Negativ",
+                        "Skiftende"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Elektronet har negativ elementærladning."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hva er SI-enheten for kraft?",
+        "answers":  [
+                        "Watt",
+                        "Joule",
+                        "Pascal",
+                        "Newton"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Kraft måles i newton, oppkalt etter Isaac Newton."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hva måler et lysår?",
+        "answers":  [
+                        "Avstand",
+                        "Tid",
+                        "Lysstyrke",
+                        "Energi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Et lysår er avstanden lyset tilbakelegger på ett år."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hva er det hardeste naturlige materialet?",
+        "answers":  [
+                        "Kvarts",
+                        "Diamant",
+                        "Granitt",
+                        "Stål"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Diamant ligger høyest på Mohs hardhetsskala."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hvor mange kromosomer har en vanlig menneskelig kroppscelle?",
+        "answers":  [
+                        "23",
+                        "44",
+                        "46",
+                        "48"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Menneskets kroppsceller har normalt 23 kromosompar, altså 46 kromosomer."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "I hvilket organ produseres hormonet insulin?",
+        "answers":  [
+                        "Leveren",
+                        "Skjoldbruskkjertelen",
+                        "Milten",
+                        "Bukspyttkjertelen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Betaceller i bukspyttkjertelen produserer insulin."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hva er den kjemiske formelen for ozon?",
+        "answers":  [
+                        "O3",
+                        "O2",
+                        "CO3",
+                        "H2O3"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ozon består av tre oksygenatomer."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hva beskriver teorien om platetektonikk?",
+        "answers":  [
+                        "Dannelsen av skyer",
+                        "Bevegelsen til jordskorpeplater",
+                        "Lysets brytning",
+                        "Artenes utvikling"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jordens ytre skall er delt i plater som beveger seg."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hva er absolutt nullpunkt omtrent i grader Celsius?",
+        "answers":  [
+                        "-100 °C",
+                        "0 °C",
+                        "-273,15 °C",
+                        "-459 °C"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Absolutt nullpunkt er 0 kelvin, omtrent minus 273,15 grader Celsius."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hvilket grunnstoff har symbolet Fe?",
+        "answers":  [
+                        "Fluor",
+                        "Fermium",
+                        "Fosfor",
+                        "Jern"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Fe kommer fra det latinske navnet ferrum og betyr jern."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hva er SI-enheten for frekvens?",
+        "answers":  [
+                        "Hertz",
+                        "Desibel",
+                        "Volt",
+                        "Ohm"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Én hertz tilsvarer én svingning per sekund."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hvor stor er tyngdeakselerasjonen nær jordoverflaten omtrent?",
+        "answers":  [
+                        "1,62 m/s²",
+                        "9,81 m/s²",
+                        "24,8 m/s²",
+                        "100 m/s²"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Standardverdien nær jordoverflaten er omtrent 9,81 meter per sekund i andre."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hva er en astronomisk enhet?",
+        "answers":  [
+                        "Avstanden mellom jorden og månen",
+                        "Solens diameter",
+                        "Gjennomsnittsavstanden mellom jorden og solen",
+                        "Et lysår"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Én astronomisk enhet er omtrent 150 millioner kilometer."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Hva kjennetegner amfibier flest?",
+        "answers":  [
+                        "De har alltid fjær",
+                        "De er varmblodige pattedyr",
+                        "De mangler ryggrad",
+                        "De lever deler av livet i vann og deler på land"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Amfibier som frosker har ofte et livsstadium i vann og et på land."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er Avogadros konstant omtrent?",
+        "answers":  [
+                        "6,022 × 10²³",
+                        "9,81 × 10²",
+                        "3,00 × 10⁸",
+                        "1,602 × 10⁻¹⁹"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Avogadros konstant angir antall partikler i ett mol."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem introduserte kvantehypotesen rundt år 1900?",
+        "answers":  [
+                        "Niels Bohr",
+                        "Max Planck",
+                        "Ernest Rutherford",
+                        "Michael Faraday"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Max Planck foreslo at energi utveksles i diskrete kvanter."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken kvarkkombinasjon består et proton av?",
+        "answers":  [
+                        "Én oppkvark og to nedkvarker",
+                        "Tre oppkvarker",
+                        "To oppkvarker og én nedkvark",
+                        "Tre nedkvarker"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Et proton har valenskvarkene opp, opp og ned."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva sier Boyles lov for en idealgass ved konstant temperatur?",
+        "answers":  [
+                        "Trykk og volum er alltid like",
+                        "Volum og masse er omvendt proporsjonale",
+                        "Temperaturen øker alltid med volumet",
+                        "Trykk og volum er omvendt proporsjonale"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Når temperaturen er konstant, gir høyere trykk lavere volum."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er atomnummeret til natrium?",
+        "answers":  [
+                        "11",
+                        "8",
+                        "12",
+                        "23"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Natrium har 11 protoner og dermed atomnummer 11."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er SI-enheten for elektrisk strøm?",
+        "answers":  [
+                        "Coulomb",
+                        "Ampere",
+                        "Volt",
+                        "Tesla"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Elektrisk strøm måles i ampere."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken termodynamisk lov sier at entropien i et isolert system ikke avtar?",
+        "answers":  [
+                        "Termodynamikkens nullte lov",
+                        "Termodynamikkens første lov",
+                        "Termodynamikkens andre lov",
+                        "Termodynamikkens tredje lov"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Den andre loven beskriver retningen til spontane prosesser gjennom entropi."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er temperaturen til den kosmiske mikrobølgebakgrunnen omtrent?",
+        "answers":  [
+                        "27 K",
+                        "273 K",
+                        "0,27 K",
+                        "2,7 K"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Bakgrunnsstrålingen har en temperatur på omtrent 2,725 kelvin."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvorfor ser klorofyll hovedsakelig grønt ut?",
+        "answers":  [
+                        "Det reflekterer grønt lys",
+                        "Det absorberer bare grønt lys",
+                        "Det lager grønt lys",
+                        "Det bryter ned alle andre farger"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Klorofyll absorberer særlig rødt og blått lys og reflekterer mer grønt."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva skjer med kromosomtallet under meiose?",
+        "answers":  [
+                        "Det dobles permanent",
+                        "Det halveres",
+                        "Det forblir alltid uendret",
+                        "Alle kromosomer forsvinner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Meiose danner kjønnsceller med halvparten av kromosomtallet."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er ribosomenes viktigste oppgave?",
+        "answers":  [
+                        "Å lagre DNA",
+                        "Å produsere fett",
+                        "Å bygge proteiner",
+                        "Å bryte ned glukose alene"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ribosomer setter sammen aminosyrer til proteiner."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva skiller isotoper av samme grunnstoff?",
+        "answers":  [
+                        "Antallet protoner",
+                        "Antallet elektronskall alltid",
+                        "Den kjemiske symbolbokstaven",
+                        "Antallet nøytroner"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Isotoper har samme protontall, men forskjellig antall nøytroner."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvordan virker en katalysator hovedsakelig?",
+        "answers":  [
+                        "Den senker aktiveringsenergien",
+                        "Den øker massen til produktene",
+                        "Den endrer likevektskonstanten permanent",
+                        "Den forbrukes alltid fullstendig"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "En katalysator gir reaksjonen en alternativ vei med lavere aktiveringsenergi."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva er unnslipningshastigheten fra jordoverflaten omtrent?",
+        "answers":  [
+                        "1,1 km/s",
+                        "11,2 km/s",
+                        "3,0 km/s",
+                        "42 km/s"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Et legeme trenger omtrent 11,2 kilometer per sekund for å unnslippe jordens gravitasjon uten videre framdrift."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken type seismisk bølge beveger seg raskest gjennom jorden?",
+        "answers":  [
+                        "S-bølger",
+                        "Love-bølger",
+                        "P-bølger",
+                        "Rayleigh-bølger"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Primærbølger, eller P-bølger, ankommer først."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken edelgass er det mest av i jordens atmosfære?",
+        "answers":  [
+                        "Neon",
+                        "Helium",
+                        "Krypton",
+                        "Argon"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Argon utgjør omtrent 0,93 prosent av atmosfæren."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva betyr halveringstid for et radioaktivt stoff?",
+        "answers":  [
+                        "Tiden til halvparten av kjernene har henfalt",
+                        "Tiden til temperaturen halveres",
+                        "Tiden til massen dobles",
+                        "Tiden til all stråling stopper"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Etter én halveringstid er omtrent halvparten av de opprinnelige radioaktive kjernene igjen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken metode var avgjørende for å kartlegge DNA-strukturens form?",
+        "answers":  [
+                        "Ultralyd",
+                        "Røntgenkrystallografi",
+                        "Karbon-14-datering",
+                        "Elektrolyse"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Røntgendiffraksjonsbilder ga viktig informasjon om DNA-heliksen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hva viser Hubbles lov?",
+        "answers":  [
+                        "Alle planeter går like raskt",
+                        "Stjerner har samme lysstyrke",
+                        "Fjerne galakser trekker seg generelt raskere unna",
+                        "Universet er statisk"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Sammenhengen mellom avstand og rødforskyvning støtter at universet utvider seg."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken partikkel formidler elektromagnetisk vekselvirkning i kvantefeltteori?",
+        "answers":  [
+                        "Gluonet",
+                        "Higgsbosonet",
+                        "Nøytrinoet",
+                        "Fotonet"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Fotonet er kraftbæreren for elektromagnetismen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Omtrent hvor stor er Chandrasekhar-grensen for en hvit dverg?",
+        "answers":  [
+                        "0,4 solmasser",
+                        "0,8 solmasser",
+                        "1,4 solmasser",
+                        "3 solmasser"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Chandrasekhar-grensen er omtrent 1,4 solmasser."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hvor i en eukaryot celle foregår sitronsyresyklusen hovedsakelig?",
+        "answers":  [
+                        "Cytosol",
+                        "Mitokondriematriksen",
+                        "Cellekjernen",
+                        "Golgiapparatet"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Hos eukaryoter foregår sitronsyresyklusen hovedsakelig i mitokondriematriksen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "I hvilken retning syntetiserer DNA-polymerase en ny DNA-tråd?",
+        "answers":  [
+                        "3\u0027 til 3\u0027",
+                        "5\u0027 til 5\u0027",
+                        "3\u0027 til 5\u0027",
+                        "5\u0027 til 3\u0027"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "DNA-polymerase forlenger en DNA-tråd i retningen 5\u0027 til 3\u0027."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hva er den eksakte verdien av Avogadros konstant i SI-systemet?",
+        "answers":  [
+                        "6,02214076 × 10^23 mol⁻¹",
+                        "6,62607015 × 10^23 mol⁻¹",
+                        "9,1093837 × 10^23 mol⁻¹",
+                        "1,602176634 × 10^23 mol⁻¹"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Avogadros konstant er definert eksakt som 6,02214076 × 10^23 per mol."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket prinsipp sier at to identiske fermioner ikke kan ha samme kvantetilstand samtidig?",
+        "answers":  [
+                        "Huygens-prinsippet",
+                        "Ekvivalensprinsippet",
+                        "Paulis eksklusjonsprinsipp",
+                        "Le Chateliers prinsipp"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Paulis eksklusjonsprinsipp gjelder fermioner."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken elementærpartikkel formidler den sterke kjernekraften mellom kvarker?",
+        "answers":  [
+                        "Foton",
+                        "Gluon",
+                        "Z-boson",
+                        "Graviton"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Gluoner formidler den sterke vekselvirkningen mellom kvarker."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hva er atomnummeret til wolfram?",
+        "answers":  [
+                        "72",
+                        "73",
+                        "75",
+                        "74"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Wolfram har kjemisk symbol W og atomnummer 74."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken type enzym er telomerase?",
+        "answers":  [
+                        "Revers transkriptase",
+                        "Protease",
+                        "DNA-ligase",
+                        "Helikase"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Telomerase er en RNA-avhengig DNA-polymerase, altså en revers transkriptase."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hva beskriver Michaelis-konstanten Km i enkel Michaelis-Menten-kinetikk?",
+        "answers":  [
+                        "Enzymets maksimale hastighet",
+                        "Produktets likevektskonsentrasjon",
+                        "Substratkonsentrasjonen ved halv maksimal reaksjonshastighet",
+                        "Temperaturen der enzymet denaturerer"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "I enkel Michaelis-Menten-kinetikk er Km substratkonsentrasjonen der hastigheten er halvparten av Vmax."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hvor mange nøytroner har karbon-14?",
+        "answers":  [
+                        "6",
+                        "8",
+                        "14",
+                        "20"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Karbon har 6 protoner. Karbon-14 har derfor 14 − 6 = 8 nøytroner."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken del av fotosyntesen spalter vann og frigjør oksygen?",
+        "answers":  [
+                        "Fotosystem I",
+                        "Calvin-syklusen",
+                        "ATP-syntase",
+                        "Fotosystem II"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Vann spaltes i det oksygenutviklende komplekset knyttet til fotosystem II."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken SI-enhet brukes for katalytisk aktivitet?",
+        "answers":  [
+                        "katal",
+                        "becquerel",
+                        "siemens",
+                        "weber"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "SI-enheten for katalytisk aktivitet er katal, symbol kat."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hva er den katalytiske hovedkomponenten i ribosomets peptidyltransferasesenter?",
+        "answers":  [
+                        "DNA",
+                        "Et membranlipid",
+                        "Ribosomalt RNA",
+                        "Et jernion"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Peptidyltransferasesenteret katalyseres hovedsakelig av ribosomalt RNA, og ribosomet er derfor et ribozym."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken lov beskriver sammenhengen mellom entropi og antall mikroskopiske tilstander som S = k ln W?",
+        "answers":  [
+                        "Ohms lov",
+                        "Boltzmanns entropiformel",
+                        "Hookes lov",
+                        "Wiens forskyvningslov"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "S = k ln W er Boltzmanns berømte statistiske uttrykk for entropi."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hva kalles grensen rundt et svart hull der unnslipningshastigheten tilsvarer lyshastigheten?",
+        "answers":  [
+                        "Heliopausen",
+                        "Fotosfæren",
+                        "Roche-grensen",
+                        "Hendelseshorisonten"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Grensen kalles hendelseshorisonten."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket CRISPR-assosiert protein brukes ofte som en RNA-styrt DNA-endonuklease i genredigering?",
+        "answers":  [
+                        "Cas9",
+                        "p53",
+                        "Aktin",
+                        "Tubulin"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Cas9 kan styres av guide-RNA til bestemte DNA-sekvenser."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hva måler Hubble-parameteren i kosmologi?",
+        "answers":  [
+                        "Rotasjonen til Melkeveien",
+                        "Massen til mørk materie",
+                        "Universets ekspansjonshastighet per avstandsenhet",
+                        "Solens absolutte lysstyrke"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Hubble-parameteren uttrykker hvor raskt universet ekspanderer som funksjon av avstand."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hva er pH matematisk definert som i fortynnede løsninger, tilnærmet?",
+        "answers":  [
+                        "log10[H+]",
+                        "−log10[H+]",
+                        "1/[H+]",
+                        "−ln[OH−]"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "I en enkel tilnærming er pH den negative tierlogaritmen av hydrogenionkonsentrasjonen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket kromosom finnes SRY-genet vanligvis på hos mennesker?",
+        "answers":  [
+                        "Kromosom 21",
+                        "X-kromosomet",
+                        "Kromosom 1",
+                        "Y-kromosomet"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "SRY-genet ligger normalt på Y-kromosomet."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hva kalles punktet i et faseskjema der fast stoff, væske og gass kan eksistere i likevekt samtidig?",
+        "answers":  [
+                        "Trippelpunktet",
+                        "Kritisk punkt",
+                        "Smeltepunktet",
+                        "Curie-punktet"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Trippelpunktet er tilstanden der tre faser kan eksistere samtidig i termodynamisk likevekt."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilket fenomen fører til at spektrallinjer splittes i et magnetfelt?",
+        "answers":  [
+                        "Dopplereffekten",
+                        "Comptoneffekten",
+                        "Zeeman-effekten",
+                        "Fotoelektrisk effekt"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Zeeman-effekten er splitting av spektrallinjer i et eksternt magnetfelt."
+    }
+]

@@ -1,0 +1,782 @@
+[
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Was ist das größte Landtier der Welt?",
+    "answers": [
+      "Afrikanischer Elefant",
+      "Giraffe",
+      "Nashorn",
+      "Flusspferd"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Der afrikanische Elefant ist das schwerste lebende Landtier."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Welches Tier ist über kurze Strecken am schnellsten an Land?",
+    "answers": [
+      "Löwe",
+      "Cheetah",
+      "Pferd",
+      "Strauß"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Der Gepard kann in kurzen Sprints eine sehr hohe Geschwindigkeit erreichen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Was ist das größte jemals bekannte Tier?",
+    "answers": [
+      "Afrikanischer Elefant",
+      "Walhai",
+      "Blauwal",
+      "Riesenkalmar"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Der Blauwal ist größer als lebende und bekannte ausgestorbene Tiere."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Welches Insekt macht Honig?",
+    "answers": [
+      "Der Schmetterling",
+      "Die Libelle",
+      "Die Heuschrecke",
+      "Die Honigbiene"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Honigbienen machen Honig aus Nektar."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Welche dieser Vögel können nicht fliegen?",
+    "answers": [
+      "Pinguin",
+      "Adler",
+      "Möwen",
+      "Falke"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pinguine verwenden ihre Flügel als effektive Schwimmglieder."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Wo lebt der Eisbär auf natürliche Weise?",
+    "answers": [
+      "In der Antarktis",
+      "In der Arktis",
+      "In der Sahara",
+      "Im Amazonas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Der Eisbär lebt in arktischen Gebieten um den Nordpol herum."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Welches Land ist besonders mit Kängurus verbunden?",
+    "answers": [
+      "Indien",
+      "Kanada",
+      "Australien",
+      "Norwegen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kängurus sind natürlich in Australien und nahe gelegenen Gebieten zu finden."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Wofür verwenden grüne Pflanzen ihre Blätter?",
+    "answers": [
+      "um Sound zu machen",
+      "Wurzeln graben",
+      "zur Lagerung von Gestein",
+      "Zur Durchführung der Photosynthese"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Die Blätter fangen Licht ein und tauschen Gase für die Photosynthese aus."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Zu welcher Tiergruppe gehört der Frosch?",
+    "answers": [
+      "Amphibien",
+      "Säugetiere",
+      "Vögel",
+      "Krebstiere"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Frösche sind Amphibien und entwickeln sich oft aus Kaulquappen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Wie heißt eine Gruppe von Löwen?",
+    "answers": [
+      "Ein Fischschwarm",
+      "Ein Rudel",
+      "Ein Insektenschwarm",
+      "Eine Schule"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Löwen leben oft in sozialen Rudeln."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Was frisst der Riesenpanda am meisten?",
+    "answers": [
+      "Fisch",
+      "Heuschrecken",
+      "Bambus",
+      "Muttern"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bambus macht den größten teil der ernährung des riesenpanda aus."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Was speichert das Kamel hauptsächlich in seinen Höckern?",
+    "answers": [
+      "Wasser",
+      "Luft",
+      "Blut",
+      "Fett"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Die Höcker des Kamels speichern Fett als Energiereserve."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Wann sind viele Eulen am aktivsten?",
+    "answers": [
+      "Nachts",
+      "Mitten am Tag",
+      "Nur im Frühjahr",
+      "Nur bei Regenwetter"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Viele Eulenarten sind nachtaktiv."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Zu welcher Gruppe von Tieren gehören Delfine?",
+    "answers": [
+      "Fisch",
+      "Säugetiere",
+      "Amphibien",
+      "Weichtiere"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Delfine atmen Luft und pflegen ihre Jungen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Wie heißt die Raupe eines Schmetterlings?",
+    "answers": [
+      "Kaulquappe",
+      "Nymphe immer",
+      "Larven oder Puppen",
+      "Braten"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Schmetterlinge durchlaufen ein Larvenstadium vor dem Puppenstadium."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Was können die Jahresringe in einem Baumstamm oft sagen?",
+    "answers": [
+      "Über den Geschmack des Baumes",
+      "Wie groß wird der Baum nächstes Jahr sein",
+      "Wie viele Blätter hat es",
+      "Über das Alter des Baumes"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ein ausgeprägter Wachstumsring entspricht normalerweise einem Jahr Wachstum."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Wie viele Arme hat ein gewöhnlicher Oktopus?",
+    "answers": [
+      "Acht",
+      "Sechs",
+      "Zehn",
+      "12"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Oktopoden haben acht Arme."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Was ist das höchste lebende Landtier der Welt?",
+    "answers": [
+      "Der Elefant",
+      "Die Giraffe",
+      "Der Strauß",
+      "Der Elch"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Die Giraffe kann über fünf Meter hoch werden."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Zu welcher Tiergruppe gehören Haie?",
+    "answers": [
+      "Säugetiere",
+      "Reptilien",
+      "Fisch",
+      "Amphibien"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Haie sind Knorpelfische."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Lett",
+    "question": "Was ist ein Ökosystem?",
+    "answers": [
+      "Nur alle Bäume in einem Wald",
+      "Nur das Wetter in einem Gebiet",
+      "Eine einzelne Tierart",
+      "Lebende Organismen und die Umwelt, mit der sie interagieren"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ein Ökosystem umfasst sowohl lebende als auch nicht lebende Teile und die Interaktion zwischen ihnen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Zu welcher Familie gehört der Killerwal?",
+    "answers": [
+      "Die Delfinfamilie",
+      "Die Hai-Familie",
+      "Die Robbenfamilie",
+      "Die Bartenwale"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Der Killerwal ist die größte Delfinart der Welt."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Welcher Vogel ist für sehr lange jährliche Wanderungen zwischen Arktis und Antarktis bekannt?",
+    "answers": [
+      "Goldadler",
+      "Seeschwalbe",
+      "Haussperling",
+      "Pfauge"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rotschnabelschwalbe macht eine der längsten Wanderungen im Tierreich."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Wie heißt der größte tropische Regenwald der Welt?",
+    "answers": [
+      "Daintree",
+      "Białowieża",
+      "Amazonas-Regenwald",
+      "Tongase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Der Amazonas ist der größte zusammenhängende tropische Regenwald."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Sind Korallen Pflanzen oder Tiere?",
+    "answers": [
+      "Pflanzen",
+      "Pilze",
+      "Mineralstoffe",
+      "Tiere"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Die Korallenpolypen sind kleine Nesseln."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Was essen die Koala hauptsächlich?",
+    "answers": [
+      "Eukalyptusblätter",
+      "Bambus",
+      "Fisch",
+      "Früchte von Palmen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Die Koala ist auf Blätter von Eukalyptusbäumen spezialisiert."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Wofür ist das Axolotl besonders berühmt?",
+    "answers": [
+      "Fliegen können",
+      "Körperteile regenerieren können",
+      "Leben ohne Wasser",
+      "Wechsel zu Warmblüter"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Das Axolotl kann unter anderem Gliedmaßen und Teile bestimmter Organe regenerieren."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Welches Säugetier legt Eier?",
+    "answers": [
+      "Delfin",
+      "Känguru",
+      "Platypus",
+      "Batt"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Platypus ist ein Kanaltier und legt Eier."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Was bedeutet Symbiose?",
+    "answers": [
+      "Dass eine Spezies völlig allein lebt",
+      "Alle Tiere überwintern",
+      "Pflanzen fehlen Wurzeln",
+      "Eine enge Koexistenz zwischen verschiedenen Arten"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Symbiose ist eine enge biologische Interaktion zwischen Arten."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Welche Organismen sind wichtige Zersetzer in der Natur?",
+    "answers": [
+      "Pilze und Bakterien",
+      "Großraubtiere",
+      "Vögel und Fische",
+      "Blühende Pflanzen allein"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Zersetzer setzen Nährstoffe aus toter organischer Substanz frei."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Was zeichnet eine Savanne aus?",
+    "answers": [
+      "Permafrost ohne Pflanzen",
+      "Grünland mit verstreuten Bäumen",
+      "dichter Nadelwald",
+      "Ein Korallenriff"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Savannen sind tropische oder subtropische Wiesen mit verstreuter Baumvegetation."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Warum werfen viele Laubbäume im Herbst ihre Blätter ab?",
+    "answers": [
+      "Fisch anlocken",
+      "Erhöhung des Salzgehalts",
+      "Wasserverlust und Winterschäden reduzieren",
+      "Jede Woche neue Wurzeln schlagen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Blattabwurf hilft Bäumen durch kalte oder trockene Perioden."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "In welcher sozialen Gruppe leben Wölfe oft?",
+    "answers": [
+      "Kolonie",
+      "Fischschwarm",
+      "Insektenschwarm",
+      "Rudel"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Wölfe leben oft in Familiengruppen, die Rudel genannt werden."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Wo kommen viele Lachse zum Laichen zurück?",
+    "answers": [
+      "Zu dem Süßwasser, in dem sie geschlüpft sind",
+      "Zum tiefsten Teil des Ozeans",
+      "Um Korallenriffe zu erwärmen",
+      "Zu Seen ohne Einlass"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Viele Lachsarten kehren beim Laichen in ihren Heimatfluss zurück."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Was beeinflusst das Geschlecht vieler Krokodilarten während der Entwicklung?",
+    "answers": [
+      "Die Phase des Mondes",
+      "Die Temperatur im Nest",
+      "Die Größe der Mutter",
+      "Die Farbe der Eier"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Die Inkubationstemperatur kann die Geschlechterverteilung bestimmen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Was verwenden viele Fledermäuse, um sich im Dunkeln zu orientieren?",
+    "answers": [
+      "Ultraviolette Photosynthese",
+      "Magnetflügel",
+      "Echolokalisierung",
+      "Geruch allein"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Fledermäuse können Echos von hochfrequenten Geräuschen interpretieren."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Wovon ernähren sich Termiten hauptsächlich?",
+    "answers": [
+      "Rock",
+      "Metall",
+      "Salzwasser",
+      "Cellulosereiches Pflanzenmaterial"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Verdauungsmikroorganismen helfen Termiten, Cellulose abzubauen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Was frisst der Fischadler hauptsächlich?",
+    "answers": [
+      "Fisch",
+      "Beeren",
+      "Insekten",
+      "Gras"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Der Fischadler ist ein Raubvogel, der auf den Fischfang spezialisiert ist."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Warum ändern Chamäleons oft ihre Farbe?",
+    "answers": [
+      "Nur um jeden Hintergrund zu kopieren",
+      "Für Kommunikation und Temperaturregelung",
+      "Giftig werden",
+      "Atmen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Farbveränderungen werden unter anderem in Signalen und zur Wärmeregulierung eingesetzt."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Was ist Biolumineszenz?",
+    "answers": [
+      "Nur vom Mond reflektiertes Licht",
+      "Heat von Vulkanen",
+      "Licht, erzeugt von lebenden Organismen",
+      "Elektrisches Licht von Menschen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chemische Reaktionen ermöglichen es einigen Organismen, Licht zu erzeugen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Middels",
+    "question": "Was bedeutet Biodiversität?",
+    "answers": [
+      "Zahl der Tiere in einem Betrieb",
+      "Nur die Anzahl der Bäume",
+      "Nur die Größe einer natürlichen Fläche",
+      "Variation in Genen, Arten und Ökosystemen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Biodiversität umfasst Variationen auf verschiedenen Ebenen in der Natur."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Wer führte das moderne System zweiteiliger wissenschaftlicher Artennamen ein?",
+    "answers": [
+      "Carl von Linné",
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Alfred Wegener"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Linné standardisierte Binomialnomenklatur mit Gattungs- und Artennamen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Wie heißt der Ruhezustand, der Bären sehr resistent gegen extreme Bedingungen macht?",
+    "answers": [
+      "Metamorphose",
+      "Cryptobiose",
+      "Photosynthese",
+      "Eutrophierung"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Bei der Kryptobiose wird der Stoffwechsel auf ein fast unmessbares Niveau reduziert."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Was regelt die CITES Vereinbarung?",
+    "answers": [
+      "Emissionen von Fahrzeugen",
+      "Fischerei nur in Süßwasser",
+      "Internationaler Handel mit gefährdeten Arten",
+      "Schutz des Weltraums"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CITES muss sicherstellen, dass der Handel wild lebende Arten nicht bedroht."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Was ist Mycorrhiza?",
+    "answers": [
+      "Eine Krankheit bei Fischen",
+      "Eine Schicht in der Atmosphäre",
+      "Ein Insektenstadium",
+      "Koexistenz zwischen Pilzen und Pflanzenwurzeln"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Der Pilz hilft der Pflanze, Nährstoffe aufzunehmen und Zucker zurückzubekommen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Was ist eine Schlüsselart in einem Ökosystem?",
+    "answers": [
+      "Eine Art von unverhältnismäßig großer ökologischer Bedeutung",
+      "Die häufigsten Arten unabhängig von der Rolle",
+      "Immer das größte Raubtier",
+      "Eine Art, die nur in Gefangenschaft lebt"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Der Verlust einer Schlüsselart kann das gesamte Ökosystem stark verändern."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Welche Bakterien sind für die Stickstofffixierung in Wurzelknötchen von Hülsenfrüchten bekannt?",
+    "answers": [
+      "Salmonellenbakterien",
+      "Rhizobiumbakterien",
+      "Milchsäurebakterien",
+      "Cholerabakterien"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rhizob wandelt Stickstoff aus der Luft in Verbindungen um, die Pflanze verwenden kann."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Wann öffnen CAM-Pflanzen normalerweise ihre Stomata?",
+    "answers": [
+      "Mitten am Tag",
+      "Nur bei Frost",
+      "Nachts",
+      "nie"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CAM-Pflanzen sparen Wasser, indem sie nachts Kohlendioxid aufnehmen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Was ist der größte lebende Fisch der Welt?",
+    "answers": [
+      "Der Blauwal",
+      "Der Weiße Hai",
+      "Der Mondfisch",
+      "Der Walhai"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Der Walhai ist ein Fisch, während der Blauwal ein Säugetier ist."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Was ist Batesian Mimikry?",
+    "answers": [
+      "Eine harmlose Spezies imitiert eine gefährliche Spezies",
+      "Zwei gefährliche Arten werden völlig anders",
+      "Ein Tier kopiert sein eigenes Jungtier",
+      "Pflanzen wechseln nachts ihre Farbe"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ein harmloses Tier kann Schutz erhalten, indem es einer giftigen oder gefährlichen Spezies ähnelt."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Was ist eine häufige Hauptursache für Eutrophierung in Seen?",
+    "answers": [
+      "Zu wenig Sauerstoff in der Atmosphäre",
+      "Zu viel Stickstoff und Phosphor",
+      "Zu viele Steine",
+      "Zu geringer Salzgehalt allein"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nährstoffüberschuss kann schweres Algenwachstum und Sauerstoffmangel verursachen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Was passiert oft beim Korallenbleichen?",
+    "answers": [
+      "Die Korallen verwandeln sich sofort in Stein",
+      "Das Meer wird zu Süßwasser",
+      "Korallen verlieren symbiotische Algen",
+      "Alle Fische werden weiß"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Stress, oft Hitze, führt dazu, dass Korallen die Algen ausstoßen, die ihnen viel Energie und Farbe verleihen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Wie heißt der große Nadelwaldgürtel südlich der Tundra?",
+    "answers": [
+      "Savanne",
+      "Pampas",
+      "Mangroven",
+      "Taiga"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Die Taiga ist ein riesiges nördliches Nadelwaldbiom."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Woraus bestehen die Muscheln hauptsächlich?",
+    "answers": [
+      "Keratin",
+      "Calciumcarbonat",
+      "Chitin",
+      "Silicium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Die Schalen bestehen aus Keratin, der gleichen Hauptsubstanz wie in Haaren und Nägeln."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Wie heißen die von Quallen und anderen Brennnesseln verwendeten Nesselzellen?",
+    "answers": [
+      "Neuronen",
+      "Cnidozyten",
+      "Chloroplasten",
+      "Osteozyten"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cnidozyten enthalten Strukturen, die toxische Filamente ausschießen können."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Was tragen die Luftsäcke der Vögel besonders bei?",
+    "answers": [
+      "Herstellung von Blutzellen",
+      "Verdauung von Saatgut",
+      "Effizienter und fast kontinuierlicher Luftstrom durch die Lunge",
+      "Bildung der Federfarbe"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Die Luftsäcke unterstützen ein hocheffizientes Atmungssystem."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Warum sind männliche Bienen genetisch besonders?",
+    "answers": [
+      "Sie haben immer eine doppelte Chromosomenzahl",
+      "Ihnen fehlt die DNA",
+      "Sie sind Klone der Königin auf allen Genen",
+      "Sie entwickeln sich aus unbefruchteten Eiern"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Männliche Bienen sind haploid und entwickeln sich normalerweise aus unbefruchteten Eiern."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Was ist eine niedrige biologische Menge?",
+    "answers": [
+      "Eine symbiotische Beziehung zwischen Pilz und Algen oder Cyanobakterium",
+      "Eine Art von Moos allein",
+      "Ein Mineral",
+      "Ein Insektennest"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Der Pilz bildet die Struktur, während der Partner Photosynthese durchführt."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Welche Organismen sind oft Pionierarten auf nacktem Gestein?",
+    "answers": [
+      "Große Eichenbäume",
+      "Flechten",
+      "Wölfe",
+      "Korallen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Flechten können sich früh etablieren und zur Bodenbildung beitragen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Was bedeutet Allelopathie?",
+    "answers": [
+      "Tiere imitieren einander",
+      "Fische atmen Luft",
+      "Dass eine Pflanze andere mit chemischen Substanzen beeinflusst",
+      "Pilze machen Licht"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Einige Pflanzen sezernieren Substanzen, die benachbarte Pflanzen hemmen oder beeinflussen."
+  },
+  {
+    "category": "Natur og dyr",
+    "difficulty": "Vanskelig",
+    "question": "Was ist der Vorteil des Gegenstromprinzips bei Fischkiemen?",
+    "answers": [
+      "Es macht den Fisch warmblütig",
+      "Es stoppt den gesamten Wasserfluss",
+      "Es beseitigt den Bedarf an Blut",
+      "Es bietet eine effiziente Aufnahme von Sauerstoff"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Blut und Wasser fließen in entgegengesetzte Richtungen und halten einen günstigen Diffusionsgradienten aufrecht."
+  }
+]

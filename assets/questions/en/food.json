@@ -1,0 +1,1307 @@
+[
+    {
+        "value":  [
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "Which country is pizza most strongly associated with?",
+                          "answers":  [
+                                          "Italy",
+                                          "Japan",
+                                          "Mexico",
+                                          "India"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "The modern pizza developed particularly in Naples, Italy."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What country does sushi come from?",
+                          "answers":  [
+                                          "Spain",
+                                          "Japan",
+                                          "Brazil",
+                                          "Greece"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Sushi is a Japanese food tradition based on seasoned rice."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What is the main ingredient in guacamole?",
+                          "answers":  [
+                                          "Potato",
+                                          "Cucumber",
+                                          "Avocado",
+                                          "Apple"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Guacamole is mainly made from mashed avocado."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What is the main ingredient in hummus?",
+                          "answers":  [
+                                          "Lentils",
+                                          "Corn",
+                                          "Rice",
+                                          "Chickpeas"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Hummus is usually made from chickpeas, tahini, lemon and garlic."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What raw material is used to make chocolate?",
+                          "answers":  [
+                                          "Cocoa beans",
+                                          "Coffee beans",
+                                          "Vanilla roots",
+                                          "Tea leaves"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Chocolate is made from the seeds in the cocoa fruit."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What is traditional cheese mainly made of?",
+                          "answers":  [
+                                          "Flour",
+                                          "Milk",
+                                          "Fruit juice",
+                                          "Coffee"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Cheese is created when proteins and fats in milk are coagulated and processed."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What are raisins?",
+                          "answers":  [
+                                          "Dried plums",
+                                          "Roasted nuts",
+                                          "Dried grapes",
+                                          "Pickled berries"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Raisins are grapes that have been dried."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What is the main ingredient in an omelette?",
+                          "answers":  [
+                                          "Rice",
+                                          "Potatoes",
+                                          "Oats",
+                                          "Eggs"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "An omelet is made from beaten eggs that are fried."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What is tofu made from?",
+                          "answers":  [
+                                          "Soybeans",
+                                          "Coconut",
+                                          "Wheat",
+                                          "Almonds"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Tofu is made by coagulating soy milk."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What grain is used for popcorn?",
+                          "answers":  [
+                                          "Wheat",
+                                          "Maize",
+                                          "Barley",
+                                          "Rye"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Popcorn is a type of corn that bursts when the water in the kernel turns to steam."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What are coffee beans botanically speaking?",
+                          "answers":  [
+                                          "Roots",
+                                          "Leaves",
+                                          "Seeds",
+                                          "Bark"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "The coffee bean is the seed inside the coffee fruit."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What plant does regular black and green tea come from?",
+                          "answers":  [
+                                          "Coffea arabica",
+                                          "Mentha spicata",
+                                          "Theobroma cacao",
+                                          "Camellia sinensis"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Black, green and white tea come from the same tea plant, but are processed differently."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What part of the carrot plant do we usually eat?",
+                          "answers":  [
+                                          "The root",
+                                          "The flower",
+                                          "The seed coat",
+                                          "The bark"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "The carrot is a swollen storage root."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "Is tomato botanically a fruit or vegetable?",
+                          "answers":  [
+                                          "Root vegetable",
+                                          "Fruit",
+                                          "Nut",
+                                          "Grain"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "The tomato develops from the fruit node of the flower and contains seeds."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What part of the plant does cinnamon come from?",
+                          "answers":  [
+                                          "The leaves",
+                                          "The roots",
+                                          "The bark",
+                                          "The flowers"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Cinnamon is dried bark from trees in the genus Cinnamomum."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What is pressed to make olive oil?",
+                          "answers":  [
+                                          "Grapes",
+                                          "Lemons",
+                                          "Almonds",
+                                          "Olives"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Olive oil is extracted from the fruit of the olive tree."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "Which acid gives lemon much of its sour taste?",
+                          "answers":  [
+                                          "Citric acid",
+                                          "Lactic acid",
+                                          "Acetic acid",
+                                          "Butyric acid"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Citric acid is found naturally in citrus fruits."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What does yeast do in regular bread dough?",
+                          "answers":  [
+                                          "Makes the dough frozen",
+                                          "Produces gas that causes the dough to rise",
+                                          "Removes all water",
+                                          "Colors the bread blue"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "The yeast converts sugar and forms, among other things, carbon dioxide."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "Which dairy product is made by churning cream?",
+                          "answers":  [
+                                          "Yogurt",
+                                          "Cheese",
+                                          "Butter",
+                                          "Ice cream"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Chinning collects the fat globules in the cream into butter."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Lett",
+                          "question":  "What is a smoothie usually?",
+                          "answers":  [
+                                          "A dried bread",
+                                          "A clear broth",
+                                          "A type of cheese",
+                                          "A thick drink of pureed fruit or vegetables"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Smoothies are often mixed with fruit, berries, vegetables and liquid."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What is the fifth basic taste called, next to sweet, sour, salty and bitter?",
+                          "answers":  [
+                                          "Umami",
+                                          "Aroma",
+                                          "Strong",
+                                          "Spicy"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Umami is particularly associated with glutamate and gives a rich taste."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What does al dente mean for pasta?",
+                          "answers":  [
+                                          "Cooked completely dissolved",
+                                          "Cooked with a little chewing resistance",
+                                          "Served iced",
+                                          "Deep-fried"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Al dente literally means about to the tooth."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What is fermentation?",
+                          "answers":  [
+                                          "Food is frozen very quickly",
+                                          "Food is dried without chemical changes",
+                                          "Microorganisms convert substances in the food",
+                                          "Food is cut into cubes"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Yeast or bacteria can convert sugar and develop taste, acid or alcohol."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What is gluten?",
+                          "answers":  [
+                                          "A sugar in milk",
+                                          "The fat in olives",
+                                          "A mineral in salt",
+                                          "Proteins in, among other things, wheat"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Gluten gives dough elasticity and structure."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What is lactose?",
+                          "answers":  [
+                                          "Milk sugar",
+                                          "Fruit acid",
+                                          "A plant protein",
+                                          "Caffeine"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Lactose is a carbohydrate found naturally in milk."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What is the purpose of pasteurization?",
+                          "answers":  [
+                                          "To freeze the food",
+                                          "To reduce harmful microorganisms with controlled heat",
+                                          "To make the food stronger",
+                                          "To remove all nutrients"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Pasteurization increases food safety and shelf life without full sterilization."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "Which type of rice is often used for risotto?",
+                          "answers":  [
+                                          "Basmati rice",
+                                          "Jasmine rice",
+                                          "Arborioris",
+                                          "Wild rice"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Arborioris releases starch and gives the risotto a creamy consistency."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What country is paella associated with?",
+                          "answers":  [
+                                          "Germany",
+                                          "Thailand",
+                                          "Canada",
+                                          "Spain"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Paella originates in the Valencia region of Spain."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "How is fish traditionally prepared in ceviche?",
+                          "answers":  [
+                                          "It is marinated in citrus juice",
+                                          "It is baked in bread",
+                                          "It is smoked for several months",
+                                          "It is boiled in milk"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "The acid changes the proteins and gives the fish a firm, boiled-like texture."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "Which country is kimchi associated with?",
+                          "answers":  [
+                                          "Italy",
+                                          "South Korea",
+                                          "Egypt",
+                                          "Peru"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Kimchi is a Korean tradition of fermented vegetables."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "Which herb is central to classic pesto genovese?",
+                          "answers":  [
+                                          "Parsley",
+                                          "Dill",
+                                          "Basil",
+                                          "Rosemary"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Pesto genovese is made from, among other things, basil, pine nuts, cheese and olive oil."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What is traditional miso mainly made of?",
+                          "answers":  [
+                                          "Boiled potatoes",
+                                          "Cocoa beans",
+                                          "Dried corn",
+                                          "Fermented soybeans"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Miso is a Japanese fermented paste, often made from soy and koji."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What is couscous traditionally made of?",
+                          "answers":  [
+                                          "Small grains of durum wheat groats",
+                                          "Crushed rice",
+                                          "Potato flour",
+                                          "Soybeans"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Couscous is usually made from durum wheat semolina."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What is a roux?",
+                          "answers":  [
+                                          "A raw fish dish",
+                                          "A mixture of fat and flour used for thickening",
+                                          "A type of cheese",
+                                          "A sweet fruit puree"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Roux is cooked and used as a base for many sauces and soups."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What does it mean to blanch a raw material?",
+                          "answers":  [
+                                          "Frying it for several hours",
+                                          "Drying it in sunlight",
+                                          "Boiling it briefly and often cooling it down quickly",
+                                          "Salting it for a month"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Blanching is used, among other things, for vegetables before further processing."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What kind of mixture is mayonnaise?",
+                          "answers":  [
+                                          "A dry spice mixture",
+                                          "A jelly without liquid",
+                                          "A yeast dough",
+                                          "An emulsion"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Mayonnaise keeps oil finely distributed in a water phase with the help of emulsifiers in the egg yolk."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What does rising a yeast dough mean?",
+                          "answers":  [
+                                          "That gas expands the dough before baking",
+                                          "That the dough is frozen",
+                                          "That all the flour is removed",
+                                          "That the bread is cut"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "The yeast\u0027s carbon dioxide is trapped in the structure of the dough."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What does the Maillard reaction often produce?",
+                          "answers":  [
+                                          "Blue color in raw food",
+                                          "Browning and complex aromas",
+                                          "Freezing without cold",
+                                          "Only sour taste"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Amino acids and reducing sugars react with heat to form flavor and color."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What substance gives chili much of its strength?",
+                          "answers":  [
+                                          "Caffeine",
+                                          "Gluten",
+                                          "Capsaicin",
+                                          "Pectin"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Capsaicin activates heat receptors in the mouth."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Middels",
+                          "question":  "What is the difference between baking soda and baking powder?",
+                          "answers":  [
+                                          "Baking soda always contains yeast",
+                                          "Baking powder is just sugar",
+                                          "There is no difference",
+                                          "Baking powder contains both a base and an acid component"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Baking soda needs acid in the recipe, while baking powder usually has acid built in."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What does a classic hollandaise sauce mainly consist of?",
+                          "answers":  [
+                                          "Egg yolk and clarified butter",
+                                          "Tomato and basil",
+                                          "Milk and flour",
+                                          "Soy sauce and rice vinegar"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Hollandaise is a warm emulsion of egg yolk, butter and acid."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What does sous vide mean?",
+                          "answers":  [
+                                          "Roasting directly in a flame",
+                                          "Preparation vacuum-packed at a carefully controlled temperature",
+                                          "Drying in the sun",
+                                          "Raw serving without temperature control"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Sous vide provides even temperature and precise preparation."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What does confit mean in classic cooking?",
+                          "answers":  [
+                                          "Fast grilling without fat",
+                                          "Boiling in clean water",
+                                          "Slow cooking and preservation in fat or sugar brine",
+                                          "Freeze drying"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Duck confit is a well-known example of slow cooking in fat."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "Where does gelatin mainly come from?",
+                          "answers":  [
+                                          "Starch",
+                                          "Gluten",
+                                          "Citric acid",
+                                          "Collagen"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Gelatin is formed when collagen from animal connective tissue is processed."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What part of the saffron crocus is used as a spice?",
+                          "answers":  [
+                                          "The scars in the flower",
+                                          "The roots",
+                                          "The leaves",
+                                          "The seed coat"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Saffron consists of dried red scars and must be harvested by hand."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What type of seaweed is important in Japanese dashi?",
+                          "answers":  [
+                                          "Nori alone",
+                                          "Kombu",
+                                          "Wakame alone",
+                                          "Spirulina"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Kombu contributes a lot of natural glutamate and umami taste."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "Which microorganisms are typically found in a sourdough culture?",
+                          "answers":  [
+                                          "Only viruses",
+                                          "Only molds",
+                                          "Yeast and lactic acid bacteria",
+                                          "No microorganisms"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "The interaction between wild yeast and lactic acid bacteria gives rise and acidity."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "Why is chocolate tempered?",
+                          "answers":  [
+                                          "To remove all the cocoa",
+                                          "To make it salty",
+                                          "To start fermentation",
+                                          "To form stable cocoa butter crystals"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Correct tempering gives shine, crunch and stability."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What does denaturation of proteins in food mean?",
+                          "answers":  [
+                                          "The protein structure is changed by, for example, heat or acid",
+                                          "Protein turns into sugar",
+                                          "All the atoms disappear",
+                                          "The food freezes automatically"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Denaturation contributes, among other things, to eggs hardening."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What is the smoke point of a cooking oil?",
+                          "answers":  [
+                                          "The temperature at which the oil freezes",
+                                          "The temperature at which the oil begins to smoke clearly",
+                                          "The boiling point of the oil in a vacuum",
+                                          "When the oil becomes sweet"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "At the smoke point, the oil breaks down faster and forms visible smoke."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What does brunoise mean in classic knife technique?",
+                          "answers":  [
+                                          "Long, thick strips",
+                                          "Whole unpeeled vegetables",
+                                          "Very small, even cubes",
+                                          "Crushed spices"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Brunoise is a precise cutting method for small cubes."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What does a classic French mirepoix usually consist of?",
+                          "answers":  [
+                                          "Tomato, chilli and lime",
+                                          "Potato, cabbage and leek",
+                                          "Rice, wheat and barley",
+                                          "Onion, carrot and celery"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Mirepoix is used as an aromatic base in stock, soups and stews."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What is agar-agar?",
+                          "answers":  [
+                                          "A gelling agent from red algae",
+                                          "A milk protein",
+                                          "An animal fat",
+                                          "A type of vinegar"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Agar is used as a plant-based alternative to gelatin."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What is aquafaba?",
+                          "answers":  [
+                                          "Juice from grapes",
+                                          "The cooking liquid from chickpeas or other legumes",
+                                          "Melted butter",
+                                          "Coconut oil"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Aquafaba can be whipped and used as an egg white substitute in some recipes."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What does løipe do in cheese production?",
+                          "answers":  [
+                                          "Colors the cheese blue",
+                                          "Removes all fat",
+                                          "Coagulates the milk proteins",
+                                          "Makes the milk sweeter"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Enzymes in the trail cause the milk to form curds."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "Which bacteria is associated with botulism?",
+                          "answers":  [
+                                          "Lactobacillus bulgaricus",
+                                          "Rhizobium",
+                                          "Streptococcus thermophilus",
+                                          "Clostridium botulinum"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "The bacteria can produce a very potent toxin during unfavorable food storage."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What is nixtamalization?",
+                          "answers":  [
+                                          "Treatment of corn in an alkaline solution",
+                                          "Fermentation of milk",
+                                          "Smoking of fish",
+                                          "Freezing of fruit"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "The process improves dough properties and, among other things, makes niacin more available."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "What is beurre manie?",
+                          "answers":  [
+                                          "A cold tomato sauce",
+                                          "A kneaded mixture of butter and flour for smoothness",
+                                          "A French cheese",
+                                          "Whipped egg white"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Beurre manié is stirred in towards the end to thicken sauces and stews."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "Which substance is particularly linked to umami taste?",
+                          "answers":  [
+                                          "Sucrose",
+                                          "Capsaicin",
+                                          "Glutamate",
+                                          "Menthol"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Glutamate binds to receptors that contribute to the umami experience."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Vanskelig",
+                          "question":  "Why was the Michelin guide originally created?",
+                          "answers":  [
+                                          "To sell kitchen knives",
+                                          "To rate only French wine",
+                                          "To train chefs",
+                                          "To encourage motorists to travel and use tires"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "The tire manufacturer Michelin created the guide as a help and inspiration for road trips."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "Which groups of substances primarily react with each other in the Maillard reaction?",
+                          "answers":  [
+                                          "Fat and water",
+                                          "Starch and salt",
+                                          "Reducing sugars and amino groups",
+                                          "Alcohol and minerals"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "The Maillard reaction occurs between reducing sugars and amino groups from amino acids and proteins."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "Which enzyme is mainly responsible for enzymatic browning in a cut apple?",
+                          "answers":  [
+                                          "Amylase",
+                                          "Polyphenol oxidase",
+                                          "Lactase",
+                                          "Pepsin"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Polyphenol oxidase catalyses oxidation of phenolic compounds when plant tissue is damaged and exposed to oxygen."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "Which protein-cleaving enzyme in rennet is traditionally used to coagulate milk during cheese production?",
+                          "answers":  [
+                                          "Lactase",
+                                          "Lipase",
+                                          "Amylase",
+                                          "Chymosin"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Chymosin cleaves kappa-casein, allowing casein micelles to coagulate."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "What does water activity, aw, describe in a food?",
+                          "answers":  [
+                                          "How available the water is for chemical reactions and microbial growth",
+                                          "Only the total mass of water",
+                                          "How much the food weighs after cooking",
+                                          "The boiling point of the water"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Water activity reflects water availability rather than simply total moisture and is important for food stability."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "Which two main protein groups form the gluten network in wheat dough?",
+                          "answers":  [
+                                          "Casein and albumin",
+                                          "Myosin and actin",
+                                          "Gliadin and glutenin",
+                                          "Collagen and elastin"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Gliadin contributes to extensibility, while glutenin strongly contributes to elasticity and strength."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "Which substance in egg yolk acts as an important emulsifier in mayonnaise?",
+                          "answers":  [
+                                          "Caffeine",
+                                          "Lecithin",
+                                          "Pectin",
+                                          "Gluten"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Phospholipids such as lecithin in egg yolk help stabilise the emulsion between oil and water phases."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "What happens during starch gelatinisation?",
+                          "answers":  [
+                                          "The starch turns into protein",
+                                          "All water evaporates immediately",
+                                          "The starch is always completely broken down into glucose",
+                                          "Starch granules absorb water, swell and lose much of their ordered structure when heated"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Heating starch in water causes granules to swell and viscosity to increase as gelatinisation occurs."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "Which compound is particularly known for giving chilli peppers their burning sensation?",
+                          "answers":  [
+                                          "Capsaicin",
+                                          "Menthol",
+                                          "Vanillin",
+                                          "Quinine"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Capsaicin activates TRPV1 receptors, which normally respond to heat and painful stimuli."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "Gelatine is mainly derived from which substance in animal connective tissue?",
+                          "answers":  [
+                                          "Keratin",
+                                          "Haemoglobin",
+                                          "Collagen",
+                                          "Starch"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Gelatine is produced by partial breakdown of collagen from connective tissue."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "Which enzyme breaks lactose into glucose and galactose?",
+                          "answers":  [
+                                          "Maltase",
+                                          "Lactase",
+                                          "Pepsin",
+                                          "Lipase"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Lactase hydrolyses lactose into glucose and galactose."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "What is malic acid mainly converted into during malolactic fermentation in wine?",
+                          "answers":  [
+                                          "Acetic acid",
+                                          "Citric acid",
+                                          "Sulfuric acid",
+                                          "Lactic acid"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "During malolactic fermentation, sharper malic acid is converted into softer lactic acid and carbon dioxide."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "What do degrees Brix mainly measure in a liquid such as fruit juice?",
+                          "answers":  [
+                                          "The concentration of soluble solids, often dominated by sugars",
+                                          "Only the amount of protein",
+                                          "The amount of oxygen",
+                                          "The number of bacteria"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Brix is commonly used as a measure of soluble solids and often gives a useful estimate of sugar content in fruit products."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "What distinguishes caramelisation from the Maillard reaction?",
+                          "answers":  [
+                                          "Caramelisation always requires protein",
+                                          "Caramelisation occurs only during freezing",
+                                          "Caramelisation is thermal breakdown and transformation of sugars without requiring amino groups",
+                                          "They are exactly the same process"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Caramelisation primarily involves heating and transformation of sugars, while the Maillard reaction also requires amino compounds."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "Which amino acid is particularly associated with umami taste through glutamate?",
+                          "answers":  [
+                                          "Glycine",
+                                          "Glutamic acid",
+                                          "Leucine",
+                                          "Tryptophan"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "Glutamate, the ionised form of glutamic acid, is a major contributor to umami taste."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "What is the main purpose of tempering chocolate?",
+                          "answers":  [
+                                          "Removing all cocoa butter",
+                                          "Increasing water content",
+                                          "Breaking down all sugar",
+                                          "Promoting a stable crystal form in the cocoa butter"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Proper tempering favours stable cocoa-butter crystals, giving gloss, good snap and improved resistance to fat bloom."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "What happens to protein structure during heat denaturation?",
+                          "answers":  [
+                                          "Higher-order protein structure changes or unfolds without necessarily breaking peptide bonds",
+                                          "All amino acids turn into sugar",
+                                          "The protein evaporates",
+                                          "All peptide bonds break immediately"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "During denaturation, a protein\u0027s three-dimensional structure changes, affecting texture and function in food."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "What is the main role of yeast in ordinary bread dough?",
+                          "answers":  [
+                                          "Producing gluten",
+                                          "Making the dough colder",
+                                          "Fermenting sugars and producing carbon dioxide among other products",
+                                          "Removing all water"
+                                      ],
+                          "correctAnswer":  2,
+                          "explanation":  "Yeast produces carbon dioxide during fermentation, and the gas helps the dough rise."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "What does the HACCP term critical control point describe?",
+                          "answers":  [
+                                          "A random place in the kitchen",
+                                          "A step where control can be applied to prevent, eliminate or reduce a significant food-safety hazard to an acceptable level",
+                                          "The freezer temperature regardless of risk",
+                                          "A point where food must always be served"
+                                      ],
+                          "correctAnswer":  1,
+                          "explanation":  "A critical control point is a step where control is essential for managing a significant food-safety hazard."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "Which pigment is particularly important for the red colour of fresh meat?",
+                          "answers":  [
+                                          "Chlorophyll",
+                                          "Carotene",
+                                          "Melanin",
+                                          "Myoglobin"
+                                      ],
+                          "correctAnswer":  3,
+                          "explanation":  "Myoglobin is the main oxygen-binding pigment influencing meat colour."
+                      },
+                      {
+                          "category":  "Mat og drikke",
+                          "difficulty":  "Ekspert",
+                          "question":  "What does transglutaminase do to food proteins?",
+                          "answers":  [
+                                          "Catalyses cross-linking between certain amino-acid residues in proteins",
+                                          "Breaks all protein down into glucose",
+                                          "Makes proteins radioactive",
+                                          "Removes all nitrogen"
+                                      ],
+                          "correctAnswer":  0,
+                          "explanation":  "Transglutaminase can form cross-links between proteins and thereby modify structure and texture."
+                      }
+                  ],
+        "Count":  80
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which fruit has its seeds on the outside?",
+        "answers":  [
+                        "Apple",
+                        "Strawberry",
+                        "Pear",
+                        "Orange"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Strawberries have many small seeds visible on the outside."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which vegetable is commonly used to make French fries?",
+        "answers":  [
+                        "Carrot",
+                        "Onion",
+                        "Potato",
+                        "Cucumber"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "French fries are usually made from potatoes cut into strips and fried."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which fruit is dried to make raisins?",
+        "answers":  [
+                        "Grapes",
+                        "Plums",
+                        "Apples",
+                        "Pears"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Raisins are dried grapes."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "What is guacamole mainly made from?",
+        "answers":  [
+                        "Tomato",
+                        "Potato",
+                        "Cucumber",
+                        "Avocado"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Avocado is the main ingredient in guacamole."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "What do bees make that people often use as a sweetener?",
+        "answers":  [
+                        "Syrup",
+                        "Salt",
+                        "Honey",
+                        "Butter"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bees make honey from flower nectar."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which vegetable can make your eyes water when you cut it?",
+        "answers":  [
+                        "Carrot",
+                        "Onion",
+                        "Lettuce",
+                        "Broccoli"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Cutting an onion releases substances that can irritate the eyes."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which yellow, curved fruit is usually peeled before eating?",
+        "answers":  [
+                        "Banana",
+                        "Apple",
+                        "Pear",
+                        "Orange"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bananas are often yellow and curved and have a peel that is removed before eating."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which dairy product is made by churning cream?",
+        "answers":  [
+                        "Cheese",
+                        "Yogurt",
+                        "Milk",
+                        "Butter"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Churning cream causes the fat to gather together and form butter."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which ingredient helps ordinary bread dough rise?",
+        "answers":  [
+                        "Salt",
+                        "Sugar",
+                        "Yeast",
+                        "Oil"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Yeast produces gas in the dough, causing bread to rise."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which food is mainly made from soybeans?",
+        "answers":  [
+                        "Rice",
+                        "Tofu",
+                        "Bread",
+                        "Cheese"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tofu is mainly made from soybeans."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which spice comes from the bark of a tree?",
+        "answers":  [
+                        "Pepper",
+                        "Paprika",
+                        "Vanilla",
+                        "Cinnamon"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Cinnamon is made from the bark of cinnamon trees."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which nut is often used to make marzipan?",
+        "answers":  [
+                        "Almond",
+                        "Hazelnut",
+                        "Peanut",
+                        "Walnut"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Marzipan is usually made from ground almonds and sugar."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which citrus fruit is usually yellow and very sour?",
+        "answers":  [
+                        "Lime",
+                        "Orange",
+                        "Lemon",
+                        "Grapefruit"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Lemons are yellow and have a strongly sour taste."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "What is the long, thin type of pasta called?",
+        "answers":  [
+                        "Penne",
+                        "Spaghetti",
+                        "Fusilli",
+                        "Lasagna"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Spaghetti consists of long, thin strands of pasta."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which grain is used to make oatmeal?",
+        "answers":  [
+                        "Oats",
+                        "Rice",
+                        "Corn",
+                        "Wheat"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Oatmeal is made from oats."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "What is the main ingredient in hummus?",
+        "answers":  [
+                        "Lentils",
+                        "Beans",
+                        "Peas",
+                        "Chickpeas"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Traditional hummus is mainly made from chickpeas."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "What do corn kernels become when they puff up from heat?",
+        "answers":  [
+                        "Cornflakes",
+                        "Tortilla",
+                        "Popcorn",
+                        "Polenta"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Popcorn is made from special corn kernels that burst when heated."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which fruit is the main ingredient in applesauce?",
+        "answers":  [
+                        "Pear",
+                        "Apple",
+                        "Banana",
+                        "Peach"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Applesauce is mainly made from cooked or mashed apples."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "What is the main ingredient in mashed potatoes?",
+        "answers":  [
+                        "Potatoes",
+                        "Rice",
+                        "Carrots",
+                        "Pasta"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mashed potatoes are mainly made from cooked and mashed potatoes."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Barn",
+        "question":  "Which product is made when milk is fermented with bacterial cultures?",
+        "answers":  [
+                        "Cream",
+                        "Butter",
+                        "Cheese",
+                        "Yogurt"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Yogurt is made when specific bacterial cultures ferment milk."
+    }
+]

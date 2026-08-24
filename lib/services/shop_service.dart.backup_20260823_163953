@@ -1,0 +1,186 @@
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../models/shop_item.dart';
+import 'avatar_service.dart';
+import 'app_text.dart';
+import 'background_service.dart';
+import 'coin_service.dart';
+import 'frame_service.dart';
+
+class ShopService {
+  static List<ShopItem> get items => [
+    ShopItem(
+      id: "cool",
+      title: "Cool Avatar",
+      icon: "😎",
+      price: 500,
+      type: ShopItemType.avatar,
+    ),
+    ShopItem(
+      id: "robot",
+      title: "Robot Avatar",
+      icon: "🤖",
+      price: 750,
+      type: ShopItemType.avatar,
+    ),
+    ShopItem(
+      id: "king",
+      title: "King Avatar",
+      icon: "👑",
+      price: 1500,
+      type: ShopItemType.avatar,
+    ),
+    ShopItem(
+      id: "dragon",
+      title: "Dragon Avatar",
+      icon: "🐉",
+      price: 2000,
+      type: ShopItemType.avatar,
+    ),
+    ShopItem(
+      id: "ghost",
+      title: "Ghost Avatar",
+      icon: "👻",
+      price: 1250,
+      type: ShopItemType.avatar,
+    ),
+    ShopItem(
+      id: "fox",
+      title: "Fox Avatar",
+      icon: "🦊",
+      price: 1000,
+      type: ShopItemType.avatar,
+    ),
+    ShopItem(
+      id: "panda",
+      title: "Panda Avatar",
+      icon: "🐼",
+      price: 1750,
+      type: ShopItemType.avatar,
+    ),
+
+    ShopItem(
+      id: "gold",
+      title: AppText.get("Gullramme", "Gold frame"),
+      icon: "🟡",
+      price: 1000,
+      type: ShopItemType.frame,
+    ),
+    ShopItem(
+      id: "blue",
+      title: AppText.get("Blå ramme", "Blue frame"),
+      icon: "🔵",
+      price: 750,
+      type: ShopItemType.frame,
+    ),
+    ShopItem(
+      id: "purple",
+      title: AppText.get("Lilla ramme", "Purple frame"),
+      icon: "🟣",
+      price: 1250,
+      type: ShopItemType.frame,
+    ),
+    ShopItem(
+      id: "flame",
+      title: AppText.get("Flammeramme", "Flame frame"),
+      icon: "🔥",
+      price: 2500,
+      type: ShopItemType.frame,
+    ),
+    ShopItem(
+      id: "diamond",
+      title: AppText.get("Diamantramme", "Diamond frame"),
+      icon: "💎",
+      price: 5000,
+      type: ShopItemType.frame,
+    ),
+
+    ShopItem(
+      id: "space",
+      title: AppText.get("Rom", "Space"),
+      icon: "🌌",
+      price: 1500,
+      type: ShopItemType.background,
+    ),
+    ShopItem(
+      id: "ocean",
+      title: AppText.get("Hav", "Ocean"),
+      icon: "🌊",
+      price: 1250,
+      type: ShopItemType.background,
+    ),
+    ShopItem(
+      id: "fire",
+      title: AppText.get("Flammer", "Flames"),
+      icon: "🔥",
+      price: 2500,
+      type: ShopItemType.background,
+    ),
+    ShopItem(
+      id: "nature",
+      title: AppText.get("Natur", "Nature"),
+      icon: "🌲",
+      price: 1000,
+      type: ShopItemType.background,
+    ),
+    ShopItem(
+      id: "neon",
+      title: "Neon",
+      icon: "🌈",
+      price: 3000,
+      type: ShopItemType.background,
+    ),
+    ShopItem(
+      id: "dark",
+      title: AppText.get("Mørk", "Dark"),
+      icon: "🌑",
+      price: 750,
+      type: ShopItemType.background,
+    ),
+  ];
+
+  static Future<List<ShopItem>> getItems() async {
+    final prefs = await SharedPreferences.getInstance();
+
+    return items.map((item) {
+      return item.copyWith(
+        owned: prefs.getBool("shop_${item.id}") ?? false,
+      );
+    }).toList();
+  }
+
+  static Future<bool> buyItem(ShopItem item) async {
+    final success = await CoinService().spendCoins(item.price);
+
+    if (!success) {
+      return false;
+    }
+
+    final prefs = await SharedPreferences.getInstance();
+
+    await prefs.setBool(
+      "shop_${item.id}",
+      true,
+    );
+
+    if (item.type == ShopItemType.avatar) {
+      await AvatarService.unlockAvatar(item.id);
+    }
+
+    if (item.type == ShopItemType.frame) {
+      await FrameService.unlockFrame(item.id);
+    }
+
+    if (item.type == ShopItemType.background) {
+      await BackgroundService.unlockBackground(item.id);
+    }
+
+    return true;
+  }
+
+  static Future<bool> ownsItem(String id) async {
+    final prefs = await SharedPreferences.getInstance();
+
+    return prefs.getBool("shop_$id") ?? false;
+  }
+}

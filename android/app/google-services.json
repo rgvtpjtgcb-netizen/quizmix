@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "209413360774",
+    "project_id": "quizmix-online",
+    "storage_bucket": "quizmix-online.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209413360774:android:436d091f5aebeab2f4d507",
+        "android_client_info": {
+          "package_name": "com.example.quizmix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrWj_sicYSsYawrPdeExWOfVbw7djNxOU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

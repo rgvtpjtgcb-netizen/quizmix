@@ -1,0 +1,1302 @@
+[
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilket land vant fotball-VM for menn i 2022?",
+    "answers": [
+      "Frankrike",
+      "Argentina",
+      "Brasil",
+      "Kroatia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Argentina vant VM i Qatar etter seier over Frankrike på straffer."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvor mange spillere er det på banen samtidig på et fotballag?",
+    "answers": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Et fotballag har 11 spillere på banen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilken sport forbindes med Wimbledon?",
+    "answers": [
+      "Golf",
+      "Tennis",
+      "Cricket",
+      "Badminton"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Wimbledon er verdens eldste og mest prestisjefylte tennisturnering."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "I hvilken sport brukes en puck?",
+    "answers": [
+      "Håndball",
+      "Ishockey",
+      "Basketball",
+      "Volleyball"
+    ],
+    "correctAnswer": 1,
+    "explanation": "I ishockey brukes en puck."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilken farge har ledertrøyen i Tour de France?",
+    "answers": [
+      "Grønn",
+      "Gul",
+      "Rød",
+      "Hvit"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Den gule trøyen bæres av lederen sammenlagt."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvor arrangeres de olympiske vinterlekene 2026?",
+    "answers": [
+      "Oslo",
+      "Milano–Cortina",
+      "Vancouver",
+      "Salt Lake City"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Vinter-OL 2026 arrangeres i Milano og Cortina d'Ampezzo."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilken sport driver Viktor Hovland med?",
+    "answers": [
+      "Tennis",
+      "Golf",
+      "Friidrett",
+      "Håndball"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Viktor Hovland er en av verdens beste golfspillere."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvor mange hull spilles det normalt på en golfrunde?",
+    "answers": [
+      "9",
+      "12",
+      "18",
+      "24"
+    ],
+    "correctAnswer": 2,
+    "explanation": "En standard golfrunde består av 18 hull."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hva heter verdens mest kjente billøpsklasse?",
+    "answers": [
+      "IndyCar",
+      "NASCAR",
+      "Formel 1",
+      "Rallycross"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Formel 1 regnes som den høyeste klassen innen internasjonal baneracing."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvor mange poeng er et mål verdt i håndball?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Et mål i håndball gir ett poeng."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvilket land har vunnet flest VM-titler i fotball for menn?",
+    "answers": [
+      "Tyskland",
+      "Italia",
+      "Argentina",
+      "Brasil"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Brasil har vunnet verdensmesterskapet fem ganger."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor mange runder består normalt en profesjonell boksekamp om en VM-tittel av?",
+    "answers": [
+      "8",
+      "10",
+      "12",
+      "15"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Moderne VM-kamper går over maksimalt 12 runder."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva heter tennisbanens fire Grand Slam-turneringer?",
+    "answers": [
+      "Australian Open, Roland-Garros, Wimbledon og US Open",
+      "Miami Open, Wimbledon, US Open og ATP Finals",
+      "Roland-Garros, Monte-Carlo, Wimbledon og US Open",
+      "Australian Open, Indian Wells, Wimbledon og US Open"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Dette er de fire Grand Slam-turneringene."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvilket land oppfant basketball?",
+    "answers": [
+      "USA",
+      "Canada",
+      "England",
+      "Australia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Basketball ble utviklet i USA av James Naismith."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva er den høyeste poengsummen man kan oppnå med ett kast i dart?",
+    "answers": [
+      "100",
+      "140",
+      "180",
+      "200"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tre trippel-20 gir 180 poeng."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor mange spillere er det på banen samtidig på et basketballag?",
+    "answers": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hvert lag har fem spillere på banen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva heter pokalen som vinnes i NHL-sluttspillet?",
+    "answers": [
+      "Stanley Cup",
+      "World Cup",
+      "Presidents Trophy",
+      "Memorial Cup"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Stanley Cup er troféet for NHL-mesteren."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor arrangeres Indianapolis 500?",
+    "answers": [
+      "Daytona",
+      "Austin",
+      "Indianapolis",
+      "Las Vegas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Løpet kjøres på Indianapolis Motor Speedway."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvilken norsk kvinne har vunnet flest OL-gull i langrenn?",
+    "answers": [
+      "Marit Bjørgen",
+      "Therese Johaug",
+      "Bente Skari",
+      "Astrid Uhrenholdt Jacobsen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Marit Bjørgen har flest olympiske gullmedaljer i langrenn."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor mange perioder spilles en ishockeykamp over?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "En ordinær ishockeykamp består av tre perioder."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvem vant det aller første verdensmesterskapet i fotball i 1930?",
+    "answers": [
+      "Brasil",
+      "Argentina",
+      "Uruguay",
+      "Italia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Uruguay vant det første VM på hjemmebane."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hva heter golfturneringen som arrangeres på Augusta National hvert år?",
+    "answers": [
+      "US Open",
+      "The Open",
+      "The Masters",
+      "PGA Championship"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Masters spilles hvert år på Augusta National."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken Formel 1-fører har vunnet flest VM-titler (delt rekord)?",
+    "answers": [
+      "Ayrton Senna",
+      "Lewis Hamilton",
+      "Sebastian Vettel",
+      "Alain Prost"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lewis Hamilton deler rekorden på sju VM-titler med Michael Schumacher."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken by arrangerte de første moderne olympiske leker i 1896?",
+    "answers": [
+      "Paris",
+      "Athen",
+      "London",
+      "Roma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "De første moderne olympiske leker ble arrangert i Athen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hva kalles alle fire Grand Slam-titlene vunnet i samme kalenderår?",
+    "answers": [
+      "Golden Slam",
+      "Super Slam",
+      "Calendar Grand Slam",
+      "Masters Slam"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Å vinne alle fire Grand Slam-turneringene i samme kalenderår kalles en Calendar Grand Slam."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilken sport er Johannes Thingnes Bø kjent for?",
+    "answers": [
+      "Langrenn",
+      "Skiskyting",
+      "Alpint",
+      "Skihopp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Johannes Thingnes Bø er en av historiens beste skiskyttere."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvor mange runder består et Formel 1-løp vanligvis av?",
+    "answers": [
+      "Det varierer fra bane til bane",
+      "50",
+      "60",
+      "70"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Antall runder varierer slik at løpsdistansen blir omtrent 305 km."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hva heter troféet som deles ut til vinneren av fotball-VM?",
+    "answers": [
+      "Champions Cup",
+      "FIFA World Cup Trophy",
+      "Henri Delaunay Trophy",
+      "Ballon d'Or"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Vinneren av VM mottar FIFA World Cup Trophy."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvor mange sett må vanligvis vinnes i en herrekamp i Grand Slam-tennis?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Herrekamper i Grand Slam spilles best av fem sett, altså først til tre."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilken sport driver Karsten Warholm med?",
+    "answers": [
+      "Friidrett",
+      "Roing",
+      "Sykling",
+      "Svømming"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Karsten Warholm konkurrerer i 400 meter hekk."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor mange spillere er det på banen samtidig på et volleyballag?",
+    "answers": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hvert volleyballag har seks spillere på banen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva heter den høyeste serien i engelsk fotball?",
+    "answers": [
+      "Championship",
+      "Premier League",
+      "League One",
+      "FA League"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Premier League er øverste nivå i engelsk fotball."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor mange hull består en profesjonell golfturnering normalt av?",
+    "answers": [
+      "36",
+      "54",
+      "72",
+      "90"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Fire runder à 18 hull gir totalt 72 hull."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvilken norsk utøver satte verdensrekord på 400 meter hekk i OL i Tokyo?",
+    "answers": [
+      "Jakob Ingebrigtsen",
+      "Karsten Warholm",
+      "Filip Ingebrigtsen",
+      "Pål Haugen Lillefosse"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Karsten Warholm satte verdensrekord med 45,94 sekunder."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva heter verdens største sykkelritt?",
+    "answers": [
+      "Giro d'Italia",
+      "Tour de France",
+      "Vuelta a España",
+      "Paris–Roubaix"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tour de France er verdens mest prestisjefylte sykkelritt."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor mange meter er et maraton?",
+    "answers": [
+      "40 km",
+      "41 km",
+      "42,195 km",
+      "43 km"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Et maraton er nøyaktig 42,195 kilometer."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvilken nasjon har vunnet flest olympiske gullmedaljer totalt?",
+    "answers": [
+      "Sovjetunionen",
+      "USA",
+      "Kina",
+      "Storbritannia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "USA har vunnet flest olympiske gullmedaljer gjennom tidene."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva heter den mest prestisjefylte turneringen i europeisk klubbfotball?",
+    "answers": [
+      "Europa League",
+      "Champions League",
+      "Conference League",
+      "Super Cup"
+    ],
+    "correctAnswer": 1,
+    "explanation": "UEFA Champions League er den største klubbturneringen i Europa."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvilken idrett bruker begrepet 'birdie'?",
+    "answers": [
+      "Baseball",
+      "Golf",
+      "Cricket",
+      "Tennis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "En birdie betyr ett slag under par på et hull."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva er maksimal poengsum i kunstløp ikke fastsatt til?",
+    "answers": [
+      "6,0",
+      "10,0",
+      "100",
+      "Ingen fast maksimal poengsum"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Det moderne ISU-poengsystemet har ingen fast øvre poenggrense."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken golfspiller har vunnet flest major-turneringer for menn?",
+    "answers": [
+      "Tiger Woods",
+      "Jack Nicklaus",
+      "Arnold Palmer",
+      "Gary Player"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jack Nicklaus vant 18 major-turneringer."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken Formel 1-bane arrangerer Monaco Grand Prix?",
+    "answers": [
+      "Circuit Paul Ricard",
+      "Circuit de Monaco",
+      "Monza",
+      "Spa-Francorchamps"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Monaco Grand Prix kjøres på Circuit de Monaco."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken kvinne har flest Grand Slam-titler i tennis i den åpne æraen?",
+    "answers": [
+      "Serena Williams",
+      "Steffi Graf",
+      "Martina Navrátilová",
+      "Chris Evert"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Serena Williams vant 23 Grand Slam-titler i single i den åpne æraen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvem vant den første utgaven av Tour de France i 1903?",
+    "answers": [
+      "Maurice Garin",
+      "Eddy Merckx",
+      "Jacques Anquetil",
+      "Fausto Coppi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Maurice Garin vant den første Tour de France."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken idrettsutøver har vunnet flest olympiske gullmedaljer gjennom tidene?",
+    "answers": [
+      "Usain Bolt",
+      "Michael Phelps",
+      "Carl Lewis",
+      "Larisa Latynina"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Michael Phelps har vunnet 23 olympiske gullmedaljer."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hva heter den eldste tennisturneringen i verden?",
+    "answers": [
+      "US Open",
+      "Roland-Garros",
+      "Australian Open",
+      "Wimbledon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Wimbledon ble arrangert første gang i 1877."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilket land vant det første offisielle verdensmesterskapet i ishockey?",
+    "answers": [
+      "Canada",
+      "Sverige",
+      "Tsjekkoslovakia",
+      "Storbritannia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Canada dominerte de første verdensmesterskapene i ishockey."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hva er verdensrekorden på 100 meter for menn (per 2026)?",
+    "answers": [
+      "9,63",
+      "9,69",
+      "9,58",
+      "9,72"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Usain Bolt satte verdensrekorden på 9,58 sekunder i 2009."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvem vant Ballon d'Or i 2023?",
+    "answers": [
+      "Erling Haaland",
+      "Kylian Mbappé",
+      "Lionel Messi",
+      "Kevin De Bruyne"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Lionel Messi vant Ballon d'Or i 2023."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken norsk klubb har vunnet flest seriemesterskap i fotball for menn?",
+    "answers": [
+      "Rosenborg",
+      "Viking",
+      "Molde",
+      "Brann"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rosenborg er den mestvinnende klubben i Eliteserien."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilken sport driver Casper Ruud med?",
+    "answers": [
+      "Golf",
+      "Tennis",
+      "Squash",
+      "Badminton"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Casper Ruud er en av Norges beste tennisspillere gjennom tidene."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hva heter den øverste ligaen i norsk fotball for menn?",
+    "answers": [
+      "OBOS-ligaen",
+      "Eliteserien",
+      "PostNord-ligaen",
+      "1. divisjon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Eliteserien er øverste nivå i norsk herrefotball."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilken idrett bruker en kølle og en shuttlecock?",
+    "answers": [
+      "Tennis",
+      "Badminton",
+      "Squash",
+      "Bordtennis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Badminton spilles med racket og shuttlecock."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hva kalles en perfekt score i bowling?",
+    "answers": [
+      "200",
+      "250",
+      "300",
+      "350"
+    ],
+    "correctAnswer": 2,
+    "explanation": "En perfekt serie i bowling er 300 poeng."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilken sport forbindes med Tour de Ski?",
+    "answers": [
+      "Skiskyting",
+      "Langrenn",
+      "Alpint",
+      "Kombinert"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tour de Ski er en prestisjetung konkurranse i langrenn."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor mange spillere er det på banen samtidig på et rugby union-lag?",
+    "answers": [
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Et rugby union-lag har 15 spillere på banen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva heter den høyeste ligaen i amerikansk baseball?",
+    "answers": [
+      "NFL",
+      "NBA",
+      "MLB",
+      "NHL"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Major League Baseball (MLB) er den øverste ligaen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvilken idrett er Magnus Carlsen verdensmester i?",
+    "answers": [
+      "Bridge",
+      "Poker",
+      "Sjakk",
+      "Go"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Magnus Carlsen har vært verdensmester i sjakk."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor arrangeres 24-timersløpet Le Mans?",
+    "answers": [
+      "Italia",
+      "Spania",
+      "Frankrike",
+      "Tyskland"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Løpet kjøres hvert år i Le Mans i Frankrike."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvilken svømmedistanse er lengst i OL-bassenget?",
+    "answers": [
+      "400 meter",
+      "800 meter",
+      "1500 meter",
+      "3000 meter"
+    ],
+    "correctAnswer": 2,
+    "explanation": "1500 meter fri er den lengste individuelle bassengøvelsen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva kalles en hole-in-one i golf?",
+    "answers": [
+      "Albatross",
+      "Eagle",
+      "Ballen går rett i hullet fra utslaget",
+      "Birdie"
+    ],
+    "correctAnswer": 2,
+    "explanation": "En hole-in-one betyr at ballen går rett i hullet fra utslaget."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor mange poeng gir et vanlig skudd innenfor trepoengslinjen i basketball?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Et vanlig skudd gir to poeng."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva heter den største turneringen i rugby union for landslag?",
+    "answers": [
+      "Rugby World Cup",
+      "Six Nations",
+      "Champions Cup",
+      "Commonwealth Cup"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rugby World Cup arrangeres hvert fjerde år."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvem har rekorden for flest mål i herrefotball på landslag (offisielle kamper)?",
+    "answers": [
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Ali Daei",
+      "Pelé"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cristiano Ronaldo har rekorden for flest landslagsmål."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva er standardhøyden på et basketballmål?",
+    "answers": [
+      "2,75 meter",
+      "3,05 meter",
+      "3,25 meter",
+      "3,50 meter"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kurven er 3,05 meter over gulvet."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvem vant det første offisielle europamesterskapet i fotball i 1960?",
+    "answers": [
+      "Sovjetunionen",
+      "Spania",
+      "Italia",
+      "Vest-Tyskland"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sovjetunionen vant den første EM-turneringen i 1960."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hva heter den eldste golfturneringen blant major-turneringene?",
+    "answers": [
+      "US Open",
+      "The Open Championship",
+      "The Masters",
+      "PGA Championship"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Open Championship ble arrangert første gang i 1860."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken nasjon vant det første verdensmesterskapet i rugby union?",
+    "answers": [
+      "New Zealand",
+      "Australia",
+      "Sør-Afrika",
+      "England"
+    ],
+    "correctAnswer": 0,
+    "explanation": "New Zealand vant det første VM i rugby i 1987."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hva heter Formel 1-banen i Belgia som er kjent for Eau Rouge?",
+    "answers": [
+      "Zandvoort",
+      "Spa-Francorchamps",
+      "Monza",
+      "Silverstone"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Spa-Francorchamps er kjent for Eau Rouge/Raidillon."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvem var den første mannen som løp 100 meter under 10 sekunder med elektronisk tidtaking?",
+    "answers": [
+      "Carl Lewis",
+      "Jim Hines",
+      "Usain Bolt",
+      "Donovan Bailey"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jim Hines løp på 9,95 sekunder i 1968."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilket land har vunnet flest VM-gull i ishockey for menn?",
+    "answers": [
+      "Canada",
+      "Sverige",
+      "Russland/Sovjetunionen",
+      "Tsjekkia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sovjetunionen og senere Russland topper sammenlagt statistikken."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken idrett bruker uttrykket 'scrum'?",
+    "answers": [
+      "Cricket",
+      "Rugby",
+      "Lacrosse",
+      "Baseball"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Scrum er en sentral del av rugby union."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hva heter den høyeste individuelle utmerkelsen i internasjonal fotball som deles ut av FIFA?",
+    "answers": [
+      "Golden Boot",
+      "The Best FIFA Men's Player",
+      "Ballon d'Or",
+      "Golden Ball"
+    ],
+    "correctAnswer": 1,
+    "explanation": "FIFA deler ut prisen 'The Best FIFA Men's Player'."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken norsk klubb vant Cupvinnercupen i fotball i 1997?",
+    "answers": [
+      "Rosenborg",
+      "Brann",
+      "Ingen norsk klubb har vunnet den",
+      "Vålerenga"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ingen norsk klubb har vunnet Cupvinnercupen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken svømmer har flest olympiske medaljer gjennom tidene?",
+    "answers": [
+      "Mark Spitz",
+      "Michael Phelps",
+      "Ian Thorpe",
+      "Caeleb Dressel"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Michael Phelps har flest OL-medaljer av alle utøvere."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilken sport driver Jakob Ingebrigtsen med?",
+    "answers": [
+      "Langrenn",
+      "Friidrett",
+      "Sykling",
+      "Skiskyting"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jakob Ingebrigtsen er mellomdistanseløper i friidrett."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvor mange poeng får et lag for seier i de fleste moderne fotballigaer?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "En seier gir tre poeng."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilket land kommer tennisstjernen Novak Djokovic fra?",
+    "answers": [
+      "Kroatia",
+      "Serbia",
+      "Slovenia",
+      "Romania"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Novak Djokovic er fra Serbia."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvilken idrett er Ole Einar Bjørndalen mest kjent for?",
+    "answers": [
+      "Langrenn",
+      "Skiskyting",
+      "Alpint",
+      "Kombinert"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ole Einar Bjørndalen regnes som en av tidenes beste skiskyttere."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hvor mange spillere er det på banen samtidig på et håndballag?",
+    "answers": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Et håndballag har seks utespillere og én målvakt."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva heter den høyeste ligaen i amerikansk basketball?",
+    "answers": [
+      "WNBA",
+      "NBA",
+      "EuroLeague",
+      "NCAA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "NBA er verdens sterkeste basketballiga."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvem vant herresingelen i Wimbledon flest ganger i den åpne æraen?",
+    "answers": [
+      "Roger Federer",
+      "Rafael Nadal",
+      "Pete Sampras",
+      "Novak Djokovic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Roger Federer har vunnet Wimbledon åtte ganger."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvilken norsk fotballspiller spiller for Manchester City (2026)?",
+    "answers": [
+      "Martin Ødegaard",
+      "Erling Haaland",
+      "Alexander Sørloth",
+      "Kristoffer Ajer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Erling Braut Haaland spiller for Manchester City."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva er lengden på en olympisk svømmebane?",
+    "answers": [
+      "25 meter",
+      "33 meter",
+      "50 meter",
+      "100 meter"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Olympiske basseng er 50 meter lange."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvilken nasjon har vunnet flest VM-titler i håndball for kvinner?",
+    "answers": [
+      "Norge",
+      "Russland",
+      "Frankrike",
+      "Danmark"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Norge er blant de mestvinnende nasjonene i kvinnehåndball."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvilken idrett konkurrerer man i under X Games?",
+    "answers": [
+      "Ekstremsport",
+      "Friidrett",
+      "Volleyball",
+      "Svømming"
+    ],
+    "correctAnswer": 0,
+    "explanation": "X Games er verdens største konkurranse for ekstremsport."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva heter pokalen som deles ut til Stanley Cup-vinneren?",
+    "answers": [
+      "Stanley Cup",
+      "Conn Smythe Trophy",
+      "Presidents Trophy",
+      "Hart Trophy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Stanley Cup er både navnet på turneringen og trofeet."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor mange spillere starter et lag med i baseball?",
+    "answers": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Et baseballag har ni spillere på banen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hva betyr 'par' i golf?",
+    "answers": [
+      "Banens lengde",
+      "Forventet antall slag på et hull",
+      "Hullnummer",
+      "Startstedet"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Par er antall slag en dyktig spiller forventes å bruke."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hvor arrangeres US Open i tennis?",
+    "answers": [
+      "Los Angeles",
+      "New York",
+      "Chicago",
+      "Boston"
+    ],
+    "correctAnswer": 1,
+    "explanation": "US Open spilles i New York."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken Formel 1-fører vant sitt første VM i 2021?",
+    "answers": [
+      "Lewis Hamilton",
+      "Max Verstappen",
+      "Charles Leclerc",
+      "Lando Norris"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Max Verstappen tok sitt første VM i 2021."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilket land vant det første europamesterskapet i håndball for kvinner?",
+    "answers": [
+      "Danmark",
+      "Norge",
+      "Tyskland",
+      "Russland"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Danmark vant det første EM for kvinner i 1994."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvem satte verdensrekorden på stavsprang for menn med over seks meter og førte sporten inn i en ny æra?",
+    "answers": [
+      "Armand Duplantis",
+      "Renaud Lavillenie",
+      "Sergej Bubka",
+      "Thiago Braz"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Armand Duplantis har satt en rekke verdensrekorder i stavsprang."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken golfspiller kalles ofte 'The Golden Bear'?",
+    "answers": [
+      "Tiger Woods",
+      "Jack Nicklaus",
+      "Arnold Palmer",
+      "Gary Player"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jack Nicklaus er kjent som 'The Golden Bear'."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hva heter det eldste sykkelrittet av de fem monumentene?",
+    "answers": [
+      "Milano–Sanremo",
+      "Paris–Roubaix",
+      "Liège–Bastogne–Liège",
+      "Flandern rundt"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Liège–Bastogne–Liège ble arrangert første gang i 1892."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken idrett kalles ofte 'The Sport of Kings'?",
+    "answers": [
+      "Polo",
+      "Hesteveddeløp",
+      "Fekting",
+      "Golf"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hesteveddeløp har lenge hatt tilnavnet 'The Sport of Kings'."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hva heter den høyeste individuelle utmerkelsen i ishockey-NHL?",
+    "answers": [
+      "Hart Memorial Trophy",
+      "Stanley Cup",
+      "Conn Smythe Trophy",
+      "Norris Trophy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hart Memorial Trophy går til ligaens mest verdifulle spiller."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvor mange meter er en olympisk hekk på 400 meter hekk?",
+    "answers": [
+      "84 cm (kvinner) og 91,4 cm (menn)",
+      "100 cm for alle",
+      "76 cm for alle",
+      "106,7 cm for alle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hekkehøyden er forskjellig for kvinner og menn i 400 meter hekk."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken nasjon vant det første verdensmesterskapet i basketball for menn?",
+    "answers": [
+      "USA",
+      "Argentina",
+      "Sovjetunionen",
+      "Brasil"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Argentina vant det første FIBA-VM i 1950."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hva heter den internasjonale olympiske komiteen på engelsk?",
+    "answers": [
+      "International Olympic Committee",
+      "International Sports Committee",
+      "World Olympic Federation",
+      "Olympic World Committee"
+    ],
+    "correctAnswer": 0,
+    "explanation": "IOC står for International Olympic Committee."
+  }
+]

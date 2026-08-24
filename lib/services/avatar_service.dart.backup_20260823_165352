@@ -1,0 +1,100 @@
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../models/avatar.dart';
+import 'app_text.dart';
+
+class AvatarService {
+  static const String selectedAvatarKey = "selected_avatar";
+
+  static Future<List<Avatar>> getAvatars() async {
+    final prefs = await SharedPreferences.getInstance();
+
+    final avatars = [
+      Avatar(
+        id: "default",
+        name: AppText.get("Standard", "Default"),
+        emoji: "😀",
+        unlocked: true,
+      ),
+      Avatar(
+        id: "cool",
+        name: "Cool",
+        emoji: "😎",
+        unlocked: prefs.getBool("avatar_cool") ?? false,
+      ),
+      Avatar(
+        id: "robot",
+        name: "Robot",
+        emoji: "🤖",
+        unlocked: prefs.getBool("avatar_robot") ?? false,
+      ),
+      Avatar(
+        id: "king",
+        name: "King",
+        emoji: "👑",
+        unlocked: prefs.getBool("avatar_king") ?? false,
+      ),
+      Avatar(
+        id: "dragon",
+        name: "Dragon",
+        emoji: "🐉",
+        unlocked: prefs.getBool("avatar_dragon") ?? false,
+      ),
+      Avatar(
+        id: "ghost",
+        name: "Ghost",
+        emoji: "👻",
+        unlocked: prefs.getBool("avatar_ghost") ?? false,
+      ),
+      Avatar(
+        id: "fox",
+        name: "Fox",
+        emoji: "🦊",
+        unlocked: prefs.getBool("avatar_fox") ?? false,
+      ),
+      Avatar(
+        id: "panda",
+        name: "Panda",
+        emoji: "🐼",
+        unlocked: prefs.getBool("avatar_panda") ?? false,
+      ),
+    ];
+
+    return avatars;
+  }
+
+  static Future<void> unlockAvatar(String id) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool("avatar_$id", true);
+  }
+
+  static Future<void> selectAvatar(String id) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString(selectedAvatarKey, id);
+  }
+
+  static Future<String> getSelectedAvatar() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getString(selectedAvatarKey) ?? "default";
+  }
+
+  static Future<void> resetAvatars() async {
+    final prefs = await SharedPreferences.getInstance();
+
+    await prefs.remove(selectedAvatarKey);
+
+    const ids = [
+      "cool",
+      "robot",
+      "king",
+      "dragon",
+      "ghost",
+      "fox",
+      "panda",
+    ];
+
+    for (final id in ids) {
+      await prefs.remove("avatar_$id");
+    }
+  }
+}

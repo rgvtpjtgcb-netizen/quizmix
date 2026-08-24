@@ -1,0 +1,1042 @@
+[
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vilket land är pizza starkast förknippat med?",
+        "answers":  [
+                        "Italien",
+                        "Japan",
+                        "Mexiko",
+                        "Indien"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Den moderna pizzan utvecklades särskilt i Neapel, Italien."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vilket land kommer sushi ifrån?",
+        "answers":  [
+                        "Spanien",
+                        "Japan",
+                        "Brasilien",
+                        "Grekland"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sushi är en japansk mattradition baserad på erfarna ris."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vad är huvudingrediensen i guacamole?",
+        "answers":  [
+                        "Potatis",
+                        "Gurka",
+                        "Avokado",
+                        "Apple"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Guacamole är främst gjord av mashed avocado."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vad är huvudingrediensen i hummus?",
+        "answers":  [
+                        "Lentiler",
+                        "Corn",
+                        "ris",
+                        "Chickpeas"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Hummus är vanligtvis gjord av chickpeas, tahini, citron och vitlök."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vilken råvara används för att göra choklad?",
+        "answers":  [
+                        "Cocoa bönor",
+                        "Kaffebönor",
+                        "Vanilla rötter",
+                        "Tea lämnar"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Choklad är gjord av frön i kakaofrukten."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vad är traditionell ost huvudsakligen gjord av?",
+        "answers":  [
+                        "Flour",
+                        "Mjölk",
+                        "Fruktjuice",
+                        "Kaffe"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ost skapas när proteiner och fetter i mjölk är koagulerade och bearbetade."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vad är raisiner?",
+        "answers":  [
+                        "Torkade plommon",
+                        "Rostade nötter",
+                        "Torkade druvor",
+                        "Pickled Berries"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Raisiner är druvor som har torkats."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vad är huvudingrediensen i en omelett?",
+        "answers":  [
+                        "ris",
+                        "Potatis",
+                        "Oats",
+                        "Ägg"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "En omelett är gjord av misshandlade ägg som är stekt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vad är Tofu gjord av?",
+        "answers":  [
+                        "Sojabönor",
+                        "Coconut",
+                        "Wheat",
+                        "Mandel"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Tofu görs genom att koagulera sojamjölk."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vilken korn används för popcorn?",
+        "answers":  [
+                        "Wheat",
+                        "Maize",
+                        "Barley",
+                        "Rye"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Popcorn är en typ av majs som spricker när vattnet i kärnan vänder sig till ånga."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vad är kaffebönor botaniskt sett?",
+        "answers":  [
+                        "Rötter",
+                        "Löv",
+                        "Frön",
+                        "Bark"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kaffebönan är fröet inuti kaffefrukten."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vilken växt kommer vanlig svart och grönt te från?",
+        "answers":  [
+                        "Kaffe Arabica",
+                        "Mentha spicata",
+                        "Theobroma cacao",
+                        "Camellia sinensis"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Svart, grönt och vitt te kommer från samma teväxt, men bearbetas annorlunda."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vilken del av morotplantan äter vi vanligtvis?",
+        "answers":  [
+                        "Roten",
+                        "Blomman",
+                        "Seed Coat",
+                        "Barken"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Moroten är en svullen lagring rot."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Är tomat botaniskt en frukt eller grönsak?",
+        "answers":  [
+                        "Root grönsak",
+                        "Frukt",
+                        "Nut",
+                        "Grain"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tomaten utvecklas från fruktnoden av blomman och innehåller frön."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vilken del av växten kommer kanel från?",
+        "answers":  [
+                        "Bladen",
+                        "Rötterna",
+                        "Barken",
+                        "Blommorna"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kanel torkas bark från träd i släktet Cinnamomum."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vad pressas för att göra olivolja?",
+        "answers":  [
+                        "Grapes",
+                        "citroner",
+                        "Mandel",
+                        "Oliver"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Olivolja extraheras från olivträdets frukt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vilken syra ger citron mycket av sin sura smak?",
+        "answers":  [
+                        "Citric syra",
+                        "Laktisk syra",
+                        "Acetisk syra",
+                        "Butyric syra"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Citric syra finns naturligt i citrusfrukter."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vad gör jäst i vanlig bröd deg?",
+        "answers":  [
+                        "Gör degen fryst",
+                        "Producerar gas som orsakar degen att stiga",
+                        "Ta bort allt vatten",
+                        "Färger brödet blå"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jästen omvandlar socker och former, bland annat koldioxid."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vilken mejeriprodukt är gjord av churning grädde?",
+        "answers":  [
+                        "Yoghurt",
+                        "Ost",
+                        "Smör",
+                        "Ice cream"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Chinning samlar fettglobuler i grädden till smör."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Vad är en smoothie vanligtvis?",
+        "answers":  [
+                        "Ett torkat bröd",
+                        "En tydlig buljong",
+                        "En typ av ost",
+                        "En tjock dryck av ren frukt eller grönsaker"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Smoothies blandas ofta med frukt, bär, grönsaker och vätska."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad är den femte grundläggande smaken som kallas, bredvid söt, sur, salt och bitter?",
+        "answers":  [
+                        "Umami",
+                        "Aroma",
+                        "Stark",
+                        "Spicy"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Umami är särskilt förknippad med glutamat och ger en rik smak."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad betyder al dente för pasta?",
+        "answers":  [
+                        "Cooked helt upplöst",
+                        "Cooked med lite tuggmotstånd",
+                        "Serverad iced",
+                        "Deep-fried"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Al dente betyder bokstavligen till tanden."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad är fermentation?",
+        "answers":  [
+                        "Maten fryses mycket snabbt",
+                        "Mat torkas utan kemiska förändringar",
+                        "Mikroorganismer omvandlar ämnen i maten",
+                        "Mat skärs i kuber"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Jäst eller bakterier kan omvandla socker och utveckla smak, syra eller alkohol."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad är gluten?",
+        "answers":  [
+                        "Ett socker i mjölk",
+                        "fettet i oliver",
+                        "Ett mineral i salt",
+                        "Proteiner i bland annat vete"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Gluten ger deg elasticitet och struktur."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad är laktos?",
+        "answers":  [
+                        "mjölksocker",
+                        "Frukt syra",
+                        "Ett växtprotein",
+                        "Koffein"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Laktos är en kolhydrat som finns naturligt i mjölk."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad är syftet med pasteurisering?",
+        "answers":  [
+                        "Att frysa maten",
+                        "För att minska skadliga mikroorganismer med kontrollerad värme",
+                        "För att göra maten starkare",
+                        "För att ta bort alla näringsämnen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pasteurisering ökar livsmedelssäkerheten och hållbarheten utan full sterilisering."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vilken typ av ris används ofta för risotto?",
+        "answers":  [
+                        "Basmati ris",
+                        "Jasmine ris",
+                        "Arborioris",
+                        "Wild Rice"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Arborioris frigör stärkelse och ger risotto en krämig konsistens."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vilket land är paella associerat med?",
+        "answers":  [
+                        "Tyskland",
+                        "Thailand",
+                        "Kanada",
+                        "Spanien"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Paella har sitt ursprung i regionen Valencia i Spanien."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Hur är fisk traditionellt beredd på ceviche?",
+        "answers":  [
+                        "Det marineras i citrusjuice",
+                        "Det är bakat i bröd",
+                        "Det röks i flera månader",
+                        "Den kokas i mjölk"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Syran förändrar proteinerna och ger fisken en fast, kokt-liknande struktur."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vilket land är kimchi associerat med?",
+        "answers":  [
+                        "Italien",
+                        "Sydkorea",
+                        "Egypten",
+                        "Peru"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kimchi är en koreansk tradition av fermenterade grönsaker."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vilken ört är centralt för klassisk pesto genovese?",
+        "answers":  [
+                        "Persilja",
+                        "Dill",
+                        "Basilika",
+                        "Rosmarin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Pesto genovese är gjord av bland annat basil, tallnötter, ost och olivolja."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad är traditionell miso främst gjord av?",
+        "answers":  [
+                        "Kokad potatis",
+                        "Cocoa bönor",
+                        "Torkade majs",
+                        "Fermenterade sojabönor"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Miso är en japansk fermenterad pasta, ofta gjord av soja och koji."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad är couscous traditionellt gjord av?",
+        "answers":  [
+                        "Små korn av durum vete groats",
+                        "Crushed Rice",
+                        "Potatismjöl",
+                        "Sojabönor"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Couscous är vanligtvis gjord av durum vete semolina."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad är en Roux?",
+        "answers":  [
+                        "En rå fiskrätt",
+                        "En blandning av fett och mjöl som används för förtjockning",
+                        "En typ av ost",
+                        "En söt frukt ren"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Roux är kokta och används som bas för många såser och soppor."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad innebär det att tömma ett råmaterial?",
+        "answers":  [
+                        "Frying det i flera timmar",
+                        "Torkar det i solljus",
+                        "Koka det kort och ofta kyla ner det snabbt",
+                        "Sälj den för en månad"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Blanchning används bland annat för grönsaker innan ytterligare bearbetning."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vilken typ av blandning är majonnäs?",
+        "answers":  [
+                        "En torr krydda blandning",
+                        "En gelé utan vätska",
+                        "En jäst deg",
+                        "En emulsion"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Mayonnaise håller oljan fint fördelad i en vattenfas med hjälp av emulgeringsmedel i äggulan."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad betyder stigande en jästdeg?",
+        "answers":  [
+                        "Den gasen expanderar degen innan bakning",
+                        "Att degen är fryst",
+                        "att allt mjöl tas bort",
+                        "att brödet skärs"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jästens koldioxid är fångad i degens struktur."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad producerar Maillard reaktionen ofta?",
+        "answers":  [
+                        "Blå färg i rå mat",
+                        "Browning och komplexa aromer",
+                        "Frysning utan kallt",
+                        "Endast sur smak"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Amino syror och minska socker reagerar med värme för att bilda smak och färg."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vilken substans ger chili mycket av sin styrka?",
+        "answers":  [
+                        "Koffein",
+                        "Gluten",
+                        "Capsaicin",
+                        "Pectin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Capsaicin aktiverar värmereceptorer i munnen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Vad är skillnaden mellan bakpulver och bakpulver?",
+        "answers":  [
+                        "Baking soda innehåller alltid jäst",
+                        "Bakning pulver är bara socker",
+                        "Det finns ingen skillnad",
+                        "Bakningspulver innehåller både en bas och en syrakomponent"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Bakning soda behöver syra i receptet, medan bakpulver brukar ha syra inbyggd."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad består en klassisk hollandaise sås huvudsakligen av?",
+        "answers":  [
+                        "Äggula och klargjort smör",
+                        "Tomat och basilika",
+                        "Mjölk och mjöl",
+                        "Sojasås och ris vinäger"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hollandaise är en varm emulsion av äggula, smör och syra."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad betyder Sous Vide?",
+        "answers":  [
+                        "Rostar direkt i en flamma",
+                        "Förberedelse vakuumpackad vid en noggrant kontrollerad temperatur",
+                        "Torkar i solen",
+                        "Rå servering utan temperaturkontroll"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sous vide ger även temperatur och exakt förberedelse."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad betyder konfit i klassisk matlagning?",
+        "answers":  [
+                        "Snabb grillning utan fett",
+                        "Koka i rent vatten",
+                        "Långsam matlagning och bevarande i fett eller sockerbrun",
+                        "Frystorkning"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Anka konfit är ett välkänt exempel på långsam matlagning i fett."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Var kommer gelatin huvudsakligen ifrån?",
+        "answers":  [
+                        "Starch",
+                        "Gluten",
+                        "Citric syra",
+                        "Kollagen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Gelatin bildas när kollagen från animalisk bindväv bearbetas."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken del av saffrankrokusen används som krydda?",
+        "answers":  [
+                        "Ärren i blomman",
+                        "Rötterna",
+                        "Bladen",
+                        "Seed Coat"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Saffron består av torkade röda ärr och måste skördas för hand."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilken typ av tång är viktigt i japansk dashi?",
+        "answers":  [
+                        "Nori ensam",
+                        "Kombu",
+                        "Wakame ensam",
+                        "Spirulina"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kombu bidrar med mycket naturlig glutamat och umami smak."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilka mikroorganismer finns vanligtvis i en surdegskultur?",
+        "answers":  [
+                        "Endast virus",
+                        "Endast mögel",
+                        "Yeast och lactic acid bakterier",
+                        "Inga mikroorganismer"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Samspelet mellan vilda jäst- och mjölksyrabakterier ger upphov och surhet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Varför är choklad härdad?",
+        "answers":  [
+                        "För att ta bort all kakao",
+                        "För att göra det salt",
+                        "För att börja fermentering",
+                        "För att bilda stabila kakaosmör kristaller"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Korrekt tempering ger lys, crunch och stabilitet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad betyder denaturering av proteiner i mat?",
+        "answers":  [
+                        "Proteinstrukturen förändras till exempel av värme eller syra",
+                        "Protein förvandlas till socker",
+                        "Alla atomer försvinner",
+                        "Maten fryser automatiskt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Denaturering bidrar bland annat till ägg härdning."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är rökpunkten för en matolja?",
+        "answers":  [
+                        "Den temperatur vid vilken oljan fryser",
+                        "Den temperatur vid vilken oljan börjar röka tydligt",
+                        "Oljans kokpunkt i ett vakuum",
+                        "När oljan blir söt"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vid rökpunkten bryts oljan ner snabbare och bildar synlig rök."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad betyder brunoise i klassisk knivteknik?",
+        "answers":  [
+                        "Långa, tjocka band",
+                        "Hela ojämna grönsaker",
+                        "Mycket små, även kuber",
+                        "Crushed kryddor"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brunoise är en exakt skärmetod för små kuber."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad består en klassisk fransk mirepoix vanligtvis av?",
+        "answers":  [
+                        "Tomato, chilli och lime",
+                        "Potatis, kål och leek",
+                        "Ris, vete och korn",
+                        "Lök, morot och selleri"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Mirepoix används som en aromatisk bas i lager, soppor och grytor."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är Agar-Agar?",
+        "answers":  [
+                        "En gelling agent från röd alger",
+                        "En mjölkprotein",
+                        "Ett djurfett",
+                        "En typ av vinäger"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Agar används som ett växtbaserat alternativ till gelatin."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är Aquafaba?",
+        "answers":  [
+                        "Juice från druvor",
+                        "Matlagningsvätskan från chickpeas eller andra baljväxter",
+                        "Smält smör",
+                        "Coconut olja"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Aquafaba kan piskas och användas som ett ägg vitt substitut i vissa recept."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad gör Løipe i ostproduktion?",
+        "answers":  [
+                        "Färger ost blå",
+                        "Ta bort allt fett",
+                        "Koagulerar mjölkproteinerna",
+                        "Gör mjölken sötare"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Enzymer i spåret orsakar mjölken att bilda kurder."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilka bakterier är förknippade med botulism?",
+        "answers":  [
+                        "Lactobacillus bulgaricus",
+                        "Rhizobium",
+                        "Streptococcus termofilus",
+                        "Clostridium botulinum"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Bakterierna kan producera en mycket potent toxin under ogynnsam matlagring."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är nixtamalization?",
+        "answers":  [
+                        "Behandling av majs i en alkalisk lösning",
+                        "Fermentering av mjölk",
+                        "Rökning av fisk",
+                        "Frysning av frukt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Processen förbättrar deg egenskaper och gör bland annat niacin mer tillgänglig."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vad är Beurre Manie?",
+        "answers":  [
+                        "En kall tomatsås",
+                        "En knådad blandning av smör och mjöl för jämnhet",
+                        "En fransk ost",
+                        "Whipped äggvit"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Beurre manié är rörd i mot slutet för att tjockna såser och grytor."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Vilket ämne är särskilt kopplat till umami smak?",
+        "answers":  [
+                        "Sucrose",
+                        "Capsaicin",
+                        "Glutamat",
+                        "Menthol"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Glutamat binder till receptorer som bidrar till umamiupplevelsen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Varför skapades Michelin-guiden ursprungligen?",
+        "answers":  [
+                        "För att sälja köksknivar",
+                        "Att betygsätta endast franska vin",
+                        "Att träna kockar",
+                        "Att uppmuntra bilister att resa och använda däck"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Däcktillverkaren Michelin skapade guiden som hjälp och inspiration för vägresor."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vilka ämnesgrupper reagerar främst med varandra i Maillardreaktionen?",
+        "answers":  [
+                        "Fett och vatten",
+                        "Stärkelse och salt",
+                        "Reducerande sockerarter och aminogrupper",
+                        "Alkohol och mineraler"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Maillardreaktionen sker mellan reducerande sockerarter och aminogrupper från bland annat aminosyror och proteiner."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket enzym är främst ansvarigt för enzymatisk brunfärgning i ett uppskuret äpple?",
+        "answers":  [
+                        "Amylas",
+                        "Polyfenoloxidas",
+                        "Laktas",
+                        "Pepsin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Polyfenoloxidas katalyserar oxidation av fenolföreningar när växtvävnad skadas och utsätts för syre."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket proteinspjälkande enzym i löpe används traditionellt för att koagulera mjölk vid osttillverkning?",
+        "answers":  [
+                        "Laktas",
+                        "Lipas",
+                        "Amylas",
+                        "Kymosin"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Kymosin spjälkar bland annat kappa-kasein och gör att kaseinmicellerna kan koagulera."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vad beskriver vattenaktivitet, aw, i ett livsmedel?",
+        "answers":  [
+                        "Hur tillgängligt vattnet är för kemiska reaktioner och mikrobiell tillväxt",
+                        "Endast den totala massan vatten",
+                        "Hur mycket maten väger efter tillagning",
+                        "Vattnets kokpunkt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Vattenaktivitet beskriver vattnets tillgänglighet snarare än bara den totala vattenhalten och är viktig för hållbarheten."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vilka två huvudprotein-grupper bildar glutennätverket i vetedeg?",
+        "answers":  [
+                        "Kasein och albumin",
+                        "Myosin och aktin",
+                        "Gliadin och glutenin",
+                        "Kollagen och elastin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Gliadin bidrar bland annat till tänjbarhet, medan glutenin i hög grad bidrar till elasticitet och styrka."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket ämne i äggula fungerar som en viktig emulgator i majonnäs?",
+        "answers":  [
+                        "Koffein",
+                        "Lecitin",
+                        "Pektin",
+                        "Gluten"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Fosfolipider som lecitin i äggulan hjälper till att stabilisera emulsionen mellan olje- och vattenfas."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vad händer vid gelatinisering av stärkelse?",
+        "answers":  [
+                        "Stärkelsen blir protein",
+                        "Allt vatten avdunstar omedelbart",
+                        "Stärkelsen bryts alltid fullständigt ned till glukos",
+                        "Stärkelsekornen tar upp vatten, sväller och förlorar mycket av sin ordnade struktur vid upphettning"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Uppvärmning av stärkelse i vatten gör att kornen sväller och viskositeten ökar när gelatinisering sker."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken förening är särskilt känd för att ge chilipeppar dess brännande känsla?",
+        "answers":  [
+                        "Capsaicin",
+                        "Mentol",
+                        "Vanillin",
+                        "Kinin"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Capsaicin aktiverar bland annat TRPV1-receptorer som normalt reagerar på värme och smärtsamma stimuli."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Från vilket ämne i animalisk bindväv framställs gelatin huvudsakligen?",
+        "answers":  [
+                        "Keratin",
+                        "Hemoglobin",
+                        "Kollagen",
+                        "Stärkelse"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Gelatin framställs genom partiell nedbrytning av kollagen från bindväv."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket enzym spjälkar laktos till glukos och galaktos?",
+        "answers":  [
+                        "Maltas",
+                        "Laktas",
+                        "Pepsin",
+                        "Lipas"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Laktas hydrolyserar mjölksockret laktos till glukos och galaktos."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vad omvandlas äppelsyra huvudsakligen till under malolaktisk jäsning i vin?",
+        "answers":  [
+                        "Ättiksyra",
+                        "Citronsyra",
+                        "Svavelsyra",
+                        "Mjölksyra"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Vid malolaktisk jäsning omvandlas den skarpare äppelsyran till mildare mjölksyra och koldioxid."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vad mäter grader Brix huvudsakligen i en vätska som fruktjuice?",
+        "answers":  [
+                        "Koncentrationen av lösliga fasta ämnen, ofta dominerad av socker",
+                        "Endast mängden protein",
+                        "Mängden syre",
+                        "Antalet bakterier"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Brix används ofta som mått på lösliga fasta ämnen och ger i många fruktprodukter en bra uppskattning av sockerhalten."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vad skiljer karamellisering från Maillardreaktionen?",
+        "answers":  [
+                        "Karamellisering kräver alltid protein",
+                        "Karamellisering sker bara vid frysning",
+                        "Karamellisering är termisk nedbrytning och omvandling av socker utan krav på aminogrupper",
+                        "De är exakt samma process"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Karamellisering innebär främst upphettning och omvandling av socker, medan Maillardreaktionen även kräver aminoföreningar."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken aminosyra är särskilt förknippad med umamismak genom glutamat?",
+        "answers":  [
+                        "Glycin",
+                        "Glutaminsyra",
+                        "Leucin",
+                        "Tryptofan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Glutamat, den joniserade formen av glutaminsyra, är en viktig bidragande faktor till umamismak."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vad är huvudsyftet med temperering av choklad?",
+        "answers":  [
+                        "Att ta bort allt kakaosmör",
+                        "Att öka vattenhalten",
+                        "Att bryta ner allt socker",
+                        "Att främja en stabil kristallform i kakaosmöret"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Korrekt temperering gynnar stabila kakaosmörkristaller som ger glans, bra knäck och bättre motstånd mot fettblomning."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vad händer med proteinstrukturen vid värmedenaturering?",
+        "answers":  [
+                        "Proteinets högre struktur förändras eller vecklas ut utan att peptidbindningarna nödvändigtvis bryts",
+                        "Alla aminosyror blir socker",
+                        "Proteinet avdunstar",
+                        "Alla peptidbindningar bryts omedelbart"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Vid denaturering förändras proteinets tredimensionella struktur, vilket kan påverka konsistens och funktion i mat."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vilken är jästens huvudsakliga roll i vanlig bröddeg?",
+        "answers":  [
+                        "Att producera gluten",
+                        "Att göra degen kallare",
+                        "Att fermentera socker och producera bland annat koldioxid",
+                        "Att ta bort allt vatten"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Jäst producerar koldioxid under jäsning, och gasen hjälper degen att jäsa upp."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vad beskriver HACCP-begreppet kritisk kontrollpunkt?",
+        "answers":  [
+                        "En slumpmässig plats i köket",
+                        "Ett steg där kontroll kan användas för att förebygga, eliminera eller minska en betydande livsmedelsfara till acceptabel nivå",
+                        "Frysens temperatur oavsett risk",
+                        "En punkt där maten alltid ska serveras"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "En kritisk kontrollpunkt är ett steg där styrning är avgörande för att kontrollera en betydande livsmedelssäkerhetsfara."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vilket pigment är särskilt viktigt för den röda färgen i färskt kött?",
+        "answers":  [
+                        "Klorofyll",
+                        "Karoten",
+                        "Melanin",
+                        "Myoglobin"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Myoglobin är det viktigaste syrebindande pigmentet som påverkar köttets färg."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Vad gör transglutaminas med proteiner i livsmedel?",
+        "answers":  [
+                        "Katalyserar korsbindning mellan vissa aminosyrarester i proteiner",
+                        "Bryter ner allt protein till glukos",
+                        "Gör proteinerna radioaktiva",
+                        "Tar bort allt kväve"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Transglutaminas kan bilda korsbindningar mellan proteiner och därmed förändra struktur och konsistens."
+    }
+]

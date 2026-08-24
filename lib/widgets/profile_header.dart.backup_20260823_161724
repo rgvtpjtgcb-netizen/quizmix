@@ -1,0 +1,49 @@
+import 'package:flutter/material.dart';
+
+import '../services/app_text.dart';
+
+class ProfileHeader extends StatelessWidget {
+  final String avatar;
+  final VoidCallback onAvatarPressed;
+
+  const ProfileHeader({
+    super.key,
+    required this.avatar,
+    required this.onAvatarPressed,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: [
+        CircleAvatar(
+          radius: 60,
+          backgroundColor: Colors.orange.shade100,
+          child: Text(
+            avatar,
+            style: const TextStyle(
+              fontSize: 65,
+            ),
+          ),
+        ),
+
+        const SizedBox(height: 20),
+
+        SizedBox(
+          width: 220,
+          height: 50,
+          child: ElevatedButton.icon(
+            icon: const Icon(Icons.person),
+            label: Text(
+              AppText.get("Velg avatar", "Choose avatar"),
+              style: const TextStyle(
+                fontSize: 18,
+              ),
+            ),
+            onPressed: onAvatarPressed,
+          ),
+        ),
+      ],
+    );
+  }
+}

@@ -1,0 +1,1302 @@
+[
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilket land vann mäns fotbolls-VM år 2022?",
+    "answers": [
+      "Frankrike",
+      "Argentina",
+      "Brasilien",
+      "Kroatien"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Argentina vann VM i Qatar efter att ha slagit Frankrike på straff."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hur många spelare är på fältet samtidigt i ett fotbollslag?",
+    "answers": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ett fotbollslag har 11 spelare på fältet."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilken sport är förknippad med Wimbledon?",
+    "answers": [
+      "Golf",
+      "Tennis",
+      "Cricket",
+      "Badminton"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Wimbledon är världens äldsta och mest prestigefyllda tennisturnering."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "I vilken sport används en puck?",
+    "answers": [
+      "Handboll",
+      "Ice hockey",
+      "Basket",
+      "Volleyboll"
+    ],
+    "correctAnswer": 1,
+    "explanation": "I ishockey används en puck."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilken färg är ledarens tröja i Tour de France?",
+    "answers": [
+      "Grönt",
+      "Gul",
+      "Röd",
+      "Vit"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Den gula tröjan bärs av ledaren övergripande."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Var kommer de 2026 olympiska vinterspelen att hållas?",
+    "answers": [
+      "Oslo",
+      "Milano-Cortina",
+      "Vancouver",
+      "Salt Lake City"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Olympiska vinterspelen kommer att hållas i Milano och Cortina d'Ampezzo."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilken sport spelar Viktor Hovland?",
+    "answers": [
+      "Tennis",
+      "Golf",
+      "Athletics",
+      "Handboll"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Viktor Hovland är en av världens bästa golfare."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hur många hål spelas normalt i en golfrunda?",
+    "answers": [
+      "9",
+      "12",
+      "18",
+      "24"
+    ],
+    "correctAnswer": 2,
+    "explanation": "En vanlig golfrunda består av 18 hål."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vad är namnet på världens mest kända bil racing klass?",
+    "answers": [
+      "IndyCar",
+      "NASCAR",
+      "Formel 1",
+      "Rallycross"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Formel 1 anses vara den högsta klassen i internationellt spår racing."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hur många poäng är ett mål värt i handboll?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ett mål i handboll ger en poäng."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vilket land har vunnit flest WC-titlar i mäns fotboll?",
+    "answers": [
+      "Tyskland",
+      "Italien",
+      "Argentina",
+      "Brasilien"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Brasilien har vunnit VM fem gånger."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hur många rundor består en professionell boxning match för en VM-titel normalt?",
+    "answers": [
+      "8",
+      "10",
+      "12",
+      "15"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Moderna VM-matcher håller högst 12 rundor."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad heter tennisbanans fyra Grand Slam-turneringar?",
+    "answers": [
+      "Australian Open, Roland-Garros, Wimbledon och US Open",
+      "Miami Open, Wimbledon, US Open och ATP Finals",
+      "Roland-Garros, Monte-Carlo, Wimbledon och US Open",
+      "Australian Open, Indian Wells, Wimbledon och US Open"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Det här är de fyra Grand Slam-turneringarna."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vilket land uppfann basket?",
+    "answers": [
+      "USA",
+      "Kanada",
+      "England",
+      "Australien"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Basket utvecklades i USA av James Naismith."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad är den högsta poäng som kan uppnås med ett kast i dart?",
+    "answers": [
+      "100",
+      "140",
+      "180",
+      "200"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tre trippel-20 ger 180 poäng."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hur många spelare är på banan samtidigt på ett basketlag?",
+    "answers": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Varje lag har fem spelare på banan."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad är namnet på trofén som vunnits i NHL playoffs?",
+    "answers": [
+      "Stanley Cup",
+      "Världscupen",
+      "Presidenter Trophy",
+      "Memorial Cup"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Stanley Cup är trofén för NHL-mästaren."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Var hålls Indianapolis 500?",
+    "answers": [
+      "Daytona",
+      "Austin",
+      "Indianapolis",
+      "Las Vegas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kapplöpningen körs på Indianapolis Motor Speedway."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vilken norsk kvinna har vunnit det mest olympiska guldet i längdskidåkning?",
+    "answers": [
+      "Marit Bjørgen",
+      "Therese Johaug",
+      "Bente Skari",
+      "Astrid Uhrenholdt Jacobsen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Marit Bjørgen har de mest olympiska guldmedaljerna i cross-country skidåkning."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hur många perioder är ett ishockeyspel som spelas över?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "En vanlig ishockeymatch består av tre perioder."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vem vann den första fotbolls-VM 1930?",
+    "answers": [
+      "Brasilien",
+      "Argentina",
+      "Uruguay",
+      "Italien"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Uruguay vann den första VM på hemmaplan."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vad heter golfturneringen på Augusta National varje år?",
+    "answers": [
+      "US Open",
+      "Öppet",
+      "Mästarna",
+      "PGA Championship"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mästarna spelas varje år på Augusta National."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken Formel 1-förare har vunnit flest WC-titlar (delad rekord)?",
+    "answers": [
+      "Ayrton Senna",
+      "Lewis Hamilton",
+      "Sebastian Vettel",
+      "Alain Prost"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lewis Hamilton delar rekordet av sju världsmästerskapstitlar med Michael Schumacher."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken stad värd för de första moderna olympiska spelen 1896?",
+    "answers": [
+      "Paris",
+      "Aten",
+      "London",
+      "Rom"
+    ],
+    "correctAnswer": 1,
+    "explanation": "De första moderna olympiska spelen hölls i Aten."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilka är alla fyra Grand Slam-titlar som vunnits under samma kalenderår?",
+    "answers": [
+      "Gyllene Slam",
+      "Super Slam",
+      "Kalender Grand Slam",
+      "Masters Slam"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Att vinna alla fyra Grand Slam-turneringar under samma kalenderår kallas för Calendar Grand Slam."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilken sport är Johannes Thingnes Bø känd för?",
+    "answers": [
+      "Cross-country skidåkning",
+      "Biathlon",
+      "Alpin skidåkning",
+      "Ski hoppar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Johannes Thingnes Bø är en av historiens bästa biathleter."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hur många varv består en Formel 1 ras vanligtvis av?",
+    "answers": [
+      "Det varierar från spår till spår",
+      "50",
+      "60",
+      "70"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Antalet varv varierar så att raceavståndet är cirka 305 km."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vad heter trofén till vinnaren av fotbollsVM?",
+    "answers": [
+      "Champions Cup",
+      "FIFA World Cup Trophy",
+      "Henri Delaunay Trophy",
+      "Ballon d'Or"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Vinnaren av VM får FIFA World Cup Trophy."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hur många uppsättningar måste vanligtvis vinnas i en mäns Grand Slam tennismatch?",
+    "answers": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mäns matcher i Grand Slam spelas bäst i fem set, dvs först till tre."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilken sport spelar Karsten Warholm?",
+    "answers": [
+      "Athletics",
+      "Rowing",
+      "Cykling",
+      "Simning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Karsten Warholm tävlar om 400 meter hinder."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hur många spelare är på banan samtidigt på ett volleybolllag?",
+    "answers": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Varje volleybollslag har sex spelare på banan."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad heter den högsta ligan i engelsk fotboll?",
+    "answers": [
+      "Championship",
+      "Premier League",
+      "League One",
+      "FA League"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Premier League är den högsta nivån av engelsk fotboll."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hur många hål består en professionell golfturnering normalt?",
+    "answers": [
+      "36",
+      "54",
+      "72",
+      "90"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Fyra rundor av 18 hål ger totalt 72 hål."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vilken norsk idrottsman satte världsrekord på 400 meter hinder vid OS i Tokyo?",
+    "answers": [
+      "Jakob Ingebrigtsen",
+      "Karsten Warholm",
+      "Filip Ingebrigtsen",
+      "Pål Haugen Lillefosse"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Karsten Warholm satte världsrekordet med 45,94 sekunder."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad heter världens största cykellopp?",
+    "answers": [
+      "Giro d'Italia",
+      "Tour de France",
+      "Vuelta a España",
+      "Paris-Roubaix"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tour de France är världens mest prestigefyllda cykellopp."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hur många meter är ett maraton?",
+    "answers": [
+      "40 km",
+      "41 km",
+      "42.195 km",
+      "43 km"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ett maraton är exakt 42.195 kilometer."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vilken nation har vunnit de mest olympiska guldmedaljerna totalt?",
+    "answers": [
+      "Sovjetunionen",
+      "USA",
+      "Kina",
+      "Storbritannien"
+    ],
+    "correctAnswer": 1,
+    "explanation": "USA har vunnit de mest olympiska guldmedaljerna genom tiderna."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad heter den mest prestigefyllda turneringen i europeisk klubbfotboll?",
+    "answers": [
+      "Europa League",
+      "Champions League",
+      "Conference League",
+      "Super Cup"
+    ],
+    "correctAnswer": 1,
+    "explanation": "UEFA Champions League är den största klubbturneringen i Europa."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vilken sport använder termen \"birdie\"?",
+    "answers": [
+      "Baseball",
+      "Golf",
+      "Cricket",
+      "Tennis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "En fågel betyder en stroke under par på ett hål."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad är den maximala poängen i skridskoåkning inte fast?",
+    "answers": [
+      "6.0",
+      "10.0",
+      "100",
+      "Ingen fast maximal poäng"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Det moderna ISU poängsystemet har ingen fast övre poänggräns."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken golfspelare har vunnit flest mäns majors?",
+    "answers": [
+      "Tiger Woods",
+      "Jack Nicklaus",
+      "Arnold Palmer",
+      "Gary Player"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jack Nicklaus vann 18 stora turneringar."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken Formel 1-krets är värd för Monaco Grand Prix?",
+    "answers": [
+      "Circuit Paul Ricard",
+      "Circuit de Monaco",
+      "Monza",
+      "Spa-Francorchamps"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Monaco Grand Prix körs på Circuit de Monaco."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken kvinna har de mest stora Slam-titlarna i tennis i den öppna eran?",
+    "answers": [
+      "Serena Williams",
+      "Steffi Graf",
+      "Martina Navrátilová",
+      "Chris Evert"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Serena Williams vann 23 Grand Slam singlar titlar i Open Era."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vem vann den första utgåvan av Tour de France 1903?",
+    "answers": [
+      "Maurice Garin",
+      "Eddy Merckx",
+      "Jacques Anquetil",
+      "Fausto Coppi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Maurice Garin vann den första Tour de France."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken idrottare har vunnit de mest olympiska guldmedaljerna genom tiderna?",
+    "answers": [
+      "Usain Bolt",
+      "Michael Phelps",
+      "Carl Lewis",
+      "Larisa Latynina"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Michael Phelps har vunnit 23 olympiska guldmedaljer."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vad heter den äldsta tennisturneringen i världen?",
+    "answers": [
+      "US Open",
+      "Roland-Garros",
+      "Australian Open",
+      "Wimbledon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Wimbledon hölls först 1877."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilket land vann det första officiella ishockeyvärldsmästerskapet?",
+    "answers": [
+      "Kanada",
+      "Sverige",
+      "Tjeckoslovakien",
+      "Storbritannien"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kanada dominerade de första World Ice Hockey Championships."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vad är mäns 100m världsrekord (från och med 2026)?",
+    "answers": [
+      "9.63",
+      "9.69",
+      "9.58",
+      "9.72"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Usain Bolt satte världsrekordet på 9,58 sekunder 2009."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vem vann Ballon d'Or 2023?",
+    "answers": [
+      "Erling Haaland",
+      "Kylian Mbappé",
+      "Lionel Messi",
+      "Kevin De Bruyne"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Lionel Messi vann Ballon d'Or år 2023."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken norsk klubb har vunnit flest ligamästerskap i mäns fotboll?",
+    "answers": [
+      "Rosenborg",
+      "Viking",
+      "Molde",
+      "Brann"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rosenborg är den vinnande klubben i Eliteserien."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilken sport spelar Casper Ruud?",
+    "answers": [
+      "Golf",
+      "Tennis",
+      "Squash",
+      "Badminton"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Casper Ruud är en av Norges bästa tennisspelare genom tiderna."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vad heter toppligan i norsk fotboll för män?",
+    "answers": [
+      "OBOS liga",
+      "Eliteserien",
+      "PostNord league",
+      "1:a divisionen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Eliteserien är den högsta nivån i norska mäns fotboll."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilken sport använder en klubb och en shuttlecock?",
+    "answers": [
+      "Tennis",
+      "Badminton",
+      "Squash",
+      "Bordtennis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Badminton spelas med racket och shuttlecock."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vad är en perfekt poäng i bowling kallas?",
+    "answers": [
+      "200",
+      "250",
+      "300",
+      "350"
+    ],
+    "correctAnswer": 2,
+    "explanation": "En perfekt strimma i bowling är 300 poäng."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilken sport är förknippad med Tour de Ski?",
+    "answers": [
+      "Biathlon",
+      "Korsland",
+      "Alpin",
+      "Kombinerad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tour de Ski är en prestigefylld tävling i cross-country skidåkning."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hur många spelare är på fältet samtidigt i en rugby union lag?",
+    "answers": [
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "correctAnswer": 2,
+    "explanation": "En rugby union team har 15 spelare på fältet."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad heter den högsta ligan i amerikansk baseball?",
+    "answers": [
+      "NFL",
+      "NBA",
+      "MLB",
+      "NHL"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Major League Baseball (MLB) är den högsta ligan."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "I vilken sport är Magnus Carlsen världsmästare?",
+    "answers": [
+      "Bridge",
+      "Poker",
+      "Chess",
+      "Gå"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Magnus Carlsen har varit världsmästare i schack."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Var hålls Le Mans 24-timmarslopp?",
+    "answers": [
+      "Italien",
+      "Spanien",
+      "Frankrike",
+      "Tyskland"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kapplöpningen körs varje år i Le Mans i Frankrike."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vilket simavstånd är det längsta i den olympiska poolen?",
+    "answers": [
+      "400 meter",
+      "800 meter",
+      "1500 meter",
+      "3000 meter"
+    ],
+    "correctAnswer": 2,
+    "explanation": "1500 meter freestyle är den längsta individuella poolövningen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad är ett hole-in-one som kallas i golf?",
+    "answers": [
+      "Albatross",
+      "Eagle",
+      "Bollen går rakt in i hålet från tee",
+      "Birdie"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ett hål-i-ett innebär att bollen går rakt in i hålet från tee."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hur många poäng gör ett regelbundet skott inuti trepunktslinjen i basketpoäng?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ett normalt skott ger två poäng."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad heter den största turneringen i rugbyförening för landslag?",
+    "answers": [
+      "Rugby VM",
+      "Sex nationer",
+      "Champions Cup",
+      "Commonwealth Cup"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rugby World Cup hålls vart fjärde år."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vem håller rekordet för de flesta mål i mäns landslagsfotboll (officiella matcher)?",
+    "answers": [
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Ali Daei",
+      "Pelé"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cristiano Ronaldo håller rekordet för de flesta landslagsmål."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad är standardhöjden för ett basketmål?",
+    "answers": [
+      "2,75 meter",
+      "3,05 meter",
+      "3,25 meter",
+      "3,50 meter"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Korgen är 3,05 meter över golvet."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vem vann det första officiella europeiska fotbollsmästerskapet 1960?",
+    "answers": [
+      "Sovjetunionen",
+      "Spanien",
+      "Italien",
+      "Västtyskland"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sovjetunionen vann det första EM 1960."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vad heter den äldsta stora golfturneringen?",
+    "answers": [
+      "US Open",
+      "Öppet mästerskap",
+      "Mästarna",
+      "PGA Championship"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Open Championship hölls först 1860."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken nation vann den första rugbyunionen världscupen?",
+    "answers": [
+      "Nya Zeeland",
+      "Australien",
+      "Sydafrika",
+      "England"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nya Zeeland vann den första Rugby VM 1987."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vad heter Formel 1-kretsen i Belgien känd för Eau Rouge?",
+    "answers": [
+      "Zandvoort",
+      "Spa-Francorchamps",
+      "Monza",
+      "Silversten"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Spa-Francorchamps är känd för Eau Rouge/Raidillon."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vem var den första mannen att köra 100 meter under 10 sekunder med elektronisk timing?",
+    "answers": [
+      "Carl Lewis",
+      "Jim Hines",
+      "Usain Bolt",
+      "Donovan Bailey"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jim Hines sprang 9,95 sekunder 1968."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilket land har vunnit mest WC guld i mäns ishockey?",
+    "answers": [
+      "Kanada",
+      "Sverige",
+      "Ryssland/Sovjetiska unionen",
+      "Tjeckien"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sovjetunionen och senare Ryssland toppade den totala statistiken."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken sport använder termen \"scrum\"?",
+    "answers": [
+      "Cricket",
+      "Rugby",
+      "Lacrosse",
+      "Baseball"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Scrum är en central del av rugbyunionen."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vad heter den högsta individuella utmärkelsen i internationell fotboll som tilldelats av FIFA?",
+    "answers": [
+      "Golden Boot",
+      "Bästa FIFA Mäns Spelare",
+      "Ballon d'Or",
+      "Golden Ball"
+    ],
+    "correctAnswer": 1,
+    "explanation": "FIFA utmärkelser \"The Best FIFA Men's Player\"."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken norsk klubb vann Cup Winners Cup i fotboll 1997?",
+    "answers": [
+      "Rosenborg",
+      "Brann",
+      "Ingen norsk klubb har vunnit den",
+      "Vålerenga"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ingen norsk klubb har vunnit Cup Winners' Cup."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken simmare har de mest olympiska medaljerna genom tiderna?",
+    "answers": [
+      "Mark Spitz",
+      "Michael Phelps",
+      "Ian Thorpe",
+      "Caeleb Dressel"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Michael Phelps har de mest olympiska medaljerna i alla idrottare."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilken sport spelar Jakob Ingebrigtsen?",
+    "answers": [
+      "Cross-country skidåkning",
+      "Athletics",
+      "Cykling",
+      "Biathlon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jakob Ingebrigtsen är en medelvägslöpare i friidrott."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hur många poäng får ett lag för en vinst i de flesta moderna fotbollsligan?",
+    "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "En vinst ger tre poäng."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilket land är tennisstjärnan Novak Djokovic från?",
+    "answers": [
+      "Kroatien",
+      "Serbien",
+      "Slovenien",
+      "Rumänien"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Novak Djokovic är från Serbien."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Vilken sport är Ole Einar Bjørndalen mest känd för?",
+    "answers": [
+      "Korsland",
+      "Biathlon",
+      "Alpin",
+      "Kombinerad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ole Einar Bjørndalen anses vara en av de bästa biathleterna genom tiderna."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Lett",
+    "question": "Hur många spelare finns det på banan samtidigt på ett handbollslag?",
+    "answers": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ett handbollslag har sex outfield-spelare och en målvakt."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad heter den högsta ligan i amerikansk basket?",
+    "answers": [
+      "WNBA",
+      "NBA",
+      "Euroland",
+      "NCAA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "NBA är världens starkaste basketliga."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vem vann männens singlar på Wimbledon mest gånger i den öppna eran?",
+    "answers": [
+      "Roger Federer",
+      "Rafael Nadal",
+      "Pete Sampras",
+      "Novak Djokovic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Roger Federer har vunnit Wimbledon åtta gånger."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vilken norsk fotbollsspelare spelar för Manchester City (2026)?",
+    "answers": [
+      "Martin Ødegaard",
+      "Erling Haaland",
+      "Alexander Sørloth",
+      "Kristoffer Ajer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Erling Braut Haaland spelar för Manchester City."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad är längden på en olympisk simning kurs?",
+    "answers": [
+      "25 meter",
+      "33 meter",
+      "50 meter",
+      "100 meter"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Olympiska pooler är 50 meter långa."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vilken nation har vunnit flest WC-titlar i kvinnors handboll?",
+    "answers": [
+      "Norge",
+      "Ryssland",
+      "Frankrike",
+      "Danmark"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Norge är bland de vinnande nationerna i kvinnors handboll."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vilka sporter tävlar du om under X-spelen?",
+    "answers": [
+      "Extrema sporter",
+      "Athletics",
+      "Volleyboll",
+      "Simning"
+    ],
+    "correctAnswer": 0,
+    "explanation": "X Games är världens största tävling för extrema sporter."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad heter trofén till Stanley Cup-vinnaren?",
+    "answers": [
+      "Stanley Cup",
+      "Conn Smythe Trophy",
+      "Presidenter Trophy",
+      "Hart Trophy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Stanley Cup är både namnet på turneringen och trofén."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Hur många spelare börjar ett lag med i baseball?",
+    "answers": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ett baseballlag har nio spelare på fältet."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Vad betyder \"par\" i golf?",
+    "answers": [
+      "Kurslängd",
+      "Förväntat antal slag på ett hål",
+      "Hålnummer",
+      "Startplats"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Par är antalet slag en skicklig spelare förväntas använda."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Middels",
+    "question": "Var är US Open i tennis?",
+    "answers": [
+      "Los Angeles",
+      "New York",
+      "Chicago",
+      "Boston"
+    ],
+    "correctAnswer": 1,
+    "explanation": "US Open spelas i New York."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken Formel 1-förare vann sitt första VM år 2021?",
+    "answers": [
+      "Lewis Hamilton",
+      "Max Verstappen",
+      "Charles Leclerc",
+      "Lando Norris"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Max Verstappen vann sitt första VM år 2021."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilket land vann det första europeiska dammästerskapet?",
+    "answers": [
+      "Danmark",
+      "Norge",
+      "Tyskland",
+      "Ryssland"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Danmark vann det första europeiska mästerskapet för kvinnor 1994."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vem satte mäns polvalv världsrekord med över sex meter och inledde sporten i en ny era?",
+    "answers": [
+      "Armand Duplantis",
+      "Renaud Lavillenie",
+      "Sergej Bubka",
+      "Thiago Braz"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Armand Duplantis har satt ett antal världsrekord i polvalvet."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken golfspelare kallas ofta \"The Golden Bear\"?",
+    "answers": [
+      "Tiger Woods",
+      "Jack Nicklaus",
+      "Arnold Palmer",
+      "Gary Player"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Jack Nicklaus är känd som \"The Golden Bear\"."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vad heter den äldsta cykelloppet av de fem monumenten?",
+    "answers": [
+      "Milano-Sanremo",
+      "Paris-Roubaix",
+      "Liège-Bastogne-Liège",
+      "Flander runt"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Liège-Bastogne-Liège organiserades först 1892."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken sport kallas ofta \"The Sport of Kings\"?",
+    "answers": [
+      "Polo",
+      "hästkapplöpning",
+      "Fäktning",
+      "Golf"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hästkapplöpning har länge fått smeknamnet \"The Sport of Kings\"."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vad heter den högsta individuella utmärkelsen i ishockey NHL?",
+    "answers": [
+      "Hart Memorial Trophy",
+      "Stanley Cup",
+      "Conn Smythe Trophy",
+      "Norris Trophy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hart Memorial Trophy går till ligans mest värdefulla spelare."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Hur många meter är en olympisk hinder i 400 meter hinder?",
+    "answers": [
+      "84 cm (kvinnor) och 91,4 cm (män)",
+      "100 cm för alla",
+      "76 cm för alla",
+      "106,7 cm för alla"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Svårhöjden är annorlunda för kvinnor och män i 400 meter hinder."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vilken nation vann första mäns basket mästerskap?",
+    "answers": [
+      "USA",
+      "Argentina",
+      "Sovjetunionen",
+      "Brasilien"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Argentina vann den första FIBA VM 1950."
+  },
+  {
+    "category": "Sport",
+    "difficulty": "Vanskelig",
+    "question": "Vad heter International Olympic Committee på engelska?",
+    "answers": [
+      "Internationell olympisk kommitté",
+      "Internationella idrottskommittén",
+      "World Olympic Federation",
+      "Olympiska världskommittén"
+    ],
+    "correctAnswer": 0,
+    "explanation": "IOC står för International Olympic Committee."
+  }
+]

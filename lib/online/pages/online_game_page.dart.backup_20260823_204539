@@ -1,0 +1,275 @@
+import 'package:flutter/material.dart';
+
+import '../../models/quiz_history.dart';
+import '../../services/app_text.dart';
+import '../../services/language_service.dart';
+import '../../services/quiz_history_service.dart';
+import '../models/game_room.dart';
+import '../models/online_question.dart';
+import '../services/online_service.dart';
+import 'online_result_page.dart';
+
+class OnlineGamePage extends StatefulWidget {
+  final List<OnlineQuestion> questions;
+
+  const OnlineGamePage({super.key, required this.questions});
+
+  @override
+  State<OnlineGamePage> createState() => _OnlineGamePageState();
+}
+
+class _OnlineGamePageState extends State<OnlineGamePage> {
+  late GameRoom room;
+
+  int currentQuestion = 0;
+  int score = 0;
+
+  int selectedAnswer = -1;
+  bool answered = false;
+  final List<QuizAnswerLog> answerLogs = [];
+
+  @override
+  void initState() {
+    super.initState();
+
+    room = OnlineService.currentRoom!;
+  }
+
+  Future<void> answer(int index) async {
+    if (answered) {
+      return;
+    }
+
+    final question = widget.questions[currentQuestion];
+    final isCorrect = index == question.correctIndex;
+
+    answerLogs.add(
+      QuizAnswerLog.fromSnapshot(
+        category: room.category,
+        difficulty: 'Online',
+        question: question.question,
+        answers: question.answers,
+        correctAnswer: question.correctIndex,
+        selectedAnswer: index,
+      ),
+    );
+
+    setState(() {
+      answered = true;
+      selectedAnswer = index;
+
+      if (isCorrect) {
+        score++;
+      }
+    });
+
+    if (isCorrect) {
+      await OnlineService.updateScore(
+        playerId: OnlineService.currentPlayer!.id,
+        score: score,
+      );
+    }
+  }
+
+  Future<void> nextQuestion() async {
+    if (!answered) {
+      return;
+    }
+
+    if (currentQuestion >= widget.questions.length - 1) {
+      final round = QuizRoundLog.completed(
+        language: LanguageService.currentLanguage,
+        categories: room.category == 'Alle' ? const [] : [room.category],
+        mode: room.blitzMode ? 'Online Blitz' : 'Online',
+        difficulty: 'Online',
+        answers: answerLogs,
+      );
+
+      await QuizHistoryService.saveRound(round);
+      await OnlineService.finishGame();
+
+      if (!mounted) {
+        return;
+      }
+
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(
+          builder: (_) =>
+              OnlineResultPage(round: round, room: OnlineService.currentRoom!),
+        ),
+      );
+
+      return;
+    }
+
+    final nextIndex = currentQuestion + 1;
+
+    setState(() {
+      currentQuestion = nextIndex;
+      answered = false;
+      selectedAnswer = -1;
+    });
+
+    await OnlineService.updateQuestion(
+      question: nextIndex,
+      secondsLeft: 20,
+      status: GameStatus.playing,
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (widget.questions.isEmpty) {
+      return Scaffold(
+        body: Center(
+          child: Text(
+            AppText.get(
+              "Ingen spørsmål ble lastet inn.",
+              "No questions were loaded.",
+            ),
+            style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+          ),
+        ),
+      );
+    }
+
+    final question = widget.questions[currentQuestion];
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(
+          "${AppText.get("Spørsmål", "Question")} ${currentQuestion + 1}/${widget.questions.length}",
+        ),
+        centerTitle: true,
+      ),
+      body: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          children: [
+            Card(
+              elevation: 8,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(20),
+              ),
+              child: Padding(
+                padding: const EdgeInsets.all(20),
+                child: Text(
+                  question.question,
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(
+                    fontSize: 24,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+              ),
+            ),
+
+            const SizedBox(height: 30),
+
+            Expanded(
+              child: ListView.builder(
+                itemCount: question.answers.length,
+                itemBuilder: (context, index) {
+                  final isCorrect = index == question.correctIndex;
+
+                  final isSelected = index == selectedAnswer;
+
+                  Color backgroundColor = Colors.deepPurple;
+
+                  if (answered) {
+                    if (isCorrect) {
+                      backgroundColor = Colors.green;
+                    } else if (isSelected) {
+                      backgroundColor = Colors.red;
+                    } else {
+                      backgroundColor = Colors.grey;
+                    }
+                  }
+
+                  return Padding(
+                    padding: const EdgeInsets.only(bottom: 15),
+                    child: SizedBox(
+                      width: double.infinity,
+                      height: 60,
+                      child: ElevatedButton(
+                        style: ElevatedButton.styleFrom(
+                          backgroundColor: backgroundColor,
+                          foregroundColor: Colors.white,
+                          disabledBackgroundColor: backgroundColor,
+                          disabledForegroundColor: Colors.white,
+                        ),
+                        onPressed: answered ? null : () => answer(index),
+                        child: Text(
+                          question.answers[index],
+                          textAlign: TextAlign.center,
+                          style: const TextStyle(
+                            fontSize: 18,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ),
+
+            if (answered) ...[
+              const SizedBox(height: 10),
+
+              Container(
+                width: double.infinity,
+                padding: const EdgeInsets.all(15),
+                decoration: BoxDecoration(
+                  color: selectedAnswer == question.correctIndex
+                      ? Colors.green.shade50
+                      : Colors.red.shade50,
+                  borderRadius: BorderRadius.circular(15),
+                ),
+                child: Text(
+                  selectedAnswer == question.correctIndex
+                      ? AppText.get("Riktig!", "Correct!")
+                      : AppText.get("Feil!", "Incorrect!"),
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 22,
+                    fontWeight: FontWeight.bold,
+                    color: selectedAnswer == question.correctIndex
+                        ? Colors.green
+                        : Colors.red,
+                  ),
+                ),
+              ),
+
+              const SizedBox(height: 15),
+
+              SizedBox(
+                width: double.infinity,
+                height: 60,
+                child: ElevatedButton(
+                  onPressed: nextQuestion,
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.deepPurple,
+                    foregroundColor: Colors.white,
+                  ),
+                  child: Text(
+                    currentQuestion >= widget.questions.length - 1
+                        ? AppText.get("Se resultat", "View result")
+                        : AppText.get("Neste spørsmål", "Next question"),
+                    style: const TextStyle(
+                      fontSize: 20,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                ),
+              ),
+
+              const SizedBox(height: 10),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}

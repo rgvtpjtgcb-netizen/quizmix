@@ -1,0 +1,782 @@
+[
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvilket land er pizza mest forbundet med?",
+    "answers": [
+      "Italien",
+      "Japan",
+      "Mexico",
+      "Indien"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Den moderne pizza udviklet sig især i Napoli, Italien."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvilket land kommer sushi fra?",
+    "answers": [
+      "Spanien",
+      "Japan",
+      "Brasilien",
+      "Grækenland"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sushi er en japansk fødevaretradition baseret på krydret ris."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvad er hovedingrediensen i guacamole?",
+    "answers": [
+      "Kartoffel",
+      "Agurk",
+      "Avocado",
+      "Apple"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Guacamole er hovedsageligt lavet af mashed avocado."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvad er hovedingrediensen i hummus?",
+    "answers": [
+      "Linser",
+      "Majs",
+      "Ris",
+      "Kikærter"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hummus er normalt lavet af kikærter, tahini, citron og hvidløg."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvilken råvare bruges til at lave chokolade?",
+    "answers": [
+      "Cocoa bønner",
+      "Kaffebønner",
+      "Vanillerødder",
+      "Te-blade"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Chokolade er lavet af frøene i kakaofrugten."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvad er traditionel ost hovedsagelig lavet af?",
+    "answers": [
+      "Mel",
+      "Mælk",
+      "Frugtsaft",
+      "Kaffe"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ost dannes, når proteiner og fedtstoffer i mælk koaguleres og forarbejdes."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvad er rosiner?",
+    "answers": [
+      "Blommer, tørrede",
+      "Ristede nødder",
+      "Druer, tørrede",
+      "Stikkelsbær"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Raisiner er druer, der er blevet tørret."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvad er hovedingrediensen i en omelet?",
+    "answers": [
+      "Ris",
+      "Kartofler",
+      "Havre",
+      "Æg"
+    ],
+    "correctAnswer": 3,
+    "explanation": "En omelet er lavet af knuste æg, der er stegt."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvad er tofu lavet af?",
+    "answers": [
+      "Sojabønner",
+      "Coconut",
+      "Hvede",
+      "Mandler"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tofu er lavet ved koagulering sojamælk."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvilket korn bruges til popcorn?",
+    "answers": [
+      "Hvede",
+      "Majs",
+      "Byg",
+      "RUG"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Popcorn er en type majs, der brister, når vandet i kernen bliver til damp."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvad er kaffebønner botanisk talt?",
+    "answers": [
+      "Rødder",
+      "Blade",
+      "Frø",
+      "Bark"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kaffebønnen er frøet inde i kaffefrugten."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvilken plante kommer almindelig sort og grøn te fra?",
+    "answers": [
+      "Coffea arabica",
+      "Mentha spicata",
+      "art af kakao",
+      "Camellia sinensis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sort, grøn og hvid te kommer fra samme te plante, men er forarbejdet anderledes."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvilken del af gulerodsplanten spiser vi normalt?",
+    "answers": [
+      "Roden",
+      "Blomsten",
+      "Frøpelsen",
+      "Barken"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Guleroden er en opsvulmet lagerrod."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Er tomat botanisk en frugt eller grøntsager?",
+    "answers": [
+      "Rodfrugter",
+      "Frugt",
+      "Nødder",
+      "Korn"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tomaten udvikler sig fra frugtknuden af blomsten og indeholder frø."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvilken del af planten kommer kanel fra?",
+    "answers": [
+      "Bladene",
+      "Rødderne",
+      "Barken",
+      "Blomsterne"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kanel er tørret bark fra træer i slægten Cinnamomum."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvad presses til at lave olivenolie?",
+    "answers": [
+      "Druer",
+      "Citroner",
+      "Mandler",
+      "Oliven"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Olivenolie udvindes af frugten fra oliventræet."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvilken syre giver citron meget af sin sure smag?",
+    "answers": [
+      "Citronsyre",
+      "Mælkesyre",
+      "Eddikesyre",
+      "Butyrinsyre"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Citronsyre findes naturligt i citrusfrugter."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvad gør gær i almindelig brød dej?",
+    "answers": [
+      "Gør dejen frosset",
+      "Producerer gas, der får dejen til at stige",
+      "Fjerner alt vand",
+      "Farver brød blå"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Gæren konverterer sukker og former, blandt andet kuldioxid."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvilket mejeriprodukt er lavet af churning creme?",
+    "answers": [
+      "Yoghurt",
+      "Ost",
+      "Smør",
+      "Konsumis"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Snige samler fedt globler i cremen i smør."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Lett",
+    "question": "Hvad er en smoothie normalt?",
+    "answers": [
+      "Et tørret brød",
+      "En klar bouillon",
+      "En type ost",
+      "En tyk drik puré frugt eller grøntsager"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Smoothies blandes ofte med frugt, bær, grøntsager og væske."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad er den femte grundlæggende smag kaldet, ved siden af sød, sur, salt og bitter?",
+    "answers": [
+      "Umami",
+      "Aroma",
+      "Stærk",
+      "Krydret"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Umami er især forbundet med glutamat og giver en rig smag."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad betyder al dente for pasta?",
+    "answers": [
+      "Kogt helt opløst",
+      "Kogt med lidt tygge modstand",
+      "Serveret ice",
+      "Deep- fried"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Al dente betyder bogstavelig talt omkring tanden."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad er gæring?",
+    "answers": [
+      "Mad er frossen meget hurtigt",
+      "Fødevarer tørres uden kemiske ændringer",
+      "Mikroorganismer omdanner stoffer i fødevaren",
+      "Fødevarer skæres i terninger"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Gær eller bakterier kan konvertere sukker og udvikle smag, syre eller alkohol."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad er gluten?",
+    "answers": [
+      "Sukker i mælk",
+      "Fedtet i oliven",
+      "Mineral i salt",
+      "Proteiner i bl.a. hvede"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Gluten giver dej elasticitet og struktur."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad er laktose?",
+    "answers": [
+      "Mælkesukker",
+      "Frugtsyre",
+      "Et planteprotein",
+      "Koffein"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lactose er et kulhydrat, der findes naturligt i mælk."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad er formålet med pasteurisering?",
+    "answers": [
+      "At fryse maden",
+      "At reducere skadelige mikroorganismer med kontrolleret varme",
+      "At gøre maden stærkere",
+      "At fjerne alle næringsstoffer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Pasteurisering øger fødevaresikkerhed og holdbarhed uden fuld sterilisering."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvilken type ris bruges ofte til risotto?",
+    "answers": [
+      "Basmati-ris",
+      "Jasmine ris",
+      "Arborioris",
+      "Vildtlevende ris"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Arborioris frigiver stivelse og giver risotto en cremet konsistens."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvilket land er paella forbundet med?",
+    "answers": [
+      "Tyskland",
+      "Thailand",
+      "Canada",
+      "Spanien"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Paella stammer fra Valencia-regionen i Spanien."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvordan er fisk traditionelt tilberedt i ceviche?",
+    "answers": [
+      "Det marineres i citrussaft",
+      "Det er bagt i brød",
+      "Det er røget i flere måneder",
+      "Det koges i mælk"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Syren ændrer proteinerne og giver fisken en fast, gennembrudt konsistens."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvilket land er kimchi associeret med?",
+    "answers": [
+      "Italien",
+      "Sydkorea",
+      "Egypten",
+      "Peru"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kimchi er en koreansk tradition for gærede grøntsager."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvilken urt er central for klassisk pesto genovese?",
+    "answers": [
+      "Persille",
+      "Dild",
+      "Basilikum",
+      "Rosmarin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Pesto genovese er fremstillet af bl.a. basilikum, pinjekerner, ost og olivenolie."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad er traditionel miso hovedsageligt lavet af?",
+    "answers": [
+      "Kogte kartofler",
+      "Cocoa bønner",
+      "Tørrede majs",
+      "Gæret sojabønner"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Miso er en japansk fermenteret pasta, ofte lavet af soja og koji."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad er couscous traditionelt lavet af?",
+    "answers": [
+      "Korn af grove gryn af hård hvede",
+      "Knust ris",
+      "Kartoffelmel",
+      "Sojabønner"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Couscous er normalt lavet af hård hvede semolina."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad er en roux?",
+    "answers": [
+      "En rå fiskefad",
+      "En blanding af fedt og mel, der anvendes til fortykkelse",
+      "En type ost",
+      "En sød frugtpuré"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Roux koges og bruges som base for mange saucer og supper."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad betyder det at blanke et råmateriale?",
+    "answers": [
+      "Stegning det i flere timer",
+      "Tørring i sollys",
+      "Koger det kort og ofte køle det ned hurtigt",
+      "Saltning i en måned"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Blanching anvendes bl.a. til grøntsager før videreforarbejdning."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvilken blanding er mayonnaise?",
+    "answers": [
+      "En tør krydderiblanding",
+      "En gelé uden væske",
+      "En gærdej",
+      "En emulsion"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mayonnaise holder olien fint fordelt i en vandfase ved hjælp af emulgatorer i æggeblommen."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad betyder det?",
+    "answers": [
+      "At gas udvider dejen før bagning",
+      "At dejen er frossen",
+      "At alt melet er fjernet",
+      "At brødet er skåret over"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Gærens kuldioxid er fanget i dejen."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad producerer Maillard-reaktionen ofte?",
+    "answers": [
+      "Blå farve i rå fødevarer",
+      "Browning og komplekse aromaer",
+      "Frysning uden kulde",
+      "Kun sur smag"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Aminosyrer og reducerende sukkerarter reagerer med varme til at danne smag og farve."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvilken substans giver chili meget af sin styrke?",
+    "answers": [
+      "Koffein",
+      "Gluten",
+      "Capsaicin",
+      "Pectin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Capsaicin aktiverer varmereceptorer i munden."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Middels",
+    "question": "Hvad er forskellen mellem bagepulver og bagepulver?",
+    "answers": [
+      "Bagning sodavand indeholder altid gær",
+      "Bagepulver er bare sukker",
+      "Der er ingen forskel",
+      "Bagepulver indeholder både en base og en syrekomponent"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bagning sodavand har brug for syre i opskriften, mens bagning pulver normalt har syre indbygget i."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad består en klassisk hollandaise sauce hovedsagelig af?",
+    "answers": [
+      "Æggeblomme og klarere smør",
+      "Tomat og basilikum",
+      "Mælk og mel",
+      "Sojasauce og riseddike"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hollandaise er en varm emulsion af æggeblomme, smør og syre."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad betyder sous vide?",
+    "answers": [
+      "Stegning direkte i en flamme",
+      "Præparat vakuumpakket ved en omhyggeligt kontrolleret temperatur",
+      "Tørring i solen",
+      "Rå servering uden temperaturstyring"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sous vide giver endda temperatur og præcis forberedelse."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad betyder confit i klassisk madlavning?",
+    "answers": [
+      "Hurtig grill uden fedt",
+      "Kogning i rent vand",
+      "Langsom tilberedning og konservering i fedt- eller sukkersaltlage",
+      "Frysetørring"
+    ],
+    "correctAnswer": 2,
+    "explanation": "And confit er et velkendt eksempel på langsom madlavning i fedt."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvor kommer gelatine hovedsagelig fra?",
+    "answers": [
+      "Stivelse",
+      "Gluten",
+      "Citronsyre",
+      "Kollagen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Gelatine dannes, når kollagen fra animalsk bindevæv behandles."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken del af safran crocus bruges som krydderi?",
+    "answers": [
+      "Arrene i blomsten",
+      "Rødderne",
+      "Bladene",
+      "Frøpelsen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Safran består af tørrede røde ar og skal høstes i hånden."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken type tang er vigtig i japansk dashi?",
+    "answers": [
+      "Nori alene",
+      "Kombu",
+      "Wakame alene",
+      "Spirulina"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kombu bidrager med en masse naturligt glutamat og umami smag."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvilke mikroorganismer findes typisk i en surdejskultur?",
+    "answers": [
+      "Kun vira",
+      "Kun forme",
+      "Gær og mælkesyrebakterier",
+      "Ingen mikroorganismer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Interaktionen mellem vild gær og mælkesyrebakterier giver anledning og surhedsgrad."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvorfor er chokolade hærdet?",
+    "answers": [
+      "At fjerne al kakao",
+      "For at gøre det salt",
+      "Start gæring",
+      "Til dannelse af stabile kakaosmørkrystaller"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Korrekt temperering giver glans, knusning og stabilitet."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad betyder denaturering af proteiner i fødevarer?",
+    "answers": [
+      "Proteinstrukturen ændres f.eks. ved varme eller syre.",
+      "Protein forvandles til sukker",
+      "Alle atomerne forsvinder",
+      "Maden fryser automatisk"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Denaturering bidrager bl.a. til hærdning af æg."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er røgtætheden i en madolie?",
+    "answers": [
+      "Den temperatur, ved hvilken olien fryser",
+      "Temperaturen, ved hvilken olien begynder at ryge klart",
+      "Kogepunktet af olien i et vakuum",
+      "Når olien bliver sød"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ved røgtætheden nedbrydes olien hurtigere og danner synlig røg."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad betyder blå mærker i klassisk knivteknik?",
+    "answers": [
+      "Lange, tykke strimler",
+      "Hel, ikke skrællet",
+      "Meget små, selv terninger",
+      "Krydderier i form af frø"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Brunoise er en præcis skæremetode til små terninger."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad består en klassisk fransk mirepoix normalt af?",
+    "answers": [
+      "Tomat, chili og lime",
+      "Kartoffel, kål og porrer",
+      "Ris, hvede og byg",
+      "Løg, gulerod og selleri"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mirepoix anvendes som aromatisk base på lager, supper og gryderet."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er agar-agar?",
+    "answers": [
+      "Et geleringsmiddel fra røde alger",
+      "Et mælkeprotein",
+      "Et animalsk fedt",
+      "En type eddike"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Agar anvendes som plantebaseret alternativ til gelatine."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er aquafaba?",
+    "answers": [
+      "Saft af druer",
+      "Kogevæske fra kikærter eller andre bælgfrugter",
+      "Smeltet smør",
+      "Coconøddeolie"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Aquafaba kan piskes og bruges som æggehvide erstatning i nogle opskrifter."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad laver løipe i ostefremstilling?",
+    "answers": [
+      "Farver osten blå",
+      "Fjerner alt fedt",
+      "Koagulerer mælkeproteinerne",
+      "Gør mælken sødere"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Enzymer i stien får mælken til at danne krøller."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvilke bakterier er forbundet med botulisme?",
+    "answers": [
+      "Lactobacillus bulgaricus",
+      "Rhizobium",
+      "Streptococcus thermophilus",
+      "Clostridium botulinum"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bakterierne kan producere en meget potent toksin under ugunstige opbevaring af fødevarer."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er nixtamalisering?",
+    "answers": [
+      "Behandling af majs i en alkalisk opløsning",
+      "Gæring af mælk",
+      "Rygning af fisk",
+      "Frysning af frugt"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Processen forbedrer dejen egenskaber og blandt andet gør niacin mere tilgængelig."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er beurre manie?",
+    "answers": [
+      "En kold tomatsauce",
+      "En æltet blanding af smør og mel til glathed",
+      "En fransk ost",
+      "Hvidt æggehvide"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Beurre manié omrøres ind mod enden af fortykkede saucer og gryderet."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvilken substans er specielt forbundet med umami smag?",
+    "answers": [
+      "Saccharose",
+      "Capsaicin",
+      "Glutamat",
+      "Menthol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Glutamat binder sig til receptorer, som bidrager til umami oplevelsen."
+  },
+  {
+    "category": "Mat og drikke",
+    "difficulty": "Vanskelig",
+    "question": "Hvorfor blev Michelin-guiden oprindeligt skabt?",
+    "answers": [
+      "At sælge køkkenknive",
+      "Kun fransk vin",
+      "Til at træne kokke",
+      "At tilskynde bilister til at rejse og bruge dæk"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Dækproducenten Michelin skabte guiden som hjælp og inspiration til vejture."
+  }
+]

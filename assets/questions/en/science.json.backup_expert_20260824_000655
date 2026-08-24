@@ -1,0 +1,782 @@
+[
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "Which planet is the largest in the solar system?",
+    "answers": [
+      "Jupiter",
+      "Mars",
+      "Venus",
+      "Saturn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Jupiter is the largest planet in the solar system."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "What is the chemical formula for water?",
+    "answers": [
+      "CO2",
+      "H2O",
+      "O2",
+      "NaCl"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A water molecule consists of two hydrogen atoms and one oxygen atom."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "What force pulls objects towards the earth?",
+    "answers": [
+      "Magnetism",
+      "Friction",
+      "Gravity",
+      "Electricity"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Gravity causes objects to fall to the ground."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "Which planet is called the red planet?",
+    "answers": [
+      "Mercury",
+      "Jupiter",
+      "Neptune",
+      "Mars"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Iron oxide in the surface gives Mars its reddish color."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "Which organ do we mainly use to breathe?",
+    "answers": [
+      "The lungs",
+      "The kidneys",
+      "The liver",
+      "The stomach"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The lungs take in oxygen and excrete carbon dioxide."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "What is at the center of an atom?",
+    "answers": [
+      "The electron",
+      "The atomic nucleus",
+      "The molecule",
+      "The cell nucleus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The atomic nucleus contains protons and neutrons."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "At what temperature does pure water boil at sea level?",
+    "answers": [
+      "0 °C",
+      "50 °C",
+      "100 °C",
+      "200 °C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "At normal air pressure, pure water boils at 100 degrees Celsius."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "What is the name of the process by which plants use sunlight to make food?",
+    "answers": [
+      "Digestion",
+      "Evaporation",
+      "Fermentation",
+      "Photosynthesis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In photosynthesis, plants convert light energy into chemical energy."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "What gas do humans need to breathe?",
+    "answers": [
+      "Oxygen",
+      "Helium",
+      "Hydrogen",
+      "Methane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Our cells use oxygen in cellular respiration."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "What is the name of Earth's natural satellite?",
+    "answers": [
+      "The Sun",
+      "The Moon",
+      "Mars",
+      "Titan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Moon orbits the Earth."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "What is the basic unit of all living things?",
+    "answers": [
+      "The atom",
+      "The organ",
+      "The cell",
+      "The tissue"
+    ],
+    "correctAnswer": 2,
+    "explanation": "All known living organisms consist of one or more cells."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "Which organ pumps blood around the body?",
+    "answers": [
+      "The brain",
+      "The lung",
+      "The liver",
+      "The heart"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The heart drives blood circulation."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "Which star is closest to Earth?",
+    "answers": [
+      "The Sun",
+      "Sirius",
+      "Polaris",
+      "Betelgeuse"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Sun is the star at the center of our solar system."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "What does a thermometer measure?",
+    "answers": [
+      "Mass",
+      "Temperature",
+      "Length",
+      "Brightness"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A thermometer is used to measure temperature."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "Which metal is liquid at room temperature?",
+    "answers": [
+      "Iron",
+      "Aluminum",
+      "Mercury",
+      "Copper"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mercury is liquid at normal room temperature."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "Which vitamin can the skin form with the help of sunlight?",
+    "answers": [
+      "Vitamin C",
+      "Vitamin B12",
+      "Vitamin K",
+      "Vitamin D"
+    ],
+    "correctAnswer": 3,
+    "explanation": "UVB radiation helps the skin produce vitamin D."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "What characterizes a vertebrate?",
+    "answers": [
+      "It has a backbone",
+      "It has six legs",
+      "It lives in water",
+      "It can fly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Vertebrates have a spinal column that protects the spinal cord."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "What is the chemical symbol for oxygen?",
+    "answers": [
+      "Ox",
+      "O",
+      "And",
+      "Ok"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The element oxygen has the symbol O."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "What state form does ice have?",
+    "answers": [
+      "Liquid form",
+      "Gas form",
+      "Solid form",
+      "Plasma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ice is water in solid form."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Lett",
+    "question": "Can sound travel through a perfect vacuum?",
+    "answers": [
+      "Yes, always",
+      "Only at night",
+      "Only in the cold",
+      "No"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sound needs a substance like air, water or a solid material to move through."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "How many elements does the modern periodic table have?",
+    "answers": [
+      "118",
+      "92",
+      "100",
+      "120"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The periodic table has 118 confirmed elements."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What is the approximate pH value of a neutral solution?",
+    "answers": [
+      "0",
+      "7",
+      "3",
+      "14"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Pure water is approximately neutral with a pH of 7."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "Which part of the cell is often called the cell's power plant?",
+    "answers": [
+      "The ribosome",
+      "The cell membrane",
+      "The mitochondrion",
+      "The lysosome"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The mitochondria produce most of the cell's ATP."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What is the approximate speed of light in a vacuum?",
+    "answers": [
+      "30,000 km/s",
+      "3,000 km/s",
+      "3 million km/s",
+      "300,000 km/s"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Light travels approximately 299,792 kilometers per second in a vacuum."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What does the abbreviation DNA stand for in Norwegian?",
+    "answers": [
+      "Deoxyribonucleic acid",
+      "Dynamic nuclear analysis",
+      "Double nitrogen axis",
+      "Digital natural heritage"
+    ],
+    "correctAnswer": 0,
+    "explanation": "DNA is the molecule that carries much of the genetic material."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "Which gas makes up the majority of the Earth's atmosphere?",
+    "answers": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Argon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "About 78 percent of the atmosphere is nitrogen."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What electric charge does an electron have?",
+    "answers": [
+      "Positive",
+      "Neutral",
+      "Negative",
+      "Shifting"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The electron has a negative elementary charge."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What is the SI unit of force?",
+    "answers": [
+      "Watt",
+      "Joule",
+      "Pascal",
+      "Newton"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Force is measured in newtons, named after Isaac Newton."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What does a light year measure?",
+    "answers": [
+      "Distance",
+      "Time",
+      "Brightness",
+      "Energy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A light year is the distance light travels in one year."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What is the hardest natural material?",
+    "answers": [
+      "Quartz",
+      "Diamond",
+      "Granite",
+      "Steel"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Diamond is the highest on the Mohs hardness scale."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "How many chromosomes does a normal human body cell have?",
+    "answers": [
+      "23",
+      "44",
+      "46",
+      "48"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Human body cells normally have 23 pairs of chromosomes, i.e. 46 chromosomes."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "In which organ is the hormone insulin produced?",
+    "answers": [
+      "Liver",
+      "Thyroid gland",
+      "Spleen",
+      "Pancreas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Beta cells in the pancreas produce insulin."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What is the chemical formula for ozone?",
+    "answers": [
+      "O3",
+      "O2",
+      "CO3",
+      "H2O3"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ozone consists of three oxygen atoms."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What does the theory of plate tectonics describe?",
+    "answers": [
+      "The formation of clouds",
+      "The movement of crustal plates",
+      "The refraction of light",
+      "The evolution of species"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The outer shell of the earth is divided into plates that move."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What is absolute zero approximately in degrees Celsius?",
+    "answers": [
+      "-100 °C",
+      "0 °C",
+      "-273.15 °C",
+      "-459 °C"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Absolute zero is 0 kelvin, approximately minus 273.15 degrees Celsius."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "Which element has the symbol Fe?",
+    "answers": [
+      "Fluorine",
+      "Fermium",
+      "Phosphorus",
+      "Iron"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Fe comes from the Latin name ferrum and means iron."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What is the SI unit of frequency?",
+    "answers": [
+      "Hertz",
+      "Decibel",
+      "Volt",
+      "Ohm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "One hertz equals one oscillation per second."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "How great is the acceleration of gravity near the earth's surface approximately?",
+    "answers": [
+      "1.62 m/s²",
+      "9.81 m/s²",
+      "24.8 m/s²",
+      "100 m/s²"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The standard value near the Earth's surface is about 9.81 meters per second in seconds."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What is an astronomical unit?",
+    "answers": [
+      "The distance between the Earth and the Moon",
+      "The diameter of the Sun",
+      "The average distance between the Earth and the Sun",
+      "A light year"
+    ],
+    "correctAnswer": 2,
+    "explanation": "One astronomical unit is approximately 150 million kilometers."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Middels",
+    "question": "What are the most common characteristics of amphibians?",
+    "answers": [
+      "They always have feathers",
+      "They are warm-blooded mammals",
+      "They lack a backbone",
+      "They live part of their lives in water and part on land"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Amphibians such as frogs often have a life stage in water and one on land."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What is Avogadro's constant approximately?",
+    "answers": [
+      "6.022 × 10²³",
+      "9.81 × 10²",
+      "3.00 × 10⁸",
+      "1.602 × 10⁻¹⁹"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Avogadro's constant indicates the number of particles in one mole."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "Who introduced the quantum hypothesis around the year 1900?",
+    "answers": [
+      "Niels Bohr",
+      "Max Planck",
+      "Ernest Rutherford",
+      "Michael Faraday"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Max Planck proposed that energy is exchanged in discrete quanta."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What quark combination does a proton consist of?",
+    "answers": [
+      "One up quark and two down quarks",
+      "Three up quarks",
+      "Two up quarks and one down quark",
+      "Three down quarks"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A proton has the valence quarks up, up and down."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What does Boyle's law say for an ideal gas at constant temperature?",
+    "answers": [
+      "Pressure and volume are always equal",
+      "Volume and mass are inversely proportional",
+      "Temperature always increases with volume",
+      "Pressure and volume are inversely proportional"
+    ],
+    "correctAnswer": 3,
+    "explanation": "When temperature is constant, higher pressure gives lower volume."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What is the atomic number of sodium?",
+    "answers": [
+      "11",
+      "8",
+      "12",
+      "23"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Sodium has 11 protons and thus atomic number 11."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What is the SI unit of electric current?",
+    "answers": [
+      "Coulomb",
+      "Ampere",
+      "Volt",
+      "Tesla"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Electric current is measured in amperes."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "Which law of thermodynamics states that the entropy of an isolated system does not decrease?",
+    "answers": [
+      "Zeroth law of thermodynamics",
+      "First law of thermodynamics",
+      "Second law of thermodynamics",
+      "Third law of thermodynamics"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The second law describes the direction of spontaneous processes through entropy."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What is the temperature of the cosmic microwave background approximately?",
+    "answers": [
+      "27 K",
+      "273 K",
+      "0.27 K",
+      "2.7 K"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The background radiation has a temperature of approximately 2.725 Kelvin."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "Why does chlorophyll look mainly green?",
+    "answers": [
+      "It reflects green light",
+      "It absorbs only green light",
+      "It creates green light",
+      "It breaks down all other colors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Chlorophyll absorbs especially red and blue light and reflects more green."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What happens to the chromosome number during meiosis?",
+    "answers": [
+      "It doubles permanently",
+      "It halves",
+      "It always remains unchanged",
+      "All chromosomes disappear"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Meiosis produces gametes with half the number of chromosomes."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What is the most important task of ribosomes?",
+    "answers": [
+      "To store DNA",
+      "To produce fats",
+      "To build proteins",
+      "To break down glucose alone"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ribosomes assemble amino acids into proteins."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What differentiates isotopes of the same element?",
+    "answers": [
+      "The number of protons",
+      "The number of electron shells always",
+      "The chemical symbol letter",
+      "The number of neutrons"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Isotopes have the same number of protons but different numbers of neutrons."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "How does a catalyst mainly work?",
+    "answers": [
+      "It lowers the activation energy",
+      "It increases the mass of the products",
+      "It changes the equilibrium constant permanently",
+      "It is always completely consumed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A catalyst gives the reaction an alternative pathway with a lower activation energy."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What is the approximate escape velocity from the Earth's surface?",
+    "answers": [
+      "1.1 km/s",
+      "11.2 km/s",
+      "3.0 km/s",
+      "42 km/s"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A body needs approximately 11.2 kilometers per second to escape the Earth's gravity without further propulsion."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What type of seismic wave travels the fastest through the Earth?",
+    "answers": [
+      "S waves",
+      "Love waves",
+      "P waves",
+      "Rayleigh waves"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Primary waves, or P waves, arrive first."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "Which noble gas is there most of in the earth's atmosphere?",
+    "answers": [
+      "Neon",
+      "Helium",
+      "Krypton",
+      "Argon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Argon makes up about 0.93 percent of the atmosphere."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What does half-life mean for a radioactive substance?",
+    "answers": [
+      "The time until half of the nuclei have decayed",
+      "The time until the temperature is halved",
+      "The time until the mass doubles",
+      "The time until all radiation stops"
+    ],
+    "correctAnswer": 0,
+    "explanation": "After one half-life, approximately half of the original radioactive nuclei remain."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "Which method was decisive for mapping the shape of the DNA structure?",
+    "answers": [
+      "Ultrasound",
+      "X-ray crystallography",
+      "Carbon-14 dating",
+      "Electrolysis"
+    ],
+    "correctAnswer": 1,
+    "explanation": "X-ray diffraction images provided important information about the DNA helix."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "What does Hubble's law show?",
+    "answers": [
+      "All planets move at the same speed",
+      "Stars have the same luminosity",
+      "Distant galaxies generally recede faster",
+      "The universe is static"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The relationship between distance and redshift supports that the universe is expanding."
+  },
+  {
+    "category": "Vitenskap",
+    "difficulty": "Vanskelig",
+    "question": "Which particle mediates electromagnetic interaction in quantum field theory?",
+    "answers": [
+      "The gluon",
+      "The Higgs boson",
+      "The neutrino",
+      "The photon"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The photon is the force carrier of electromagnetism."
+  }
+]

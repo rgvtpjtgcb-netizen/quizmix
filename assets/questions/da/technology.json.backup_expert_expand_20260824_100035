@@ -1,0 +1,782 @@
+[
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad står CPU for?",
+    "answers": [
+      "Central Behandlingsenhed",
+      "Computer Personal Unit",
+      "Central Power Utility",
+      "Hovedprogrambruger"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CPU er computerens centralenhed."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad anvendes RAM hovedsageligt til?",
+    "answers": [
+      "Permanent arkivering i årtier",
+      "Midlertidig opbevaring, mens programmerne kører",
+      "Udskrivning af dokumenter",
+      "Køling af processoren"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RAM indeholder data, som maskinen har brug for hurtig adgang til, mens den virker."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad er en webbrowser?",
+    "answers": [
+      "En type printer",
+      "Et fysisk netværkskabel",
+      "Et program til visning af websider",
+      "En antivirus på egen hånd"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chrome, Firefox og Kant er eksempler på browsere."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad anvendes Wi- Fi til?",
+    "answers": [
+      "Opladning af batterier uden effekt",
+      "Trykning på papir",
+      "Komprimér filer",
+      "Trådløs netværksforbindelse"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Wi- Fi forbinder enheder til lokale netværk ved hjælp af radiobølger."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Er et tastatur en input eller output enhed?",
+    "answers": [
+      "Intern enhed",
+      "Ekstern enhed",
+      "Lagerenhed",
+      "Køleenhed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Tastaturet sender brugerens input til computeren."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad betyder cloud storage?",
+    "answers": [
+      "Data lagres i luften",
+      "Data lagres på eksterne servere, der er tilgængelige via internettet",
+      "Data kan kun findes på en USB-nøgle",
+      "Data udskrives automatisk"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cloud storage gør filer tilgængelige via internet-tjenester."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad bruges en USB-port ofte til?",
+    "answers": [
+      "Til måling af temperatur",
+      "At modtage radioudsendelser alene",
+      "At forbinde og overføre data mellem enheder",
+      "At projicere film uden udstyr"
+    ],
+    "correctAnswer": 2,
+    "explanation": "USB bruges bl.a. til opbevaring, tilbehør, data og strøm."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvilket af disse er et operativsystem til mobiltelefoner?",
+    "answers": [
+      "HDMI",
+      "JPEG",
+      "Bluetooth",
+      "Android"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Android er et operativsystem til smartphones og tablets."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvilke to cifre bruges i det binære talsystem?",
+    "answers": [
+      "0 og 1",
+      "1 og 2",
+      "0 og 9",
+      "2 og 10"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Digitale systemer repræsenterer grundlæggende data med bit værdier 0 og 1."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvilket tegn findes normalt i en e-mailadresse?",
+    "answers": [
+      "#",
+      "@",
+      "%",
+      "&"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Curly alfa adskiller normalt brugernavnet fra domænet."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad er en QR-kode?",
+    "answers": [
+      "En lydfil",
+      "Et kodeord uden tegn",
+      "En todimensionel kode, der kan scannes",
+      "En type skærm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "QR-koder kan indeholde links og andre oplysninger."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad er en backup?",
+    "answers": [
+      "En slettet original fil",
+      "En computervirus",
+      "En skærmlås",
+      "En ekstra kopi af vigtige data"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Backup gør det muligt at gendanne data efter fejl eller tab."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad er de typiske egenskaber ved en stærk adgangskode?",
+    "answers": [
+      "Det er langt og unikt",
+      "Det er altid dit navn",
+      "Det er 123456.",
+      "Det bruges på alle tjenester"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lang, unikke adgangskoder er sværere at gætte og begrænse skader fra lækager."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad er phishing?",
+    "answers": [
+      "En metode til afkøling af PC 'en",
+      "Forsøg på at stjæle følsomme oplysninger",
+      "Et programmeringssprog",
+      "En type billedformat"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phishing ofte foregiver at være en troværdig afsender."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad anvendes Bluetooth ofte til?",
+    "answers": [
+      "Langdistance TV via satellit",
+      "Formatering af harddiske",
+      "Trådløs kommunikation på korte afstande",
+      "Oprettelse af hjemmesider"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bluetooth forbinder bl.a. hovedtelefoner og tilbehør trådløst."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad kan en touch screen detektere?",
+    "answers": [
+      "Kun lyd",
+      "Kun stuetemperatur",
+      "Papirformat",
+      "Berøring og bevægelser på skærmen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Berøringsskærme fungerer både som en skærm og som en intern enhed."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Er en printer primært en input eller output enhed?",
+    "answers": [
+      "Udvendig anordning",
+      "Indvendig anordning",
+      "Processor",
+      "Netværksprotokol"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Printeren giver fysisk udskrivning fra digitale data."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad anvendes en SSD til?",
+    "answers": [
+      "For at vise billeder direkte",
+      "Permanent lagring af data",
+      "Til måling af internethastighed",
+      "Til kontrol af musemarkøren"
+    ],
+    "correctAnswer": 1,
+    "explanation": "En SSD gemmer operativsystemet, programmer og filer uden at flytte diske."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad laver en router i et hjem netværk?",
+    "answers": [
+      "Køler alle enheder",
+      "Opretter adgangskoder automatisk",
+      "Styrer trafikken mellem udstyr og netværk",
+      "Brokker skærmen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Routeren sender datapakker mellem det lokale netværk og andre netværk."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Hvad står URL for?",
+    "answers": [
+      "Universal Router Link",
+      "Brugerlæsbart sprog",
+      "Unified Remote Login",
+      "Ensartet ressourcelokalisering"
+    ],
+    "correctAnswer": 3,
+    "explanation": "En URL er adressen på en ressource på nettet."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad står HTTP for?",
+    "answers": [
+      "Hypertekst overførselsprotokol",
+      "Højoverførselstekstprogram",
+      "Home Terminal Tracking Process",
+      "Hyperlink Type Tool Protocol"
+    ],
+    "correctAnswer": 0,
+    "explanation": "HTTP er en protokol til overførsel af web ressourcer."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad er den vigtigste forskel mellem HTTP og HTTPS?",
+    "answers": [
+      "HTTPS virker kun uden internet",
+      "HTTPS krypterer forbindelsen",
+      "HTTP er altid hurtigere",
+      "HTTP understøtter ikke tekst"
+    ],
+    "correctAnswer": 1,
+    "explanation": "HTTPS bruger TLS til at beskytte trafikken mellem klient og server."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad er en IP-adresse?",
+    "answers": [
+      "Et grafikformat",
+      "Et fysisk batteri",
+      "En netværksadresse på en enhed eller grænseflade",
+      "En adgangskode butik"
+    ],
+    "correctAnswer": 2,
+    "explanation": "IP-adresser bruges til at identificere og rute trafik på IP-netværk."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad gør DNS?",
+    "answers": [
+      "Kompressorer billeder",
+      "Krypterer harddisken",
+      "Styrer skærmens lys",
+      "Oversætter domænenavne til IP- adresser"
+    ],
+    "correctAnswer": 3,
+    "explanation": "DNS giver os mulighed for at bruge navne som example.com i stedet for numeriske adresser."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad betyder open source?",
+    "answers": [
+      "Kildekoden er tilgængelig under en licens, der giver adgang og brug",
+      "Programmet er altid gratis uden betingelser",
+      "Programmet mangler sikkerhed",
+      "Alle kan ændre serveren direkte"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Open source kode er reguleret af licenser, der giver specifikke rettigheder."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad giver tofaktorgodkendelse?",
+    "answers": [
+      "To identiske adgangskoder",
+      "Et ekstra kontroltrin ud over adgangskoden",
+      "Dobbelt så hurtigt internet",
+      "To brugernavne på samme konto"
+    ],
+    "correctAnswer": 1,
+    "explanation": "En yderligere faktor reducerer risikoen for stjålne adgangskoder."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad er datakomprimering?",
+    "answers": [
+      "Gør skærmen mindre",
+      "Forøgelse af filstørrelsen",
+      "Reduktion af mængden af nødvendige data",
+      "Sletning af operativsystemet"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kompression koder data mere rum- skrækkeligt, med eller uden tab af kvalitet."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad er en algoritme?",
+    "answers": [
+      "Et fysisk datakabel",
+      "En type skærm",
+      "Et tilfældigt kodeord",
+      "En præcis procedure til løsning af en opgave"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Programmer er baseret på algoritmer, der beskriver trin og beslutninger."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad er en database?",
+    "answers": [
+      "En struktureret indsamling af data",
+      "En type processor",
+      "En strømforsyning",
+      "Et billedredigeringsfilter"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Databaser gemmer og organiserer information, så den kan gennemsøges og opdateres."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvorfor anvendes cache eller cache?",
+    "answers": [
+      "For at slette alle data",
+      "For hurtigere adgang til ofte anvendte data",
+      "For at afbryde forbindelsen fra netværket",
+      "For at gøre adgangskoder kortere"
+    ],
+    "correctAnswer": 1,
+    "explanation": "En cache gemmer kopier tættere på brugeren eller processoren."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad er GPU specielt designet til?",
+    "answers": [
+      "Opbevaring af e- mail",
+      "Tilslutning af tastatur",
+      "Parallelbehandling af grafik og mange beregninger",
+      "Krypteringspapir"
+    ],
+    "correctAnswer": 2,
+    "explanation": "GPU behandler mange operationer parallelt og bruges også uden for grafik."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad er et LAN?",
+    "answers": [
+      "Et globalt satellitsystem",
+      "Et programmeringssprog",
+      "En filtype",
+      "Et lokalt netværk"
+    ],
+    "correctAnswer": 3,
+    "explanation": "LAN står for lokalområdenetværket og dækker et begrænset område."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad gør en VPN-forbindelse typisk?",
+    "answers": [
+      "Opretter en krypteret tunnel til et andet netværkspunkt",
+      "Altid fordobler internet hastighed",
+      "Eliminerer behovet for adgangskoder",
+      "Reparerer hardware"
+    ],
+    "correctAnswer": 0,
+    "explanation": "VPN beskytter trafikken på vej til VPN-serveren og kan give adgang til et privat netværk."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad anvendes HTML til?",
+    "answers": [
+      "At style udseendet alene",
+      "For at strukturere indhold på websider",
+      "At styre routeren fysisk",
+      "At komprimere videoer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "HTML beskriver elementer som overskrifter, afsnit og links."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad anvendes CSS hovedsageligt til?",
+    "answers": [
+      "For at gemme databaser",
+      "For at sende e- mail",
+      "At kontrollere udseende og layout af websider",
+      "At bygge processorer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CSS beskriver blandt andet farver, afstande og placering."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad bruges JavaScript normalt til på nettet?",
+    "answers": [
+      "Kun billedkomprimering",
+      "Tilslutning af fysiske kabler",
+      "Erstat al HTML",
+      "Interaktivitet og programlogik"
+    ],
+    "correctAnswer": 3,
+    "explanation": "JavaScript kan reagere på brugeren og opdatere websider dynamisk."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad er en API?",
+    "answers": [
+      "En defineret grænseflade mellem programmer",
+      "Et antivirusprogram",
+      "En skærmkonnektor",
+      "En pixel"
+    ],
+    "correctAnswer": 0,
+    "explanation": "En API beskriver, hvordan software kan anmode om data eller funktioner fra en anden komponent."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad anvendes Git til?",
+    "answers": [
+      "Billedbehandling",
+      "Version kontrol af filer og kildekode",
+      "Videostreaming",
+      "Temperaturmåling"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Git registrerer ændringer og understøtter samarbejde mellem udviklere."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad er en pixel?",
+    "answers": [
+      "En lydkanal",
+      "Et netværkskabel",
+      "Et enkelt billedelement i et digitalt billede eller skærm",
+      "En krypteringsnøgle"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Digitale raster billeder og skærme består af pixels."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Hvad er monitorens opdateringshastighed målt i?",
+    "answers": [
+      "Byte",
+      "Volt",
+      "Decibel",
+      "Hertz"
+    ],
+    "correctAnswer": 3,
+    "explanation": "En 60 hertz skærm kan genopfriske billedet op til 60 gange i sekundet."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er en vigtig funktion af TCP?",
+    "answers": [
+      "Pålidelig og velordnet levering af en byte-strøm",
+      "Ingen tilslutningsvirksomhed",
+      "Altid laveste latency",
+      "Pakninger bliver aldrig genleveret"
+    ],
+    "correctAnswer": 0,
+    "explanation": "TCP bruger blandt andet anerkendelse og retransmission til pålidelig transmission."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad kendetegner UDP sammenlignet med TCP?",
+    "answers": [
+      "Det krypterer altid alt",
+      "Den er uden forbindelse og garanterer ikke levering",
+      "Det kan kun anvendes lokalt",
+      "Det kræver altid en browser"
+    ],
+    "correctAnswer": 1,
+    "explanation": "UDP har lav protokol overhead, men ingen bygning-i levering garanti."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvor mange bits har en IPv6-adresse?",
+    "answers": [
+      "32",
+      "64",
+      "128",
+      "256"
+    ],
+    "correctAnswer": 2,
+    "explanation": "IPv6 bruger 128- bit adresser."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er en kryptografisk hash funktion designet til?",
+    "answers": [
+      "At komprimere video uden tab",
+      "For at gøre netværket trådløst",
+      "At gemme private nøgler som klar tekst",
+      "At oprette en fixed- lengt- fingeraftryk, der er svært at vende"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hash funktioner bruges, blandt andet, til integritetskontrol og password opbevaring med de rigtige tilføjelser."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad bruger asymmetrisk kryptografi?",
+    "answers": [
+      "Et nøglepar med offentlig og privat nøgle",
+      "Kun én delt adgangskode uden nøgle",
+      "Ingen matematik",
+      "To identiske offentlige nøgler"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hvad der er krypteret eller signeret med den ene nøgle er kontrolleret med den anden i henhold til reglerne i algoritmen."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er SQL injektion?",
+    "answers": [
+      "Når en SSD bliver fuld",
+      "Når ondsindet input påvirker en databaseforespørgsel",
+      "Når Wi- Fi mister signal",
+      "Når et billede får den forkerte farve"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Parameteriserede forespørgsler er et vigtigt forsvar mod SQL injektion."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad deler almindelige softwarecontainere normalt med værtssystemet?",
+    "answers": [
+      "Alle brugeradgangskoder",
+      "Hele filsystemet uden isolation",
+      "Operativsystemkerne",
+      "En separat fysisk CPU"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Beholdere isolerer processer, men bruger normalt værtens kerne."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad gør en hypervisor?",
+    "answers": [
+      "Kopierer kun websider",
+      "Krypterer e- mail automatisk",
+      "Kontrollerer en enkelt USB-port",
+      "Opretter og administrerer virtuelle maskiner"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hypervisor distribuerer hardware ressourcer mellem virtuelle maskiner."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad beskriver Big O notation?",
+    "answers": [
+      "Hvordan ressourceforbruget vokser med inputstørrelsen",
+      "Farven på kildekoden",
+      "Præcis drifttid på alle maskiner",
+      "Antal fejl i et program"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Big O bruges til at analysere, blandt andet tid og hukommelse kompleksitet."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvorfor betragtes RAID alene ikke som en backup?",
+    "answers": [
+      "RAID kan aldrig gemme data",
+      "Det beskytter ikke mod alle typer af sletning, skader eller angreb",
+      "RAID virker kun på telefoner",
+      "RAID altid kopier til skyen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Redundans kan hjælpe i tilfælde af disk fiasko, men erstatter ikke separate sikkerhedskopier."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er hovedformålet med et CDN?",
+    "answers": [
+      "Gemmer adgangskoder i browseren",
+      "Udskiftning af alle DNS",
+      "Levering af indhold fra servere tættere på brugerne",
+      "Bygning af lokale kabler"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Et indhold levering netværk kan reducere belastning og forsinkelse."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad betyder latency i et netværk?",
+    "answers": [
+      "Maksimal datamængde pr. sekund",
+      "Antal brugere i alt",
+      "Størrelsen af harddisken",
+      "Tidsforsinkelse før data eller svar ankommer"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Lav latency er vigtig for interaktive tjenester."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad beskriver båndbredde i computernetværk?",
+    "answers": [
+      "Kapacitet til at overføre data pr. tidsenhed",
+      "Afstanden til skærmen",
+      "Antal adgangskoder",
+      "Processorens temperatur"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Båndbredde måles ofte i bits pr. sekund."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er 3-2-1 reglen for backup?",
+    "answers": [
+      "Tre adgangskoder på to konti",
+      "Tre eksemplarer på to medietyper, hvoraf den ene befinder sig på et andet sted",
+      "En kopi hvert tredje år",
+      "Tre cloud lagre uden en original"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Reglen mindsker risikoen for, at en begivenhed ødelægger alle kopierne."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er en zero-dag sårbarhed?",
+    "answers": [
+      "En fejl der altid er rettet samme dag",
+      "Et tomt kodeord",
+      "En sårbarhed uden fix tilgængelig, når den udnyttes eller gøres kendt",
+      "En planlagt opdatering"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Zerodagstrusler giver forsvarere lidt eller ingen tid."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er software sandboksning?",
+    "answers": [
+      "Sletning af programmet før start",
+      "Forhøjelse af alle privilegier",
+      "Kører uden styresystem",
+      "Kørekode i et begrænset og isoleret miljø"
+    ],
+    "correctAnswer": 3,
+    "explanation": "En sandkasse begrænser hvilken kode der kan komme ind."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad betyder end- to- end kryptering?",
+    "answers": [
+      "Kun slutpunkterne bør kunne læse indholdet i klar tekst",
+      "Alle routere opbevarer nøglen",
+      "Budskabet er offentligt",
+      "Data er kun krypteret på harddisken"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mellemliggende tjenester kan transportere data uden at kunne dekryptere indholdet."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad anvendes OAuth hovedsageligt til?",
+    "answers": [
+      "Komprimér lyd",
+      "Delegeret godkendelse",
+      "Styreprocessorventilatorer",
+      "Lokal filkryptering alene"
+    ],
+    "correctAnswer": 1,
+    "explanation": "OAuth tillader en tjeneste at få begrænset adgang uden at få brugerens adgangskode til den anden tjeneste."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad laver en compiler?",
+    "answers": [
+      "Gemmer kun billeder",
+      "Måler netværkskabel",
+      "Oversætter kildekode til en anden form før eller som led i udførelse",
+      "Opretter fysiske transistorer"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kompilering kan producere maskine kode, bytecode, eller en anden repræsentation."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Hvad er TLS 'hovedopgave på nettet?",
+    "answers": [
+      "For at finde GPS position",
+      "At komprimere al video",
+      "For at gemme websider permanent",
+      "For at beskytte fortrolighed og integritet af forbindelsen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "TLS bruges bl.a. af HTTPS til krypteret og godkendt kommunikation."
+  }
+]

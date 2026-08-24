@@ -1,0 +1,1562 @@
+[
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Norwegen?",
+        "answers":  [
+                        "Oslo",
+                        "Bergen",
+                        "Trondheim",
+                        "Stavanger"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Oslo ist Norwegens Hauptstadt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Schweden?",
+        "answers":  [
+                        "Stockholm",
+                        "Göteborg",
+                        "Malmö",
+                        "Uppsala"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Stockholm ist die Hauptstadt von Schweden."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Dänemark?",
+        "answers":  [
+                        "Odense",
+                        "Aarhus",
+                        "Kopenhagen",
+                        "Aalborg"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kopenhagen ist Dänemarks Hauptstadt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Finnland?",
+        "answers":  [
+                        "Helsinki",
+                        "Turku",
+                        "Tampere",
+                        "Oulu"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Helsinki ist die Hauptstadt Finnlands."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Island?",
+        "answers":  [
+                        "Akureyri",
+                        "Reykjavik",
+                        "Keflavik",
+                        "Selfoss"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Reykjavik ist die Hauptstadt von Island."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Welches Land ist das größte der Welt?",
+        "answers":  [
+                        "Kanada",
+                        "Russland",
+                        "USA",
+                        "China"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Russland ist das flächenmäßig größte Land der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Auf welchem Kontinent befindet sich Brasilien?",
+        "answers":  [
+                        "Europa",
+                        "Asien",
+                        "Südamerika",
+                        "Afrika"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brasilien liegt in Südamerika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Welches Land ist wie ein Stiefel geformt?",
+        "answers":  [
+                        "Spanien",
+                        "Italien",
+                        "Griechenland",
+                        "Portugal"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Italien ist berühmt dafür, wie ein Stiefel auszusehen."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Welcher Ozean liegt zwischen Europa und Nordamerika?",
+        "answers":  [
+                        "Pazifischer Ozean",
+                        "Atlantischer Ozean",
+                        "Indischer Ozean",
+                        "Arktischer Ozean"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Atlantik trennt Europa und Nordamerika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Frankreich?",
+        "answers":  [
+                        "Lyon",
+                        "Marseille",
+                        "Paris",
+                        "Nizza"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Paris ist die Hauptstadt Frankreichs."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Deutschland?",
+        "answers":  [
+                        "Berlin",
+                        "Hamburg",
+                        "München",
+                        "Frankfurt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Berlin ist die Hauptstadt Deutschlands."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Spanien?",
+        "answers":  [
+                        "Barcelona",
+                        "Madrid",
+                        "Valencia",
+                        "Sevilla"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Madrid ist die Hauptstadt von Spanien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Portugal?",
+        "answers":  [
+                        "Porto",
+                        "Lissabon",
+                        "Faro",
+                        "Braga"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lissabon ist die Hauptstadt Portugals."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Italien?",
+        "answers":  [
+                        "Mailand",
+                        "Neapel",
+                        "Rom",
+                        "Turin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Rom ist die Hauptstadt Italiens."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Großbritannien?",
+        "answers":  [
+                        "Manchester",
+                        "Liverpool",
+                        "London",
+                        "Birmingham"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "London ist die Hauptstadt von Großbritannien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welcher Fluss fließt durch Paris?",
+        "answers":  [
+                        "Rhein",
+                        "Die Seine",
+                        "Donau",
+                        "Die Themse"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Seine fließt durch Paris."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt der längste Fluss Europas?",
+        "answers":  [
+                        "Rhein",
+                        "Donau",
+                        "Wolga",
+                        "Po"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Wolga ist Europas längster Fluss."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Was ist die Hauptstadt von Australien?",
+        "answers":  [
+                        "Sydney",
+                        "Melbourne",
+                        "Canberra",
+                        "Perth"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Canberra ist die Hauptstadt von Australien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welches Land grenzt an die meisten anderen Länder?",
+        "answers":  [
+                        "Russland",
+                        "Brasilien",
+                        "China",
+                        "Indien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "China grenzt an 14 Länder."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt der höchste Berg der Welt?",
+        "answers":  [
+                        "K2",
+                        "Montbourne",
+                        "Mount Everest",
+                        "Kilimandscharo"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Der Mount Everest ist der höchste Berg der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "In welchem Land befinden sich die Pyramiden?",
+        "answers":  [
+                        "Sudan",
+                        "Ägypten",
+                        "Jordanien",
+                        "Libyen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die berühmtesten Pyramiden befinden sich in Ägypten."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Was ist die größte Insel der Welt?",
+        "answers":  [
+                        "Madagascar",
+                        "Grönland",
+                        "Borneo",
+                        "Neuguinea"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Grönland ist die größte Insel der Welt, die kein Kontinent ist."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Was ist die größte Wüste der Welt?",
+        "answers":  [
+                        "Sahara",
+                        "Gobi",
+                        "Antarktis",
+                        "Kalahari"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Antarktis ist die größte Wüste der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welcher Ozean liegt zwischen Afrika und Australien?",
+        "answers":  [
+                        "Atlantischer Ozean",
+                        "Indischer Ozean",
+                        "Pazifischer Ozean",
+                        "Arktischer Ozean"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Indische Ozean liegt zwischen Afrika, Asien und Australien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die Hauptstadt der Mongolei?",
+        "answers":  [
+                        "Astana",
+                        "Ulaanbaatar",
+                        "Taschkenien",
+                        "Baku"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ulaanbaatar ist die Hauptstadt der Mongolei."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die Hauptstadt von Kasachstan?",
+        "answers":  [
+                        "Astana",
+                        "Almatie",
+                        "Bischkek",
+                        "Taschkenien"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Astana ist die Hauptstadt von Kasachstan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land hat die am meisten registrierten Inseln der Welt?",
+        "answers":  [
+                        "Kanada",
+                        "Indonesien",
+                        "Schweden",
+                        "Philippinen"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Schweden hat über 260.000 registrierte Inseln."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt der tiefste See der Welt?",
+        "answers":  [
+                        "Tanganyikasee",
+                        "Baikalsee",
+                        "Lake Victoria",
+                        "Lake Superior"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Baikalsee ist der tiefste See der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land ist vollständig von Südafrika umgeben?",
+        "answers":  [
+                        "Botsuana",
+                        "Lesotho",
+                        "Namibia",
+                        "Eswatini"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lesotho ist eine Enklave, die vollständig von Südafrika umgeben ist."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt der höchste Wasserfall der Welt?",
+        "answers":  [
+                        "Niagarafälle",
+                        "Victoria Falls",
+                        "Angelfall",
+                        "Iguazú-Fälle"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Angel Falls in Venezuela ist der höchste Wasserfall der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "In welchem Teil der Welt befindet sich Ägypten?",
+        "answers":  [
+                        "Asien",
+                        "Afrika",
+                        "Europa",
+                        "Südamerika"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ägypten liegt in Afrika, obwohl die Sinai-Halbinsel in Asien liegt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "In welchem Teil der Welt befindet sich Argentinien?",
+        "answers":  [
+                        "Nordamerika",
+                        "Afrika",
+                        "Südamerika",
+                        "Asien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Argentinien liegt in Südamerika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Kanada?",
+        "answers":  [
+                        "Toronto",
+                        "Vancouver",
+                        "Ottawa",
+                        "Montreal"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ottawa ist die Hauptstadt von Kanada."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt der Vereinigten Staaten?",
+        "answers":  [
+                        "New York",
+                        "Washington D.C.",
+                        "Los Angeles",
+                        "Chicago"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Washington D.C. ist die Hauptstadt der USA."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Japan?",
+        "answers":  [
+                        "Kyoto",
+                        "Osaka",
+                        "Tokio",
+                        "Nagoya"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Tokio ist die Hauptstadt Japans."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von China?",
+        "answers":  [
+                        "Shanghai",
+                        "Hongkong",
+                        "Peking",
+                        "Guangzhou"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Peking ist die Hauptstadt Chinas."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welcher Berg trennt Frankreich und Spanien?",
+        "answers":  [
+                        "Die Alpen",
+                        "Die Pyrenäen",
+                        "Die Karpaten",
+                        "Die Apennine"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Pyrenäen bilden einen Großteil der Grenze zwischen Frankreich und Spanien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welcher Fluss fließt durch London?",
+        "answers":  [
+                        "Die Themse",
+                        "Die Seine",
+                        "Rhein",
+                        "Donau"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Themse fließt durch London."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Was ist Afrikas höchster Berg?",
+        "answers":  [
+                        "Atlas",
+                        "Kilimandscharo",
+                        "Mount Kenya",
+                        "Ruwenzori"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Kilimandscharo ist Afrikas höchster Berg."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Was ist der längste Fluss der Welt nach den meisten modernen Messungen?",
+        "answers":  [
+                        "Amazon",
+                        "Nil",
+                        "Jangtse",
+                        "Mississippi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jüngste Messungen zählen oft den Amazonas als den längsten Fluss der Welt, obwohl dies diskutiert wurde."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welches Land hat die größte Bevölkerung in Afrika?",
+        "answers":  [
+                        "Ägypten",
+                        "Nigeria",
+                        "Äthiopien",
+                        "Südafrika"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Nigeria hat die größte Bevölkerung Afrikas."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt das Meer zwischen Europa und Afrika?",
+        "answers":  [
+                        "Schwarzes Meer",
+                        "Mittelmeer",
+                        "Rotes Meer",
+                        "Arabisches Meer"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Das Mittelmeer liegt zwischen Europa und Afrika."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welches Land ist als \"Land der aufgehenden Sonne\" bekannt?",
+        "answers":  [
+                        "Thailand",
+                        "China",
+                        "Japan",
+                        "Südkorea"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Japan wird oft als \"Land der aufgehenden Sonne\" bezeichnet."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die Hauptstadt von Bhutan?",
+        "answers":  [
+                        "Thimphu",
+                        "Kathmandu",
+                        "Dhaka",
+                        "Colombe"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Thimphu ist die Hauptstadt von Bhutan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist das größte Korallenriff der Welt?",
+        "answers":  [
+                        "Belize Barrier Reef",
+                        "Great Barrier Reef Ubersetzungen",
+                        "Red Sea Riff",
+                        "Ningaloo-Riff"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Das Great Barrier Reef vor Australien ist das größte Korallenriff der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land hat den größten Regenwald der Welt?",
+        "answers":  [
+                        "Peru",
+                        "Brasilien",
+                        "Kolumbien",
+                        "Indonesien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der größte Teil des Amazonas-Regenwaldes liegt in Brasilien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist das Kapital von Madagascar?",
+        "answers":  [
+                        "Antananarivo",
+                        "Maputo",
+                        "Moronis",
+                        "Port Louis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Antananarivo ist die Hauptstadt von Madagascar."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land hat die größte Süßwasserreserve der Welt?",
+        "answers":  [
+                        "Kanada",
+                        "Russland",
+                        "Brasilien",
+                        "USA"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brasilien verfügt über die weltweit größten erneuerbaren Süßwasserressourcen."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher See liegt sowohl in Europa als auch in Asien?",
+        "answers":  [
+                        "Kaspisches Meer",
+                        "Baikalsee",
+                        "Aralsee",
+                        "Totes Meer"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Kaspische Meer gilt als der größte See der Welt und liegt zwischen Europa und Asien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt der südlichste aktive Vulkan der Welt?",
+        "answers":  [
+                        "Ätna",
+                        "Berg Erebus",
+                        "Krakatoa",
+                        "Fuji"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Erebus befindet sich in der Antarktis und ist der südlichste aktive Vulkan der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Griechenland?",
+        "answers":  [
+                        "Athen",
+                        "Thessaloniki",
+                        "Patras",
+                        "Heraklion"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Athen ist die Hauptstadt Griechenlands."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Irland?",
+        "answers":  [
+                        "Kork",
+                        "Galway",
+                        "Dublin",
+                        "Limerich"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Dublin ist die Hauptstadt Irlands."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt der Niederlande?",
+        "answers":  [
+                        "Rotterdam",
+                        "Amsterdam",
+                        "Den Haag",
+                        "Utrecht"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Amsterdam ist die Hauptstadt der Niederlande."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Belgien?",
+        "answers":  [
+                        "Antwerpen",
+                        "Brügge",
+                        "Brüssel",
+                        "Gent"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brüssel ist die Hauptstadt Belgiens."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Österreich?",
+        "answers":  [
+                        "Salzburg",
+                        "Wien",
+                        "Graz",
+                        "Linz"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Wien ist die Hauptstadt Österreichs."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Auf welchem Kontinent liegt Indien?",
+        "answers":  [
+                        "Europa",
+                        "Asien",
+                        "Afrika",
+                        "Ozeanien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Indien liegt in Asien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Welches Land ist berühmt für Pyramiden und die Sphinx?",
+        "answers":  [
+                        "Marokko",
+                        "Ägypten",
+                        "Jordanien",
+                        "Algerien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Pyramiden von Gizeh und die Sphinx befinden sich in Ägypten."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist der kleinste Kontinent der Welt?",
+        "answers":  [
+                        "Europa",
+                        "Antarktis",
+                        "Australien",
+                        "Südamerika"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Australien ist der kleinste Kontinent."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Wie heißt der größte Ozean der Welt?",
+        "answers":  [
+                        "Atlantischer Ozean",
+                        "Indischer Ozean",
+                        "Pazifischer Ozean",
+                        "Arktischer Ozean"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Der Pazifik ist der größte Ozean der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Welches Land liegt direkt südlich der USA?",
+        "answers":  [
+                        "Kanada",
+                        "Mexiko",
+                        "Guatemala",
+                        "Kuba"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mexiko grenzt im Süden an die Vereinigten Staaten."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt Norwegens längster Fjord?",
+        "answers":  [
+                        "Hardangerfjord",
+                        "Sognefjord",
+                        "Geirangerfjord",
+                        "Oslofjord"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Sognefjord ist Norwegens längster und tiefster Fjord."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "In welchem Landkreis liegt die Stadt Tromsø?",
+        "answers":  [
+                        "Nordland",
+                        "Finnmark",
+                        "Troms",
+                        "Trøndelag"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Tromsø liegt im Kreis Troms."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Was ist die größte Insel in Norwegen?",
+        "answers":  [
+                        "Hitra",
+                        "Senja",
+                        "Spitzbergen",
+                        "Kvaløya"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Spitzbergen ist Norwegens größte Insel."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt die Gebirgskette, die durch große Teile Norwegens und Schwedens verläuft?",
+        "answers":  [
+                        "Die Alpen",
+                        "Skandinavische Berge",
+                        "Die Pyrenäen",
+                        "Die Karpaten"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die skandinavischen Berge erstrecken sich über Norwegen und Schweden."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welcher Fluss fließt durch Rom?",
+        "answers":  [
+                        "Po",
+                        "Tiber",
+                        "Arno",
+                        "Adige"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tiber fließt durch Rom."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Was ist die größte Halbinsel der Welt?",
+        "answers":  [
+                        "Skandinavien",
+                        "Arabisch",
+                        "Kamtschatka",
+                        "Balkan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die arabische Halbinsel ist die größte der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welches Land hat die meisten Zeitzonen?",
+        "answers":  [
+                        "Russland",
+                        "USA",
+                        "Frankreich",
+                        "Australien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Frankreich hat die meisten Zeitzonen, wenn Überseegebiete berücksichtigt werden."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welches Land hat die meisten Einwohner der Welt?",
+        "answers":  [
+                        "China",
+                        "Indien",
+                        "USA",
+                        "Indonesien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Indien hat China als das bevölkerungsreichste Land der Welt übergeben."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welches Meer liegt zwischen Europa und Grönland?",
+        "answers":  [
+                        "Atlantischer Ozean",
+                        "Norwegische See",
+                        "Grönlandsee",
+                        "Barentssee"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die grönländische See liegt zwischen Grönland, Svalbard und Island."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Was ist der höchste Vulkan in Europa?",
+        "answers":  [
+                        "Ätna",
+                        "Vesuv",
+                        "Teide",
+                        "Stromboli"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ätna auf Sizilien ist Europas höchster aktiver Vulkan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die Hauptstadt von Kirgisistan?",
+        "answers":  [
+                        "Taschkenien",
+                        "Bischkek",
+                        "Duschanbe",
+                        "Astana"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bischkek ist die Hauptstadt von Kirgisistan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt die größte Salzwüste der Welt?",
+        "answers":  [
+                        "Salar de Uyuni",
+                        "Sahara",
+                        "Atacama",
+                        "Namib"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Salar de Uyuni in Bolivien ist die größte Salzwüste der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land hat die längste Küste der Welt?",
+        "answers":  [
+                        "Russland",
+                        "Australien",
+                        "Kanada",
+                        "Indonesien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kanada hat die längste Küste der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt das größte Binnendelta der Welt?",
+        "answers":  [
+                        "Okavango",
+                        "Nil",
+                        "Mekong",
+                        "Mississippi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Okavango Delta in Botswana ist das größte Binnendelta der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land hat sowohl Atlantik- als auch Pazifikküsten?",
+        "answers":  [
+                        "Brasilien",
+                        "Mexiko",
+                        "Kanada",
+                        "Kolumbien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kanada hat Küstenlinien am Atlantischen Ozean, dem Pazifischen Ozean und dem Arktischen Ozean."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt der Schweiz?",
+        "answers":  [
+                        "Zürich",
+                        "Genf",
+                        "Bern",
+                        "Basel"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bern ist die Hauptstadt der Schweiz."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Polen?",
+        "answers":  [
+                        "Kraków",
+                        "Warschau",
+                        "Danzig",
+                        "Posen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Warschau ist die Hauptstadt Polens."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt der Tschechischen Republik?",
+        "answers":  [
+                        "Prag",
+                        "Brno",
+                        "Ostrava",
+                        "Pilsen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Prag ist die Hauptstadt Tschechiens."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Ungarn?",
+        "answers":  [
+                        "Budapest",
+                        "Debrecen",
+                        "Szeged",
+                        "Pécs"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Budapest ist die Hauptstadt Ungarns."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt der Türkei?",
+        "answers":  [
+                        "Istanbul",
+                        "Ankara",
+                        "Izmir",
+                        "Antalya"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ankara ist die Hauptstadt der Türkei."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Südkorea?",
+        "answers":  [
+                        "Busan",
+                        "Incheon",
+                        "Seoul",
+                        "Daegu"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Seoul ist die Hauptstadt Südkoreas."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Neuseeland?",
+        "answers":  [
+                        "Auckland",
+                        "Christchurch",
+                        "Wellington",
+                        "Hamilton"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Wellington ist die Hauptstadt von Neuseeland."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Hauptstadt von Südafrika?",
+        "answers":  [
+                        "Kapstadt",
+                        "Pretoria",
+                        "Bloemfontein",
+                        "Pretoria, Kapstadt und Bloemfontein"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Südafrika hat drei Hauptstädte: Pretoria (administrativ), Kapstadt (legislativ) und Bloemfontein (gerichtlich)."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt Norwegens größter See?",
+        "answers":  [
+                        "Mjøsa",
+                        "Femunden",
+                        "Røssvatnet",
+                        "Tyrifjord"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mjøsa ist Norwegens größter See."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welche Stadt ist mit über einer Million Einwohnern die nördlichste der Welt?",
+        "answers":  [
+                        "Reykjavik",
+                        "Murmansk",
+                        "St. Petersburg",
+                        "Oslo"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "St. Petersburg ist die nördlichste Millionenstadt der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Was ist das größte Binnenmeer der Welt?",
+        "answers":  [
+                        "Kaspisches Meer",
+                        "Schwarzes Meer",
+                        "Mittelmeer",
+                        "Aralsee"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Kaspische Meer ist das größte Binnenmeer der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welcher Fluss fließt durch Budapest?",
+        "answers":  [
+                        "Wolga",
+                        "Donau",
+                        "Rhein",
+                        "oder"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Donau fließt durch Budapest."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Was ist das größte Archipel der Welt?",
+        "answers":  [
+                        "Indonesien",
+                        "Philippinen",
+                        "Japan",
+                        "Malediven"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Indonesien besteht aus über 17.000 Inseln."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt die größte Wüste Afrikas (ohne Polarwüsten)?",
+        "answers":  [
+                        "Kalahari",
+                        "Namib",
+                        "Sahara",
+                        "Atacama"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Sahara ist die größte heiße Wüste der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Welches Land hat die Stadt Dubrovnik?",
+        "answers":  [
+                        "Slowenien",
+                        "Kroatien",
+                        "Montenegro",
+                        "Albanien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Dubrovnik liegt in Kroatien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die Hauptstadt von Suriname?",
+        "answers":  [
+                        "Paramaribo",
+                        "Georgetown",
+                        "Cayenne",
+                        "Belmopan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Paramaribo ist die Hauptstadt von Suriname."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die Hauptstadt von Laos?",
+        "answers":  [
+                        "Luang Prabang",
+                        "Vientiane",
+                        "Phnom Penh",
+                        "Hanoi"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vientiane ist die Hauptstadt von Laos."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die Hauptstadt von Namibia?",
+        "answers":  [
+                        "Windhoek",
+                        "Gaboron",
+                        "Lusaka",
+                        "Maputo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Windhoek ist die Hauptstadt Namibias."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die größte Bucht der Welt?",
+        "answers":  [
+                        "Golf von Bengalen",
+                        "Hudson Bay",
+                        "Golf von Mexiko",
+                        "Persischer Golf"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Hudson Bay in Kanada ist die größte Bucht der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist der höchste aktive Vulkan der Welt?",
+        "answers":  [
+                        "Ätna",
+                        "Ojos del Salado",
+                        "Cotopaxi",
+                        "Mauna Loa"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ojos del Salado an der Grenze zwischen Chile und Argentinien ist der höchste aktive Vulkan der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land hat die meisten Nachbarn in Europa?",
+        "answers":  [
+                        "Deutschland",
+                        "Russland",
+                        "Frankreich",
+                        "Österreich"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Deutschland grenzt an neun Länder."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt der größte See in Afrika?",
+        "answers":  [
+                        "Tanganyikasee",
+                        "Lake Victoria",
+                        "Malawi-See",
+                        "Tschadsee"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Viktoriasee ist flächenmäßig der größte See Afrikas."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die Hauptstadt von Papua-Neuguinea?",
+        "answers":  [
+                        "Port Moresby",
+                        "Suva",
+                        "Apia",
+                        "Honiara"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Port Moresby ist die Hauptstadt von Papua-Neuguinea."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land hat den größten kontinuierlichen Regenwald der Welt?",
+        "answers":  [
+                        "Brasilien",
+                        "Kongo",
+                        "Indonesien",
+                        "Peru"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Der Amazonas-Regenwald ist der größte zusammenhängende Regenwald der Welt, und der größte Teil davon liegt in Brasilien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt die tiefste Seegrube der Welt?",
+        "answers":  [
+                        "Tongagraben",
+                        "Marianengraben",
+                        "Java Trench",
+                        "Peru-Chile-Graben"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Marianengraben ist der tiefste bekannte Teil der Weltmeere."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Was ist die Hauptstadt der Föderierten Staaten von Mikronesien?",
+        "answers":  [
+                        "Palikir",
+                        "Majuro",
+                        "Tarawa",
+                        "Ngerulmud"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Palikir ist die Hauptstadt der Föderierten Staaten von Mikronesien."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Ngerulmud ist die Hauptstadt welches Landes?",
+        "answers":  [
+                        "Palau",
+                        "Kiribati",
+                        "Tuvalu",
+                        "Nauru"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ngerulmud ist die Hauptstadt des Inselstaates Palau."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "In welchem Land liegt Gangkhar Puensum, der oft als höchster unbestiegener Berg der Welt bezeichnet wird?",
+        "answers":  [
+                        "Bhutan",
+                        "Nepal",
+                        "Indien",
+                        "Pakistan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Gangkhar Puensum liegt in Bhutan und gilt oft als höchster unbestiegener Berg der Welt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Zu welchem Land gehört die autonome Exklave Nachitschewan?",
+        "answers":  [
+                        "Aserbaidschan",
+                        "Armenien",
+                        "Georgien",
+                        "Türkei"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nachitschewan ist eine autonome Republik und Exklave Aserbaidschans."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Meerenge trennt Feuerland vom südamerikanischen Festland?",
+        "answers":  [
+                        "Magellanstraße",
+                        "Drake-Passage",
+                        "Beagle-Kanal",
+                        "Beringstraße"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Magellanstraße trennt Feuerland vom südamerikanischen Festland."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Zu welchem Land gehört die Exklave Cabinda?",
+        "answers":  [
+                        "Angola",
+                        "Republik Kongo",
+                        "DR Kongo",
+                        "Gabun"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Cabinda ist eine Exklave Angolas."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "In welchem Land liegt der Wakhan-Korridor?",
+        "answers":  [
+                        "Tadschikistan",
+                        "Pakistan",
+                        "Afghanistan",
+                        "Kirgisistan"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Der Wakhan-Korridor ist ein schmaler Landstreifen im Osten Afghanistans."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Zu welchem Land gehört die Exklave Oecusse-Ambeno?",
+        "answers":  [
+                        "Indonesien",
+                        "Timor-Leste",
+                        "Papua-Neuguinea",
+                        "Malaysia"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Oecusse-Ambeno ist eine Exklave von Timor-Leste."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Zu welchem Land gehören die Enklaven von Baarle-Hertog?",
+        "answers":  [
+                        "Niederlande",
+                        "Luxemburg",
+                        "Deutschland",
+                        "Belgien"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Baarle-Hertog besteht aus belgischen Enklaven, die von niederländischem Gebiet umgeben sind."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Meer wird hauptsächlich durch Meeresströmungen statt durch Land begrenzt?",
+        "answers":  [
+                        "Sargassosee",
+                        "Karibisches Meer",
+                        "Arabisches Meer",
+                        "Beringmeer"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Sargassosee im Nordatlantik wird durch Meeresströmungen begrenzt und besitzt keine gewöhnliche Landküste."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "In welchem Land liegt die autonome Region Gagausien?",
+        "answers":  [
+                        "Rumänien",
+                        "Bulgarien",
+                        "Ukraine",
+                        "Moldau"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Gagausien ist eine autonome territoriale Einheit innerhalb Moldaus."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Land verwaltet die Kerguelen-Inseln?",
+        "answers":  [
+                        "Australien",
+                        "Südafrika",
+                        "Frankreich",
+                        "Vereinigtes Königreich"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Kerguelen-Inseln gehören zu den Französischen Süd- und Antarktisgebieten und werden von Frankreich verwaltet."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Zu welchem Land gehört Rapa Nui, auch Osterinsel genannt?",
+        "answers":  [
+                        "Peru",
+                        "Ecuador",
+                        "Argentinien",
+                        "Chile"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Rapa Nui, die Osterinsel, ist chilenisches Gebiet im Pazifischen Ozean."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Zu welchem Land gehört der Sokotra-Archipel?",
+        "answers":  [
+                        "Oman",
+                        "Somalia",
+                        "Jemen",
+                        "Dschibuti"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Der Sokotra-Archipel gehört zum Jemen."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Hauptstadt liegt nahe dem Zusammenfluss des Weißen und des Blauen Nils?",
+        "answers":  [
+                        "Juba",
+                        "Kairo",
+                        "Khartum",
+                        "Kampala"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Der Weiße und der Blaue Nil treffen bei Khartum im Sudan zusammen."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Welche europäische Hauptstadt liegt am höchsten über dem Meeresspiegel?",
+        "answers":  [
+                        "Madrid",
+                        "Bern",
+                        "Andorra la Vella",
+                        "Sofia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Andorra la Vella liegt etwa 1.000 Meter über dem Meeresspiegel und ist die höchstgelegene Hauptstadt Europas."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Land besitzt Gebiete auf der Nord-, Süd-, Ost- und Westhalbkugel?",
+        "answers":  [
+                        "Indonesien",
+                        "Ecuador",
+                        "Malediven",
+                        "Kiribati"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Die Inseln Kiribatis liegen auf beiden Seiten des Äquators und des 180. Längengrads."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "In welchem Land liegt die autonome Republik Karakalpakstan?",
+        "answers":  [
+                        "Kasachstan",
+                        "Turkmenistan",
+                        "Kirgisistan",
+                        "Usbekistan"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Karakalpakstan ist eine autonome Republik innerhalb Usbekistans."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Zu welchem Land gehört die von Frankreich umgebene Exklave Llívia?",
+        "answers":  [
+                        "Andorra",
+                        "Portugal",
+                        "Italien",
+                        "Spanien"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Llívia ist eine spanische Exklave, die von französischem Gebiet umgeben ist."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Zu welchem Land gehören die autonomen und entmilitarisierten Ålandinseln?",
+        "answers":  [
+                        "Schweden",
+                        "Estland",
+                        "Norwegen",
+                        "Finnland"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Die Ålandinseln sind ein autonomer und entmilitarisierter Teil Finnlands."
+    }
+]

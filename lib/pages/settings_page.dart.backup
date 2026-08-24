@@ -1,0 +1,190 @@
+import 'package:flutter/material.dart';
+
+import '../services/profile_service.dart';
+import '../services/settings_service.dart';
+import '../services/theme_service.dart';
+
+class SettingsPage extends StatefulWidget {
+  const SettingsPage({super.key});
+
+  @override
+  State<SettingsPage> createState() => _SettingsPageState();
+}
+
+class _SettingsPageState extends State<SettingsPage> {
+  bool sound = true;
+  bool vibration = true;
+  bool darkMode = false;
+
+  final ProfileService profileService = ProfileService();
+  final SettingsService settingsService = SettingsService();
+
+  @override
+  void initState() {
+    super.initState();
+    loadSettings();
+  }
+
+  Future<void> loadSettings() async {
+    sound = await settingsService.getSound();
+    vibration = await settingsService.getVibration();
+    darkMode = await settingsService.getDarkMode();
+
+    if (mounted) {
+      setState(() {});
+    }
+  }
+
+  Future<void> resetProgress() async {
+    final confirm = await showDialog<bool>(
+      context: context,
+      builder: (context) {
+        return AlertDialog(
+          title: const Text("Nullstill fremgang"),
+          content: const Text(
+            "Er du sikker på at du vil slette all XP og statistikk?",
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(context, false),
+              child: const Text("Avbryt"),
+            ),
+            ElevatedButton(
+              onPressed: () => Navigator.pop(context, true),
+              child: const Text("Nullstill"),
+            ),
+          ],
+        );
+      },
+    );
+
+    if (confirm == true) {
+      await profileService.resetProfile();
+
+      if (!mounted) return;
+
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text("Profilen er nullstilt."),
+        ),
+      );
+    }
+  }
+
+  Widget sectionTitle(String text) {
+    return Padding(
+      padding: const EdgeInsets.only(top: 25, bottom: 10),
+      child: Text(
+        text,
+        style: const TextStyle(
+          fontSize: 22,
+          fontWeight: FontWeight.bold,
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Innstillinger"),
+        centerTitle: true,
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(20),
+        children: [
+          sectionTitle("🎮 Spill"),
+
+          Card(
+            child: Column(
+              children: [
+                SwitchListTile(
+                  value: sound,
+                  title: const Text("Lyd"),
+                  secondary: const Icon(Icons.volume_up),
+                  onChanged: (value) async {
+                    setState(() {
+                      sound = value;
+                    });
+
+                    await settingsService.setSound(value);
+                  },
+                ),
+                SwitchListTile(
+                  value: vibration,
+                  title: const Text("Vibrasjon"),
+                  secondary: const Icon(Icons.vibration),
+                  onChanged: (value) async {
+                    setState(() {
+                      vibration = value;
+                    });
+
+                    await settingsService.setVibration(value);
+                  },
+                ),
+              ],
+            ),
+          ),
+
+          sectionTitle("🎨 Utseende"),
+
+          Card(
+            child: SwitchListTile(
+              value: darkMode,
+              title: const Text("Mørk modus"),
+              secondary: const Icon(Icons.dark_mode),
+              onChanged: (value) async {
+                setState(() {
+                  darkMode = value;
+                });
+
+                await themeService.setDarkMode(value);
+              },
+            ),
+          ),
+
+          sectionTitle("👤 Profil"),
+
+          Card(
+            child: ListTile(
+              leading: const Icon(
+                Icons.delete_forever,
+                color: Colors.red,
+              ),
+              title: const Text("Nullstill fremgang"),
+              subtitle: const Text(
+                "Sletter XP, nivå og fullførte quizer.",
+              ),
+              onTap: resetProgress,
+            ),
+          ),
+
+          sectionTitle("ℹ️ Om Quizmix"),
+
+          const Card(
+            child: Column(
+              children: [
+                ListTile(
+                  leading: Icon(Icons.info),
+                  title: Text("Quizmix"),
+                  subtitle: Text("Versjon 1.0"),
+                ),
+                Divider(height: 1),
+                ListTile(
+                  leading: Icon(
+                    Icons.favorite,
+                    color: Colors.red,
+                  ),
+                  title: Text("Takk for at du bruker Quizmix!"),
+                ),
+              ],
+            ),
+          ),
+
+          const SizedBox(height: 30),
+        ],
+      ),
+    );
+  }
+}

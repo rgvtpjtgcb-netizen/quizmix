@@ -1,0 +1,292 @@
+import 'dart:convert';
+import 'dart:typed_data';
+
+import 'package:flutter/material.dart';
+
+import '../services/avatar_service.dart';
+import '../services/background_service.dart';
+import '../services/cosmetic_refresh_service.dart';
+import '../services/frame_service.dart';
+import '../services/profile_service.dart';
+
+class GlobalAppShell extends StatefulWidget {
+  final Widget child;
+  final VoidCallback onProfilePressed;
+
+  const GlobalAppShell({
+    super.key,
+    required this.child,
+    required this.onProfilePressed,
+  });
+
+  @override
+  State<GlobalAppShell> createState() => _GlobalAppShellState();
+}
+
+class _GlobalAppShellState extends State<GlobalAppShell> {
+  String selectedBackground = 'default';
+  String selectedFrame = 'default';
+  String selectedAvatar = '\u{1F600}';
+  Uint8List? profileImageBytes;
+
+  @override
+  void initState() {
+    super.initState();
+
+    CosmeticRefreshService.revision.addListener(_cosmeticsChanged);
+
+    _loadCosmetics();
+  }
+
+  @override
+  void dispose() {
+    CosmeticRefreshService.revision.removeListener(_cosmeticsChanged);
+
+    super.dispose();
+  }
+
+  void _cosmeticsChanged() {
+    _loadCosmetics();
+  }
+
+  Future<void> _loadCosmetics() async {
+    final background = await BackgroundService.getSelectedBackground();
+
+    final frame = await FrameService.getSelectedFrame();
+
+    final selectedId = await AvatarService.getSelectedAvatar();
+
+    final avatars = await AvatarService.getAvatars();
+
+    final imageBase64 = await ProfileService().getProfileImage();
+
+    String avatarEmoji = '\u{1F600}';
+
+    for (final avatar in avatars) {
+      if (avatar.id == selectedId) {
+        avatarEmoji = avatar.emoji;
+        break;
+      }
+    }
+
+    Uint8List? loadedImage;
+
+    if (imageBase64 != null && imageBase64.isNotEmpty) {
+      try {
+        loadedImage = base64Decode(imageBase64);
+      } catch (_) {
+        loadedImage = null;
+      }
+    }
+
+    if (!mounted) return;
+
+    setState(() {
+      selectedBackground = background;
+      selectedFrame = frame;
+      selectedAvatar = avatarEmoji;
+      profileImageBytes = loadedImage;
+    });
+  }
+
+  List<Color> _backgroundColors(BuildContext context) {
+    final base = Theme.of(context).scaffoldBackgroundColor;
+
+    Color mix(Color color, double amount) {
+      return Color.lerp(base, color, amount)!;
+    }
+
+    switch (selectedBackground) {
+      case 'space':
+        return [mix(Colors.indigo, 0.34), mix(Colors.deepPurple, 0.38)];
+
+      case 'ocean':
+        return [mix(Colors.cyan, 0.30), mix(Colors.blue, 0.38)];
+
+      case 'fire':
+        return [mix(Colors.orange, 0.30), mix(Colors.red, 0.32)];
+
+      case 'nature':
+        return [mix(Colors.lightGreen, 0.28), mix(Colors.teal, 0.30)];
+
+      case 'neon':
+        return [mix(Colors.purpleAccent, 0.30), mix(Colors.cyanAccent, 0.24)];
+
+      case 'dark':
+        return [mix(Colors.black, 0.55), mix(Colors.blueGrey, 0.42)];
+
+      default:
+        return [base, base];
+    }
+  }
+
+  IconData? _backgroundIcon() {
+    switch (selectedBackground) {
+      case 'space':
+        return Icons.auto_awesome;
+
+      case 'ocean':
+        return Icons.water;
+
+      case 'fire':
+        return Icons.local_fire_department;
+
+      case 'nature':
+        return Icons.park;
+
+      case 'neon':
+        return Icons.bolt;
+
+      case 'dark':
+        return Icons.dark_mode;
+
+      default:
+        return null;
+    }
+  }
+
+  LinearGradient? _frameGradient() {
+    switch (selectedFrame) {
+      case 'gold':
+        return const LinearGradient(colors: [Colors.amber, Colors.orange]);
+
+      case 'blue':
+        return const LinearGradient(
+          colors: [Colors.lightBlueAccent, Colors.blue],
+        );
+
+      case 'purple':
+        return const LinearGradient(
+          colors: [Colors.purpleAccent, Colors.deepPurple],
+        );
+
+      case 'flame':
+        return const LinearGradient(
+          colors: [Colors.yellow, Colors.orange, Colors.red],
+        );
+
+      case 'diamond':
+        return const LinearGradient(
+          colors: [Colors.cyanAccent, Colors.white, Colors.lightBlueAccent],
+        );
+
+      default:
+        return null;
+    }
+  }
+
+  Widget _buildBackground(BuildContext context) {
+    final icon = _backgroundIcon();
+
+    final brightness = Theme.of(context).brightness;
+
+    final motifColor = brightness == Brightness.dark
+        ? Colors.white.withAlpha(18)
+        : Colors.black.withAlpha(14);
+
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: _backgroundColors(context),
+            ),
+          ),
+        ),
+
+        if (icon != null)
+          Positioned(
+            right: -35,
+            bottom: 40,
+            child: IgnorePointer(
+              child: Icon(icon, size: 220, color: motifColor),
+            ),
+          ),
+
+        if (icon != null)
+          Positioned(
+            left: -30,
+            top: 100,
+            child: IgnorePointer(
+              child: Icon(icon, size: 130, color: motifColor),
+            ),
+          ),
+      ],
+    );
+  }
+
+  Widget _buildProfileBadge(BuildContext context) {
+    final gradient = _frameGradient();
+
+    return Tooltip(
+      message: 'Profil',
+      child: GestureDetector(
+        onTap: widget.onProfilePressed,
+        child: Container(
+          width: 52,
+          height: 52,
+          padding: const EdgeInsets.all(3),
+          decoration: BoxDecoration(
+            shape: BoxShape.circle,
+            gradient: gradient,
+            color: gradient == null
+                ? Theme.of(context).colorScheme.surfaceContainerHighest
+                : null,
+            border: gradient == null
+                ? Border.all(
+                    color: Theme.of(context).colorScheme.outline,
+                    width: 2,
+                  )
+                : null,
+            boxShadow: [
+              BoxShadow(
+                color: Colors.black.withAlpha(35),
+                blurRadius: 8,
+                offset: const Offset(0, 2),
+              ),
+            ],
+          ),
+          child: CircleAvatar(
+            backgroundColor: Theme.of(context).colorScheme.surface,
+            backgroundImage: profileImageBytes != null
+                ? MemoryImage(profileImageBytes!)
+                : null,
+            child: profileImageBytes == null
+                ? Text(selectedAvatar, style: const TextStyle(fontSize: 27))
+                : null,
+          ),
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Stack(
+      children: [
+        Positioned.fill(child: _buildBackground(context)),
+
+        Positioned.fill(
+          child: Theme(
+            data: Theme.of(
+              context,
+            ).copyWith(scaffoldBackgroundColor: Colors.transparent),
+            child: widget.child,
+          ),
+        ),
+
+        Positioned(
+          top: 0,
+          right: 0,
+          child: SafeArea(
+            minimum: const EdgeInsets.only(top: 8, right: 10),
+            child: _buildProfileBadge(context),
+          ),
+        ),
+      ],
+    );
+  }
+}

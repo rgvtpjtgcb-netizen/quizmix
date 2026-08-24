@@ -1,0 +1,1042 @@
+[
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What does CPU stand for?",
+        "answers":  [
+                        "Central Processing Unit",
+                        "Computer Personal Unit",
+                        "Central Power Utility",
+                        "Core Program User"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "CPU is the computer\u0027s central processing unit."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What is RAM mainly used for?",
+        "answers":  [
+                        "Permanent archiving for decades",
+                        "Temporary storage while programs are running",
+                        "Printing documents",
+                        "Cooling the processor"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "RAM holds data that the machine needs quick access to while it is working."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What is a web browser?",
+        "answers":  [
+                        "A type of printer",
+                        "A physical network cable",
+                        "A program to display web pages",
+                        "An antivirus on its own"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Chrome, Firefox and Edge are examples of browsers."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What is Wi-Fi used for?",
+        "answers":  [
+                        "Charging batteries without power",
+                        "Printing on paper",
+                        "Compressing files",
+                        "Wireless network connection"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Wi-Fi connects devices to local networks using radio waves."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Is a keyboard an input or output device?",
+        "answers":  [
+                        "Internal unit",
+                        "External unit",
+                        "Storage unit",
+                        "Cooling unit"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The keyboard sends the user\u0027s input to the computer."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What does cloud storage mean?",
+        "answers":  [
+                        "Data is stored in the air",
+                        "Data is stored on external servers accessible via the web",
+                        "Data can only be found on a USB stick",
+                        "Data is automatically printed"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Cloud storage makes files available via internet services."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What is a USB port often used for?",
+        "answers":  [
+                        "To measure temperature",
+                        "To receive radio broadcasts alone",
+                        "To connect and transfer data between devices",
+                        "To project film without equipment"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "USB is used for storage, accessories, data and power, among other things."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Which of these is an operating system for mobile phones?",
+        "answers":  [
+                        "HDMI",
+                        "JPEG",
+                        "Bluetooth",
+                        "Android"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Android is an operating system for smartphones and tablets."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Which two digits are used in the binary number system?",
+        "answers":  [
+                        "0 and 1",
+                        "1 and 2",
+                        "0 and 9",
+                        "2 and 10"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Digital systems represent basic data with the bit values 0 and 1."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Which character is usually found in an email address?",
+        "answers":  [
+                        "#",
+                        "@",
+                        "%",
+                        "\u0026"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Curly alpha usually separates the username from the domain."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What is a QR code?",
+        "answers":  [
+                        "An audio file",
+                        "A password without characters",
+                        "A two-dimensional code that can be scanned",
+                        "A type of screen"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "QR codes can contain links and other information."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What is a backup?",
+        "answers":  [
+                        "A deleted original file",
+                        "A computer virus",
+                        "A screen lock",
+                        "An extra copy of important data"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Backups make it possible to restore data after errors or losses."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What are the typical characteristics of a strong password?",
+        "answers":  [
+                        "It\u0027s long and unique",
+                        "It\u0027s always your name",
+                        "It\u0027s 123456",
+                        "It\u0027s used on all services"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Long, unique passwords are harder to guess and limit damage from leaks."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What is phishing?",
+        "answers":  [
+                        "A method to cool the PC",
+                        "Attempts to steal sensitive information",
+                        "A programming language",
+                        "A type of image format"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Phishing often pretends to be a credible sender."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What is Bluetooth often used for?",
+        "answers":  [
+                        "Long-distance TV via satellite",
+                        "Formatting hard drives",
+                        "Wireless communication at short distances",
+                        "Creating websites"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bluetooth connects headphones and accessories wirelessly, among other things."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What does a touch screen detect?",
+        "answers":  [
+                        "Sound only",
+                        "Room temperature only",
+                        "Paper format",
+                        "Touch and movements on the screen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Touch screens work both as a screen and as an internal device."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "Is a printer primarily an input or output device?",
+        "answers":  [
+                        "External device",
+                        "Internal device",
+                        "Processor",
+                        "Network protocol"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The printer provides physical printing from digital data."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What is an SSD used for?",
+        "answers":  [
+                        "To display images directly",
+                        "Permanent data storage",
+                        "To measure internet speed",
+                        "To control the mouse pointer"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "An SSD stores the operating system, programs and files without moving disks."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What does a router do in a home network?",
+        "answers":  [
+                        "Cools all devices",
+                        "Automatically creates passwords",
+                        "Directs traffic between devices and networks",
+                        "Brightens the screen"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The router sends data packets between the local network and other networks."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Lett",
+        "question":  "What does URL stand for?",
+        "answers":  [
+                        "Universal Router Link",
+                        "User Readable Language",
+                        "Unified Remote Login",
+                        "Uniform Resource Locator"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "A URL is the address of a resource on the web."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What does HTTP stand for?",
+        "answers":  [
+                        "Hypertext Transfer Protocol",
+                        "High Transfer Text Program",
+                        "Home Terminal Tracking Process",
+                        "Hyperlink Type Tool Protocol"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "HTTP is a protocol for transferring web resources."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is the main difference between HTTP and HTTPS?",
+        "answers":  [
+                        "HTTPS only works without internet",
+                        "HTTPS encrypts the connection",
+                        "HTTP is always faster",
+                        "HTTP does not support text"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "HTTPS uses TLS to protect the traffic between client and server."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is an IP address?",
+        "answers":  [
+                        "A graphics format",
+                        "A physical battery",
+                        "A network address of a device or interface",
+                        "A password store"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "IP addresses are used to identify and route traffic on IP networks."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What does DNS do?",
+        "answers":  [
+                        "Compresses images",
+                        "Encrypts the hard drive",
+                        "Controls the display light",
+                        "Translates domain names to IP addresses"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "DNS allows us to use names like example.com instead of numeric addresses."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What does open source mean?",
+        "answers":  [
+                        "The source code is available under a license that allows access and use",
+                        "The program is always free without conditions",
+                        "The program lacks security",
+                        "Anyone can change the server directly"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Open source code is regulated by licenses that grant specific rights."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What does two-factor authentication provide?",
+        "answers":  [
+                        "Two identical passwords",
+                        "An additional control step beyond the password",
+                        "Twice as fast internet",
+                        "Two usernames on the same account"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "An additional factor reduces the risk of stolen passwords."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is data compression?",
+        "answers":  [
+                        "Making the screen smaller",
+                        "Increasing the file size",
+                        "Reducing the amount of data needed",
+                        "Deleting the operating system"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Compression encodes data more space-savingly, with or without quality loss."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is an algorithm?",
+        "answers":  [
+                        "A physical data cable",
+                        "A type of screen",
+                        "A random password",
+                        "A precise procedure for solving a task"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Programs are based on algorithms that describe steps and decisions."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is a database?",
+        "answers":  [
+                        "A structured collection of data",
+                        "A type of processor",
+                        "A power supply",
+                        "An image editing filter"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Databases store and organize information so that it can be searched and updated."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "Why is cache, or cache, used?",
+        "answers":  [
+                        "To delete all data",
+                        "For faster access to frequently used data",
+                        "To disconnect from the network",
+                        "To make passwords shorter"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "A cache stores copies closer to the user or processor."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is the GPU specifically designed for?",
+        "answers":  [
+                        "Storing email",
+                        "Connecting keyboard",
+                        "Parallel processing of graphics and many calculations",
+                        "Encrypting paper"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "GPUs process many operations in parallel and are also used outside of graphics."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is a LAN?",
+        "answers":  [
+                        "A global satellite system",
+                        "A programming language",
+                        "A file type",
+                        "A local network"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "LAN stands for Local Area Network and covers a limited area."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What does a VPN connection typically do?",
+        "answers":  [
+                        "Creates an encrypted tunnel to another network point",
+                        "Always doubles internet speed",
+                        "Eliminates the need for passwords",
+                        "Repairs hardware"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "VPN protects traffic on the way to the VPN server and can provide access to a private network."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is HTML used for?",
+        "answers":  [
+                        "To style the appearance alone",
+                        "To structure content on web pages",
+                        "To control the router physically",
+                        "To compress videos"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "HTML describes elements such as headings, paragraphs and links."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is CSS mainly used for?",
+        "answers":  [
+                        "To save databases",
+                        "To send e-mail",
+                        "To control the appearance and layout of web pages",
+                        "To build processors"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "CSS describes, among other things, colors, distances and placement."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is JavaScript commonly used for on the web?",
+        "answers":  [
+                        "Only image compression",
+                        "Connecting physical cables",
+                        "Replacing all HTML",
+                        "Interactivity and program logic"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "JavaScript can react to the user and update web pages dynamically."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is an API?",
+        "answers":  [
+                        "A defined interface between programs",
+                        "An antivirus program",
+                        "A screen connector",
+                        "A pixel"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "An API describes how software can request data or functions from another component."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is Git used for?",
+        "answers":  [
+                        "Image processing",
+                        "Version control of files and source code",
+                        "Video streaming",
+                        "Temperature measurement"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Git records changes and supports collaboration between developers."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is a pixel?",
+        "answers":  [
+                        "An audio channel",
+                        "A network cable",
+                        "A single image element in a digital image or screen",
+                        "An encryption key"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Digital raster images and screens are made up of pixels."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Middels",
+        "question":  "What is the monitor\u0027s refresh rate measured in?",
+        "answers":  [
+                        "Byte",
+                        "Volt",
+                        "Decibel",
+                        "Hertz"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "A 60 hertz screen can refresh the image up to 60 times per second."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is a key feature of TCP?",
+        "answers":  [
+                        "Reliable and orderly delivery of a byte stream",
+                        "No connection establishment",
+                        "Always lowest latency",
+                        "Packets are never re-delivered"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "TCP uses, among other things, acknowledgments and retransmission for reliable transmission."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What characterizes UDP compared to TCP?",
+        "answers":  [
+                        "It always encrypts everything",
+                        "It is connectionless and does not guarantee delivery",
+                        "It can only be used locally",
+                        "It always requires a browser"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "UDP has low protocol overhead but no built-in delivery guarantee."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "How many bits does an IPv6 address have?",
+        "answers":  [
+                        "32",
+                        "64",
+                        "128",
+                        "256"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "IPv6 uses 128-bit addresses."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is a cryptographic hash function designed for?",
+        "answers":  [
+                        "To compress video without loss",
+                        "To make the network wireless",
+                        "To store private keys as clear text",
+                        "To create a fixed-length fingerprint that is difficult to reverse"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Hash functions are used, among other things, for integrity control and password storage with the right additions."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What does asymmetric cryptography use?",
+        "answers":  [
+                        "A key pair with public and private key",
+                        "Only one shared password without a key",
+                        "No math",
+                        "Two identical public keys"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "What is encrypted or signed with one key is checked with the other according to the rules of the algorithm."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is SQL injection?",
+        "answers":  [
+                        "When an SSD gets full",
+                        "When malicious input affects a database query",
+                        "When Wi-Fi loses signal",
+                        "When an image gets the wrong color"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Parameterized queries are an important defense against SQL injection."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What do common software containers normally share with the host system?",
+        "answers":  [
+                        "All user passwords",
+                        "Entire file system without isolation",
+                        "Operating system kernel",
+                        "A separate physical CPU"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Containers isolate processes but usually use the host\u0027s kernel."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What does a hypervisor do?",
+        "answers":  [
+                        "Only compiles web pages",
+                        "Automatically encrypts email",
+                        "Controls a single USB port",
+                        "Creates and manages virtual machines"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "The hypervisor distributes hardware resources between virtual machines."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What does Big O notation describe?",
+        "answers":  [
+                        "How resource usage grows with the input size",
+                        "The color of the source code",
+                        "Exact runtime on all machines",
+                        "Number of errors in a program"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Big O is used to analyze, among other things, time and memory complexity."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "Why is RAID alone not considered a backup?",
+        "answers":  [
+                        "RAID can never store data",
+                        "It does not protect against all types of deletion, damage or attack",
+                        "RAID only works on phones",
+                        "RAID always copies to the cloud"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Redundancy can help in case of disk failure, but does not replace separate backups."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the main purpose of a CDN?",
+        "answers":  [
+                        "Saving passwords in the browser",
+                        "Replacing all DNS",
+                        "Delivering content from servers closer to users",
+                        "Building local cables"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "A content delivery network can reduce load and delay."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What does latency mean in a network?",
+        "answers":  [
+                        "Maximum amount of data per second",
+                        "Total number of users",
+                        "The size of the hard drive",
+                        "The time delay before data or responses arrive"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Low latency is important for interactive services."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What describes bandwidth in computer networks?",
+        "answers":  [
+                        "The capacity to transfer data per unit of time",
+                        "The distance to the screen",
+                        "Number of passwords",
+                        "The temperature of the processor"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bandwidth is often measured in bits per second."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the 3-2-1 rule for backup?",
+        "answers":  [
+                        "Three passwords on two accounts",
+                        "Three copies, on two media types, one of which is in a different location",
+                        "One copy every three years",
+                        "Three cloud storages without an original"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The rule reduces the risk of one event destroying all the copies."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is a zero-day vulnerability?",
+        "answers":  [
+                        "A bug that is always fixed the same day",
+                        "A blank password",
+                        "A vulnerability with no fix available when it is exploited or made known",
+                        "A scheduled update"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Zero-day threats give defenders little or no lead time."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is software sandboxing?",
+        "answers":  [
+                        "Deleting the program before starting",
+                        "Elevating all privileges",
+                        "Running without an operating system",
+                        "Running code in a restricted and isolated environment"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "A sandbox limits what code can access."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What does end-to-end encryption mean?",
+        "answers":  [
+                        "Only the endpoints should be able to read the content in clear text",
+                        "All routers store the key",
+                        "The message is public",
+                        "Data is only encrypted on the hard disk"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Intermediate services can transport data without being able to decrypt the content."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is OAuth mainly used for?",
+        "answers":  [
+                        "Compressing audio",
+                        "Delegated authorization",
+                        "Controlling processor fans",
+                        "Local file encryption alone"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "OAuth allows one service to gain limited access without getting the user\u0027s password to the other service."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What does a compiler do?",
+        "answers":  [
+                        "Saves only images",
+                        "Measures the network cable",
+                        "Translates source code into another form before or as part of execution",
+                        "Creates physical transistors"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Compilation can produce machine code, bytecode, or some other representation."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the main task of TLS on the web?",
+        "answers":  [
+                        "To find GPS position",
+                        "To compress all video",
+                        "To store web pages permanently",
+                        "To protect confidentiality and integrity of the connection"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "TLS is used, among other things, by HTTPS for encrypted and authenticated communication."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What is the correct order of TCP\u0027s three-way handshake when establishing a connection?",
+        "answers":  [
+                        "ACK, SYN, SYN-ACK",
+                        "SYN, ACK, FIN",
+                        "SYN, SYN-ACK, ACK",
+                        "SYN-ACK, SYN, ACK"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "TCP normally establishes a connection using SYN, followed by SYN-ACK and then ACK."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Which port is normally used by DNS for standard queries?",
+        "answers":  [
+                        "25",
+                        "53",
+                        "80",
+                        "443"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "DNS normally uses port 53, with UDP and in some cases TCP."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Which mathematical problem is the security of classical RSA particularly associated with?",
+        "answers":  [
+                        "Finding primes by trial division",
+                        "The elliptic-curve discrete logarithm problem",
+                        "Sorting large data sets",
+                        "Factoring large integers"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "RSA relies on the computational difficulty of factoring the product of two large prime numbers."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What is the main difference between symmetric and asymmetric encryption?",
+        "answers":  [
+                        "Symmetric encryption uses the same secret key for encryption and decryption, while asymmetric encryption uses a key pair",
+                        "Symmetric encryption always uses two public keys",
+                        "Asymmetric encryption cannot be used on computers",
+                        "There is no difference"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Asymmetric cryptography normally uses a public key and a private key."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What is the time complexity of binary search in a sorted list?",
+        "answers":  [
+                        "O(n²)",
+                        "O(n)",
+                        "O(log n)",
+                        "O(2^n)"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Binary search halves the search space at each step and therefore runs in O(log n) time."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What does the A in the database properties ACID stand for?",
+        "answers":  [
+                        "Availability",
+                        "Atomicity",
+                        "Authentication",
+                        "Aggregation"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Atomicity means a transaction is treated as a single unit: either all of it succeeds or none of it does."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What is the main principle of RAID 1?",
+        "answers":  [
+                        "Striping without redundancy",
+                        "Parity across at least three drives",
+                        "File compression",
+                        "Data mirroring"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "RAID 1 stores identical copies of data on multiple drives."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "How many bits are in an IPv6 address?",
+        "answers":  [
+                        "32",
+                        "64",
+                        "128",
+                        "256"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "IPv6 addresses are 128 bits long."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "At which layer of the OSI model does IP routing primarily operate?",
+        "answers":  [
+                        "Network layer, layer 3",
+                        "Transport layer, layer 4",
+                        "Data link layer, layer 2",
+                        "Application layer, layer 7"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "IP and routing primarily operate at the network layer, layer 3."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Which CPU cache level is typically closest to each processor core?",
+        "answers":  [
+                        "L3",
+                        "L1",
+                        "RAM",
+                        "SSD cache"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "L1 cache is typically the smallest and fastest cache closest to the processor core."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What does the Unix permission 755 normally mean for owner, group and others?",
+        "answers":  [
+                        "Everyone can only read",
+                        "The owner can only write",
+                        "Everyone has full access",
+                        "Owner has rwx, group and others have r-x"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "7 corresponds to rwx, while 5 corresponds to r-x."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Which HTTP status code normally means a permanent redirect?",
+        "answers":  [
+                        "301",
+                        "200",
+                        "404",
+                        "503"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "HTTP 301 means Moved Permanently."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "How long is the hash value produced by SHA-256?",
+        "answers":  [
+                        "64 bits",
+                        "128 bits",
+                        "256 bits",
+                        "512 bytes"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "SHA-256 produces a 256-bit hash value."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What is the value range of an 8-bit signed integer using two\u0027s complement?",
+        "answers":  [
+                        "−127 to 127",
+                        "−128 to 127",
+                        "0 to 255",
+                        "−256 to 255"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "An 8-bit signed two\u0027s-complement integer ranges from −128 to 127."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What does a Git object of type blob store?",
+        "answers":  [
+                        "An entire commit history",
+                        "The name of a GitHub user",
+                        "Only the directory structure",
+                        "The contents of a file"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Git blobs store file contents, while tree objects describe directories and file names."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What is a page fault in a virtual-memory system?",
+        "answers":  [
+                        "The processor references a memory page that is not currently available in physical RAM as expected",
+                        "The hard drive loses power",
+                        "A network packet is lost",
+                        "A CPU core is permanently damaged"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The operating system must then handle the fault, for example by loading the page into RAM."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What does the CAP theorem say about a distributed system when a network partition occurs?",
+        "answers":  [
+                        "The system can always guarantee every property simultaneously",
+                        "The system must shut down permanently",
+                        "It must trade off consistency against availability while the partition persists",
+                        "The database must use SQL"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "During a network partition, a distributed system cannot simultaneously guarantee both full consistency and full availability."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What block size does AES use regardless of key length?",
+        "answers":  [
+                        "64 bits",
+                        "128 bits",
+                        "192 bits",
+                        "256 bits"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "AES always uses 128-bit blocks, while its key can be 128, 192 or 256 bits."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "Which data structure is commonly used for database indexes because it works efficiently with large data sets on storage devices?",
+        "answers":  [
+                        "A simple stack",
+                        "A random linked list",
+                        "A plain queue",
+                        "A B-tree or B+ tree"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "B-trees and B+ trees reduce expensive storage accesses and are widely used for database indexes."
+    },
+    {
+        "category":  "Teknologi",
+        "difficulty":  "Ekspert",
+        "question":  "What is a central function of a digital TLS certificate on an HTTPS server?",
+        "answers":  [
+                        "To bind the server\u0027s identity to a public key through a digitally signed certificate chain",
+                        "To completely hide the server\u0027s IP address",
+                        "To make all passwords impossible to steal",
+                        "To compress the website"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "A TLS certificate is used, among other things, to authenticate the server\u0027s identity and provide its public key."
+    }
+]

@@ -1,0 +1,1575 @@
+[
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Welches Land gewann 2022 die Fußballweltmeisterschaft der Männer?",
+        "answers":  [
+                        "Frankreich",
+                        "Argentinien",
+                        "Brasilien",
+                        "Kroatien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Argentinien gewann die Weltmeisterschaft in Katar, nachdem es Frankreich mit Strafen geschlagen hatte."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Wie viele Spieler sind in einer Fußballmannschaft gleichzeitig auf dem Spielfeld?",
+        "answers":  [
+                        "9",
+                        "10",
+                        "11",
+                        "12"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Eine Fußballmannschaft hat 11 Spieler auf dem Spielfeld."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Welcher Sport ist mit Wimbledon verbunden?",
+        "answers":  [
+                        "Golf",
+                        "Tennis",
+                        "Cricket",
+                        "Badminton"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Wimbledon ist das älteste und renommierteste Tennisturnier der Welt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "In welcher Sportart wird ein Puck eingesetzt?",
+        "answers":  [
+                        "Handball",
+                        "Eishockey",
+                        "Basketball",
+                        "Volleyball"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Im Eishockey wird ein Puck verwendet."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Welche Farbe hat das Leader\u0027s Trikot bei der Tour de France?",
+        "answers":  [
+                        "Grün",
+                        "Gelb",
+                        "rot",
+                        "Weiß"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Das gelbe Trikot wird vom Führer insgesamt getragen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Wo werden die Olympischen Winterspiele 2026 stattfinden?",
+        "answers":  [
+                        "Oslo",
+                        "Milano–Cortina",
+                        "Vancouver",
+                        "Salt Lake City"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Olympischen Winterspiele 2026 finden in Mailand und Cortina d\u0027Ampezzo statt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Welche Sportart spielt Viktor Hovland?",
+        "answers":  [
+                        "Tennis",
+                        "Golf",
+                        "Leichtathletik",
+                        "Handball"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Viktor Hovland ist einer der besten Golfer der Welt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Wie viele Löcher werden normalerweise in einer Runde Golf gespielt?",
+        "answers":  [
+                        "9",
+                        "12",
+                        "18",
+                        "24"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Eine Standardrunde Golf besteht aus 18 Löchern."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Wie heißt die berühmteste Autorennklasse der Welt?",
+        "answers":  [
+                        "IndyCar",
+                        "NASCAR",
+                        "Formel 1",
+                        "Rallycross"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Formel 1 gilt als höchste Klasse im internationalen Rennsport."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Wie viele Punkte ist ein Ziel im Handball wert?",
+        "answers":  [
+                        "1",
+                        "2",
+                        "3",
+                        "6"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ein Ziel im Handball gibt einen Punkt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Welches Land hat die meisten WC-Titel im Männerfußball gewonnen?",
+        "answers":  [
+                        "Deutschland",
+                        "Italien",
+                        "Argentinien",
+                        "Brasilien"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Brasilien hat die Weltmeisterschaft fünfmal gewonnen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie viele Runden besteht ein professionelles Boxspiel um einen WM-Titel normalerweise?",
+        "answers":  [
+                        "8",
+                        "10",
+                        "12",
+                        "15"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Moderne WM-Spiele dauern maximal 12 Runden."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie heißen die vier Grand-Slam-Turniere des Tennisplatzes?",
+        "answers":  [
+                        "Australian Open, Roland-Garros, Wimbledon und US Open",
+                        "Miami Open, Wimbledon, US Open und ATP Finals",
+                        "Roland-Garros, Monte-Carlo, Wimbledon und US Open",
+                        "Australian Open, Indian Wells, Wimbledon und US Open"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dies sind die vier Grand-Slam-Turniere."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Welches Land hat Basketball erfunden?",
+        "answers":  [
+                        "USA",
+                        "Kanada",
+                        "England",
+                        "Australien"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Basketball wurde in den USA von James Naismith entwickelt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Was ist die höchste Punktzahl, die mit einem Wurf in Darts erreicht werden kann?",
+        "answers":  [
+                        "100",
+                        "140",
+                        "180",
+                        "200"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Drei Triple-20 geben 180 Punkte."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie viele Spieler sind gleichzeitig auf dem Platz in einer Basketballmannschaft?",
+        "answers":  [
+                        "5",
+                        "6",
+                        "7",
+                        "8"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jedes Team hat fünf Spieler auf dem Platz."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt die Trophäe, die in den NHL-Playoffs gewonnen wurde?",
+        "answers":  [
+                        "Stanley Cup",
+                        "Weltmeisterschaft",
+                        "Presidents Trophy",
+                        "Memorial Cup"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Der Stanley Cup ist die Trophäe für den NHL Champion."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wo findet die Indianapolis 500 statt?",
+        "answers":  [
+                        "Daytona",
+                        "Austin",
+                        "Indianapolis",
+                        "Las Vegas"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Das Rennen findet am Indianapolis Motor Speedway statt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Welche Norwegerin hat das olympischste Gold im Langlaufen gewonnen?",
+        "answers":  [
+                        "Marit Bjørgen",
+                        "Therese Johaug",
+                        "Bente Skari",
+                        "Astrid Uhrenholdt Jacobsen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Marit Bjørgen hat die meisten olympischen Goldmedaillen im Langlauf."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie viele Perioden wird ein Eishockeyspiel gespielt?",
+        "answers":  [
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein gewöhnliches Eishockeyspiel besteht aus drei Perioden."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer gewann 1930 die erste Fußballweltmeisterschaft?",
+        "answers":  [
+                        "Brasilien",
+                        "Argentinien",
+                        "Uruguay",
+                        "Italien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Uruguay gewann die erste Weltmeisterschaft auf heimischem Boden."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt das Golfturnier, das jedes Jahr im Augusta National stattfindet?",
+        "answers":  [
+                        "US Open",
+                        "Die Open",
+                        "Die Kapitäne",
+                        "PGA Meisterschaft"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Das Masters wird jedes Jahr bei Augusta National gespielt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Formel-1-Fahrer hat die meisten WC-Titel gewonnen (gemeinsamer Rekord)?",
+        "answers":  [
+                        "Ayrton Senna",
+                        "Lewis Hamilton",
+                        "Sebastian Vettel",
+                        "Alain Prost"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lewis Hamilton teilt sich den Rekord von sieben Weltmeistertiteln mit Michael Schumacher."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "In welcher Stadt fanden 1896 die ersten modernen Olympischen Spiele statt?",
+        "answers":  [
+                        "Paris",
+                        "Athen",
+                        "London",
+                        "Rom"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die ersten modernen Olympischen Spiele fanden in Athen statt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißen alle vier Grand-Slam-Titel, die im selben Kalenderjahr gewonnen wurden?",
+        "answers":  [
+                        "Golden Slam",
+                        "Super Slam",
+                        "Kalender Grand Slam",
+                        "Masters Slam"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Der Gewinn aller vier Grand-Slam-Turniere im selben Kalenderjahr wird als Calendar Grand Slam bezeichnet."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Für welche Sportart ist Johannes Thingnes Bø bekannt?",
+        "answers":  [
+                        "Skilanglauf",
+                        "Biathlon",
+                        "Alpinski",
+                        "Skispringen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Johannes Thingnes Bø ist einer der besten Biathleten der Geschichte."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Aus wie vielen Runden besteht ein Formel-1-Rennen normalerweise?",
+        "answers":  [
+                        "Es variiert von Track zu Track",
+                        "50",
+                        "60",
+                        "70"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Anzahl der Runden variiert, so dass die Renndistanz etwa 305 km beträgt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Wie heißt die Trophäe, die dem Gewinner der Fußballweltmeisterschaft verliehen wurde?",
+        "answers":  [
+                        "Champions Cup",
+                        "FIFA World Cup Trophy",
+                        "Henri Delaunay Trophy",
+                        "Ballon d\u0027Or"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der WM-Sieger erhält die FIFA-WM-Trophäe."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Wie viele Sätze müssen normalerweise in einem Grand-Slam-Tennisspiel der Männer gewonnen werden?",
+        "answers":  [
+                        "2",
+                        "3",
+                        "4",
+                        "5"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Spiele der Männer im Grand Slam werden am besten in fünf Sätzen gespielt, also zuerst bis drei."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Welche Sportart spielt Karsten Warholm?",
+        "answers":  [
+                        "Leichtathletik",
+                        "Rudern",
+                        "Radfahren",
+                        "Schwimmen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Karsten Warholm fährt auf den 400 Meter hohen Hürden."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie viele Spieler sind gleichzeitig auf dem Platz in einer Volleyballmannschaft?",
+        "answers":  [
+                        "5",
+                        "6",
+                        "7",
+                        "8"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jedes Volleyballteam hat sechs Spieler auf dem Platz."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt die höchste Liga im englischen Fußball?",
+        "answers":  [
+                        "Meisterschaft",
+                        "Premier League",
+                        "Liga 1",
+                        "FA League"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Premier League ist das oberste Niveau des englischen Fußballs."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Aus wie vielen Löchern besteht ein professionelles Golfturnier normalerweise?",
+        "answers":  [
+                        "36",
+                        "54",
+                        "72",
+                        "90"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Vier Runden von 18 Löchern ergeben insgesamt 72 Löcher."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Welcher norwegische Athlet hat bei den Olympischen Spielen in Tokio einen Weltrekord in den 400-Meter-Hürden aufgestellt?",
+        "answers":  [
+                        "Jakob Ingebrigtsen",
+                        "Karsten Warholm",
+                        "Filip Ingebrigtsen",
+                        "Pål Haugen Lillefosse"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Karsten Warholm stellte mit 45,94 Sekunden den Weltrekord auf."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt das größte Fahrradrennen der Welt?",
+        "answers":  [
+                        "Giro d\u0027Italia",
+                        "Tour de France",
+                        "Vuelta a España",
+                        "Paris–Roubaix"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Tour de France ist das renommierteste Radrennen der Welt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie viele Meter ist ein Marathon?",
+        "answers":  [
+                        "40 km",
+                        "41 km",
+                        "42,195 km",
+                        "43 km"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ein Marathon dauert genau 42,195 Kilometer."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Welche Nation hat die meisten olympischen Goldmedaillen insgesamt gewonnen?",
+        "answers":  [
+                        "Sowjetunion",
+                        "Vereinigte Staaten",
+                        "China",
+                        "Großbritannien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Vereinigten Staaten haben die meisten olympischen Goldmedaillen aller Zeiten gewonnen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt das prestigeträchtigste Turnier im europäischen Klubfußball?",
+        "answers":  [
+                        "Europa League",
+                        "Champions League",
+                        "Konferenzliga",
+                        "Super Cup"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die UEFA Champions League ist das größte Klubturnier Europas."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Welche Sportart verwendet den Begriff \"birdie\"?",
+        "answers":  [
+                        "Baseball",
+                        "Golf",
+                        "Cricket",
+                        "Tennis"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein Birdie bedeutet einen Schlag unter Par auf einem Loch."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Was ist die maximale Punktzahl im Eiskunstlauf nicht festgelegt?",
+        "answers":  [
+                        "6.0",
+                        "10.0",
+                        "100",
+                        "Keine feste maximale Punktzahl"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Das moderne ISU-Scoring-System hat keine feste obere Punktzahlgrenze."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Golfer hat die meisten Majors der Männer gewonnen?",
+        "answers":  [
+                        "Tigerwälder",
+                        "Jack Nicklaus",
+                        "Arnold Palmer",
+                        "Gary Player"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jack Nicklaus gewann 18 große Turniere."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Formel-1-Strecke ist Gastgeber des Grand Prix von Monaco?",
+        "answers":  [
+                        "von Paul Ricard",
+                        "Circuit de Monaco",
+                        "Monza",
+                        "Spa-Francorchamps"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Grand Prix von Monaco findet auf dem Circuit de Monaco statt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Frau hat die meisten Grand-Slam-Titel im Tennis der offenen Ära?",
+        "answers":  [
+                        "Serena Williams",
+                        "Steffi Graf",
+                        "Martina Navrátilová",
+                        "Chris Evert"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Serena Williams gewann 23 Grand Slam Einzeltitel in der Open Era."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer gewann 1903 die erste Ausgabe der Tour de France?",
+        "answers":  [
+                        "Maurice Garin",
+                        "Eddy Merckx",
+                        "Jacques Anquetil",
+                        "Fausto Coppi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Maurice Garin gewann die erste Tour de France."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Athlet hat die meisten olympischen Goldmedaillen aller Zeiten gewonnen?",
+        "answers":  [
+                        "Usain Bolt",
+                        "Michael Phelps",
+                        "Carl Lewis",
+                        "Larisa Latynina"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Michael Phelps hat 23 olympische Goldmedaillen gewonnen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt das älteste Tennisturnier der Welt?",
+        "answers":  [
+                        "US Open",
+                        "Roland-Garros",
+                        "Australische Open",
+                        "Wimbledon"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Wimbledon wurde erstmals 1877 abgehalten."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land gewann die erste offizielle Eishockey-Weltmeisterschaft?",
+        "answers":  [
+                        "Kanada",
+                        "Schweden",
+                        "Tschechoslowakei",
+                        "Großbritannien"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kanada dominierte die ersten Eishockey-Weltmeisterschaften."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist der 100-m-Weltrekord der Männer (Stand 2026)?",
+        "answers":  [
+                        "9.63",
+                        "9.69",
+                        "9.58",
+                        "9.72"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Usain Bolt stellte 2009 den Weltrekord von 9,58 Sekunden auf."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer hat 2023 den Ballon d\u0027Or gewonnen?",
+        "answers":  [
+                        "Erling Haaland",
+                        "Kylian Mbappé",
+                        "Lionel Messi",
+                        "Kevin De Bruyne"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Lionel Messi gewann 2023 den Ballon d\u0027Or."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher norwegische Klub hat die meisten Meisterschaften im Männerfußball gewonnen?",
+        "answers":  [
+                        "Rosenborg",
+                        "Wikinger",
+                        "Form",
+                        "Brannt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Rosenborg ist der siegreichste Club der Eliteserien."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Welche Sportart spielt Casper Ruud?",
+        "answers":  [
+                        "Golf",
+                        "Tennis",
+                        "Squash",
+                        "Badminton"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Casper Ruud ist einer der besten Tennisspieler Norwegens aller Zeiten."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Wie heißt die Spitzenliga im norwegischen Fußball für Männer?",
+        "answers":  [
+                        "OBOS-Liga",
+                        "Eliteserie",
+                        "Liga PostNord",
+                        "1. Abteilung"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Eliteserien ist das höchste Niveau im norwegischen Männerfußball."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Welche Sportart nutzt einen Club und einen Shuttlecock?",
+        "answers":  [
+                        "Tennis",
+                        "Badminton",
+                        "Squash",
+                        "Tischtennis"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Badminton wird mit einem Schläger und Shuttlecock gespielt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Was ist eine perfekte Punktzahl im Bowling genannt?",
+        "answers":  [
+                        "200",
+                        "250",
+                        "300",
+                        "350"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Eine perfekte Streifen im Bowling ist 300 Punkte."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Welche Sportart ist mit der Tour de Ski verbunden?",
+        "answers":  [
+                        "Biathlon",
+                        "Länderübergreifend",
+                        "Alpen",
+                        "kombiniert"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Tour de Ski ist ein renommierter Wettbewerb im Langlauf."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie viele Spieler sind in einem Rugby-Union-Team gleichzeitig auf dem Spielfeld?",
+        "answers":  [
+                        "13",
+                        "14",
+                        "15",
+                        "16"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ein Rugby-Union-Team hat 15 Spieler auf dem Feld."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt die höchste Liga im amerikanischen Baseball?",
+        "answers":  [
+                        "NFL",
+                        "NBA",
+                        "MLB",
+                        "NHL"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Major League Baseball (MLB) ist die oberste Liga."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "In welcher Sportart ist Magnus Carlsen Weltmeister?",
+        "answers":  [
+                        "Brücke",
+                        "Poker",
+                        "Schach",
+                        "Go"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Magnus Carlsen ist Schachweltmeister."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wo findet das 24-Stunden-Rennen von Le Mans statt?",
+        "answers":  [
+                        "Italien",
+                        "Spanien",
+                        "Frankreich",
+                        "Deutschland"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Das Rennen findet jedes Jahr in Le Mans in Frankreich statt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Welche Schwimmstrecke ist die längste im olympischen Pool?",
+        "answers":  [
+                        "400 Meter",
+                        "800 Meter",
+                        "1500 Meter",
+                        "3000 Meter"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "1500 Meter Freestyle ist die längste individuelle Pool-Übung."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Was heißt ein Hole-in-One im Golf?",
+        "answers":  [
+                        "Albatrosse",
+                        "Adler",
+                        "Der Ball geht direkt ins Loch vom Tee",
+                        "Birdie"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ein Hole-in-One bedeutet, dass der Ball direkt vom Tee in das Loch geht."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie viele Punkte hat ein regelmäßiger Schuss innerhalb der Drei-Punkte-Linie im Basketball-Score?",
+        "answers":  [
+                        "1",
+                        "2",
+                        "3",
+                        "4"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein normaler Schuss gibt zwei Punkte."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt das größte Turnier in Rugby Union für Nationalmannschaften?",
+        "answers":  [
+                        "Rugby-Weltmeisterschaft",
+                        "Sechs Nationen",
+                        "Champions Cup",
+                        "Commonwealth Cup"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Rugby-Weltmeisterschaft findet alle vier Jahre statt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wer hält den Rekord für die meisten Tore im Fußball der Männer-Nationalmannschaft (offizielle Spiele)?",
+        "answers":  [
+                        "Lionel Messi",
+                        "Cristiano Ronaldo",
+                        "Ali Daei",
+                        "Pelé"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Cristiano Ronaldo hält den Rekord für die meisten Tore der Nationalmannschaft."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Was ist die Standardhöhe eines Basketballziels?",
+        "answers":  [
+                        "2,75 Meter",
+                        "3,05 Meter",
+                        "3,25 Meter",
+                        "3,50 Meter"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Korb befindet sich 3,05 Meter über dem Boden."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer gewann 1960 die erste offizielle Fußball-Europameisterschaft?",
+        "answers":  [
+                        "Sowjetunion",
+                        "Spanien",
+                        "Italien",
+                        "Westdeutschland"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Sowjetunion gewann 1960 die erste Europameisterschaft."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt das älteste große Golfturnier?",
+        "answers":  [
+                        "US Open",
+                        "Die Open Championship",
+                        "Die Kapitäne",
+                        "PGA Meisterschaft"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Open Championship wurde erstmals 1860 ausgetragen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Nation gewann die erste Rugby-Union-Weltmeisterschaft?",
+        "answers":  [
+                        "Neuseeland",
+                        "Australien",
+                        "Südafrika",
+                        "England"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Neuseeland gewann 1987 die erste Rugby-Weltmeisterschaft."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt die Formel-1-Strecke in Belgien, die für Eau Rouge bekannt ist?",
+        "answers":  [
+                        "Zandvoort",
+                        "Spa-Francorchamps",
+                        "Monza",
+                        "Silberstahl"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Spa-Francorchamps ist berühmt für Eau Rouge/Raidillon."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer war der erste Mann, der 100 Meter unter 10 Sekunden mit elektronischem Timing lief?",
+        "answers":  [
+                        "Carl Lewis",
+                        "Jim Hines",
+                        "Usain Bolt",
+                        "Donovan Bailey"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jim Hines lief 1968 9,95 Sekunden."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land hat das meiste WC-Gold im Männereishockey gewonnen?",
+        "answers":  [
+                        "Kanada",
+                        "Schweden",
+                        "Russland/Sowjetunion",
+                        "Tschechische Republik"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Sowjetunion und später Russland führen die Gesamtstatistik an."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Sportart verwendet den Begriff \"Scrum\"?",
+        "answers":  [
+                        "Cricket",
+                        "Rugby",
+                        "Lacrosse",
+                        "Baseball"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Scrum ist ein zentraler Bestandteil der Rugby Union."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt die höchste Einzelauszeichnung im internationalen Fußball, die von der FIFA vergeben wird?",
+        "answers":  [
+                        "Goldener Stiefel",
+                        "Der beste FIFA-Spieler für Männer",
+                        "Ballon d\u0027Or",
+                        "Goldener Ball"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die FIFA zeichnet den \"Besten FIFA-Spieler\" aus."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher norwegische Verein gewann 1997 den Cup Winners\u0027 Cup im Fußball?",
+        "answers":  [
+                        "Rosenborg",
+                        "Brannt",
+                        "Kein norwegischer Klub hat es gewonnen",
+                        "Vålerenga"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Kein norwegischer Verein hat den Cup Winners\u0027 Cup gewonnen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Schwimmer hat die meisten olympischen Medaillen aller Zeiten?",
+        "answers":  [
+                        "Mark Spitz",
+                        "Michael Phelps",
+                        "Ian Thorpe",
+                        "Caeleb Dress"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Michael Phelps hat die meisten olympischen Medaillen aller Athleten."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Welche Sportart spielt Jakob Ingebrigtsen?",
+        "answers":  [
+                        "Skilanglauf",
+                        "Leichtathletik",
+                        "Radfahren",
+                        "Biathlon"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jakob Ingebrigtsen ist Mittelstreckenläufer in der Leichtathletik."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Wie viele Punkte bekommt ein Team für einen Sieg in den meisten modernen Fußballligen?",
+        "answers":  [
+                        "1",
+                        "2",
+                        "3",
+                        "4"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ein Sieg bringt drei Punkte."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Aus welchem Land stammt der Tennisstar Novak Djokovic?",
+        "answers":  [
+                        "Kroatien",
+                        "Serbien",
+                        "Slowenien",
+                        "Rumänien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Novak Djokovic stammt aus Serbien."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Für welche Sportart ist Ole Einar Bjørndalen am besten bekannt?",
+        "answers":  [
+                        "Länderübergreifend",
+                        "Biathlon",
+                        "Alpen",
+                        "kombiniert"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ole Einar Bjørndalen gilt als einer der besten Biathleten aller Zeiten."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Lett",
+        "question":  "Wie viele Spieler sind gleichzeitig auf dem Platz in einer Handballmannschaft?",
+        "answers":  [
+                        "6",
+                        "7",
+                        "8",
+                        "9"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein Handballteam hat sechs Außenfeldspieler und einen Torwart."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt die höchste Liga im amerikanischen Basketball?",
+        "answers":  [
+                        "WNBA",
+                        "NBA",
+                        "EuroLeague",
+                        "NCAA"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die NBA ist die stärkste Basketball-Liga der Welt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wer gewann die Männer-Singles in Wimbledon die meisten Male in der offenen Ära?",
+        "answers":  [
+                        "Roger Federer",
+                        "Rafael Nadal",
+                        "Pete Sampras",
+                        "Novak Djokovic"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Roger Federer hat Wimbledon acht Mal gewonnen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Welcher norwegische Fußballer spielt für Manchester City (2026)?",
+        "answers":  [
+                        "Martin Ødegaard",
+                        "Erling Haaland",
+                        "Alexander Sørloth",
+                        "Kristoffer Ajer"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Erling Braut Haaland spielt für Manchester City."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie lang ist ein olympischer Schwimmkurs?",
+        "answers":  [
+                        "25 Meter",
+                        "33 Meter",
+                        "50 Meter",
+                        "100 Meter"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die olympischen Pools sind 50 Meter lang."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Welche Nation hat die meisten WC-Titel im Handball der Frauen gewonnen?",
+        "answers":  [
+                        "Norwegen",
+                        "Russland",
+                        "Frankreich",
+                        "Dänemark"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Norwegen gehört zu den siegreichsten Nationen im Handball der Frauen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "In welchen Sportarten trittst du während der X Games an?",
+        "answers":  [
+                        "Extremsport",
+                        "Leichtathletik",
+                        "Volleyball",
+                        "Schwimmen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die X Games sind der weltweit größte Wettbewerb für Extremsportarten."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt die Trophäe, die dem Stanley Cup Gewinner verliehen wurde?",
+        "answers":  [
+                        "Stanley Cup",
+                        "Conn Smythe Trophy",
+                        "Presidents Trophy",
+                        "Hart Trophy"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Der Stanley Cup ist sowohl der Name des Turniers als auch die Trophäe."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Mit wie vielen Spielern beginnt ein Team im Baseball?",
+        "answers":  [
+                        "7",
+                        "8",
+                        "9",
+                        "10"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ein Baseballteam hat neun Spieler auf dem Feld."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Was bedeutet \"Par\" im Golf?",
+        "answers":  [
+                        "Kurslänge",
+                        "Erwartete Anzahl von Schlägen auf einem Loch",
+                        "Lochnummer",
+                        "Startort"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Par ist die Anzahl der Schläge, die ein erfahrener Spieler verwenden soll."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Middels",
+        "question":  "Wo finden die US Open im Tennis statt?",
+        "answers":  [
+                        "Los Angeles",
+                        "New York",
+                        "Chicago",
+                        "Boston"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die US Open werden in New York ausgetragen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Formel-1-Fahrer gewann 2021 seine erste Weltmeisterschaft?",
+        "answers":  [
+                        "Lewis Hamilton",
+                        "Max Verstappen",
+                        "Charles Leclerc",
+                        "Lando Norris"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Max Verstappen gewann 2021 seine erste Weltmeisterschaft."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land hat die erste Handball-Europameisterschaft der Frauen gewonnen?",
+        "answers":  [
+                        "Dänemark",
+                        "Norwegen",
+                        "Deutschland",
+                        "Russland"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dänemark gewann 1994 die erste Europameisterschaft für Frauen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer hat den Weltrekord der Herrenpoltresore um über sechs Meter aufgestellt und den Sport in eine neue Ära geführt?",
+        "answers":  [
+                        "Armand Duplantis",
+                        "Renaud Lavillenie",
+                        "Sergej Bubka",
+                        "Thiago Braz"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Armand Duplantis hat eine Reihe von Weltrekorden im Polgewölbe aufgestellt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Golfer wird oft \"The Golden Bear\" genannt?",
+        "answers":  [
+                        "Tigerwälder",
+                        "Jack Nicklaus",
+                        "Arnold Palmer",
+                        "Gary Player"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jack Nicklaus ist als \"The Golden Bear\" bekannt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt das älteste Radrennen der fünf Monumente?",
+        "answers":  [
+                        "Milano–Sanremo",
+                        "Paris–Roubaix",
+                        "Lüttich–Bastogne– Lüttich",
+                        "Flandern um"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Lüttich-Bastogne-Lüttich wurde erstmals 1892 organisiert."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Sportart wird oft \"The Sport of Kings\" genannt?",
+        "answers":  [
+                        "Polo",
+                        "Pferderennen",
+                        "Zaun",
+                        "Golf"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pferderennen werden seit langem als \"The Sport of Kings\" bezeichnet."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt der höchste Einzelpreis in der Eishockey NHL?",
+        "answers":  [
+                        "Hart Memorial Trophy",
+                        "Stanley Cup",
+                        "Conn Smythe Trophy",
+                        "Norris Trophy"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Hart Memorial Trophy geht an den wertvollsten Spieler der Liga."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie viele Meter ist eine olympische Hürde in den 400 Metern Hürde?",
+        "answers":  [
+                        "84 cm (Frauen) und 91,4 cm (Männer)",
+                        "100 cm für alle",
+                        "76 cm für alle",
+                        "106,7 cm für alle"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Hürdenhöhe ist für Frauen und Männer in den 400 Meter Hürden unterschiedlich."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Land gewann die erste Basketball-Weltmeisterschaft der Männer?",
+        "answers":  [
+                        "USA",
+                        "Argentinien",
+                        "Sowjetunion",
+                        "Brasilien"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Argentinien gewann 1950 die erste FIBA-Weltmeisterschaft."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie heißt das Internationale Olympische Komitee auf Englisch?",
+        "answers":  [
+                        "Internationales Olympisches Komitee",
+                        "Internationales Sportkomitee",
+                        "Weltolympische Föderation",
+                        "Olympisches Weltkomitee"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "IOC steht für International Olympic Committee."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Welcher Verein gewann 1956 den allerersten Europapokal der Landesmeister?",
+        "answers":  [
+                        "Benfica",
+                        "AC Mailand",
+                        "Real Madrid",
+                        "Barcelona"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Real Madrid gewann 1956 das erste Finale des Europapokals."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Regel der Fußballregeln behandelt Abseits?",
+        "answers":  [
+                        "Regel 9",
+                        "Regel 11",
+                        "Regel 13",
+                        "Regel 15"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Abseits wird in Regel 11 behandelt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Wer vollendete 1988 einen Golden Slam innerhalb eines Kalenderjahres?",
+        "answers":  [
+                        "Martina Navratilova",
+                        "Chris Evert",
+                        "Monica Seles",
+                        "Steffi Graf"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Steffi Graf gewann 1988 alle vier Grand-Slam-Turniere sowie olympisches Gold."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "In welcher Stadt fanden 1896 die ersten Olympischen Spiele der Neuzeit statt?",
+        "answers":  [
+                        "Athen",
+                        "Paris",
+                        "London",
+                        "Rom"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die ersten Olympischen Spiele der Neuzeit fanden 1896 in Athen statt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Wie lang ist die offizielle Marathondistanz?",
+        "answers":  [
+                        "40,000 km",
+                        "41,195 km",
+                        "42,195 km",
+                        "42,500 km"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die offizielle Marathondistanz beträgt 42,195 Kilometer."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "In welchem Jahr wurde das Gelbe Trikot bei der Tour de France eingeführt?",
+        "answers":  [
+                        "1903",
+                        "1919",
+                        "1927",
+                        "1936"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Das Gelbe Trikot wurde 1919 bei der Tour de France eingeführt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Wie hoch ist das maximal mögliche reguläre Break im Snooker ohne Free Ball?",
+        "answers":  [
+                        "140",
+                        "144",
+                        "150",
+                        "147"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Ein maximales reguläres Break im Snooker beträgt 147 Punkte."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Wie viele Darts benötigt man mindestens, um ein 501-Leg zu beenden?",
+        "answers":  [
+                        "9",
+                        "8",
+                        "10",
+                        "12"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ein perfektes 501-Leg wird mit neun Darts beendet."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Wie viele Punkte zählt ein Versuch im Rugby Union?",
+        "answers":  [
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ein Versuch im Rugby Union zählt fünf Punkte."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Über wie viele Tage kann ein reguläres Test-Cricket-Spiel angesetzt sein?",
+        "answers":  [
+                        "4 Tage",
+                        "5 Tage",
+                        "6 Tage",
+                        "7 Tage"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein reguläres Test-Cricket-Spiel wird über maximal fünf Tage angesetzt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Wo wurde 1860 die erste Open Championship im Golf ausgetragen?",
+        "answers":  [
+                        "St Andrews",
+                        "Muirfield",
+                        "Royal Troon",
+                        "Prestwick"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Die erste Open Championship wurde 1860 im Prestwick Golf Club ausgetragen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Nach wem ist die Super-Bowl-Trophäe benannt?",
+        "answers":  [
+                        "Vince Lombardi",
+                        "George Halas",
+                        "Pete Rozelle",
+                        "Don Shula"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Trophäe heißt Vince Lombardi Trophy."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "In welchem Jahr führte die NBA die 24-Sekunden-Uhr ein?",
+        "answers":  [
+                        "1949",
+                        "1951",
+                        "1954",
+                        "1958"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die NBA führte 1954 die 24-Sekunden-Uhr ein."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Aus welcher Entfernung wird im Handball ein Siebenmeter ausgeführt?",
+        "answers":  [
+                        "6 Meter",
+                        "7 Meter",
+                        "8 Meter",
+                        "9 Meter"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein Siebenmeter wird von der Siebenmeterlinie ausgeführt."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Welche drei Rennen gelten allgemein als Triple Crown des Motorsports?",
+        "answers":  [
+                        "Daytona 500, Monaco GP und Dakar",
+                        "Indy 500, Daytona 500 und Le Mans",
+                        "Monaco GP, Nürburgring 24h und Le Mans",
+                        "Monaco GP, Indianapolis 500 und 24 Stunden von Le Mans"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Die Triple Crown besteht üblicherweise aus dem Großen Preis von Monaco, dem Indianapolis 500 und den 24 Stunden von Le Mans."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "In welchem Jahr wurde erstmals der Davis Cup im Tennis ausgetragen?",
+        "answers":  [
+                        "1900",
+                        "1896",
+                        "1905",
+                        "1912"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Der erste Davis Cup wurde 1900 ausgetragen."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Wer stiftete die Trophäe, die später als Stanley Cup bekannt wurde?",
+        "answers":  [
+                        "Pierre de Coubertin",
+                        "James Naismith",
+                        "Lord Stanley of Preston",
+                        "William Webb Ellis"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Lord Stanley of Preston stiftete die Trophäe 1892."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Wie viele Spieler einer Mannschaft befinden sich beim Wasserball gleichzeitig im Wasser?",
+        "answers":  [
+                        "5",
+                        "6",
+                        "8",
+                        "7"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Beim Wasserball stehen sieben Spieler pro Mannschaft im Wasser, einschließlich des Torwarts."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Wie viele Löcher umfasst eine reguläre vollständige Golfrunde?",
+        "answers":  [
+                        "16",
+                        "18",
+                        "20",
+                        "24"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Eine reguläre vollständige Golfrunde besteht aus 18 Löchern."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Welcher Boxer war als \u0027The Manassa Mauler\u0027 bekannt?",
+        "answers":  [
+                        "Jack Dempsey",
+                        "Joe Louis",
+                        "Gene Tunney",
+                        "Rocky Marciano"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jack Dempsey trug den Spitznamen \u0027The Manassa Mauler\u0027."
+    },
+    {
+        "category":  "Sport",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Land gewann 1930 die erste Fußball-Weltmeisterschaft?",
+        "answers":  [
+                        "Argentinien",
+                        "Brasilien",
+                        "Uruguay",
+                        "Italien"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Uruguay gewann 1930 die erste Fußball-Weltmeisterschaft im eigenen Land."
+    }
+]

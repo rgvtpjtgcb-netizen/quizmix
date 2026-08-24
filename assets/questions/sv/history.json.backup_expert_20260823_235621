@@ -1,0 +1,1302 @@
+[
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vem var Norges första kung?",
+    "answers": [
+      "Harald Hårfagre",
+      "Olav Tryggvason",
+      "Magnus det goda",
+      "Håkon det goda"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Harald Hårfagre anses vara Norges första kung."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Under vilket år började andra världskriget?",
+    "answers": [
+      "1938",
+      "1939",
+      "1940",
+      "1941"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Andra världskriget startade 1939 när Tyskland invaderade Polen."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vem upptäckte Amerika 1492?",
+    "answers": [
+      "Leiv Eiriksson",
+      "Christopher Columbus",
+      "Marco Polo",
+      "Ferdinand Magellan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Christopher Columbus nådde Amerika 1492."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vilket land byggde pyramiderna i Giza?",
+    "answers": [
+      "Grekland",
+      "Persien",
+      "Egypten",
+      "Rom"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Pyramiderna byggdes i forntida Egypten."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vad var namnet på fartyget som sjönk 1912?",
+    "answers": [
+      "Britannic",
+      "Titanic",
+      "Lusitania",
+      "Olympiska"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Titanic sjönk natten den 15 april 1912."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vilken mur föll 1989?",
+    "answers": [
+      "Hadrianus mur",
+      "Berlinmuren",
+      "Den stora muren",
+      "Jericho Wall"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Berlinmuren föll 1989 och markerade slutet på det kalla kriget."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vem var den första mannen på månen?",
+    "answers": [
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "Alan Shepard"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Neil Armstrong gick på månen den 20 juli 1969."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vilket land invaderade Norge den 9 april 1940?",
+    "answers": [
+      "Sovjetunionen",
+      "Storbritannien",
+      "Tyskland",
+      "Sverige"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Tyskland invaderade Norge den 9 april 1940."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vad var namnet på Queen i Storbritannien som satt längst på tronen?",
+    "answers": [
+      "Victoria",
+      "Elisabet II",
+      "Maria",
+      "Anne"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Elizabeth II regerade från 1952 till 2022."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vem skrev konstitutionen på Eidsvoll 1814?",
+    "answers": [
+      "112 företrädare",
+      "Storting",
+      "Kung Karl Johan",
+      "Harald Hårfagre"
+    ],
+    "correctAnswer": 0,
+    "explanation": "112 företrädare antog konstitutionen vid Eidsvoll."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på den romerska kejsaren som mördades i 44 f.Kr.?",
+    "answers": [
+      "Augustus",
+      "Julius Caesar",
+      "Nero",
+      "Caligula"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Julius Caesar mördades på Idus Martiae."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilket år etablerades FN?",
+    "answers": [
+      "1943",
+      "1945",
+      "1947",
+      "1950"
+    ],
+    "correctAnswer": 1,
+    "explanation": "FN grundades 1945 efter andra världskriget."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på fartyget Roald Amundsen som användes till Sydpolen?",
+    "answers": [
+      "Framram",
+      "Gjøa",
+      "Maud",
+      "Uthållighet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Fram användes på expeditionen till Sydpolen."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Under vilket år lämnade Norge facket med Sverige?",
+    "answers": [
+      "1814",
+      "1885",
+      "1905",
+      "1914"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Förbundet med Sverige upplöstes 1905."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vem ledde Sovjetunionen under större delen av andra världskriget?",
+    "answers": [
+      "Lenin",
+      "Stalin",
+      "Khrusjtjov",
+      "Gorbatjov"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Joseph Stalin ledde Sovjetunionen under kriget."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilket land var vikingarna ursprungligen från?",
+    "answers": [
+      "Danmark, Norge och Sverige",
+      "Island",
+      "Finland",
+      "Tyskland"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Vikingarna kom från dagens Norge, Sverige och Danmark."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på den första romerska kejsaren?",
+    "answers": [
+      "Julius Cæsar",
+      "Augustus",
+      "Nero",
+      "Trajan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Augustus var den första kejsaren av det romerska riket."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilket år stormade Bastille?",
+    "answers": [
+      "1776",
+      "1789",
+      "1812",
+      "1848"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Stormningen av Bastille 1789 startade den franska revolutionen."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilket skepp seglade Charles Darwin?",
+    "answers": [
+      "Beagle",
+      "Segern",
+      "strävan",
+      "Discovery"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Darwin seglade med HMS Beagle."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på USA:s första president?",
+    "answers": [
+      "Thomas Jefferson",
+      "George Washington",
+      "John Adams",
+      "Abraham Lincoln"
+    ],
+    "correctAnswer": 1,
+    "explanation": "George Washington var USA:s första president."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Under vilket år föll Konstantinopel?",
+    "answers": [
+      "1453",
+      "1492",
+      "1415",
+      "1517"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Konstantinopel föll till ottomanerna 1453."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på den egyptiska drottningen som hade en relation med Julius Caesar?",
+    "answers": [
+      "Nefertiti",
+      "Hatshepsut",
+      "Cleopatra",
+      "Meritaten"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Cleopatra VII var den sista aktiva faraon i Egypten."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vem ledde Frankrike under slaget vid Waterloo?",
+    "answers": [
+      "Louis XVI",
+      "Napoleon Bonaparte",
+      "Charles de Gaulle",
+      "Robespierre"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Napoleon förlorade slaget vid Waterloo 1815."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på avtalet som avslutade första världskriget med Tyskland?",
+    "answers": [
+      "Versaillesfördraget",
+      "Kongressen i Wien",
+      "Fördrag i Paris",
+      "Yaltafördraget"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Versaillesfördraget undertecknades 1919."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Under vilket år delades det romerska riket in i ett österländskt och västerländskt imperium?",
+    "answers": [
+      "395",
+      "410",
+      "476",
+      "527"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Det romerska riket delades permanent i 395."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vilket fartyg använde Roald Amundsen när han seglade genom Nordvästpassagen?",
+    "answers": [
+      "Framram",
+      "Gjøa",
+      "Maud",
+      "Uthållighet"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Roald Amundsen avslutade resan med Gjøa mellan 1903 och 1906."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vad heter Norges nationaldag?",
+    "answers": [
+      "7 juni",
+      "17 maj",
+      "8 maj",
+      "23 juni"
+    ],
+    "correctAnswer": 1,
+    "explanation": "17 maj markerar konstitutionens antagande 1814."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vilken stad delades av Berlinmuren?",
+    "answers": [
+      "München",
+      "Berlin",
+      "Hamburg",
+      "Leipzig"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Berlin delades mellan öst och västberlin från 1961 till 1989."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vad var namnet på det berömda passagerarfartyget som sjönk på sin jungfruresa?",
+    "answers": [
+      "Titanic",
+      "Britannic",
+      "Queen Mary",
+      "Olympiska"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Titanic sjönk i Atlanten 1912."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vem var den första kvinnan som fick två Nobelpriser?",
+    "answers": [
+      "Marie Curie",
+      "Rosalind Franklin",
+      "Ada Lovelace",
+      "Florence Nightingale"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Marie Curie fick Nobelpriset i både fysik och kemi."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på den engelska kungen som hade sex fruar?",
+    "answers": [
+      "Henry VII",
+      "Henry VIII",
+      "Richard III",
+      "Edward VI"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Henrik VIII är känd för sina sex äktenskap."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vem ledde den indiska självständighetsrörelsen med icke-våld?",
+    "answers": [
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Indira Gandhi",
+      "Subhas Chandra Bose"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mahatma Gandhi blev en symbol för fredligt motstånd."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilket år byggdes Berlinmuren?",
+    "answers": [
+      "1949",
+      "1956",
+      "1961",
+      "1968"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Berlinmuren uppfördes 1961."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på Viking som grundade en bosättning på Grönland?",
+    "answers": [
+      "Leiv Eiriksson",
+      "Erik Raude",
+      "Harald Hardråde",
+      "Olav Saint"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Erik Raude grundade de första nordiska bosättningarna på Grönland."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vem var brittisk premiärminister under mycket av andra världskriget?",
+    "answers": [
+      "Neville Chamberlain",
+      "Winston Churchill",
+      "Clemens Attlee",
+      "Margaret Thatcher"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Winston Churchill ledde Storbritannien från 1940."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilken norsk kung föll i slaget vid Stiklestad?",
+    "answers": [
+      "Olav Saint",
+      "Harald Hårfagre",
+      "Magnus Lagabøte",
+      "Håkon Håkonsson"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Olav Haraldsson föll på Stiklestad 1030."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på den romerska arenan för gladiatorkamp i Rom?",
+    "answers": [
+      "Pantheon",
+      "Roman Forum Romanum",
+      "Colosseum",
+      "Cirkus Maximus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Colosseum är världens mest kända amfiteatern."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilken händelse startade första världskriget?",
+    "answers": [
+      "Bombningen av London",
+      "Mordet i Sarajevo",
+      "Den ryska revolutionen",
+      "Invasionen av Polen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mordet på Archduke Franz Ferdinand 1914 utlöste kriget."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad heter den norska motståndsorganisationen under andra världskriget?",
+    "answers": [
+      "Milorg",
+      "Gestapo",
+      "Nato",
+      "Quisling"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Milorg var den största militärmotståndsorganisationen i Norge."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vem var Sovjetunionens sista ledare?",
+    "answers": [
+      "Josef Stalin",
+      "Leonid Brezhnev",
+      "Mikhail Gorbatjov",
+      "Vladimir Lenin"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Michail Gorbatjov var Sovjetunionens sista ledare."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på den engelska segern över den spanska armadan 1588?",
+    "answers": [
+      "Slaget vid Trafalgar",
+      "Besegra den spanska armadan",
+      "Slaget vid Hastings",
+      "Hundra års krig"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Den spanska armadan avvisades 1588."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vilket avtal delade Tyskland efter andra världskriget?",
+    "answers": [
+      "Versaillesfördraget",
+      "Potsdamavtal",
+      "Schengenavtal",
+      "Romfördraget"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Potsdamkonferensen lade grunden för divisionen Tyskland."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på den bysantinska kejsaren när Konstantinopel föll?",
+    "answers": [
+      "Justinian I",
+      "Konstantin XI",
+      "Theodosius jag",
+      "Alexios jag"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Konstantin XI var den sista bysantinska kejsaren."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vem grundade mongol imperiet?",
+    "answers": [
+      "Kublai Khan",
+      "Genghis Khan",
+      "Attila",
+      "Tamerlane"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Genghis Khan samlade Mongol stammar och grundade Mongol Empire."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Under vilket år signerades Magna Carta?",
+    "answers": [
+      "1066",
+      "1215",
+      "1314",
+      "1415"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Magna Carta undertecknades i England år 1215."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vilken kamp i 1066 förändrade Englands historia?",
+    "answers": [
+      "Slaget vid Waterloo",
+      "Slaget vid Hastings",
+      "Slaget vid Agincourt",
+      "Slaget vid Crécy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "William The Conqueror vann slaget vid Hastings år 1066."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på den första kinesiska kejsaren?",
+    "answers": [
+      "Qin Shi Huang",
+      "Kublai Khan",
+      "Sun Yat-sen",
+      "Mao Zedong"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Qin Shi Huang förenade Kina till ett rike."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vem ledde Sydafrika till demokratiska val 1994 efter apartheid?",
+    "answers": [
+      "Nelson Mandela",
+      "Desmond Tutu",
+      "F.W. de Klerk",
+      "Både Mandela och de Klerk spelade avgörande roller"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nelson Mandela och president F.W. de Klerk samarbetade om övergången till demokrati."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på den norska ärkebiskopen som ledde motståndet mot reformationen?",
+    "answers": [
+      "Olav Engelbrektsson",
+      "Absalon Pederssøn",
+      "Hans Egede",
+      "Peder Claussøn Friis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Olav Engelbrektsson var den sista katolska ärkebiskopen i Norge."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vilket år upplöstes Sovjetunionen?",
+    "answers": [
+      "1989",
+      "1990",
+      "1991",
+      "1992"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Sovjetunionen upplöstes formellt 1991."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vem var Frankrikes första kejsare?",
+    "answers": [
+      "Louis XIV",
+      "Napoleon Bonaparte",
+      "Charlemagne",
+      "Filip II"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Napoleon Bonaparte blev kejsare av Frankrike 1804."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vad var namnet på den norska politikern som ledde nationalförsamlingen under andra världskriget?",
+    "answers": [
+      "Johan Nygaardsvold",
+      "Vidkun Quisling",
+      "Einar Gerhardsen",
+      "Haakon Lie"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Vidkun Quisling samarbetade med den tyska ockupationsmakten."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vilket land var samurajens hemland?",
+    "answers": [
+      "Kina",
+      "Japan",
+      "Mongoliet",
+      "Sydkorea"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Samurajen var den militära adeln i Japan."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vad var namnet på den första rymdflygningen med människor ombord?",
+    "answers": [
+      "Apollo 11",
+      "Vostok 1",
+      "Mercury-Atlas 6",
+      "Sputnik 1"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Yuri Gagarin flög Vostok 1 1961."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vem var Storbritanniens första kvinnliga premiärminister?",
+    "answers": [
+      "Theresa May",
+      "Margaret Thatcher",
+      "Liz Truss",
+      "Angela Merkel"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Margaret Thatcher var premiärminister från 1979 till 1990."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilket år etablerades Nato?",
+    "answers": [
+      "1945",
+      "1949",
+      "1955",
+      "1961"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nato grundades 1949."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på Ferdinand Magellans skepp på hans omskärelse av världen?",
+    "answers": [
+      "Victoria",
+      "Santa Maria",
+      "strävan",
+      "Golden Hind"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Victoria var det enda fartyget för att slutföra omskärelsen."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilken norsk kung styrde under upplösningen av facket 1905?",
+    "answers": [
+      "Haakon VII",
+      "Oscar II",
+      "Olav V",
+      "Harald V"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Oscar II var kung av Sverige och Norge till upplösningen av facket."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på den första norska kungen efter upplösningen av facket?",
+    "answers": [
+      "Olav V",
+      "Harald V",
+      "Haakon VII",
+      "Carl XV"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Haakon VII valdes till kung 1905."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilken stad var huvudstad i det östra romerska riket?",
+    "answers": [
+      "Rom",
+      "Aten",
+      "Konstantinopel",
+      "Alexandria"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Konstantinopel var huvudstad i det bysantinska riket."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vem var Rysslands första tsar?",
+    "answers": [
+      "Peter den store",
+      "Ivan den fruktansvärda",
+      "Nicholas II",
+      "Alexander I"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ivan IV (\"The Terrible\") var den första som tog titeln Tsar."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på den första engelska kolonin i Nordamerika?",
+    "answers": [
+      "Jamestown",
+      "Boston",
+      "Plymouth",
+      "New York"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Jamestown grundades 1607."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Under vilket år undertecknades den amerikanska självständighetsförklaringen?",
+    "answers": [
+      "1776",
+      "1783",
+      "1789",
+      "1812"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Självständighetsförklaringen antogs den 4 juli 1776."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad heter den sista ryska tsaren?",
+    "answers": [
+      "Peter den store",
+      "Alexander III",
+      "Nicholas II",
+      "Ivan IV"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nicholas II avsattes under 1917-revolutionen."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilket år började den franska revolutionen?",
+    "answers": [
+      "1776",
+      "1789",
+      "1799",
+      "1815"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Den franska revolutionen startade 1789."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vem ledde normanderna vid slaget vid Hastings?",
+    "answers": [
+      "Richard Lejonhjärta",
+      "William erövraren",
+      "Henry VIII",
+      "Harald Hardråde"
+    ],
+    "correctAnswer": 1,
+    "explanation": "William The Conqueror vann slaget vid Hastings år 1066."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på Inca-imperiets huvudstad?",
+    "answers": [
+      "Machu Picchu",
+      "Cusco",
+      "Lima",
+      "Quito"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cusco var huvudstad i Inca Empire."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vilken romersk kejsare legaliserade kristendomen?",
+    "answers": [
+      "Nero",
+      "Konstantin den store",
+      "Augustus",
+      "Trajan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Milanos edikt i 313 utfärdades av Konstantin den store."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på den portugisiska navigatorn som hittade sjövägen till Indien?",
+    "answers": [
+      "Vasco da Gama",
+      "Bartolomeu Dias",
+      "Magellan",
+      "Cabral"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Vasco da Gama nådde Indien till havs 1498."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Enligt traditionen grundade den norska kungen Oslo?",
+    "answers": [
+      "Harald Hardråde",
+      "Olav Tryggvason",
+      "Magnus Lagabøte",
+      "Sverre Sigurdsson"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Harald Hardråde anses traditionellt som Oslos grundare runt 1050."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vilket år slutade det amerikanska inbördeskriget?",
+    "answers": [
+      "1863",
+      "1865",
+      "1867",
+      "1870"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Inbördeskriget slutade 1865."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på drottningen som styrde under den engelska guldåldern på 1500-talet?",
+    "answers": [
+      "Elisabet I",
+      "Victoria",
+      "Maria jag",
+      "Anne"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Elisabet jag regerade från 1558 till 1603."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vilket fredsavtal avslutade det trettioåriga kriget?",
+    "answers": [
+      "Fred i Westfalen",
+      "Versaillesfördraget",
+      "Kongressen i Wien",
+      "Fördraget i Utrecht"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Freden i Westfalen 1648 avslutade det trettioåriga kriget."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vem var farao när Tutankhamun bodde?",
+    "answers": [
+      "Ramses II",
+      "Tutankhamun",
+      "Akhenaton",
+      "Khufu"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tutankhamun var själv farao i Egypten."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på den första européen som nådde Indien till havs från Europa?",
+    "answers": [
+      "Christopher Columbus",
+      "Vasco da Gama",
+      "Ferdinand Magellan",
+      "James Cook"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Vasco da Gama nådde Indien 1498."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Under vilket år blev Norge medlem i FN?",
+    "answers": [
+      "1945",
+      "1947",
+      "1949",
+      "1952"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Norge var en av de ursprungliga medlemsländerna när FN grundades 1945."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vem var USA:s president under det amerikanska inbördeskriget?",
+    "answers": [
+      "George Washington",
+      "Abraham Lincoln",
+      "Theodore Roosevelt",
+      "Ulysses S. Grant"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Abraham Lincoln var president från 1861 till 1865."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vilket skepp seglade Leiv Eiriksson med till Vinland?",
+    "answers": [
+      "Knarr",
+      "Drakkar",
+      "Det är inte känt",
+      "Framram"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Källorna anger inte fartygets namn."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vad var namnet på första romerska republikens högsta kontor?",
+    "answers": [
+      "Konsul",
+      "Kejsare",
+      "Prefekt",
+      "Senator"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Republiken leddes av två konsuler."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Lett",
+    "question": "Vilket år antogs den norska konstitutionen?",
+    "answers": [
+      "1812",
+      "1814",
+      "1818",
+      "1821"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Konstitutionen antogs den 17 maj 1814."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på den sista faraon i Egypten?",
+    "answers": [
+      "Ramses II",
+      "Cleopatra VII",
+      "Tutankhamun",
+      "Akhenaton"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cleopatra VII anses vara den sista aktiva faraon."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilket år hölls de första moderna olympiska spelen?",
+    "answers": [
+      "1896",
+      "1900",
+      "1904",
+      "1912"
+    ],
+    "correctAnswer": 0,
+    "explanation": "De första moderna olympiska spelen hölls i Aten 1896."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilken norsk kung var känd som \"Magnus Lagabøte\"?",
+    "answers": [
+      "Magnus VI",
+      "Magnus det goda",
+      "Magnus Barefoot",
+      "Magnus Erlingsson"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Magnus VI fick smeknamnet Lagabøte på grund av sina lagreformer."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på den italienska konstnären som målade taket på det sixtinska kapellet?",
+    "answers": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Rafael",
+      "Donatello"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Michelangelo målade taket mellan 1508 och 1512."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilket år ägde den ryska revolutionen rum?",
+    "answers": [
+      "1905",
+      "1914",
+      "1917",
+      "1922"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Den ryska revolutionen ägde rum i 1917."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på den första norska premiärministern efter 1905?",
+    "answers": [
+      "Christian Michelsen",
+      "Johan Sverdrup",
+      "Einar Gerhardsen",
+      "Otto Blehr"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Christian Michelsen ledde regeringen vid upplösningen av facket."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilken navigator var den första att segla runt Afrika?",
+    "answers": [
+      "Bartolomeu Dias",
+      "Vasco da Gama",
+      "Magellan",
+      "Cabral"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bartolomeu Dias avrundade Cape of Good Hope 1488."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilket land startade reformationen med Martin Luther?",
+    "answers": [
+      "Frankrike",
+      "England",
+      "Tyskland",
+      "Italien"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Martin Luther arbetade i det som idag är Tyskland."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vad var namnet på den första europeiska bosättningen i Amerika som grundades av Vikingar?",
+    "answers": [
+      "Vinland",
+      "L'Anse aux ängar",
+      "Grönland",
+      "Markland"
+    ],
+    "correctAnswer": 1,
+    "explanation": "L'Anse aux Meadows i Newfoundland är den enda bekräftade norska bosättningen."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Middels",
+    "question": "Vilket år etablerades EU?",
+    "answers": [
+      "1989",
+      "1991",
+      "1993",
+      "1995"
+    ],
+    "correctAnswer": 2,
+    "explanation": "EU inrättades genom Maastrichtfördraget 1993."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på slaget där Napoleon led sitt slutliga nederlag?",
+    "answers": [
+      "Austerlitz",
+      "Borodino",
+      "Waterloo",
+      "Leipzig"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Napoleon förlorade på Waterloo 1815."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vem grundade det persiska imperiet?",
+    "answers": [
+      "Darius jag",
+      "Cyrus den store",
+      "Xerxes I",
+      "Artaxerxes Jag"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cyrus den store grundade Achaemenid imperiet."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på fredsavtalet som avslutade Napoleonkrigen?",
+    "answers": [
+      "Versaillesfördraget",
+      "Kongressen i Wien",
+      "Fred i Westfalen",
+      "Fördrag i Paris"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Wiens kongress (1814–1815) omorganiserade Europa efter Napoleonkrigen."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vem var den första romerska kejsaren att göra kristendomen till statens religion?",
+    "answers": [
+      "Konstantin den store",
+      "Theodosius jag",
+      "Justinian I",
+      "Augustus"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Theodosius jag gjorde kristendomen statsreligionen i 380."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vilken norsk stad grundades av Olav Kyrre?",
+    "answers": [
+      "Oslo",
+      "Trondheim",
+      "Bergen",
+      "Stavanger"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Olav Kyrre anses vara grundare av Bergen år 1070."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad heter den grekiske historikern som ofta kallas \"historiens fader\"?",
+    "answers": [
+      "Thucydides",
+      "Herodotus",
+      "Platon",
+      "Sokrates"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Herodotus anses traditionellt som historiens fader."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vilket år föll det västerländska romerska riket?",
+    "answers": [
+      "395",
+      "410",
+      "476",
+      "527"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Det västerländska romerska riket föll i 476."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vem ledde expeditionen som först nådde Sydpolen?",
+    "answers": [
+      "Robert Falcon Scott",
+      "Roald Amundsen",
+      "Ernest Shackleton",
+      "Fridtjof Nansen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Roald Amundsen nådde Sydpolen den 14 december 1911."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vad var namnet på den första kinesiska dynastin som förenade Kina?",
+    "answers": [
+      "Han är Han",
+      "Tang",
+      "Qin",
+      "Ming"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Qindynastin förenade Kina i 221 f.Kr."
+  },
+  {
+    "category": "Historie",
+    "difficulty": "Vanskelig",
+    "question": "Vilket avtal avslutade det kalla kriget?",
+    "answers": [
+      "Det finns inget enda avtal",
+      "Versaillesfördraget",
+      "Maastrichtfördraget",
+      "Helsingforsavtalet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kalla kriget slutade gradvis och avslutades inte av ett formellt fredsavtal."
+  }
+]

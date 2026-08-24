@@ -1,0 +1,1302 @@
+[
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which British band released the album 'Abbey Road'?",
+    "answers": [
+      "Queen",
+      "The Beatles",
+      "The Rolling Stones",
+      "Pink Floyd"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Abbey Road was released by The Beatles in 1969."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Who is known as 'The King of Rock and Roll'?",
+    "answers": [
+      "Elvis Presley",
+      "Johnny Cash",
+      "Chuck Berry",
+      "Buddy Holly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Elvis Presley was nicknamed 'The King of Rock and Roll'."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which Swedish pop group is behind the song 'Dancing Queen'?",
+    "answers": [
+      "Roxette",
+      "Ace of Base",
+      "ABBA",
+      "A-Teens"
+    ],
+    "correctAnswer": 2,
+    "explanation": "ABBA released Dancing Queen in 1976."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which Norwegian artist is behind the song 'Firestone'?",
+    "answers": [
+      "Kygo",
+      "Alan Walker",
+      "Matoma",
+      "Seeb"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kygo broke through internationally with Firestone."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which artist released the album 'Thriller'?",
+    "answers": [
+      "Prince",
+      "Michael Jackson",
+      "Lionel Richie",
+      "George Michael"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Thriller is the world's best-selling album."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which instrument has 88 keys?",
+    "answers": [
+      "Organ",
+      "Piano",
+      "Synthesizer",
+      "Accordion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A standard piano has 88 keys."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which Norwegian group released 'Take On Me'?",
+    "answers": [
+      "a-ha",
+      "D'Sound",
+      "M2M",
+      "Ylvis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Take On Me made a-ha world famous."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "What is the name of the guitarist in Queen?",
+    "answers": [
+      "Brian May",
+      "Jimmy Page",
+      "Eric Clapton",
+      "Slash"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Brian May is Queen's legendary guitarist."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Who sings 'Shape of You'?",
+    "answers": [
+      "Ed Sheeran",
+      "Sam Smith",
+      "Shawn Mendes",
+      "Justin Bieber"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Shape of You became a huge international hit."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "What is the name of the lead singer of Queen?",
+    "answers": [
+      "Roger Taylor",
+      "Freddie Mercury",
+      "Brian May",
+      "John Deacon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Freddie Mercury was Queen's vocalist."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who composed 'Eine kleine Nachtmusik'?",
+    "answers": [
+      "Beethoven",
+      "Mozart",
+      "Bach",
+      "Chopin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mozart composed the work in 1787."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which band released the album 'The Dark Side of the Moon'?",
+    "answers": [
+      "Pink Floyd",
+      "Led Zeppelin",
+      "Queen",
+      "Genesis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The album was released in 1973."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which artist is known as 'The Boss'?",
+    "answers": [
+      "Bruce Springsteen",
+      "Billy Joel",
+      "Bob Dylan",
+      "Bon Jovi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bruce Springsteen has had the nickname for decades."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which Norwegian DJ is behind 'Faded'?",
+    "answers": [
+      "Kygo",
+      "Alan Walker",
+      "Matoma",
+      "Broiler"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Faded was Alan Walker's international breakthrough."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who wrote the opera 'The Magic Flute'?",
+    "answers": [
+      "Verdi",
+      "Mozart",
+      "Puccini",
+      "Wagner"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Magic Flute premiered in 1791."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which band released 'Back in Black'?",
+    "answers": [
+      "Metallica",
+      "AC/DC",
+      "KISS",
+      "Aerosmith"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Back in Black is one of the best-selling albums of all time."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who sings 'Rolling in the Deep'?",
+    "answers": [
+      "Adele",
+      "Dua Lipa",
+      "Amy Winehouse",
+      "Sia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rolling in the Deep was Adele's big breakthrough."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which band did Kurt Cobain lead as a vocalist?",
+    "answers": [
+      "Pearl Jam",
+      "Nirvana",
+      "Soundgarden",
+      "Foo Fighters"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kurt Cobain was the frontman of Nirvana."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who composed the four seasons?",
+    "answers": [
+      "Bach",
+      "Vivaldi",
+      "Handel",
+      "Haydn"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Antonio Vivaldi composed The Four Seasons."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "What is the name of the drummer in The Beatles?",
+    "answers": [
+      "John Lennon",
+      "Ringo Starr",
+      "George Harrison",
+      "Paul McCartney"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ringo Starr was a drummer."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who composed the soundtrack for Star Wars?",
+    "answers": [
+      "Hans Zimmer",
+      "John Williams",
+      "Howard Shore",
+      "James Horner"
+    ],
+    "correctAnswer": 1,
+    "explanation": "John Williams has composed the music for the Star Wars films."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which band released the album 'Master of Puppets'?",
+    "answers": [
+      "Megadeth",
+      "Metallica",
+      "Slayer",
+      "Anthrax"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Master of Puppets was released in 1986."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who was the first winner of the Eurovision Song Contest in 1956?",
+    "answers": [
+      "Lys Assia",
+      "ABBA",
+      "France Gall",
+      "Domenico Modugno"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Swiss Lys Assia won the first Eurovision final."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which composer became deaf towards the end of his life?",
+    "answers": [
+      "Mozart",
+      "Beethoven",
+      "Bach",
+      "Chopin"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ludwig van Beethoven continued to compose even after he lost his hearing."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the guitarist in Guns N' Roses who is known by the stage name 'Slash'?",
+    "answers": [
+      "Saul Hudson",
+      "Dave Mustaine",
+      "Zakk Wylde",
+      "Joe Perry"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Slash's real name is Saul Hudson."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which artist is known as 'The Material Girl'?",
+    "answers": [
+      "Madonna",
+      "Cher",
+      "Cyndi Lauper",
+      "Whitney Houston"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Madonna has been known as 'The Material Girl' since the 1980s."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which group released the song 'Mamma Mia'?",
+    "answers": [
+      "ABBA",
+      "Ace of Base",
+      "The Corrs",
+      "Bananarama"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Mamma Mia is one of ABBA's biggest hits."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "What instrument is played with drumsticks?",
+    "answers": [
+      "Violin",
+      "Drums",
+      "Saxophone",
+      "Harp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Drums are usually played with drumsticks."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Who sings 'Bad Romance'?",
+    "answers": [
+      "Lady Gaga",
+      "Katy Perry",
+      "Pink",
+      "Rihanna"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bad Romance became a worldwide hit for Lady Gaga."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "What is the name of Norway's biggest music competition that selects the Eurovision entry?",
+    "answers": [
+      "Idol",
+      "Melodi Grand Prix",
+      "The Voice",
+      "Stjernekamp"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Melodi Grand Prix selects Norway's entry for Eurovision."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which artist released the album '1989'?",
+    "answers": [
+      "Taylor Swift",
+      "Adele",
+      "Billie Eilish",
+      "Katy Perry"
+    ],
+    "correctAnswer": 0,
+    "explanation": "1989 was released in 2014 and was a major pop breakthrough for Taylor Swift."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who composed the opera 'Carmen'?",
+    "answers": [
+      "Giuseppe Verdi",
+      "Georges Bizet",
+      "Giacomo Puccini",
+      "Richard Wagner"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Bizet's Carmen is one of the world's most played operas."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which artist is behind the album '21'?",
+    "answers": [
+      "Adele",
+      "Beyoncé",
+      "Taylor Swift",
+      "Sia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "21 is one of the best-selling albums of the 2000s."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "What is the name of the singer in U2?",
+    "answers": [
+      "Bono",
+      "Sting",
+      "Bono Vox",
+      "The Edge"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bono is the stage name of Paul David Hewson."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which composer wrote the Moonlight Sonata?",
+    "answers": [
+      "Mozart",
+      "Beethoven",
+      "Chopin",
+      "Schubert"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Moonlight Sonata is one of Beethoven's most famous piano works."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who sings 'Someone Like You'?",
+    "answers": [
+      "Adele",
+      "Sia",
+      "Kelly Clarkson",
+      "Dua Lipa"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Someone Like You became one of Adele's biggest ballads."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which band released 'Hotel California'?",
+    "answers": [
+      "Eagles",
+      "Fleetwood Mac",
+      "Journey",
+      "Boston"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hotel California was released in 1976."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "What is the name of the drummer in Nirvana?",
+    "answers": [
+      "Dave Grohl",
+      "Lars Ulrich",
+      "Chad Smith",
+      "Taylor Hawkins"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Dave Grohl later became the vocalist of Foo Fighters."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who composed 'The Nutcracker'?",
+    "answers": [
+      "Tchaikovsky",
+      "Brahms",
+      "Liszt",
+      "Grieg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Nutcracker ballet was written by Pyotr Tchaikovsky."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which artist released 'Blinding Lights'?",
+    "answers": [
+      "The Weeknd",
+      "Drake",
+      "Bruno Mars",
+      "Post Malone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Blinding Lights became one of the world's most streamed songs."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which band released the album 'Nevermind'?",
+    "answers": [
+      "Pearl Jam",
+      "Nirvana",
+      "Alice in Chains",
+      "Soundgarden"
+    ],
+    "correctAnswer": 1,
+    "explanation": "1991's Nevermind made Nirvana world stars."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who composed the opera 'La Traviata'?",
+    "answers": [
+      "Verdi",
+      "Puccini",
+      "Rossini",
+      "Bizet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "La Traviata is one of Giuseppe Verdi's most famous operas."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the bass player in the Red Hot Chili Peppers?",
+    "answers": [
+      "Flea",
+      "Duff McKagan",
+      "John Paul Jones",
+      "Krist Novoselic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Flea is one of rock's most famous bass players."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which artist released the album 'Purple Rain'?",
+    "answers": [
+      "Prince",
+      "Michael Jackson",
+      "George Michael",
+      "David Bowie"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Purple Rain from 1984 is one of Prince's most famous albums."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which composer wrote 'Boléro'?",
+    "answers": [
+      "Maurice Ravel",
+      "Claude Debussy",
+      "Camille Saint-Saëns",
+      "Erik Satie"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Boléro is Maurice Ravel's most famous orchestral work."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the guitarist in Metallica?",
+    "answers": [
+      "Kirk Hammett",
+      "James Hetfield",
+      "Dave Mustaine",
+      "Dimebag Darrell"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Kirk Hammett has been guitarist in Metallica since 1983."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who wrote 'Bohemian Rhapsody'?",
+    "answers": [
+      "Brian May",
+      "Freddie Mercury",
+      "Roger Taylor",
+      "John Deacon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Freddie Mercury wrote Queen's masterpiece."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which Norwegian composer wrote 'I Dovregubbens hall'?",
+    "answers": [
+      "Edvard Grieg",
+      "Johan Svendsen",
+      "Ole Bull",
+      "Halfdan Kjerulf"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The piece is part of the Peer Gynt music."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the festival that took place in 1969 and became a symbol of the hippie movement?",
+    "answers": [
+      "Live Aid",
+      "Woodstock",
+      "Monterey Pop",
+      "Isle of Wight"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Woodstock festival was held in August 1969."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who composed the Peer Gynt music?",
+    "answers": [
+      "Jean Sibelius",
+      "Edvard Grieg",
+      "Carl Nielsen",
+      "Franz Liszt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Edvard Grieg composed the music for Henrik Ibsen's Peer Gynt."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which artist is famous for the song 'Poker Face'?",
+    "answers": [
+      "Lady Gaga",
+      "Kesha",
+      "Pink",
+      "Rihanna"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Poker Face became one of Lady Gaga's biggest hits."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which Norwegian artist is behind the song 'Fairytale'?",
+    "answers": [
+      "Alexander Rybak",
+      "Didrik Solli-Tangen",
+      "Tix",
+      "KEiiNO"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Alexander Rybak won Eurovision in 2009 with Fairytale."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which artist sings 'Shake It Off'?",
+    "answers": [
+      "Taylor Swift",
+      "Ariana Grande",
+      "Katy Perry",
+      "Olivia Rodrigo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Shake It Off was released in 2014."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "What is the name of the guitarist in U2?",
+    "answers": [
+      "The Edge",
+      "Slash",
+      "Brian May",
+      "Carlos Santana"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Edge is U2's signature guitarist."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "What instrument is played with a bow?",
+    "answers": [
+      "Violin",
+      "Guitar",
+      "Piano",
+      "Flute"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Violin is usually played with a bow."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who wrote the song 'Imagine'?",
+    "answers": [
+      "John Lennon",
+      "Paul McCartney",
+      "David Bowie",
+      "Elton John"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Imagine was released by John Lennon in 1971."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which artist released the album '25'?",
+    "answers": [
+      "Adele",
+      "Taylor Swift",
+      "Beyoncé",
+      "Sia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "25 was released in 2015 and was a huge success."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which composer wrote 'Swan Lake'?",
+    "answers": [
+      "Tchaikovsky",
+      "Mozart",
+      "Beethoven",
+      "Debussy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Swan Lake is one of Tchaikovsky's most famous ballets."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "What is the name of the singer in Coldplay?",
+    "answers": [
+      "Chris Martin",
+      "Matt Bellamy",
+      "Bono",
+      "Brandon Flowers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Chris Martin is the vocalist and pianist of Coldplay."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which artist is behind the album 'Born in the U.S.A.'?",
+    "answers": [
+      "Bruce Springsteen",
+      "Bon Jovi",
+      "Billy Joel",
+      "Tom Petty"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The album was released in 1984."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "What is the name of the drummer in Metallica?",
+    "answers": [
+      "Lars Ulrich",
+      "Kirk Hammett",
+      "James Hetfield",
+      "Robert Trujillo"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lars Ulrich helped start Metallica."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which artist released 'Uptown Funk' with Mark Ronson?",
+    "answers": [
+      "Bruno Mars",
+      "The Weeknd",
+      "Justin Timberlake",
+      "Pharrell Williams"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bruno Mars sings on Uptown Funk."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which band released the song 'Nothing Else Matters'?",
+    "answers": [
+      "Metallica",
+      "Guns N' Roses",
+      "Bon Jovi",
+      "Iron Maiden"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nothing Else Matters was released in 1991."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who composed 'Canon in D'?",
+    "answers": [
+      "Johann Pachelbel",
+      "Bach",
+      "Mozart",
+      "Vivaldi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Canon in D is Johann Pachelbel's most famous work."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which artist sings 'Hello' from 2015?",
+    "answers": [
+      "Adele",
+      "Lionel Richie",
+      "Sam Smith",
+      "Sia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Hello was Adele's comeback single in 2015."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who composed the opera 'The Marriage of Figaro'?",
+    "answers": [
+      "Mozart",
+      "Verdi",
+      "Puccini",
+      "Rossini"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Marriage of Figaro premiered in 1786."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the singer in Iron Maiden?",
+    "answers": [
+      "Bruce Dickinson",
+      "Rob Halford",
+      "Ozzy Osbourne",
+      "Ronnie James Dio"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bruce Dickinson is Iron Maiden's most famous vocalist."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which band released the album 'Rumours'?",
+    "answers": [
+      "Fleetwood Mac",
+      "The Eagles",
+      "Chicago",
+      "Boston"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rumors from 1977 is one of the world's best-selling albums."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who composed 'Symphony No. 9 From the New World'?",
+    "answers": [
+      "Antonín Dvořák",
+      "Beethoven",
+      "Brahms",
+      "Mahler"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The symphony was written by Antonín Dvořák."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which artist released the album 'The Marshall Mathers LP'?",
+    "answers": [
+      "Eminem",
+      "Dr. Dre",
+      "50 Cent",
+      "Snoop Dogg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The album made Eminem a global superstar."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who wrote 'Stairway to Heaven'?",
+    "answers": [
+      "Led Zeppelin",
+      "Deep Purple",
+      "Pink Floyd",
+      "Queen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Stairway to Heaven is Led Zeppelin's most famous song."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which composer wrote the opera 'Aida'?",
+    "answers": [
+      "Giuseppe Verdi",
+      "Puccini",
+      "Bizet",
+      "Rossini"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Aida premiered in Cairo in 1871."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the bass player in U2?",
+    "answers": [
+      "Adam Clayton",
+      "Larry Mullen Jr.",
+      "The Edge",
+      "Bono"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Adam Clayton has been the bass player in U2 since the beginning."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which artist released the album 'Jagged Little Pill'?",
+    "answers": [
+      "Alanis Morissette",
+      "Sheryl Crow",
+      "Melissa Etheridge",
+      "Sarah McLachlan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Jagged Little Pill from 1995 became one of the biggest albums of the 90s."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who composed 'Ride of the Valkyries'?",
+    "answers": [
+      "Richard Wagner",
+      "Franz Liszt",
+      "Johannes Brahms",
+      "Anton Bruckner"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The piece is part of Wagner's opera Die Walküre."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Who sings the song 'Happy'?",
+    "answers": [
+      "Bruno Mars",
+      "Pharrell Williams",
+      "Justin Timberlake",
+      "John Legend"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Happy became a worldwide hit for Pharrell Williams."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which band released the song 'We Will Rock You'?",
+    "answers": [
+      "Queen",
+      "KISS",
+      "AC/DC",
+      "Bon Jovi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "We Will Rock You is one of Queen's most famous songs."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which artist is known as 'The Queen of Pop'?",
+    "answers": [
+      "Whitney Houston",
+      "Madonna",
+      "Cher",
+      "Celine Dion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Madonna is often referred to as 'The Queen of Pop'."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Which instrument has black and white keys?",
+    "answers": [
+      "Piano",
+      "Trumpet",
+      "Violin",
+      "Saxophone"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A piano has both black and white keys."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Lett",
+    "question": "Who sings 'Can't Stop the Feeling!'?",
+    "answers": [
+      "Justin Timberlake",
+      "Ed Sheeran",
+      "Bruno Mars",
+      "Shawn Mendes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The song was released by Justin Timberlake in 2016."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which band released the album 'The Joshua Tree'?",
+    "answers": [
+      "U2",
+      "R.E.M.",
+      "Queen",
+      "Coldplay"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Joshua Tree was released in 1987."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who composed 'Til Elise'?",
+    "answers": [
+      "Ludwig van Beethoven",
+      "Wolfgang Amadeus Mozart",
+      "Franz Schubert",
+      "Johann Sebastian Bach"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Til Elise is one of Beethoven's most famous piano pieces."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "What is the name of the vocalist in AC/DC who took over from Bon Scott?",
+    "answers": [
+      "Brian Johnson",
+      "Axl Rose",
+      "Robert Plant",
+      "Ozzy Osbourne"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Brian Johnson became a vocalist in 1980."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who sings 'Halo'?",
+    "answers": [
+      "Beyoncé",
+      "Rihanna",
+      "Alicia Keys",
+      "Mariah Carey"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Halo was released by Beyoncé in 2009."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which Norwegian group is behind the song 'The Sun Always Shines on T.V.'?",
+    "answers": [
+      "a-ha",
+      "Röyksopp",
+      "Secret Garden",
+      "Kings of Convenience"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The song was released by a-ha in 1985."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which band released the album 'Appetite for Destruction'?",
+    "answers": [
+      "Guns N' Roses",
+      "Bon Jovi",
+      "Def Leppard",
+      "Skid Row"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The album contains, among other things, Sweet Child O' Mine."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who composed 'Peer Gynt Suite No. 1'?",
+    "answers": [
+      "Edvard Grieg",
+      "Jean Sibelius",
+      "Carl Nielsen",
+      "Johan Svendsen"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The suite is based on the music Grieg wrote for Peer Gynt."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Which artist is behind the album '÷ (Divide)'?",
+    "answers": [
+      "Ed Sheeran",
+      "Sam Smith",
+      "Lewis Capaldi",
+      "George Ezra"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Divide was released in 2017."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "What is the name of the drummer in Queen?",
+    "answers": [
+      "Roger Taylor",
+      "Brian May",
+      "John Deacon",
+      "Phil Collins"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Roger Taylor was the drummer in Queen."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Middels",
+    "question": "Who wrote the song 'Your Song'?",
+    "answers": [
+      "Elton John",
+      "Billy Joel",
+      "David Bowie",
+      "George Michael"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Your Song was Elton John's first big hit."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which composer wrote 'Carmina Burana'?",
+    "answers": [
+      "Carl Orff",
+      "Richard Strauss",
+      "Mahler",
+      "Brahms"
+    ],
+    "correctAnswer": 0,
+    "explanation": "O Fortuna is the most famous movement from Carmina Burana."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which band released the album 'OK Computer'?",
+    "answers": [
+      "Radiohead",
+      "Muse",
+      "Blur",
+      "Oasis"
+    ],
+    "correctAnswer": 0,
+    "explanation": "OK Computer is considered one of the best albums of all time."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who composed the ballet 'The Firebird'?",
+    "answers": [
+      "Igor Stravinsky",
+      "Tchaikovsky",
+      "Ravel",
+      "Prokofiev"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Firebird premiered in Paris in 1910."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "What is the name of the bass player in Queen?",
+    "answers": [
+      "John Deacon",
+      "Roger Taylor",
+      "Brian May",
+      "Roger Waters"
+    ],
+    "correctAnswer": 0,
+    "explanation": "John Deacon was the bass player in Queen."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which artist released the album 'Born to Run'?",
+    "answers": [
+      "Bruce Springsteen",
+      "Bob Seger",
+      "Tom Petty",
+      "John Mellencamp"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Born to Run from 1975 is considered Springsteen's breakthrough album."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who wrote the opera 'The Ring' (Der Ring des Nibelungen)?",
+    "answers": [
+      "Richard Wagner",
+      "Verdi",
+      "Puccini",
+      "Mozart"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Richard Wagner wrote the famous opera cycle."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which band released 'Paranoid' in 1970?",
+    "answers": [
+      "Black Sabbath",
+      "Deep Purple",
+      "Led Zeppelin",
+      "Judas Priest"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Paranoid is one of Black Sabbath's most famous albums."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who composed 'Also sprach Zarathustra'?",
+    "answers": [
+      "Richard Strauss",
+      "Mahler",
+      "Wagner",
+      "Liszt"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The opening became world famous through the film 2001: A Space Odyssey."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Which artist is the winningest Grammy winner of all time (as of 2026)?",
+    "answers": [
+      "Beyoncé",
+      "Quincy Jones",
+      "Georg Solti",
+      "Alison Krauss"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Beyoncé holds the record for the most Grammy awards."
+  },
+  {
+    "category": "Musikk",
+    "difficulty": "Vanskelig",
+    "question": "Who composed the music for the Lord of the Rings film trilogy?",
+    "answers": [
+      "Howard Shore",
+      "Hans Zimmer",
+      "John Williams",
+      "James Horner"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Howard Shore won several Academy Awards for the music of the trilogy."
+  }
+]

@@ -1,0 +1,1367 @@
+[
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Norway?",
+        "answers":  [
+                        "Oslo",
+                        "Bergen",
+                        "Trondheim",
+                        "Stavanger"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Oslo is Norway\u0027s capital."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Sweden?",
+        "answers":  [
+                        "Stockholm",
+                        "Gothenburg",
+                        "Malmö",
+                        "Uppsala"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Stockholm is the capital of Sweden."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Denmark?",
+        "answers":  [
+                        "Odense",
+                        "Aarhus",
+                        "Copenhagen",
+                        "Aalborg"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Copenhagen is Denmark\u0027s capital."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Finland?",
+        "answers":  [
+                        "Helsinki",
+                        "Turku",
+                        "Tampere",
+                        "Oulu"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Helsinki is the capital of Finland."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Iceland?",
+        "answers":  [
+                        "Akureyri",
+                        "Reykjavik",
+                        "Keflavik",
+                        "Selfoss"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Reykjavik is the capital of Iceland."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Which country is the largest in the world?",
+        "answers":  [
+                        "Canada",
+                        "Russia",
+                        "USA",
+                        "China"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Russia is the world\u0027s largest country in terms of area."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What continent is Brazil in?",
+        "answers":  [
+                        "Europe",
+                        "Asia",
+                        "South America",
+                        "Africa"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brazil is located in South America."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Which country is shaped like a boot?",
+        "answers":  [
+                        "Spain",
+                        "Italy",
+                        "Greece",
+                        "Portugal"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Italy is famous for looking like a boot."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Which ocean lies between Europe and North America?",
+        "answers":  [
+                        "Pacific Ocean",
+                        "Atlantic Ocean",
+                        "Indian Ocean",
+                        "Arctic Ocean"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Atlantic Ocean separates Europe and North America."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of France?",
+        "answers":  [
+                        "Lyon",
+                        "Marseille",
+                        "Paris",
+                        "Nice"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Paris is the capital of France."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Germany?",
+        "answers":  [
+                        "Berlin",
+                        "Hamburg",
+                        "Munich",
+                        "Frankfurt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Berlin is the capital of Germany."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Spain?",
+        "answers":  [
+                        "Barcelona",
+                        "Madrid",
+                        "Valencia",
+                        "Seville"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Madrid is the capital of Spain."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Portugal?",
+        "answers":  [
+                        "Porto",
+                        "Lisbon",
+                        "Faro",
+                        "Braga"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lisbon is the capital of Portugal."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Italy?",
+        "answers":  [
+                        "Milan",
+                        "Naples",
+                        "Rome",
+                        "Turin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Rome is the capital of Italy."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Great Britain?",
+        "answers":  [
+                        "Manchester",
+                        "Liverpool",
+                        "London",
+                        "Birmingham"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "London is the capital of Great Britain."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which river flows through Paris?",
+        "answers":  [
+                        "The Rhine",
+                        "The Seine",
+                        "The Danube",
+                        "The Thames"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Seine flows through Paris."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the name of Europe\u0027s longest river?",
+        "answers":  [
+                        "Rhine",
+                        "Danube",
+                        "Volga",
+                        "Po"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Volga is Europe\u0027s longest river."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the capital of Australia?",
+        "answers":  [
+                        "Sydney",
+                        "Melbourne",
+                        "Canberra",
+                        "Perth"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Canberra is the capital of Australia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which country borders the most other countries?",
+        "answers":  [
+                        "Russia",
+                        "Brazil",
+                        "China",
+                        "India"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "China borders 14 countries."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the world\u0027s highest mountain?",
+        "answers":  [
+                        "K2",
+                        "Mont Blanc",
+                        "Mount Everest",
+                        "Kilimanjaro"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Mount Everest is the world\u0027s highest mountain."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What country are the pyramids in?",
+        "answers":  [
+                        "Sudan",
+                        "Egypt",
+                        "Jordan",
+                        "Libya"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The most famous pyramids are located in Egypt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the world\u0027s largest island?",
+        "answers":  [
+                        "Madagascar",
+                        "Greenland",
+                        "Borneo",
+                        "New Guinea"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Greenland is the world\u0027s largest island that is not a continent."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the world\u0027s largest desert?",
+        "answers":  [
+                        "Sahara",
+                        "Gobi",
+                        "Antarctica",
+                        "Kalahari"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Antarctica is the world\u0027s largest desert."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which ocean lies between Africa and Australia?",
+        "answers":  [
+                        "Atlantic Ocean",
+                        "Indian Ocean",
+                        "Pacific Ocean",
+                        "Arctic Ocean"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Indian Ocean lies between Africa, Asia and Australia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the capital of Mongolia?",
+        "answers":  [
+                        "Astana",
+                        "Ulaanbaatar",
+                        "Tashkent",
+                        "Baku"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ulaanbaatar is the capital of Mongolia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the capital of Kazakhstan?",
+        "answers":  [
+                        "Astana",
+                        "Almaty",
+                        "Bishkek",
+                        "Tashkent"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Astana is the capital of Kazakhstan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Which country has the most registered islands in the world?",
+        "answers":  [
+                        "Canada",
+                        "Indonesia",
+                        "Sweden",
+                        "Philippines"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Sweden has over 260,000 registered islands."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the world\u0027s deepest lake?",
+        "answers":  [
+                        "Lake Tanganyika",
+                        "Lake Baikal",
+                        "Lake Victoria",
+                        "Lake Superior"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lake Baikal is the world\u0027s deepest lake."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Which country is completely surrounded by South Africa?",
+        "answers":  [
+                        "Botswana",
+                        "Lesotho",
+                        "Namibia",
+                        "Eswatini"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lesotho is an enclave completely surrounded by South Africa."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the world\u0027s highest waterfall?",
+        "answers":  [
+                        "Niagara Falls",
+                        "Victoria Falls",
+                        "Angel Falls",
+                        "Iguazú Falls"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Angel Falls in Venezuela is the world\u0027s highest waterfall."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What part of the world is Egypt in?",
+        "answers":  [
+                        "Asia",
+                        "Africa",
+                        "Europe",
+                        "South America"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Egypt is in Africa, although the Sinai Peninsula is in Asia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What part of the world is Argentina in?",
+        "answers":  [
+                        "North America",
+                        "Africa",
+                        "South America",
+                        "Asia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Argentina is located in South America."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Canada?",
+        "answers":  [
+                        "Toronto",
+                        "Vancouver",
+                        "Ottawa",
+                        "Montreal"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ottawa is the capital of Canada."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of the United States?",
+        "answers":  [
+                        "New York",
+                        "Washington D.C.",
+                        "Los Angeles",
+                        "Chicago"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Washington D.C. is the capital of the United States."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Japan?",
+        "answers":  [
+                        "Kyoto",
+                        "Osaka",
+                        "Tokyo",
+                        "Nagoya"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Tokyo is the capital of Japan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of China?",
+        "answers":  [
+                        "Shanghai",
+                        "Hong Kong",
+                        "Beijing",
+                        "Guangzhou"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Beijing is the capital of China."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What mountain separates France and Spain?",
+        "answers":  [
+                        "The Alps",
+                        "The Pyrenees",
+                        "The Carpathians",
+                        "The Apennines"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Pyrenees form much of the border between France and Spain."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which river runs through London?",
+        "answers":  [
+                        "The Thames",
+                        "The Seine",
+                        "The Rhine",
+                        "The Danube"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Thames flows through London."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is Africa\u0027s highest mountain?",
+        "answers":  [
+                        "Atlas",
+                        "Kilimanjaro",
+                        "Mount Kenya",
+                        "Ruwenzori"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kilimanjaro is Africa\u0027s highest mountain."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the world\u0027s longest river according to most modern measurements?",
+        "answers":  [
+                        "Amazon",
+                        "Nile",
+                        "Yangtze",
+                        "Mississippi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Recent measurements often count the Amazon as the world\u0027s longest river, although this has been debated."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which country has the largest population in Africa?",
+        "answers":  [
+                        "Egypt",
+                        "Nigeria",
+                        "Ethiopia",
+                        "South Africa"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Nigeria has Africa\u0027s largest population."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the sea between Europe and Africa?",
+        "answers":  [
+                        "Black Sea",
+                        "Mediterranean Sea",
+                        "Red Sea",
+                        "Arabian Sea"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Mediterranean Sea lies between Europe and Africa."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which country is known as the \u0027Land of the Rising Sun\u0027?",
+        "answers":  [
+                        "Thailand",
+                        "China",
+                        "Japan",
+                        "South Korea"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Japan is often referred to as the \u0027Land of the Rising Sun\u0027."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the capital of Bhutan?",
+        "answers":  [
+                        "Thimphu",
+                        "Kathmandu",
+                        "Dhaka",
+                        "Colombo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Thimphu is the capital of Bhutan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the world\u0027s largest coral reef?",
+        "answers":  [
+                        "Belize Barrier Reef",
+                        "Great Barrier Reef",
+                        "Red Sea Reef",
+                        "Ningaloo Reef"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Great Barrier Reef off Australia is the world\u0027s largest coral reef."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Which country has the world\u0027s largest rainforest?",
+        "answers":  [
+                        "Peru",
+                        "Brazil",
+                        "Colombia",
+                        "Indonesia"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Most of the Amazon rainforest is in Brazil."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the capital of Madagascar?",
+        "answers":  [
+                        "Antananarivo",
+                        "Maputo",
+                        "Moroni",
+                        "Port Louis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Antananarivo is the capital of Madagascar."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Which country has the world\u0027s largest fresh water reserve?",
+        "answers":  [
+                        "Canada",
+                        "Russia",
+                        "Brazil",
+                        "USA"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brazil has the world\u0027s largest renewable freshwater resources."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Which lake is located in both Europe and Asia?",
+        "answers":  [
+                        "Caspian Sea",
+                        "Lake Baikal",
+                        "Aral Sea",
+                        "Dead Sea"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Caspian Sea is considered the world\u0027s largest lake and lies between Europe and Asia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the world\u0027s southernmost active volcano?",
+        "answers":  [
+                        "Etna",
+                        "Mount Erebus",
+                        "Krakatoa",
+                        "Fuji"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mount Erebus is located in Antarctica and is the world\u0027s southernmost active volcano."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Greece?",
+        "answers":  [
+                        "Athens",
+                        "Thessaloniki",
+                        "Patras",
+                        "Heraklion"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Athens is the capital of Greece."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Ireland?",
+        "answers":  [
+                        "Cork",
+                        "Galway",
+                        "Dublin",
+                        "Limerick"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Dublin is the capital of Ireland."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of the Netherlands?",
+        "answers":  [
+                        "Rotterdam",
+                        "Amsterdam",
+                        "The Hague",
+                        "Utrecht"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Amsterdam is the capital of the Netherlands."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Belgium?",
+        "answers":  [
+                        "Antwerp",
+                        "Bruges",
+                        "Brussels",
+                        "Ghent"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brussels is the capital of Belgium."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Austria?",
+        "answers":  [
+                        "Salzburg",
+                        "Vienna",
+                        "Graz",
+                        "Linz"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vienna is the capital of Austria."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "In which continent is India located?",
+        "answers":  [
+                        "Europe",
+                        "Asia",
+                        "Africa",
+                        "Oceania"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "India is located in Asia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Which country is famous for pyramids and the sphinx?",
+        "answers":  [
+                        "Morocco",
+                        "Egypt",
+                        "Jordan",
+                        "Algeria"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Pyramids of Giza and the Sphinx are located in Egypt."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the world\u0027s smallest continent?",
+        "answers":  [
+                        "Europe",
+                        "Antarctica",
+                        "Australia",
+                        "South America"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Australia is the smallest continent."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the name of the world\u0027s largest ocean?",
+        "answers":  [
+                        "Atlantic Ocean",
+                        "Indian Ocean",
+                        "Pacific Ocean",
+                        "Arctic Ocean"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Pacific Ocean is the world\u0027s largest ocean."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "Which country is directly south of the United States?",
+        "answers":  [
+                        "Canada",
+                        "Mexico",
+                        "Guatemala",
+                        "Cuba"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mexico borders the United States to the south."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the name of Norway\u0027s longest fjord?",
+        "answers":  [
+                        "Hardangerfjorden",
+                        "Sognefjorden",
+                        "Geirangerfjorden",
+                        "Oslofjorden"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sognefjorden is Norway\u0027s longest and deepest fjord."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "In which county is the city of Tromsø located?",
+        "answers":  [
+                        "Nordland",
+                        "Finnmark",
+                        "Troms",
+                        "Trøndelag"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Tromsø is in Troms county."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the largest island in Norway?",
+        "answers":  [
+                        "Hitra",
+                        "Senja",
+                        "Spitsbergen",
+                        "Kvaløya"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Spitsbergen is Norway\u0027s largest island."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the mountain range that runs through large parts of Norway and Sweden?",
+        "answers":  [
+                        "The Alps",
+                        "Scandinavian mountains",
+                        "The Pyrenees",
+                        "The Carpathians"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Scandinavian mountains stretch through Norway and Sweden."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which river flows through Rome?",
+        "answers":  [
+                        "Po",
+                        "Tiber",
+                        "Arno",
+                        "Adige"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tiber flows through Rome."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the world\u0027s largest peninsula?",
+        "answers":  [
+                        "Scandinavia",
+                        "Arabia",
+                        "Kamchatka",
+                        "Balkans"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Arabian peninsula is the world\u0027s largest."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which country has the most time zones?",
+        "answers":  [
+                        "Russia",
+                        "USA",
+                        "France",
+                        "Australia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "France has the most time zones when overseas territories are taken into account."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which country has the most inhabitants in the world?",
+        "answers":  [
+                        "China",
+                        "India",
+                        "USA",
+                        "Indonesia"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "India has passed China as the world\u0027s most populous country."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which sea lies between Europe and Greenland?",
+        "answers":  [
+                        "Atlantic Ocean",
+                        "Norwegian Sea",
+                        "Greenland Sea",
+                        "Barents Sea"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Greenland Sea lies between Greenland, Svalbard and Iceland."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the highest volcano in Europe?",
+        "answers":  [
+                        "Etna",
+                        "Vesuvius",
+                        "Teide",
+                        "Stromboli"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Etna in Sicily is Europe\u0027s highest active volcano."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the capital of Kyrgyzstan?",
+        "answers":  [
+                        "Tashkent",
+                        "Bishkek",
+                        "Dushanbe",
+                        "Astana"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bishkek is the capital of Kyrgyzstan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the world\u0027s largest salt desert?",
+        "answers":  [
+                        "Salar de Uyuni",
+                        "Sahara",
+                        "Atacama",
+                        "Namib"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Salar de Uyuni in Bolivia is the world\u0027s largest salt desert."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Which country has the world\u0027s longest coastline?",
+        "answers":  [
+                        "Russia",
+                        "Australia",
+                        "Canada",
+                        "Indonesia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Canada has the world\u0027s longest coastline."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the world\u0027s largest inland delta?",
+        "answers":  [
+                        "Okavango",
+                        "Nile",
+                        "Mekong",
+                        "Mississippi"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Okavango Delta in Botswana is the world\u0027s largest inland delta."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Which country has both Atlantic and Pacific coasts?",
+        "answers":  [
+                        "Brazil",
+                        "Mexico",
+                        "Canada",
+                        "Colombia"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Canada has coastlines on the Atlantic Ocean, the Pacific Ocean and the Arctic Ocean."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Switzerland?",
+        "answers":  [
+                        "Zürich",
+                        "Geneva",
+                        "Bern",
+                        "Basel"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bern is the capital of Switzerland."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Poland?",
+        "answers":  [
+                        "Kraków",
+                        "Warsaw",
+                        "Gdańsk",
+                        "Poznań"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Warsaw is the capital of Poland."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of the Czech Republic?",
+        "answers":  [
+                        "Prague",
+                        "Brno",
+                        "Ostrava",
+                        "Plzeň"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Prague is the capital of the Czech Republic."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Hungary?",
+        "answers":  [
+                        "Budapest",
+                        "Debrecen",
+                        "Szeged",
+                        "Pécs"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Budapest is the capital of Hungary."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of Turkey?",
+        "answers":  [
+                        "Istanbul",
+                        "Ankara",
+                        "Izmir",
+                        "Antalya"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ankara is the capital of Turkey."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of South Korea?",
+        "answers":  [
+                        "Busan",
+                        "Incheon",
+                        "Seoul",
+                        "Daegu"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Seoul is the capital of South Korea."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of New Zealand?",
+        "answers":  [
+                        "Auckland",
+                        "Christchurch",
+                        "Wellington",
+                        "Hamilton"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Wellington is the capital of New Zealand."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Lett",
+        "question":  "What is the capital of South Africa?",
+        "answers":  [
+                        "Cape Town",
+                        "Pretoria",
+                        "Bloemfontein",
+                        "Pretoria, Cape Town and Bloemfontein"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "South Africa has three capitals: Pretoria (administrative), Cape Town (legislative) and Bloemfontein (judicial)."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the name of Norway\u0027s largest lake?",
+        "answers":  [
+                        "Mjøsa",
+                        "Femunden",
+                        "Røssvatnet",
+                        "Tyrifjorden"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Mjøsa is Norway\u0027s largest lake."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which city is the world\u0027s northernmost with over one million inhabitants?",
+        "answers":  [
+                        "Reykjavik",
+                        "Murmansk",
+                        "St. Petersburg",
+                        "Oslo"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "St. Petersburg is the northernmost million city in the world."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the world\u0027s largest inland sea?",
+        "answers":  [
+                        "Caspian Sea",
+                        "Black Sea",
+                        "Mediterranean Sea",
+                        "Aral Sea"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Caspian Sea is the world\u0027s largest inland sea."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which river flows through Budapest?",
+        "answers":  [
+                        "Volga",
+                        "Danube",
+                        "Rhine",
+                        "Oder"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Danube flows through Budapest."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the world\u0027s largest archipelago?",
+        "answers":  [
+                        "Indonesia",
+                        "Philippines",
+                        "Japan",
+                        "Maldives"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Indonesia consists of over 17,000 islands."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "What is the name of the largest desert in Africa (not including polar deserts)?",
+        "answers":  [
+                        "Kalahari",
+                        "Namib",
+                        "Sahara",
+                        "Atacama"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Sahara is the world\u0027s largest hot desert."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Middels",
+        "question":  "Which country has the city of Dubrovnik?",
+        "answers":  [
+                        "Slovenia",
+                        "Croatia",
+                        "Montenegro",
+                        "Albania"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Dubrovnik is located in Croatia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the capital of Suriname?",
+        "answers":  [
+                        "Paramaribo",
+                        "Georgetown",
+                        "Cayenne",
+                        "Belmopan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Paramaribo is the capital of Suriname."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the capital of Laos?",
+        "answers":  [
+                        "Luang Prabang",
+                        "Vientiane",
+                        "Phnom Penh",
+                        "Hanoi"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vientiane is the capital of Laos."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the capital of Namibia?",
+        "answers":  [
+                        "Windhoek",
+                        "Gaborone",
+                        "Lusaka",
+                        "Maputo"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Windhoek is the capital of Namibia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the world\u0027s largest bay?",
+        "answers":  [
+                        "Bay of Bengal",
+                        "Hudson Bay",
+                        "Gulf of Mexico",
+                        "Persian Gulf"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Hudson Bay in Canada is the world\u0027s largest bay."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the world\u0027s tallest active volcano?",
+        "answers":  [
+                        "Etna",
+                        "Ojos del Salado",
+                        "Cotopaxi",
+                        "Mauna Loa"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ojos del Salado on the border between Chile and Argentina is the world\u0027s highest active volcano."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Which country has the most neighbors in Europe?",
+        "answers":  [
+                        "Germany",
+                        "Russia",
+                        "France",
+                        "Austria"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Germany borders nine countries."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the largest lake in Africa?",
+        "answers":  [
+                        "Lake Tanganyika",
+                        "Lake Victoria",
+                        "Lake Malawi",
+                        "Lake Chad"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Lake Victoria is Africa\u0027s largest lake in terms of area."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the capital of Papua New Guinea?",
+        "answers":  [
+                        "Port Moresby",
+                        "Suva",
+                        "Apia",
+                        "Honiara"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Port Moresby is the capital of Papua New Guinea."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "Which country has the world\u0027s largest continuous rainforest?",
+        "answers":  [
+                        "Brazil",
+                        "Congo",
+                        "Indonesia",
+                        "Peru"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Amazon rainforest is the world\u0027s largest continuous rainforest, and most of it is in Brazil."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Vanskelig",
+        "question":  "What is the name of the deepest sea pit in the world?",
+        "answers":  [
+                        "Tonga Trench",
+                        "Mariana Trench",
+                        "Java Trench",
+                        "Peru–Chile Trench"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Mariana Trench is the deepest known part of the world\u0027s oceans."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "What is the capital of the Federated States of Micronesia?",
+        "answers":  [
+                        "Palikir",
+                        "Majuro",
+                        "Tarawa",
+                        "Ngerulmud"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Palikir is the capital of the Federated States of Micronesia."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Ngerulmud is the capital of which country?",
+        "answers":  [
+                        "Palau",
+                        "Kiribati",
+                        "Tuvalu",
+                        "Nauru"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ngerulmud is the capital of the island nation of Palau."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "In which country is Gangkhar Puensum, often described as the world\u0027s highest unclimbed mountain?",
+        "answers":  [
+                        "Bhutan",
+                        "Nepal",
+                        "India",
+                        "Pakistan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Gangkhar Puensum is in Bhutan and is often regarded as the world\u0027s highest unclimbed mountain."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Which country does the autonomous exclave of Nakhchivan belong to?",
+        "answers":  [
+                        "Azerbaijan",
+                        "Armenia",
+                        "Georgia",
+                        "Turkey"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nakhchivan is an autonomous republic and exclave of Azerbaijan."
+    },
+    {
+        "category":  "Geografi",
+        "difficulty":  "Ekspert",
+        "question":  "Which strait separates Tierra del Fuego from mainland South America?",
+        "answers":  [
+                        "Strait of Magellan",
+                        "Drake Passage",
+                        "Beagle Channel",
+                        "Bering Strait"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Strait of Magellan separates Tierra del Fuego from mainland South America."
+    }
+]

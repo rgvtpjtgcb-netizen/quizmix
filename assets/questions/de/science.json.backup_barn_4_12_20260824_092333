@@ -1,0 +1,1042 @@
+[
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Welcher Planet ist der größte im Sonnensystem?",
+        "answers":  [
+                        "Jupiter",
+                        "Mars",
+                        "Venus",
+                        "Saturn"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jupiter ist der größte Planet im Sonnensystem."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Was ist die chemische Formel für Wasser?",
+        "answers":  [
+                        "CO2",
+                        "H2O",
+                        "O2",
+                        "NaCl"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein Wassermolekül besteht aus zwei Wasserstoffatomen und einem Sauerstoffatom."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Welche Kraft zieht Objekte zur Erde?",
+        "answers":  [
+                        "Magnetismus",
+                        "Reibung",
+                        "Schwerkraft",
+                        "Strom"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Schwerkraft bewirkt, dass Objekte zu Boden fallen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Welcher Planet wird Roter Planet genannt?",
+        "answers":  [
+                        "Quecksilber",
+                        "Jupiter",
+                        "Neptun",
+                        "Mars"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Eisenoxid in der Oberfläche verleiht dem Mars seine rötliche Farbe."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Welches Organ verwenden wir hauptsächlich zum Atmen?",
+        "answers":  [
+                        "Die Lunge",
+                        "Die Nieren",
+                        "Die Leber",
+                        "Der Magen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Lungen nehmen Sauerstoff auf und scheiden Kohlendioxid aus."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Was ist im Zentrum eines Atoms?",
+        "answers":  [
+                        "Das Elektron",
+                        "Der Atomkern",
+                        "Das Molekül",
+                        "Der Zellkern"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Atomkern enthält Protonen und Neutronen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Bei welcher Temperatur kocht reines Wasser auf Meereshöhe?",
+        "answers":  [
+                        "0 °C",
+                        "50 °C",
+                        "100 °C",
+                        "200 °C"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Bei normalem Luftdruck siedet reines Wasser bei 100 Grad Celsius."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Wie heißt der Prozess, bei dem Pflanzen Sonnenlicht zur Herstellung von Nahrung verwenden?",
+        "answers":  [
+                        "Verdauung",
+                        "Verdampfung",
+                        "Fermentation",
+                        "Photosynthese"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Bei der Photosynthese wandeln Pflanzen Lichtenergie in chemische Energie um."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Welches Gas braucht der Mensch zum Atmen?",
+        "answers":  [
+                        "Sauerstoff",
+                        "Helium",
+                        "Wasserstoff",
+                        "Methan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Unsere Zellen verwenden Sauerstoff in der Zellatmung."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Wie heißt der natürliche Satellit der Erde?",
+        "answers":  [
+                        "Die Sonne",
+                        "Der Mond",
+                        "Mars",
+                        "Titan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Mond umkreist die Erde."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Was ist die Grundeinheit aller Lebewesen?",
+        "answers":  [
+                        "Das Atom",
+                        "Die Orgel",
+                        "Die Zelle",
+                        "Das Gewebe"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Alle bekannten lebenden Organismen bestehen aus einer oder mehreren Zellen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Welches Organ pumpt Blut um den Körper?",
+        "answers":  [
+                        "Das Gehirn",
+                        "Die Lunge",
+                        "Die Leber",
+                        "Das Herz"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Das Herz treibt die Blutzirkulation an."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Welcher Stern ist der Erde am nächsten?",
+        "answers":  [
+                        "Die Sonne",
+                        "Sirius",
+                        "Polaris",
+                        "Betelgeuse"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Sonne ist der Stern im Zentrum unseres Sonnensystems."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Was misst ein Thermometer?",
+        "answers":  [
+                        "Masse",
+                        "Temperatur",
+                        "Länge",
+                        "Helligkeit"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Zur Messung der Temperatur wird ein Thermometer verwendet."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Welches Metall ist bei Raumtemperatur flüssig?",
+        "answers":  [
+                        "Eisen",
+                        "Aluminium",
+                        "Quecksilber",
+                        "Kupfer"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Quecksilber ist bei normaler Raumtemperatur flüssig."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Welches Vitamin kann die Haut mit Hilfe von Sonnenlicht bilden?",
+        "answers":  [
+                        "Vitamin C",
+                        "Vitamin B12",
+                        "Vitamin K",
+                        "Vitamin D"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "UVB-Strahlung hilft der Haut, Vitamin D zu produzieren."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Was zeichnet ein Wirbeltier aus?",
+        "answers":  [
+                        "Es hat ein Rückgrat",
+                        "Es hat sechs Beine",
+                        "Es lebt im Wasser",
+                        "Kann fliegen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Vertebrate haben eine Wirbelsäule, die das Rückenmark schützt."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Was ist das chemische Symbol für Sauerstoff?",
+        "answers":  [
+                        "Oxox",
+                        "O",
+                        "und",
+                        "Ok"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Das Element Sauerstoff hat das Symbol O."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Welche Zustandsform hat Eis?",
+        "answers":  [
+                        "Flüssig",
+                        "Gasform",
+                        "fest",
+                        "Plasma"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Eis ist Wasser in fester Form."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Lett",
+        "question":  "Kann Klang durch ein perfektes Vakuum reisen?",
+        "answers":  [
+                        "Ja, immer",
+                        "Nur nachts",
+                        "Nur in der Kälte",
+                        "Nein"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Klang braucht eine Substanz wie Luft, Wasser oder ein festes Material, um sich durchzubewegen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Wie viele Elemente hat das moderne Periodensystem?",
+        "answers":  [
+                        "118",
+                        "92",
+                        "100",
+                        "120"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Periodensystem hat 118 bestätigte Elemente."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Was ist der ungefähre pH-Wert einer neutralen Lösung?",
+        "answers":  [
+                        "0",
+                        "7",
+                        "3",
+                        "14"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Reines Wasser ist mit einem pH-Wert von 7 ungefähr neutral."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Welcher Teil der Zelle wird oft als Kraftwerk der Zelle bezeichnet?",
+        "answers":  [
+                        "Das Ribosom",
+                        "Die Zellmembran",
+                        "Das Mitochondrium",
+                        "Das Lysosom"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Mitochondrien produzieren den größten Teil des ATP der Zelle."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Was ist die ungefähre Lichtgeschwindigkeit in einem Vakuum?",
+        "answers":  [
+                        "30.000 km/s",
+                        "3.000 km/s",
+                        "3 Mio. km/s",
+                        "300.000 km/s"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Licht bewegt sich etwa 299.792 Kilometer pro Sekunde im Vakuum."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Wofür steht die Abkürzung DNA auf Norwegisch?",
+        "answers":  [
+                        "Desoxyribonukleinsäure",
+                        "Dynamische Kernanalyse",
+                        "Doppelstickstoffachse",
+                        "Digitales Naturerbe"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "DNA ist das Molekül, das einen Großteil des genetischen Materials trägt."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Welches Gas macht den Großteil der Erdatmosphäre aus?",
+        "answers":  [
+                        "Sauerstoff",
+                        "Stickstoff",
+                        "Kohlendioxid",
+                        "Argon"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Etwa 78 Prozent der Atmosphäre besteht aus Stickstoff."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Welche elektrische Ladung hat ein Elektron?",
+        "answers":  [
+                        "Positiv",
+                        "Neutral",
+                        "Negativ",
+                        "Umschaltung"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Das Elektron hat eine negative Elementarladung."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Was ist die SI-Einheit der Kraft?",
+        "answers":  [
+                        "Watt",
+                        "Joule",
+                        "Pascal",
+                        "Newton"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Die Kraft wird in Newton gemessen, benannt nach Isaac Newton."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Was misst ein Lichtjahr?",
+        "answers":  [
+                        "Entfernung",
+                        "Uhrzeit",
+                        "Helligkeit",
+                        "Energie"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ein Lichtjahr ist die Entfernung, die Licht in einem Jahr zurücklegt."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Was ist das härteste natürliche Material?",
+        "answers":  [
+                        "Quarz",
+                        "Diamant",
+                        "Granit",
+                        "Stahl"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Diamant ist der höchste auf der Mohs Härteskala."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Wie viele Chromosomen hat eine normale menschliche Körperzelle?",
+        "answers":  [
+                        "23",
+                        "44",
+                        "46",
+                        "48"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Menschliche Körperzellen haben normalerweise 23 Chromosomenpaare, dh 46 Chromosomen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "In welchem Organ wird das Hormon Insulin produziert?",
+        "answers":  [
+                        "Leber",
+                        "Schilddrüse",
+                        "Milz",
+                        "Pankreas"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Beta-Zellen in der Bauchspeicheldrüse produzieren Insulin."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Was ist die chemische Formel für Ozon?",
+        "answers":  [
+                        "O3",
+                        "O2",
+                        "CO3",
+                        "H2O3"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ozon besteht aus drei Sauerstoffatomen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Was beschreibt die Theorie der Plattentektonik?",
+        "answers":  [
+                        "Die Bildung von Wolken",
+                        "Die Bewegung der Krustenplatten",
+                        "Die Brechung von Licht",
+                        "Die Evolution der Arten"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die äußere Schale der Erde ist in Platten unterteilt, die sich bewegen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Was ist der absolute Nullpunkt ungefähr in Grad Celsius?",
+        "answers":  [
+                        "-100 °C",
+                        "0 °C",
+                        "-273,15 °C",
+                        "-459 °C"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Der absolute Nullpunkt ist 0 Kelvin, ungefähr minus 273,15 Grad Celsius."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Welches Element hat das Symbol Fe?",
+        "answers":  [
+                        "Fluor",
+                        "Fermium",
+                        "Phosphor",
+                        "Eisen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Fe kommt vom lateinischen Namen ferrum und bedeutet Eisen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Was ist die SI-Einheit der Frequenz?",
+        "answers":  [
+                        "Hertz",
+                        "Dezibel",
+                        "Volt",
+                        "Ohm"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ein Hertz entspricht einer Oszillation pro Sekunde."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Wie groß ist die Beschleunigung der Schwerkraft in der Nähe der Erdoberfläche ungefähr?",
+        "answers":  [
+                        "1,62 m/s2",
+                        "9,81 m/s2",
+                        "24,8 m/s2",
+                        "100 m/s2"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Standardwert in der Nähe der Erdoberfläche beträgt etwa 9,81 Meter pro Sekunde in Sekunden."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Was ist eine astronomische Einheit?",
+        "answers":  [
+                        "Der Abstand zwischen Erde und Mond",
+                        "Der Durchmesser der Sonne",
+                        "Der durchschnittliche Abstand zwischen Erde und Sonne",
+                        "Ein Lichtjahr"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Eine astronomische Einheit ist etwa 150 Millionen Kilometer."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Middels",
+        "question":  "Was sind die häufigsten Merkmale von Amphibien?",
+        "answers":  [
+                        "Sie haben immer Federn",
+                        "Sie sind warmblütige Säugetiere",
+                        "Ihnen fehlt ein Rückgrat",
+                        "Sie leben einen Teil ihres Lebens im Wasser und einen Teil an Land"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Amphibien wie Frösche haben oft eine Lebensphase im Wasser und eine an Land."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die Avogadro-Konstante ungefähr?",
+        "answers":  [
+                        "6,022 × 1023",
+                        "9,81 × 102",
+                        "3,00 × 108",
+                        "1.602 × 10−19"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Avogadro-Konstante gibt die Anzahl der Partikel in einem Mol an."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Wer führte die Quantenhypothese um das Jahr 1900 ein?",
+        "answers":  [
+                        "Niels Bohr",
+                        "Max Planck",
+                        "Ernest Rutherford",
+                        "Michael Faraday"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Max Planck schlug vor, dass Energie in diskreten Quanten ausgetauscht wird."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Aus welcher Quark-Kombination besteht ein Proton?",
+        "answers":  [
+                        "Ein Up Quark und zwei Down Quarks",
+                        "Drei Up Quarks",
+                        "Zwei Up Quarks und ein Down Quark",
+                        "Drei-Down-Quarks"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ein Proton hat die Valenzquarks nach oben, oben und unten."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Was sagt Boyles Gesetz für ein ideales Gas bei konstanter Temperatur?",
+        "answers":  [
+                        "Druck und Volumen sind immer gleich",
+                        "Volumen und Masse sind umgekehrt proportional",
+                        "Temperatur steigt immer mit Volumen",
+                        "Druck und Volumen sind umgekehrt proportional"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Wenn die Temperatur konstant ist, ergibt höherer Druck ein geringeres Volumen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die Atomzahl von Natrium?",
+        "answers":  [
+                        "11",
+                        "8",
+                        "12",
+                        "23"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Natrium hat 11 Protonen und damit die Ordnungszahl 11."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die SI-Einheit des elektrischen Stroms?",
+        "answers":  [
+                        "Coulomb",
+                        "Ampere",
+                        "Volt",
+                        "Tesla"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Der Strom wird in Ampere gemessen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Gesetz der Thermodynamik besagt, dass die Entropie eines isolierten Systems nicht abnimmt?",
+        "answers":  [
+                        "Nulltes Gesetz der Thermodynamik",
+                        "Erstes Gesetz der Thermodynamik",
+                        "Zweiter Hauptsatz der Thermodynamik",
+                        "Drittes Gesetz der Thermodynamik"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Das zweite Gesetz beschreibt die Richtung spontaner Prozesse durch Entropie."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie ist die Temperatur des kosmischen Mikrowellenhintergrunds ungefähr?",
+        "answers":  [
+                        "27 K",
+                        "273 K",
+                        "0,27 K",
+                        "2,7 K"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Die Hintergrundstrahlung hat eine Temperatur von ca. 2,725 Kelvin."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Warum sieht Chlorophyll hauptsächlich grün aus?",
+        "answers":  [
+                        "Es reflektiert grünes Licht",
+                        "Es absorbiert nur grünes Licht",
+                        "Es schafft grünes Licht",
+                        "Es bricht alle anderen Farben"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Chlorophyll absorbiert vor allem rotes und blaues Licht und reflektiert grüner."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Was passiert mit der Chromosomenzahl während der Meiose?",
+        "answers":  [
+                        "Es verdoppelt sich dauerhaft",
+                        "Es halbiert",
+                        "Es bleibt immer unverändert",
+                        "Alle Chromosomen verschwinden"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Meiose produziert Gameten mit der Hälfte der Chromosomenzahl."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die wichtigste Aufgabe von Ribosomen?",
+        "answers":  [
+                        "DNA speichern",
+                        "Zur Fetterzeugung",
+                        "Um Proteine zu bauen",
+                        "Glukose allein abbauen"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ribosomen sammeln Aminosäuren zu Proteinen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Was unterscheidet Isotope des gleichen Elements?",
+        "answers":  [
+                        "Anzahl der Protonen",
+                        "Die Anzahl der Elektronenschalen immer",
+                        "Der chemische Symbolbuchstabe",
+                        "Die Anzahl der Neutronen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Isotope haben die gleiche Anzahl von Protonen, aber unterschiedliche Anzahl von Neutronen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Wie funktioniert ein Katalysator hauptsächlich?",
+        "answers":  [
+                        "Es senkt die Aktivierungsenergie",
+                        "Es erhöht die Masse der Produkte",
+                        "Es verändert die Gleichgewichtskonstante dauerhaft",
+                        "Es wird immer vollständig konsumiert"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ein Katalysator gibt der Reaktion einen alternativen Weg mit einer niedrigeren Aktivierungsenergie."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist die ungefähre Fluchtgeschwindigkeit von der Erdoberfläche?",
+        "answers":  [
+                        "1,1 km/s",
+                        "11,2 km/s",
+                        "3,0 km/s",
+                        "42 km/s"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein Körper braucht etwa 11,2 Kilometer pro Sekunde, um der Schwerkraft der Erde ohne weiteren Antrieb zu entkommen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Art von seismischer Welle reist am schnellsten durch die Erde?",
+        "answers":  [
+                        "S-Wellen",
+                        "Liebeswellen",
+                        "P-Wellen",
+                        "Strahlwellen"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Primärwellen oder P-Wellen kommen zuerst an."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Edelgas gibt es am meisten in der Erdatmosphäre?",
+        "answers":  [
+                        "Neon",
+                        "Helium",
+                        "Krypton",
+                        "Argon"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Argon macht etwa 0,93 Prozent der Atmosphäre aus."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Was bedeutet Halbwertszeit für eine radioaktive Substanz?",
+        "answers":  [
+                        "Die Zeit, bis die Hälfte der Kerne zerfallen ist",
+                        "Die Zeit bis zur Halbierung der Temperatur",
+                        "Die Zeit, bis sich die Masse verdoppelt",
+                        "Die Zeit, bis alle Strahlung aufhört"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Nach einer Halbwertszeit verbleibt etwa die Hälfte der ursprünglichen radioaktiven Kerne."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Methode war entscheidend für die Abbildung der Form der DNA-Struktur?",
+        "answers":  [
+                        "Ultraschall",
+                        "Röntgenkristallographie",
+                        "Kohlenstoff-14-Datierung",
+                        "Elektrolyse"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Röntgenbeugungsbilder lieferten wichtige Informationen über die DNA-Helix."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Was zeigt das Hubble-Gesetz?",
+        "answers":  [
+                        "Alle Planeten bewegen sich mit der gleichen Geschwindigkeit",
+                        "Sterne haben die gleiche Leuchtkraft",
+                        "Ferne Galaxien gehen im Allgemeinen schneller zurück",
+                        "Das Universum ist statisch"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Beziehung zwischen Entfernung und Rotverschiebung unterstützt, dass sich das Universum ausdehnt."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Vanskelig",
+        "question":  "Welches Teilchen vermittelt die elektromagnetische Wechselwirkung in der Quantenfeldtheorie?",
+        "answers":  [
+                        "Das Gluon",
+                        "Das Higgs-Boson",
+                        "Das Neutrino",
+                        "Das Photon"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Das Photon ist der Kraftträger des Elektromagnetismus."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Wie groß ist ungefähr die Chandrasekhar-Grenze für einen Weißen Zwerg?",
+        "answers":  [
+                        "0,4 Sonnenmassen",
+                        "0,8 Sonnenmassen",
+                        "1,4 Sonnenmassen",
+                        "3 Sonnenmassen"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Chandrasekhar-Grenze liegt bei ungefähr 1,4 Sonnenmassen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Wo in einer eukaryotischen Zelle läuft der Citratzyklus hauptsächlich ab?",
+        "answers":  [
+                        "Zytosol",
+                        "Mitochondrienmatrix",
+                        "Zellkern",
+                        "Golgi-Apparat"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bei Eukaryoten läuft der Citratzyklus hauptsächlich in der Mitochondrienmatrix ab."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "In welcher Richtung synthetisiert DNA-Polymerase einen neuen DNA-Strang?",
+        "answers":  [
+                        "3\u0027 nach 3\u0027",
+                        "5\u0027 nach 5\u0027",
+                        "3\u0027 nach 5\u0027",
+                        "5\u0027 nach 3\u0027"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "DNA-Polymerase verlängert einen DNA-Strang in 5\u0027-nach-3\u0027-Richtung."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Wie lautet der exakte Wert der Avogadro-Konstante im SI-System?",
+        "answers":  [
+                        "6,02214076 × 10^23 mol⁻¹",
+                        "6,62607015 × 10^23 mol⁻¹",
+                        "9,1093837 × 10^23 mol⁻¹",
+                        "1,602176634 × 10^23 mol⁻¹"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Avogadro-Konstante ist exakt als 6,02214076 × 10^23 pro Mol definiert."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Prinzip besagt, dass zwei identische Fermionen nicht gleichzeitig denselben Quantenzustand einnehmen können?",
+        "answers":  [
+                        "Huygenssches Prinzip",
+                        "Äquivalenzprinzip",
+                        "Pauli-Ausschlussprinzip",
+                        "Prinzip von Le Chatelier"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Das Pauli-Ausschlussprinzip gilt für Fermionen."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Elementarteilchen vermittelt die starke Wechselwirkung zwischen Quarks?",
+        "answers":  [
+                        "Photon",
+                        "Gluon",
+                        "Z-Boson",
+                        "Graviton"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Gluonen vermitteln die starke Wechselwirkung zwischen Quarks."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Ordnungszahl hat Wolfram?",
+        "answers":  [
+                        "72",
+                        "73",
+                        "75",
+                        "74"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Wolfram besitzt das chemische Symbol W und die Ordnungszahl 74."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Art von Enzym ist die Telomerase?",
+        "answers":  [
+                        "Reverse Transkriptase",
+                        "Protease",
+                        "DNA-Ligase",
+                        "Helikase"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Telomerase ist eine RNA-abhängige DNA-Polymerase und damit eine reverse Transkriptase."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Was beschreibt die Michaelis-Konstante Km in der einfachen Michaelis-Menten-Kinetik?",
+        "answers":  [
+                        "Die maximale Enzymgeschwindigkeit",
+                        "Die Gleichgewichtskonzentration des Produkts",
+                        "Die Substratkonzentration bei halber Maximalgeschwindigkeit",
+                        "Die Temperatur der Denaturierung"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "In der einfachen Michaelis-Menten-Kinetik ist Km die Substratkonzentration bei halber Vmax."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Welcher Bestandteil der Photosynthese spaltet Wasser und setzt Sauerstoff frei?",
+        "answers":  [
+                        "Photosystem I",
+                        "Calvin-Zyklus",
+                        "ATP-Synthase",
+                        "Photosystem II"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Wasser wird im sauerstoffentwickelnden Komplex des Photosystems II gespalten."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Welche SI-Einheit wird für die katalytische Aktivität verwendet?",
+        "answers":  [
+                        "Katal",
+                        "Becquerel",
+                        "Siemens",
+                        "Weber"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die SI-Einheit der katalytischen Aktivität ist das Katal mit dem Symbol kat."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Was ist die wichtigste katalytische Komponente des Peptidyltransferasezentrums des Ribosoms?",
+        "answers":  [
+                        "DNA",
+                        "Ein Membranlipid",
+                        "Ribosomale RNA",
+                        "Ein Eisenion"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Das Peptidyltransferasezentrum wird hauptsächlich durch ribosomale RNA katalysiert, weshalb das Ribosom ein Ribozym ist."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Beziehung verknüpft die Entropie mit der Zahl mikroskopischer Zustände durch S = k ln W?",
+        "answers":  [
+                        "Ohmsches Gesetz",
+                        "Boltzmannsche Entropieformel",
+                        "Hookesches Gesetz",
+                        "Wiensches Verschiebungsgesetz"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "S = k ln W ist Boltzmanns berühmter statistischer Ausdruck für die Entropie."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Wie heißt die Grenze um ein Schwarzes Loch, jenseits derer eine Flucht unmöglich ist?",
+        "answers":  [
+                        "Heliopause",
+                        "Photosphäre",
+                        "Roche-Grenze",
+                        "Ereignishorizont"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Diese Grenze wird Ereignishorizont genannt."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Welches CRISPR-assoziierte Protein wird häufig als RNA-gesteuerte DNA-Endonuklease bei der Genomeditierung eingesetzt?",
+        "answers":  [
+                        "Cas9",
+                        "p53",
+                        "Aktin",
+                        "Tubulin"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Cas9 kann durch Guide-RNA zu bestimmten DNA-Sequenzen geleitet werden."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Was misst der Hubble-Parameter in der Kosmologie?",
+        "answers":  [
+                        "Die Rotation der Milchstraße",
+                        "Die Masse dunkler Materie",
+                        "Die Expansionsrate des Universums pro Entfernungseinheit",
+                        "Die absolute Leuchtkraft der Sonne"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Der Hubble-Parameter beschreibt die Expansionsrate des Universums in Abhängigkeit von der Entfernung."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Wie ist der pH-Wert in verdünnten Lösungen näherungsweise mathematisch definiert?",
+        "answers":  [
+                        "log10[H+]",
+                        "−log10[H+]",
+                        "1/[H+]",
+                        "−ln[OH−]"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Näherungsweise ist der pH-Wert der negative dekadische Logarithmus der Wasserstoffionenkonzentration."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Auf welchem Chromosom befindet sich beim Menschen normalerweise das SRY-Gen?",
+        "answers":  [
+                        "Chromosom 21",
+                        "X-Chromosom",
+                        "Chromosom 1",
+                        "Y-Chromosom"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Das SRY-Gen befindet sich normalerweise auf dem Y-Chromosom."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Wie heißt der Punkt in einem Phasendiagramm, an dem Feststoff, Flüssigkeit und Gas gleichzeitig im Gleichgewicht existieren?",
+        "answers":  [
+                        "Tripelpunkt",
+                        "Kritischer Punkt",
+                        "Schmelzpunkt",
+                        "Curie-Punkt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Am Tripelpunkt können drei Phasen gleichzeitig im thermodynamischen Gleichgewicht existieren."
+    },
+    {
+        "category":  "Vitenskap",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Phänomen führt zur Aufspaltung von Spektrallinien in einem Magnetfeld?",
+        "answers":  [
+                        "Doppler-Effekt",
+                        "Compton-Effekt",
+                        "Zeeman-Effekt",
+                        "Photoelektrischer Effekt"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Der Zeeman-Effekt bezeichnet die Aufspaltung von Spektrallinien in einem äußeren Magnetfeld."
+    }
+]

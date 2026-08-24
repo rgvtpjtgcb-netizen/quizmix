@@ -1,0 +1,130 @@
+﻿import 'package:flutter/material.dart';
+
+import '../models/shop_item.dart';
+import '../services/avatar_service.dart';
+import '../services/shop_service.dart';
+
+class ShopPage extends StatefulWidget {
+  const ShopPage({super.key});
+
+  @override
+  State<ShopPage> createState() => _ShopPageState();
+}
+
+class _ShopPageState extends State<ShopPage> {
+  List<ShopItem> items = [];
+  String selectedAvatar = "default";
+
+  @override
+  void initState() {
+    super.initState();
+    loadItems();
+  }
+
+  Future<void> loadItems() async {
+    items = await ShopService.getItems();
+    selectedAvatar = await AvatarService.getSelectedAvatar();
+
+    if (!mounted) return;
+
+    setState(() {});
+  }
+
+  Future<void> buyItem(ShopItem item) async {
+    final success = await ShopService.buyItem(item);
+
+    if (!mounted) return;
+
+    if (success) {
+      await loadItems();
+
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text("${item.icon} ${item.title} kjÃ¸pt!"),
+          backgroundColor: Colors.green,
+        ),
+      );
+    } else {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text("Du har ikke nok Coins."),
+          backgroundColor: Colors.red,
+        ),
+      );
+    }
+  }
+
+  Future<void> selectAvatar(ShopItem item) async {
+    await AvatarService.selectAvatar(item.id);
+
+    await loadItems();
+
+    if (!mounted) return;
+
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text("${item.icon} valgt!"),
+        backgroundColor: Colors.blue,
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("Butikk"),
+        centerTitle: true,
+      ),
+      body: ListView.builder(
+        padding: const EdgeInsets.all(20),
+        itemCount: items.length,
+        itemBuilder: (context, index) {
+          final item = items[index];
+
+          Widget trailing;
+
+          if (!item.owned) {
+            trailing = ElevatedButton(
+              onPressed: () => buyItem(item),
+              child: const Text("KjÃ¸p"),
+            );
+          } else if (selectedAvatar == item.id) {
+            trailing = const Chip(
+              label: Text("Valgt"),
+              backgroundColor: Colors.blue,
+            );
+          } else {
+            trailing = ElevatedButton(
+              onPressed: () => selectAvatar(item),
+              child: const Text("Velg"),
+            );
+          }
+
+          return Card(
+            margin: const EdgeInsets.only(bottom: 16),
+            child: ListTile(
+              leading: Text(
+                item.icon,
+                style: const TextStyle(fontSize: 34),
+              ),
+              title: Text(
+                item.title,
+                style: const TextStyle(
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+              subtitle: Text("${item.price} Coins"),
+              trailing: trailing,
+            ),
+          );
+        },
+      ),
+    );
+  }
+}
+
+
+
+
+

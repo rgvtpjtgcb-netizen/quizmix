@@ -1,0 +1,782 @@
+[
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Wofür steht CPU?",
+    "answers": [
+      "Zentrale Verarbeitungseinheit",
+      "Computer Personal Unit",
+      "Zentrale Stromversorgung",
+      "Benutzer des Kernprogramms"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Die CPU ist die zentrale Recheneinheit des Computers."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Wofür wird RAM hauptsächlich verwendet?",
+    "answers": [
+      "Permanente Archivierung seit Jahrzehnten",
+      "Temporäre Speicherung während Programme laufen",
+      "Druck von Dokumenten",
+      "Kühlung des Prozessors"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RAM speichert Daten, auf die Maschine während des Betriebs schnell zugreifen muss."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Was ist ein Webbrowser?",
+    "answers": [
+      "Ein Druckertyp",
+      "Ein physisches Netzwerkkabel",
+      "Ein Programm zum Anzeigen von Webseiten",
+      "Ein Antivirus für sich"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Chrome, Firefox und Edge sind Beispiele für Browser."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Wofür wird Wi-Fi verwendet?",
+    "answers": [
+      "Aufladen von Batterien ohne Strom",
+      "Druck auf Papier",
+      "Komprimierung von Dateien",
+      "Drahtlose Netzwerkverbindung"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Wi-Fi verbindet Geräte mit lokalen Netzwerken über Funkwellen."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Ist eine Tastatur ein Eingabe- oder Ausgabegerät?",
+    "answers": [
+      "Interne Einheit",
+      "Externe Einheit",
+      "Speichereinheit",
+      "Kühlaggregat"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Die Tastatur sendet die Eingabe des Benutzers an den Computer."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Was bedeutet Cloud Storage?",
+    "answers": [
+      "Daten werden in der Luft gespeichert",
+      "Daten werden auf externen Servern gespeichert, die über das Web zugänglich sind",
+      "Daten können nur auf einem USB-Stick gefunden werden",
+      "Daten werden automatisch gedruckt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Cloud Storage stellt Dateien über Internetdienste zur Verfügung."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Wofür wird oft ein USB-Anschluss verwendet?",
+    "answers": [
+      "Temperaturmessung",
+      "Rundfunksendungen allein zu empfangen",
+      "Zum Verbinden und Übertragen von Daten zwischen Geräten",
+      "Um Film ohne Ausrüstung zu projizieren"
+    ],
+    "correctAnswer": 2,
+    "explanation": "USB wird unter anderem für Speicher, Zubehör, Daten und Strom verwendet."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Welches davon ist ein Betriebssystem für Mobiltelefone?",
+    "answers": [
+      "HDMI",
+      "JPEG",
+      "Bluetooth",
+      "Android"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Android ist ein Betriebssystem für Smartphones und Tablets."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Welche zwei Ziffern werden im Binärzahlensystem verwendet?",
+    "answers": [
+      "0 und 1",
+      "1 und 2",
+      "0 und 9",
+      "2 und 10"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Digitale Systeme stellen Basisdaten mit den Bitwerten 0 und 1 dar."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Welches Zeichen wird normalerweise in einer E-Mail-Adresse gefunden?",
+    "answers": [
+      "#",
+      "@",
+      "%",
+      "und"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Curly Alpha trennt normalerweise den Benutzernamen von der Domain."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Was ist ein QR-Code?",
+    "answers": [
+      "Eine Audiodatei",
+      "Ein Passwort ohne Zeichen",
+      "Ein zweidimensionaler Code, der gescannt werden kann",
+      "Art des Bildschirms"
+    ],
+    "correctAnswer": 2,
+    "explanation": "QR-Codes können Links und andere Informationen enthalten."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Was ist ein Backup?",
+    "answers": [
+      "Eine gelöschte Originaldatei",
+      "Ein Computervirus",
+      "Eine Bildschirmsperre",
+      "Eine zusätzliche Kopie wichtiger Daten"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Backups ermöglichen es, Daten nach Fehlern oder Verlusten wiederherzustellen."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Was sind die typischen Merkmale eines starken Passworts?",
+    "answers": [
+      "Es ist lang und einzigartig",
+      "Es ist immer dein Name",
+      "Es ist 123456",
+      "Es wird für alle Dienste verwendet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lange, eindeutige Passwörter sind schwerer zu erraten und begrenzen Schäden durch Lecks."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Was ist Phishing?",
+    "answers": [
+      "Eine Methode, um den PC zu kühlen",
+      "Versuche, sensible Informationen zu stehlen",
+      "Eine Programmiersprache",
+      "Eine Art von Bildformat"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Phishing gibt oft vor, ein glaubwürdiger Absender zu sein."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Wofür wird Bluetooth häufig verwendet?",
+    "answers": [
+      "Fernfernsehen über Satellit",
+      "Formatierung von Festplatten",
+      "Drahtlose Kommunikation auf kurzen Distanzen",
+      "Erstellen von Websites"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Bluetooth verbindet unter anderem Kopfhörer und Zubehör drahtlos."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Was erkennt ein Touchscreen?",
+    "answers": [
+      "Nur Sound",
+      "Nur Raumtemperatur",
+      "Papierformat",
+      "Berührung und Bewegungen auf dem Bildschirm"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Touchscreens funktionieren sowohl als Bildschirm als auch als internes Gerät."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Ist ein Drucker in erster Linie ein Eingabe- oder Ausgabegerät?",
+    "answers": [
+      "Externe Vorrichtung",
+      "Interne Vorrichtung",
+      "Verarbeiter",
+      "Netzwerkprotokoll"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Der Drucker bietet physisches Drucken aus digitalen Daten."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Wofür wird eine SSD verwendet?",
+    "answers": [
+      "Bilder direkt anzeigen",
+      "Permanente Datenspeicherung",
+      "Zur Messung der Internet-Geschwindigkeit",
+      "Um den Mauszeiger zu steuern"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Eine SSD speichert Betriebssystem, Programme und Dateien, ohne Festplatten zu bewegen."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Was macht ein Router in einem Heimnetzwerk?",
+    "answers": [
+      "Kühlt alle Geräte",
+      "automatisch Passwörter erstellen",
+      "Verkehr zwischen Geräten und Netzwerken",
+      "Erhellt den Bildschirm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Der Router sendet Datenpakete zwischen dem lokalen Netzwerk und anderen Netzwerken."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Lett",
+    "question": "Wofür steht URL?",
+    "answers": [
+      "Universal Router Link",
+      "Benutzerlesbare Sprache",
+      "Unified Remote Login",
+      "Uniform Resource Locator"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Eine URL ist die Adresse einer Ressource im Web."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Wofür steht HTTP?",
+    "answers": [
+      "Hypertext-Übertragungsprotokoll",
+      "High Transfer Text Programm",
+      "Home Terminal Tracking Prozess",
+      "Hyperlink Type Tool Protokoll"
+    ],
+    "correctAnswer": 0,
+    "explanation": "HTTP ist ein Protokoll zum Übertragen von Webressourcen."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was ist der Hauptunterschied zwischen HTTP und HTTPS?",
+    "answers": [
+      "HTTPS funktioniert nur ohne Internet",
+      "HTTPS verschlüsselt die Verbindung",
+      "HTTP ist immer schneller",
+      "HTTP unterstützt keinen Text"
+    ],
+    "correctAnswer": 1,
+    "explanation": "HTTPS verwendet TLS, um den Datenverkehr zwischen Client und Server zu schützen."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was ist eine IP-Adresse?",
+    "answers": [
+      "Ein Grafikformat",
+      "Eine physische Batterie",
+      "Eine Netzwerkadresse eines Geräts oder einer Schnittstelle",
+      "Ein Passwortspeicher"
+    ],
+    "correctAnswer": 2,
+    "explanation": "IP-Adressen werden verwendet, um den Datenverkehr in IP-Netzwerken zu identifizieren und zu leiten."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was macht DNS?",
+    "answers": [
+      "Komprimiert Bilder",
+      "Verschlüsselt die Festplatte",
+      "Steuert das Anzeigelicht",
+      "Übersetzt Domainnamen in IP-Adressen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "DNS ermöglicht es uns, Namen wie example.com anstelle von numerischen Adressen zu verwenden."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was bedeutet Open Source?",
+    "answers": [
+      "Der Quellcode ist unter einer Lizenz verfügbar, die den Zugriff und die Verwendung ermöglicht.",
+      "Das Programm ist immer kostenlos ohne Bedingungen",
+      "Dem Programm fehlt die Sicherheit",
+      "Jeder kann den Server direkt wechseln"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Open-Source-Code wird durch Lizenzen geregelt, die bestimmte Rechte gewähren."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was bietet die Zwei-Faktor-Authentifizierung?",
+    "answers": [
+      "Zwei identische Passwörter",
+      "Ein zusätzlicher Kontrollschritt über das Passwort hinaus",
+      "Doppelt so schnell wie Internet",
+      "Zwei Benutzernamen auf demselben Konto"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ein zusätzlicher Faktor reduziert das Risiko gestohlener Passwörter."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was ist Datenkomprimierung?",
+    "answers": [
+      "Machen Sie den Bildschirm kleiner",
+      "Erhöhung der Dateigröße",
+      "Reduzierung der benötigten Datenmenge",
+      "Löschen des Betriebssystems"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Komprimierung kodiert Daten platzsparender, mit oder ohne Qualitätsverlust."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was ist ein Algorithmus?",
+    "answers": [
+      "Ein physisches Datenkabel",
+      "Art des Bildschirms",
+      "Ein zufälliges Passwort",
+      "Ein präzises Verfahren zur Lösung einer Aufgabe"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Programme basieren auf Algorithmen, die Schritte und Entscheidungen beschreiben."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was ist eine Datenbank?",
+    "answers": [
+      "Eine strukturierte Datensammlung",
+      "Art des Auftragsverarbeiters",
+      "eine Stromversorgung",
+      "Bildbearbeitungsfilter"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Datenbanken speichern und organisieren Informationen, damit sie durchsucht und aktualisiert werden können."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Warum wird Cache oder Cache verwendet?",
+    "answers": [
+      "Alle Daten löschen",
+      "Für einen schnelleren Zugriff auf häufig verwendete Daten",
+      "Um sich vom Netzwerk zu trennen",
+      "Passwörter kürzer machen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ein Cache speichert Kopien näher am Benutzer oder Prozessor."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Wofür ist die GPU speziell konzipiert?",
+    "answers": [
+      "Speicherung von E-Mails",
+      "Anschlusstastatur",
+      "Parallele Verarbeitung von Grafiken und vielen Berechnungen",
+      "Verschlüsselungspapier"
+    ],
+    "correctAnswer": 2,
+    "explanation": "GPUs verarbeiten viele Operationen parallel und werden auch außerhalb der Grafik verwendet."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was ist ein LAN?",
+    "answers": [
+      "Ein globales Satellitensystem",
+      "Eine Programmiersprache",
+      "Ein Dateityp",
+      "Ein lokales Netzwerk"
+    ],
+    "correctAnswer": 3,
+    "explanation": "LAN steht für Local Area Network und deckt einen begrenzten Bereich ab."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was macht eine VPN-Verbindung typischerweise?",
+    "answers": [
+      "Erstellt einen verschlüsselten Tunnel zu einem anderen Netzwerkpunkt",
+      "Immer verdoppelt Internet-Geschwindigkeit",
+      "Eliminiert die Notwendigkeit von Passwörtern",
+      "Reparaturgeräte"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Vpn schützt den datenverkehr auf dem weg zum vpn-server und kann zugang zu einem privaten netzwerk bieten."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Wofür wird HTML verwendet?",
+    "answers": [
+      "Um das Aussehen allein zu stylen",
+      "Um Inhalte auf Webseiten zu strukturieren",
+      "Um den Router physisch zu steuern",
+      "Videos komprimieren"
+    ],
+    "correctAnswer": 1,
+    "explanation": "HTML beschreibt Elemente wie Überschriften, Absätze und Links."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Wofür wird CSS hauptsächlich verwendet?",
+    "answers": [
+      "Datenbanken retten",
+      "E-Mail senden",
+      "Um das Aussehen und Layout von Webseiten zu kontrollieren",
+      "Um Verarbeiter zu bauen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CSS beschreibt unter anderem Farben, Abstände und Platzierung."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Wofür wird JavaScript üblicherweise im Web verwendet?",
+    "answers": [
+      "Nur Bildkomprimierung",
+      "Verbindung physischer Kabel",
+      "Ersetzen Sie alle HTML",
+      "Interaktivität und Programmlogik"
+    ],
+    "correctAnswer": 3,
+    "explanation": "JavaScript kann auf den Benutzer reagieren und Webseiten dynamisch aktualisieren."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was ist eine API?",
+    "answers": [
+      "Eine definierte Schnittstelle zwischen Programmen",
+      "Ein Antivirenprogramm",
+      "Ein Bildschirmstecker",
+      "Ein Pixel"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Eine API beschreibt, wie Software Daten oder Funktionen von einer anderen Komponente anfordern kann."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Wofür wird Git verwendet?",
+    "answers": [
+      "Bildverarbeitung",
+      "Versionskontrolle von Dateien und Quellcode",
+      "Videostreaming",
+      "Temperaturmessung"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Git zeichnet Änderungen auf und unterstützt die Zusammenarbeit zwischen Entwicklern."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Was ist ein Pixel?",
+    "answers": [
+      "Ein Audiokanal",
+      "Ein Netzwerkkabel",
+      "Ein einzelnes Bildelement in einem digitalen Bild oder Bildschirm",
+      "Ein Verschlüsselungsschlüssel"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Digitale Rasterbilder und Bildschirme bestehen aus Pixeln."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Middels",
+    "question": "Wie wird die Bildwiederholrate des Monitors gemessen?",
+    "answers": [
+      "Byte",
+      "Volt",
+      "Dezibel",
+      "Hertz"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ein 60-Hertz-Bildschirm kann das Bild bis zu 60 Mal pro Sekunde aktualisieren."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was ist ein Hauptmerkmal von TCP?",
+    "answers": [
+      "Zuverlässige und geordnete Lieferung eines Byte-Streams",
+      "Kein Anschlussbetrieb",
+      "Immer niedrigste Latenz",
+      "Pakete werden nie wieder geliefert"
+    ],
+    "correctAnswer": 0,
+    "explanation": "TCP nutzt unter anderem Quittungen und Retransmission für eine zuverlässige Übertragung."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was zeichnet UDP im Vergleich zu TCP aus?",
+    "answers": [
+      "Es verschlüsselt immer alles",
+      "Es ist verbindungslos und garantiert keine Lieferung",
+      "Es kann nur lokal verwendet werden",
+      "Es braucht immer einen Browser"
+    ],
+    "correctAnswer": 1,
+    "explanation": "UDP hat einen niedrigen Protokoll-Overhead, aber keine eingebaute Liefergarantie."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Wie viele Bits hat eine IPv6-Adresse?",
+    "answers": [
+      "32",
+      "64",
+      "128",
+      "256"
+    ],
+    "correctAnswer": 2,
+    "explanation": "IPv6 verwendet 128-Bit-Adressen."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Wofür ist eine kryptographische Hash-Funktion konzipiert?",
+    "answers": [
+      "Video komprimieren ohne Verlust",
+      "Um das Netzwerk kabellos zu machen",
+      "Private Keys als Klartext speichern",
+      "Um einen Fingerabdruck in fester Länge zu erstellen, der schwer umzukehren ist"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hash-Funktionen werden unter anderem zur Integritätskontrolle und Passwortspeicherung mit den richtigen Ergänzungen eingesetzt."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was verwendet asymmetrische Kryptographie?",
+    "answers": [
+      "Ein Schlüsselpaar mit öffentlichem und privatem Schlüssel",
+      "Nur ein gemeinsames Passwort ohne Schlüssel",
+      "Keine Mathematik",
+      "Zwei identische öffentliche Schlüssel"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Was mit einem Schlüssel verschlüsselt oder signiert ist, wird mit dem anderen nach den Regeln des Algorithmus überprüft."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was ist SQL Injection?",
+    "answers": [
+      "Wenn eine SSD voll wird",
+      "Wenn bösartige Eingaben eine Datenbankabfrage beeinflussen",
+      "Wenn Wi-Fi das Signal verliert",
+      "Wenn ein Bild die falsche Farbe bekommt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Parametrisierte Abfragen sind eine wichtige Verteidigung gegen SQL-Injection."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was teilen sich gängige Softwarecontainer normalerweise mit dem Hostsystem?",
+    "answers": [
+      "Alle Benutzerpasswörter",
+      "Gesamtes Dateisystem ohne Isolation",
+      "Betriebssystemkernel",
+      "Eine separate physische CPU"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Container isolieren Prozesse, verwenden aber normalerweise den Kernel des Hosts."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was macht ein Hypervisor?",
+    "answers": [
+      "Kompiliert nur Webseiten",
+      "Automatische Verschlüsselung von E-Mails",
+      "Steuert einen einzigen USB-Anschluss",
+      "Erstellt und verwaltet virtuelle Maschinen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Der Hypervisor verteilt Hardwareressourcen zwischen virtuellen Maschinen."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was beschreibt Big O Notation?",
+    "answers": [
+      "Wie der Ressourcenverbrauch mit der Eingabegröße wächst",
+      "Die Farbe des Quellcodes",
+      "Exakte Laufzeit auf allen Maschinen",
+      "Anzahl der Fehler in einem Programm"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Big O wird verwendet, um unter anderem die Zeit- und Gedächtniskomplexität zu analysieren."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Warum wird RAID allein nicht als Backup betrachtet?",
+    "answers": [
+      "RAID kann niemals Daten speichern",
+      "Es schützt nicht vor allen Arten von Löschung, Beschädigung oder Angriff",
+      "RAID funktioniert nur auf Telefonen",
+      "RAID kopiert immer in die Cloud"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Redundanz kann im Falle eines Festplattenausfalls helfen, ersetzt jedoch keine separaten Backups."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was ist der Hauptzweck eines CDN?",
+    "answers": [
+      "Passwörter im Browser speichern",
+      "Ersetzen Sie alle DNS",
+      "Bereitstellung von Inhalten von Servern, die näher am Benutzer sind",
+      "Bau lokaler Kabel"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Ein Content Delivery Network kann Last und Verzögerung reduzieren."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was bedeutet Latenz in einem Netzwerk?",
+    "answers": [
+      "Maximale Datenmenge pro Sekunde",
+      "Gesamtzahl der Verwender",
+      "Die Größe der Festplatte",
+      "Zeitverzögerung, bevor Daten oder Antworten eintreffen"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Niedrige Latenz ist wichtig für interaktive Dienste."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was beschreibt Bandbreite in Computernetzwerken?",
+    "answers": [
+      "Die Fähigkeit, Daten pro Zeiteinheit zu übertragen",
+      "Der Abstand zum Bildschirm",
+      "Anzahl der Passwörter",
+      "Die Temperatur des Prozessors"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Die Bandbreite wird oft in Bits pro Sekunde gemessen."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was ist die 3-2-1 Regel für Backup?",
+    "answers": [
+      "Drei Passwörter auf zwei Konten",
+      "Drei Kopien, auf zwei Medientypen, von denen sich eine an einem anderen Ort befindet",
+      "Eine Kopie alle drei Jahre",
+      "Drei Cloud-Speicher ohne Original"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Die Regel reduziert das Risiko, dass ein Ereignis alle Kopien zerstört."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was ist eine Zero-Day-Schwachstelle?",
+    "answers": [
+      "Ein Bug, der immer am selben Tag behoben wird",
+      "Ein leeres Passwort",
+      "Eine Schwachstelle ohne Fix verfügbar, wenn sie ausgenutzt oder bekannt gemacht wird",
+      "Eine geplante Aktualisierung"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Zero-Day-Bedrohungen geben Verteidigern wenig oder keine Vorlaufzeit."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was ist Software Sandboxing?",
+    "answers": [
+      "Löschen des Programms vor dem Start",
+      "Erhöhung aller Rechte",
+      "Laufen ohne Betriebssystem",
+      "Ausführen von Code in einer eingeschränkten und isolierten Umgebung"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Eine Sandbox begrenzt, auf was Code zugreifen kann."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was bedeutet End-to-End-Verschlüsselung?",
+    "answers": [
+      "Nur die Endpunkte sollten den Inhalt im Klartext lesen können",
+      "Alle Router speichern den Schlüssel",
+      "Die Botschaft ist öffentlich",
+      "Daten werden nur auf der Festplatte verschlüsselt"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Zwischendienste können Daten transportieren, ohne den Inhalt entschlüsseln zu können."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Wofür wird OAuth hauptsächlich verwendet?",
+    "answers": [
+      "Audio komprimieren",
+      "Delegierte Ermächtigung",
+      "Steuerung von Prozessorventilatoren",
+      "Lokale Dateiverschlüsselung allein"
+    ],
+    "correctAnswer": 1,
+    "explanation": "OAuth ermöglicht es einem Dienst, begrenzten Zugriff zu erhalten, ohne das Passwort des Benutzers an den anderen Dienst zu erhalten."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was macht ein Compiler?",
+    "answers": [
+      "Speichert nur Bilder",
+      "misst das Netzwerkkabel",
+      "Übersetzt Quellcode in ein anderes Formular vor oder als Teil der Ausführung",
+      "Erzeugt physische Transistoren"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Die Zusammenstellung kann Maschinencode, Bytecode oder eine andere Darstellung erzeugen."
+  },
+  {
+    "category": "Teknologi",
+    "difficulty": "Vanskelig",
+    "question": "Was ist die Hauptaufgabe von TLS im Web?",
+    "answers": [
+      "GPS Position finden",
+      "Alle Videos komprimieren",
+      "Webseiten dauerhaft zu speichern",
+      "Zum Schutz der Vertraulichkeit und Integrität der Verbindung"
+    ],
+    "correctAnswer": 3,
+    "explanation": "TLS wird unter anderem von HTTPS zur verschlüsselten und authentifizierten Kommunikation eingesetzt."
+  }
+]

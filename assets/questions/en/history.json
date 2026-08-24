@@ -1,0 +1,1822 @@
+[
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Who was Norway\u0027s first king?",
+        "answers":  [
+                        "Harald Hårfagre",
+                        "Olav Tryggvason",
+                        "Magnus the Good",
+                        "Håkon the Good"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Harald Hårfagre is considered Norway\u0027s first king."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "In what year did World War II begin?",
+        "answers":  [
+                        "1938",
+                        "1939",
+                        "1940",
+                        "1941"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "World War II started in 1939 when Germany invaded Poland."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Who discovered America in 1492?",
+        "answers":  [
+                        "Leiv Eiriksson",
+                        "Christopher Columbus",
+                        "Marco Polo",
+                        "Ferdinand Magellan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Christopher Columbus reached America in 1492."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Which country built the pyramids of Giza?",
+        "answers":  [
+                        "Greece",
+                        "Persia",
+                        "Egypt",
+                        "Rome"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The pyramids were built in ancient Egypt."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "What was the name of the ship that sank in 1912?",
+        "answers":  [
+                        "Britannic",
+                        "Titanic",
+                        "Lusitania",
+                        "Olympic"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Titanic sank on the night of April 15, 1912."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Which wall fell in 1989?",
+        "answers":  [
+                        "Hadrian\u0027s Wall",
+                        "Berlin Wall",
+                        "The Great Wall",
+                        "Jericho Wall"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Berlin Wall fell in 1989, marking the end of the Cold War."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Who was the first man on the moon?",
+        "answers":  [
+                        "Buzz Aldrin",
+                        "Yuri Gagarin",
+                        "Neil Armstrong",
+                        "Alan Shepard"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Neil Armstrong walked on the moon on July 20, 1969."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Which country did Norway invade on 9 April 1940?",
+        "answers":  [
+                        "Soviet Union",
+                        "Great Britain",
+                        "Germany",
+                        "Sweden"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Germany invaded Norway on 9 April 1940."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "What was the name of the Queen of Great Britain who sat longest on the throne?",
+        "answers":  [
+                        "Victoria",
+                        "Elizabeth II",
+                        "Mary",
+                        "Anne"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Elizabeth II reigned from 1952 to 2022."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Who wrote the constitution at Eidsvoll in 1814?",
+        "answers":  [
+                        "112 representatives",
+                        "Storting",
+                        "King Karl Johan",
+                        "Harald Hårfagre"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "112 representatives adopted the Constitution at Eidsvoll."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the Roman emperor who was assassinated in 44 BC?",
+        "answers":  [
+                        "Augustus",
+                        "Julius Caesar",
+                        "Nero",
+                        "Caligula"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Julius Caesar was assassinated on the Idus Martiae."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What year was the United Nations established?",
+        "answers":  [
+                        "1943",
+                        "1945",
+                        "1947",
+                        "1950"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The United Nations was established in 1945 after World War II."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the ship Roald Amundsen used to the South Pole?",
+        "answers":  [
+                        "Fram",
+                        "Gjøa",
+                        "Maud",
+                        "Endurance"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Fram was used on the expedition to the South Pole."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "In what year did Norway leave the union with Sweden?",
+        "answers":  [
+                        "1814",
+                        "1885",
+                        "1905",
+                        "1914"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The union with Sweden was dissolved in 1905."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Who led the Soviet Union during much of World War II?",
+        "answers":  [
+                        "Lenin",
+                        "Stalin",
+                        "Khrushchev",
+                        "Gorbachev"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Joseph Stalin led the Soviet Union during the war."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What country were the Vikings originally from?",
+        "answers":  [
+                        "Denmark, Norway and Sweden",
+                        "Iceland",
+                        "Finland",
+                        "Germany"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Vikings came from today\u0027s Norway, Sweden and Denmark."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the first Roman emperor?",
+        "answers":  [
+                        "Julius Cæsar",
+                        "Augustus",
+                        "Nero",
+                        "Trajan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Augustus was the first emperor of the Roman Empire."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What year was the Bastille stormed?",
+        "answers":  [
+                        "1776",
+                        "1789",
+                        "1812",
+                        "1848"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The storming of the Bastille in 1789 started the French Revolution."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Which ship did Charles Darwin sail on?",
+        "answers":  [
+                        "Beagle",
+                        "Victory",
+                        "Endeavor",
+                        "Discovery"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Darwin sailed with HMS Beagle."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the first president of the United States?",
+        "answers":  [
+                        "Thomas Jefferson",
+                        "George Washington",
+                        "John Adams",
+                        "Abraham Lincoln"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "George Washington was the first president of the United States."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "In what year did Constantinople fall?",
+        "answers":  [
+                        "1453",
+                        "1492",
+                        "1415",
+                        "1517"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Constantinople fell to the Ottomans in 1453."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the Egyptian queen who had a relationship with Julius Caesar?",
+        "answers":  [
+                        "Nefertiti",
+                        "Hatshepsut",
+                        "Cleopatra",
+                        "Meritaten"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Cleopatra VII was the last active pharaoh in Egypt."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Who led France during the Battle of Waterloo?",
+        "answers":  [
+                        "Louis XVI",
+                        "Napoleon Bonaparte",
+                        "Charles de Gaulle",
+                        "Robespierre"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Napoleon lost the Battle of Waterloo in 1815."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the agreement that ended World War I with Germany?",
+        "answers":  [
+                        "Treaty of Versailles",
+                        "Congress of Vienna",
+                        "Treaty of Paris",
+                        "Treaty of Yalta"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Treaty of Versailles was signed in 1919."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "In what year was the Roman Empire divided into an eastern and a western empire?",
+        "answers":  [
+                        "395",
+                        "410",
+                        "476",
+                        "527"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Roman Empire was permanently divided in 395."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Which ship did Roald Amundsen use when he sailed through the Northwest Passage?",
+        "answers":  [
+                        "Fram",
+                        "Gjøa",
+                        "Maud",
+                        "Endurance"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Roald Amundsen completed the voyage with Gjøa between 1903 and 1906."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "What is Norway\u0027s national day called?",
+        "answers":  [
+                        "7 June",
+                        "17 May",
+                        "8 May",
+                        "23 June"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "17 May marks the adoption of the Constitution in 1814."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Which city was divided by the Berlin Wall?",
+        "answers":  [
+                        "Munich",
+                        "Berlin",
+                        "Hamburg",
+                        "Leipzig"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Berlin was divided between East and West Berlin from 1961 to 1989."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "What was the name of the famous passenger ship that sank on its maiden voyage?",
+        "answers":  [
+                        "Titanic",
+                        "Britannic",
+                        "Queen Mary",
+                        "Olympic"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Titanic sank in the Atlantic Ocean in 1912."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Who was the first woman to receive two Nobel Prizes?",
+        "answers":  [
+                        "Marie Curie",
+                        "Rosalind Franklin",
+                        "Ada Lovelace",
+                        "Florence Nightingale"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Marie Curie received the Nobel Prize in both physics and chemistry."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the English king who had six wives?",
+        "answers":  [
+                        "Henry VII",
+                        "Henry VIII",
+                        "Richard III",
+                        "Edward VI"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Henry VIII is known for his six marriages."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Who led the Indian independence movement with non-violence?",
+        "answers":  [
+                        "Jawaharlal Nehru",
+                        "Mahatma Gandhi",
+                        "Indira Gandhi",
+                        "Subhas Chandra Bose"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mahatma Gandhi became a symbol of peaceful resistance."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "In what year was the Berlin Wall built?",
+        "answers":  [
+                        "1949",
+                        "1956",
+                        "1961",
+                        "1968"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Berlin Wall was erected in 1961."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the Viking who founded a settlement in Greenland?",
+        "answers":  [
+                        "Leiv Eiriksson",
+                        "Erik Raude",
+                        "Harald Hardråde",
+                        "Olav the Saint"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Erik Raude founded the first Norse settlements in Greenland."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Who was British Prime Minister during much of World War II?",
+        "answers":  [
+                        "Neville Chamberlain",
+                        "Winston Churchill",
+                        "Clement Attlee",
+                        "Margaret Thatcher"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Winston Churchill led Great Britain from 1940."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Which Norwegian king fell in the battle at Stiklestad?",
+        "answers":  [
+                        "Olav the Saint",
+                        "Harald Hårfagre",
+                        "Magnus Lagabøte",
+                        "Håkon Håkonsson"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Olav Haraldsson fell at Stiklestad in 1030."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the Roman arena for gladiator fights in Rome?",
+        "answers":  [
+                        "Pantheon",
+                        "Roman Forum",
+                        "Colosseum",
+                        "Circus Maximus"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Colosseum is the world\u0027s most famous amphitheater."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What event started World War I?",
+        "answers":  [
+                        "The bombing of London",
+                        "The assassination in Sarajevo",
+                        "The Russian Revolution",
+                        "The invasion of Poland"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The assassination of Archduke Franz Ferdinand in 1914 triggered the war."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the Norwegian resistance organization during the Second World War?",
+        "answers":  [
+                        "Milorg",
+                        "Gestapo",
+                        "NATO",
+                        "Quisling"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Milorg was the largest military resistance organization in Norway."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Who was the last leader of the Soviet Union?",
+        "answers":  [
+                        "Josef Stalin",
+                        "Leonid Brezhnev",
+                        "Mikhail Gorbachev",
+                        "Vladimir Lenin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Mikhail Gorbachev was the last leader of the Soviet Union."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the English victory over the Spanish Armada in 1588?",
+        "answers":  [
+                        "Battle of Trafalgar",
+                        "Defeat of the Spanish Armada",
+                        "Battle of Hastings",
+                        "Hundred Years\u0027 War"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Spanish Armada was repulsed in 1588."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What agreement did Germany share after World War II?",
+        "answers":  [
+                        "Treaty of Versailles",
+                        "Potsdam Agreement",
+                        "Schengen Agreement",
+                        "Treaty of Rome"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Potsdam Conference laid the foundation for the division of Germany."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the Byzantine emperor when Constantinople fell?",
+        "answers":  [
+                        "Justinian I",
+                        "Constantine XI",
+                        "Theodosius I",
+                        "Alexios I"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Constantine XI was the last Byzantine emperor."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Who founded the Mongol Empire?",
+        "answers":  [
+                        "Kublai Khan",
+                        "Genghis Khan",
+                        "Attila",
+                        "Tamerlane"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Genghis Khan gathered the Mongol tribes and founded the Mongol Empire."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "In what year was the Magna Carta signed?",
+        "answers":  [
+                        "1066",
+                        "1215",
+                        "1314",
+                        "1415"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Magna Carta was signed in England in 1215."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What battle in 1066 changed the history of England?",
+        "answers":  [
+                        "Battle of Waterloo",
+                        "Battle of Hastings",
+                        "Battle of Agincourt",
+                        "Battle of Crécy"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "William the Conqueror won the Battle of Hastings in 1066."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the first Chinese emperor?",
+        "answers":  [
+                        "Qin Shi Huang",
+                        "Kublai Khan",
+                        "Sun Yat-sen",
+                        "Mao Zedong"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Qin Shi Huang unified China into one kingdom."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Who led South Africa to democratic elections in 1994 after apartheid?",
+        "answers":  [
+                        "Nelson Mandela",
+                        "Desmond Tutu",
+                        "F.W. de Klerk",
+                        "Both Mandela and de Klerk played crucial roles"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Nelson Mandela and President F.W. de Klerk collaborated on the transition to democracy."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the Norwegian archbishop who led the resistance to the Reformation?",
+        "answers":  [
+                        "Olav Engelbrektsson",
+                        "Absalon Pederssøn",
+                        "Hans Egede",
+                        "Peder Claussøn Friis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Olav Engelbrektsson was the last Catholic archbishop in Norway."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What year did the Soviet Union dissolve?",
+        "answers":  [
+                        "1989",
+                        "1990",
+                        "1991",
+                        "1992"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Soviet Union formally dissolved in 1991."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Who was the first emperor of France?",
+        "answers":  [
+                        "Louis XIV",
+                        "Napoleon Bonaparte",
+                        "Charlemagne",
+                        "Philip II"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Napoleon Bonaparte became Emperor of France in 1804."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "What was the name of the Norwegian politician who led the National Assembly during the Second World War?",
+        "answers":  [
+                        "Johan Nygaardsvold",
+                        "Vidkun Quisling",
+                        "Einar Gerhardsen",
+                        "Haakon Lie"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vidkun Quisling collaborated with the German occupying power."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "What country was the homeland of the samurai?",
+        "answers":  [
+                        "China",
+                        "Japan",
+                        "Mongolia",
+                        "South Korea"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The samurai were the military nobility in Japan."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "What was the name of the first space flight with humans on board?",
+        "answers":  [
+                        "Apollo 11",
+                        "Vostok 1",
+                        "Mercury-Atlas 6",
+                        "Sputnik 1"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Yuri Gagarin flew Vostok 1 in 1961."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Who was the first female Prime Minister of Great Britain?",
+        "answers":  [
+                        "Theresa May",
+                        "Margaret Thatcher",
+                        "Liz Truss",
+                        "Angela Merkel"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Margaret Thatcher was Prime Minister from 1979 to 1990."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What year was NATO established?",
+        "answers":  [
+                        "1945",
+                        "1949",
+                        "1955",
+                        "1961"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "NATO was founded in 1949."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of Ferdinand Magellan\u0027s ship on his circumnavigation of the globe?",
+        "answers":  [
+                        "Victoria",
+                        "Santa Maria",
+                        "Endeavor",
+                        "Golden Hind"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Victoria was the only ship to complete the circumnavigation."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Which Norwegian king ruled during the dissolution of the union in 1905?",
+        "answers":  [
+                        "Haakon VII",
+                        "Oscar II",
+                        "Olav V",
+                        "Harald V"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Oscar II was king of Sweden and Norway until the dissolution of the union."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the first Norwegian king after the dissolution of the union?",
+        "answers":  [
+                        "Olav V",
+                        "Harald V",
+                        "Haakon VII",
+                        "Carl XV"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Haakon VII was elected king in 1905."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Which city was the capital of the Eastern Roman Empire?",
+        "answers":  [
+                        "Rome",
+                        "Athens",
+                        "Constantinople",
+                        "Alexandria"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Constantinople was the capital of the Byzantine Empire."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Who was the first Tsar of Russia?",
+        "answers":  [
+                        "Peter the Great",
+                        "Ivan the Terrible",
+                        "Nicholas II",
+                        "Alexander I"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ivan IV (\u0027the Terrible\u0027) was the first to take the title Tsar."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the first English colony in North America?",
+        "answers":  [
+                        "Jamestown",
+                        "Boston",
+                        "Plymouth",
+                        "New York"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jamestown was founded in 1607."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "In what year was the American Declaration of Independence signed?",
+        "answers":  [
+                        "1776",
+                        "1783",
+                        "1789",
+                        "1812"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Declaration of Independence was adopted on July 4, 1776."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the last Russian Tsar?",
+        "answers":  [
+                        "Peter the Great",
+                        "Alexander III",
+                        "Nicholas II",
+                        "Ivan IV"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Nicholas II was deposed during the 1917 revolution."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What year did the French Revolution begin?",
+        "answers":  [
+                        "1776",
+                        "1789",
+                        "1799",
+                        "1815"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The French Revolution started in 1789."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Who led the Normans at the Battle of Hastings?",
+        "answers":  [
+                        "Richard the Lionheart",
+                        "William the Conqueror",
+                        "Henry VIII",
+                        "Harald Hardråde"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "William the Conqueror won the Battle of Hastings in 1066."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the capital of the Inca Empire?",
+        "answers":  [
+                        "Machu Picchu",
+                        "Cusco",
+                        "Lima",
+                        "Quito"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Cusco was the capital of the Inca Empire."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Which Roman emperor legalized Christianity?",
+        "answers":  [
+                        "Nero",
+                        "Constantine the Great",
+                        "Augustus",
+                        "Trajan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Edict of Milan in 313 was issued by Constantine the Great."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the Portuguese navigator who found the sea route to India?",
+        "answers":  [
+                        "Vasco da Gama",
+                        "Bartolomeu Dias",
+                        "Magellan",
+                        "Cabral"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Vasco da Gama reached India by sea in 1498."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "According to tradition, which Norwegian king founded Oslo?",
+        "answers":  [
+                        "Harald Hardråde",
+                        "Olav Tryggvason",
+                        "Magnus Lagabøte",
+                        "Sverre Sigurdsson"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Harald Hardråde is traditionally regarded as Oslo\u0027s founder around 1050."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What year did the American Civil War end?",
+        "answers":  [
+                        "1863",
+                        "1865",
+                        "1867",
+                        "1870"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Civil War ended in 1865."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the queen who ruled during the English Golden Age in the 16th century?",
+        "answers":  [
+                        "Elizabeth I",
+                        "Victoria",
+                        "Mary I",
+                        "Anne"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Elizabeth I reigned from 1558 to 1603."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Which peace treaty ended the Thirty Years\u0027 War?",
+        "answers":  [
+                        "Peace of Westphalia",
+                        "Treaty of Versailles",
+                        "Congress of Vienna",
+                        "Treaty of Utrecht"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Peace of Westphalia in 1648 ended the Thirty Years\u0027 War."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Who was pharaoh when Tutankhamun lived?",
+        "answers":  [
+                        "Ramses II",
+                        "Tutankhamun",
+                        "Akhenaton",
+                        "Khufu"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tutankhamun was himself pharaoh in Egypt."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the first European who reached India by sea from Europe?",
+        "answers":  [
+                        "Christopher Columbus",
+                        "Vasco da Gama",
+                        "Ferdinand Magellan",
+                        "James Cook"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Vasco da Gama reached India in 1498."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "In what year did Norway become a member of the UN?",
+        "answers":  [
+                        "1945",
+                        "1947",
+                        "1949",
+                        "1952"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Norway was one of the original member states when the UN was established in 1945."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Who was the President of the United States during the American Civil War?",
+        "answers":  [
+                        "George Washington",
+                        "Abraham Lincoln",
+                        "Theodore Roosevelt",
+                        "Ulysses S. Grant"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Abraham Lincoln was president from 1861 to 1865."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "Which ship did Leiv Eiriksson sail with to Vinland?",
+        "answers":  [
+                        "Knarr",
+                        "Drakkar",
+                        "It is not known",
+                        "Fram"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The sources do not state the name of the ship."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "What was the name of the highest office of the First Roman Republic?",
+        "answers":  [
+                        "Consul",
+                        "Emperor",
+                        "Prefect",
+                        "Senator"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Republic was led by two consuls."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Lett",
+        "question":  "In what year was the Norwegian Constitution adopted?",
+        "answers":  [
+                        "1812",
+                        "1814",
+                        "1818",
+                        "1821"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The constitution was adopted on 17 May 1814."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the last pharaoh in Egypt?",
+        "answers":  [
+                        "Ramses II",
+                        "Cleopatra VII",
+                        "Tutankhamun",
+                        "Akhenaton"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Cleopatra VII is considered the last active pharaoh."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "In which year were the first modern Olympics held?",
+        "answers":  [
+                        "1896",
+                        "1900",
+                        "1904",
+                        "1912"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The first modern Olympic Games were held in Athens in 1896."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Which Norwegian king was known as \u0027Magnus Lagabøte\u0027?",
+        "answers":  [
+                        "Magnus VI",
+                        "Magnus the Good",
+                        "Magnus Barefoot",
+                        "Magnus Erlingsson"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Magnus VI was nicknamed Lagabøte because of his law reforms."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the Italian artist who painted the ceiling of the Sistine Chapel?",
+        "answers":  [
+                        "Leonardo da Vinci",
+                        "Michelangelo",
+                        "Raphael",
+                        "Donatello"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Michelangelo painted the ceiling between 1508 and 1512."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What year did the Russian Revolution take place?",
+        "answers":  [
+                        "1905",
+                        "1914",
+                        "1917",
+                        "1922"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Russian Revolution took place in 1917."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the first Norwegian prime minister after 1905?",
+        "answers":  [
+                        "Christian Michelsen",
+                        "Johan Sverdrup",
+                        "Einar Gerhardsen",
+                        "Otto Blehr"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Christian Michelsen led the government at the dissolution of the union."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Which navigator was the first to sail around Africa?",
+        "answers":  [
+                        "Bartolomeu Dias",
+                        "Vasco da Gama",
+                        "Magellan",
+                        "Cabral"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bartolomeu Dias rounded the Cape of Good Hope in 1488."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "Which country started the Reformation with Martin Luther?",
+        "answers":  [
+                        "France",
+                        "England",
+                        "Germany",
+                        "Italy"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Martin Luther worked in what is today Germany."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What was the name of the first European settlement in America founded by Vikings?",
+        "answers":  [
+                        "Vinland",
+                        "L\u0027Anse aux Meadows",
+                        "Greenland",
+                        "Markland"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "L\u0027Anse aux Meadows in Newfoundland is the only confirmed Norse settlement."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Middels",
+        "question":  "What year was the EU established?",
+        "answers":  [
+                        "1989",
+                        "1991",
+                        "1993",
+                        "1995"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The EU was established through the Maastricht Treaty in 1993."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the battle in which Napoleon suffered his final defeat?",
+        "answers":  [
+                        "Austerlitz",
+                        "Borodino",
+                        "Waterloo",
+                        "Leipzig"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Napoleon lost at Waterloo in 1815."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Who founded the Persian Empire?",
+        "answers":  [
+                        "Darius I",
+                        "Cyrus the Great",
+                        "Xerxes I",
+                        "Artaxerxes I"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Cyrus the Great founded the Achaemenid Empire."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the peace treaty that ended the Napoleonic Wars?",
+        "answers":  [
+                        "Treaty of Versailles",
+                        "Congress of Vienna",
+                        "Peace of Westphalia",
+                        "Treaty of Paris"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Congress of Vienna (1814–1815) reorganized Europe after the Napoleonic Wars."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Who was the first Roman emperor to make Christianity the state religion?",
+        "answers":  [
+                        "Constantine the Great",
+                        "Theodosius I",
+                        "Justinian I",
+                        "Augustus"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Theodosius I made Christianity the state religion in 380."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Which Norwegian city was founded by Olav Kyrre?",
+        "answers":  [
+                        "Oslo",
+                        "Trondheim",
+                        "Bergen",
+                        "Stavanger"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Olav Kyrre is considered the founder of Bergen in 1070."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the Greek historian who is often called \u0027the father of history\u0027?",
+        "answers":  [
+                        "Thucydides",
+                        "Herodotus",
+                        "Plato",
+                        "Socrates"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Herodotus is traditionally considered the father of history."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "In what year did the Western Roman Empire fall?",
+        "answers":  [
+                        "395",
+                        "410",
+                        "476",
+                        "527"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Western Roman Empire fell in 476."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Who led the expedition that first reached the South Pole?",
+        "answers":  [
+                        "Robert Falcon Scott",
+                        "Roald Amundsen",
+                        "Ernest Shackleton",
+                        "Fridtjof Nansen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Roald Amundsen reached the South Pole on 14 December 1911."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "What was the name of the first Chinese dynasty that unified China?",
+        "answers":  [
+                        "Han",
+                        "Tang",
+                        "Qin",
+                        "Ming"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Qin Dynasty unified China in 221 BC."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Vanskelig",
+        "question":  "Which agreement ended the Cold War?",
+        "answers":  [
+                        "There is no single agreement",
+                        "Treaty of Versailles",
+                        "Maastricht Treaty",
+                        "Helsinki Agreement"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Cold War ended gradually and was not ended by one formal peace treaty."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which peace settlement ended the Thirty Years\u0027 War in 1648?",
+        "answers":  [
+                        "Peace of Utrecht",
+                        "Peace of Westphalia",
+                        "Peace of Augsburg",
+                        "Treaties of Tilsit"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Peace of Westphalia in 1648 ended the Thirty Years\u0027 War."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which event in 1618 is regarded as a trigger for the Thirty Years\u0027 War?",
+        "answers":  [
+                        "Storming of the Bastille",
+                        "Battle of Lepanto",
+                        "Defenestration of Prague",
+                        "Boston Tea Party"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Defenestration of Prague in 1618 helped trigger the Thirty Years\u0027 War."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "At which battle in 1071 did the Byzantine Empire suffer a major defeat against the Seljuks?",
+        "answers":  [
+                        "Manzikert",
+                        "Hastings",
+                        "Tours",
+                        "Nicopolis"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Byzantines were defeated by the Seljuks at Manzikert in 1071."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which naval battle in 1571 ended in victory for the Holy League over the Ottoman fleet?",
+        "answers":  [
+                        "Trafalgar",
+                        "Salamis",
+                        "Jutland",
+                        "Lepanto"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "The Holy League defeated the Ottoman fleet at Lepanto in 1571."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which French king issued the Edict of Nantes in 1598?",
+        "answers":  [
+                        "Louis XIV",
+                        "Henry IV",
+                        "Francis I",
+                        "Charles IX"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Henry IV issued the Edict of Nantes, granting significant rights to French Protestants."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which English king sealed Magna Carta in 1215?",
+        "answers":  [
+                        "Henry II",
+                        "Richard the Lionheart",
+                        "John",
+                        "Edward I"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "King John sealed Magna Carta at Runnymede in 1215."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which Austrian statesman was a key architect of the Congress of Vienna?",
+        "answers":  [
+                        "Klemens von Metternich",
+                        "Otto von Bismarck",
+                        "Talleyrand",
+                        "Giuseppe Mazzini"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Klemens von Metternich was one of the leading figures at the Congress of Vienna."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "In which year did the Meiji Restoration begin in Japan?",
+        "answers":  [
+                        "1853",
+                        "1877",
+                        "1894",
+                        "1868"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "The Meiji Restoration began in 1868 and restored imperial rule."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "What were Indian soldiers in the armies of the British East India Company commonly called?",
+        "answers":  [
+                        "Janissaries",
+                        "Sepoys",
+                        "Hussars",
+                        "Cossacks"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Indian soldiers were commonly called sepoys and played a central role in the 1857 rebellion."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Who led the Franks at the Battle of Tours in 732?",
+        "answers":  [
+                        "Charlemagne",
+                        "Clovis I",
+                        "Charles Martel",
+                        "Pepin the Short"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Charles Martel led the Franks at the Battle of Tours."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Under which Byzantine emperor was Hagia Sophia completed in 537?",
+        "answers":  [
+                        "Justinian I",
+                        "Constantine XI",
+                        "Heraclius",
+                        "Basil II"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hagia Sophia was completed under Emperor Justinian I in 537."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which Ottoman sultan conquered Constantinople in 1453?",
+        "answers":  [
+                        "Suleiman I",
+                        "Selim I",
+                        "Murad II",
+                        "Mehmed II"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Mehmed II conquered Constantinople in 1453."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which royal couple came to power in England after the Glorious Revolution of 1688?",
+        "answers":  [
+                        "Henry VIII and Catherine",
+                        "William III and Mary II",
+                        "George I and Sophia",
+                        "Charles II and Catherine"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "William III and Mary II took the throne following the Glorious Revolution."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which two European kingdoms divided spheres of influence outside Europe in the Treaty of Tordesillas in 1494?",
+        "answers":  [
+                        "England and France",
+                        "France and the Netherlands",
+                        "Spain and Portugal",
+                        "Portugal and England"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Treaty of Tordesillas divided new spheres of influence between Spain and Portugal."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which two major powers were Napoleon\u0027s principal opponents at Austerlitz in 1805?",
+        "answers":  [
+                        "Britain and Prussia",
+                        "Spain and Portugal",
+                        "Prussia and Sweden",
+                        "Russia and Austria"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Napoleon defeated a combined Russian-Austrian army at Austerlitz."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which ancient kingdom is associated with the Code of Hammurabi?",
+        "answers":  [
+                        "Babylon",
+                        "Assyria",
+                        "Persian Empire",
+                        "Macedon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hammurabi was king of Babylon and is famous for his law code."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which treaty in January 1814 stipulated that Denmark should cede Norway to Sweden?",
+        "answers":  [
+                        "Convention of Moss",
+                        "Treaty of Roskilde",
+                        "Treaty of Kiel",
+                        "Treaty of Brömsebro"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Treaty of Kiel in January 1814 required Denmark to cede Norway to Sweden."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which queen was the central driving force behind the establishment of the Kalmar Union in 1397?",
+        "answers":  [
+                        "Christina of Sweden",
+                        "Margaret I",
+                        "Blanche of Namur",
+                        "Sophia of Mecklenburg"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Margaret I brought Denmark, Norway and Sweden together in the Kalmar Union."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which Norwegian king fell at the Battle of Stiklestad in 1030?",
+        "answers":  [
+                        "Harald Hardrada",
+                        "Haakon the Good",
+                        "Olaf Tryggvason",
+                        "Olaf Haraldsson"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Olaf Haraldsson, later known as Saint Olaf, fell at Stiklestad in 1030."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Ekspert",
+        "question":  "Which 1713 peace settlement was a major part of ending the War of the Spanish Succession?",
+        "answers":  [
+                        "Treaty of Paris",
+                        "Peace of Westphalia",
+                        "Peace of Utrecht",
+                        "Treaty of Aix-la-Chapelle"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Peace of Utrecht in 1713 was a major part of the settlement ending the War of the Spanish Succession."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "What were seafaring people from Scandinavia more than a thousand years ago called?",
+        "answers":  [
+                        "Cowboys",
+                        "Vikings",
+                        "Samurai",
+                        "Astronauts"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Vikings lived in Scandinavia during the Viking Age."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "What did knights wear on their heads for protection?",
+        "answers":  [
+                        "Sunglasses",
+                        "Crown",
+                        "Helmet",
+                        "Scarf"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Knights wore helmets as part of their armour."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Which ancient people built the great pyramids in Egypt?",
+        "answers":  [
+                        "Egyptians",
+                        "Vikings",
+                        "Romans",
+                        "Aztecs"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The great pyramids were built in ancient Egypt."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "What did people often use to light rooms before electric light bulbs?",
+        "answers":  [
+                        "Mobile phones",
+                        "Televisions",
+                        "Flashlights",
+                        "Candles"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Candles and oil lamps were used long before electric lighting."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "What can a large grand building where a king or queen lives be called?",
+        "answers":  [
+                        "Factory",
+                        "Palace",
+                        "Garage",
+                        "Station"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kings and queens have often lived in palaces."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "What is a male ruler of a kingdom called?",
+        "answers":  [
+                        "Pilot",
+                        "Doctor",
+                        "King",
+                        "Baker"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "A male ruler of a kingdom is called a king."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Which city was the centre of the Roman Empire?",
+        "answers":  [
+                        "Athens",
+                        "Rome",
+                        "Paris",
+                        "London"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Rome was the main city and centre of the Roman Empire."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Which three countries are especially associated with the homelands of the Vikings?",
+        "answers":  [
+                        "Norway, Sweden and Denmark",
+                        "Spain, Italy and Greece",
+                        "USA, Canada and Mexico",
+                        "India, China and Japan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Viking Age is especially associated with Norway, Sweden and Denmark."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "What is the writing system used by ancient Egyptians on monuments and tombs called?",
+        "answers":  [
+                        "Morse code",
+                        "Braille",
+                        "Hieroglyphs",
+                        "Runes"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Ancient Egyptians used hieroglyphs."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Who was the first person to walk on the Moon?",
+        "answers":  [
+                        "Yuri Gagarin",
+                        "Buzz Aldrin",
+                        "John Glenn",
+                        "Neil Armstrong"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Neil Armstrong walked on the Moon during Apollo 11 in 1969."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "What is the place in Norway where the Constitution was adopted in 1814?",
+        "answers":  [
+                        "Bergen",
+                        "Eidsvoll",
+                        "Trondheim",
+                        "Tromsø"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Norwegian Constitution was adopted at Eidsvoll in 1814."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Who is associated with developing the movable-type printing press in Europe in the 15th century?",
+        "answers":  [
+                        "Johannes Gutenberg",
+                        "Isaac Newton",
+                        "Galileo Galilei",
+                        "James Watt"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Johannes Gutenberg is associated with the development of movable-type printing in Europe."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "What was a longship?",
+        "answers":  [
+                        "A Roman road",
+                        "A medieval castle",
+                        "A Viking ship",
+                        "An Egyptian tomb"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Longships were fast ships used by the Vikings."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "In which year was the Norwegian Constitution adopted?",
+        "answers":  [
+                        "1776",
+                        "1789",
+                        "1814",
+                        "1905"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Constitution was adopted on 17 May 1814."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "In which year did the French Revolution begin?",
+        "answers":  [
+                        "1776",
+                        "1789",
+                        "1815",
+                        "1848"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The French Revolution began in 1789."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "In which country did the Industrial Revolution begin first?",
+        "answers":  [
+                        "Great Britain",
+                        "France",
+                        "United States",
+                        "Japan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Industrial Revolution began in Great Britain in the 18th century."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Which reformer is associated with the Ninety-five Theses of 1517?",
+        "answers":  [
+                        "Galileo Galilei",
+                        "Leonardo da Vinci",
+                        "Christopher Columbus",
+                        "Martin Luther"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Martin Luther published the Ninety-five Theses in 1517."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "In which year did the First World War end?",
+        "answers":  [
+                        "1914",
+                        "1916",
+                        "1918",
+                        "1920"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The First World War ended in 1918."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "What is the 1215 document that limited the power of the English king called?",
+        "answers":  [
+                        "Domesday Book",
+                        "Magna Carta",
+                        "Bill of Rights",
+                        "Mayflower Compact"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Magna Carta was sealed in England in 1215."
+    },
+    {
+        "category":  "Historie",
+        "difficulty":  "Barn",
+        "question":  "Who became the first Roman emperor?",
+        "answers":  [
+                        "Augustus",
+                        "Julius Caesar",
+                        "Nero",
+                        "Marcus Aurelius"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Augustus is regarded as the first Roman emperor."
+    }
+]

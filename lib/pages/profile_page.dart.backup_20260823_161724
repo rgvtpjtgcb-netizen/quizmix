@@ -1,0 +1,149 @@
+import 'package:flutter/material.dart';
+
+import '../services/avatar_service.dart';
+import '../services/achievement_progress_service.dart';
+import '../services/app_text.dart';
+import '../services/coin_service.dart';
+import '../services/daily_reward_service.dart';
+import '../services/profile_service.dart';
+
+import '../widgets/level_card.dart';
+import '../widgets/profile_header.dart';
+import '../widgets/profile_stat_card.dart';
+
+import 'avatar_page.dart';
+
+class ProfilePage extends StatefulWidget {
+  const ProfilePage({super.key});
+
+  @override
+  State<ProfilePage> createState() => _ProfilePageState();
+}
+
+class _ProfilePageState extends State<ProfilePage> {
+  final ProfileService profile = ProfileService();
+
+  int xp = 0;
+  int quizzes = 0;
+  int coins = 0;
+  int longestStreak = 0;
+  int completedAchievements = 0;
+  int totalAchievements = 0;
+
+  String selectedAvatar = "😀";
+
+  @override
+  void initState() {
+    super.initState();
+    loadProfile();
+  }
+
+  Future<void> loadProfile() async {
+    final loadedXp = await profile.getXp();
+    final loadedQuizzes = await profile.getCompletedQuizzes();
+    final loadedCoins = await CoinService().getCoins();
+    final loadedLongestStreak = await DailyRewardService.getLongestStreak();
+    final achievements = await AchievementProgressService.getAchievements();
+
+    final avatarId = await AvatarService.getSelectedAvatar();
+
+    const avatars = {
+      "default": "😀",
+      "cool": "😎",
+      "robot": "🤖",
+      "king": "👑",
+      "dragon": "🐉",
+      "ghost": "👻",
+      "fox": "🦊",
+      "panda": "🐼",
+    };
+
+    if (!mounted) return;
+
+    setState(() {
+      xp = loadedXp;
+      quizzes = loadedQuizzes;
+      coins = loadedCoins;
+      longestStreak = loadedLongestStreak;
+      completedAchievements = achievements
+          .where((achievement) => achievement.unlocked)
+          .length;
+      totalAchievements = achievements.length;
+      selectedAvatar = avatars[avatarId] ?? "😀";
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final level = profile.getLevel(xp);
+
+    return Scaffold(
+      appBar: AppBar(title: Text(AppText.profile), centerTitle: true),
+      body: ListView(
+        padding: const EdgeInsets.all(20),
+        children: [
+          ProfileHeader(
+            avatar: selectedAvatar,
+            onAvatarPressed: () async {
+              await Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const AvatarPage()),
+              );
+
+              if (!mounted) return;
+
+              await loadProfile();
+            },
+          ),
+
+          const SizedBox(height: 30),
+
+          LevelCard(
+            level: level,
+            progress: profile.getLevelProgress(xp),
+            xpIntoLevel: profile.getXpIntoLevel(xp),
+            xpNeeded: profile.getXpNeeded(xp),
+          ),
+
+          const SizedBox(height: 25),
+
+          ProfileStatCard(
+            icon: Icons.monetization_on,
+            color: Colors.orange,
+            title: AppText.coins,
+            value: "$coins",
+          ),
+
+          const SizedBox(height: 12),
+
+          ProfileStatCard(
+            icon: Icons.quiz,
+            color: Colors.blue,
+            title: AppText.get("Quiz fullført", "Quizzes completed"),
+            value: "$quizzes",
+          ),
+
+          const SizedBox(height: 12),
+
+          ProfileStatCard(
+            icon: Icons.local_fire_department,
+            color: Colors.red,
+            title: AppText.get("Lengste streak", "Longest streak"),
+            value: "$longestStreak",
+          ),
+
+          const SizedBox(height: 12),
+
+          ProfileStatCard(
+            icon: Icons.emoji_events,
+            color: Colors.amber,
+            title: AppText.achievements,
+            value: "$completedAchievements / $totalAchievements",
+          ),
+
+          const SizedBox(height: 30),
+        ],
+      ),
+    );
+  }
+}

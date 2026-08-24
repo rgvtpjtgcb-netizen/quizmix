@@ -1,0 +1,1822 @@
+[
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvem instruerede filmen Titanic (1997)?",
+        "answers":  [
+                        "Steven Spielberg",
+                        "James Cameron",
+                        "Ridley Scott",
+                        "Peter Jackson"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "James Cameron instrueret Titanic."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvad er navnet på troldmanden spillet af Daniel Radcliffe?",
+        "answers":  [
+                        "Harry Potter",
+                        "Ronny Wiltersen",
+                        "Draco Malfang",
+                        "Neville Langballe"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Daniel Radcliffe spillede Harry Potter i alle filmene."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken film har karakter Simba?",
+        "answers":  [
+                        "Madagascar",
+                        "The Lion King",
+                        "The Jungle Book",
+                        "Ice Age"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Simba er hovedpersonen i The Lion King."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvad er navnet på rumskibet i Star Wars, som Han Solo flyver?",
+        "answers":  [
+                        "Enterprise",
+                        "Millennium Falcon",
+                        "Serenity",
+                        "Galactica"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Han Solo flyver Millennium Falcon."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken superhelt er kendt som \u0027The Dark Knight\u0027?",
+        "answers":  [
+                        "Superman",
+                        "Batman",
+                        "Iron Man",
+                        "Spider-Man"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Batman hedder The Dark Knight."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken animeret film handler om en snemand ved navn Olaf?",
+        "answers":  [
+                        "Vaiana",
+                        "Frost",
+                        "Shrek",
+                        "Toy Story"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Olaf er snemanden i Frost."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvem spillede Jack i Titanic?",
+        "answers":  [
+                        "Matt Damon",
+                        "Leonardo DiCaprio",
+                        "Brad Pitt",
+                        "Johnny Depp"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Leonardo DiCaprio spillede Jack Dawson."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvad hedder den grønne kæmpe i Marvel?",
+        "answers":  [
+                        "Thor",
+                        "Hulk",
+                        "Loki",
+                        "Vision"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bruce Banner bliver til Hulk."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken actionfilm er kendt for ulovlig gadevæddeløb, bilstunts og kriminalitet?",
+        "answers":  [
+                        "Transformers",
+                        "Fast \u0026 Furious",
+                        "Cars",
+                        "Need for Speed"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Fast \u0026 Furious serien er især kendt for handling, ulovlig street racing, bil stunts, og kriminalitet."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken dinosaur film gjorde Steven Spielberg direkte i 1993?",
+        "answers":  [
+                        "King Kong",
+                        "Jurassic Park",
+                        "Godzilla",
+                        "Avatar"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jurassic Park premierede i 1993."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film vandt Oscar for Best Picture i 1998 ceremonien (1997 film)?",
+        "answers":  [
+                        "Titanic",
+                        "L.A. Confidential",
+                        "Good Will Hunting",
+                        "As Good as It Gets"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Titanic vandt 11 Academy Awards, herunder bedste billede."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad hedder ringen i Ringenes Herre?",
+        "answers":  [
+                        "The Golden Ring",
+                        "The Ruler\u0027s Ring",
+                        "The Eternity Ring",
+                        "The Kingdom"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ringen kaldes \"Ringen\"."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvem instruerede Avatar?",
+        "answers":  [
+                        "Christopher Nolan",
+                        "James Cameron",
+                        "Peter Jackson",
+                        "George Lucas"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "James Cameron instrueret Avatar."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken skuespiller spiller Iron Man?",
+        "answers":  [
+                        "Chris Evans",
+                        "Robert Downey Jr.",
+                        "Chris Hemsworth",
+                        "Mark Ruffalo"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Robert Downey Jr. spillede Tony Stark / Iron Man."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad er navnet på den hobbit, der bærer ringen til Mordor?",
+        "answers":  [
+                        "Bilbo",
+                        "Sam",
+                        "Frodo",
+                        "Merry"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Frodo Lommel er ringbærer."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film begynder med bankrøveriet udført af Joker?",
+        "answers":  [
+                        "Batman Begins",
+                        "The Dark Knight",
+                        "The Batman",
+                        "Joker"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Dark Knight åbner med det ikoniske bankrøveri."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken Pixar film handler om følelser i en piges hoved?",
+        "answers":  [
+                        "Soul",
+                        "Inside Out",
+                        "Coco",
+                        "Luca"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Inside Out handler om Rileys følelser."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad hedder hotellet i The Shining?",
+        "answers":  [
+                        "Mountain Hotel",
+                        "Overlook Hotel",
+                        "Snow Lodge",
+                        "Grand View"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "The Shining finder sted på Overlook Hotel."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film handler om en synkende bus, der ikke kan gå under 80 km / t?",
+        "answers":  [
+                        "Heat",
+                        "Speed",
+                        "Rush Hour",
+                        "Drive"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Speed fra 1994 har dette plot."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvem spiller Indiana Jones?",
+        "answers":  [
+                        "Tom Cruise",
+                        "Harrison Ford",
+                        "Mel Gibson",
+                        "Bruce Willis"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Harrison Ford har spillet Indiana Jones siden 1981."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem instruerede Pulp Fiction?",
+        "answers":  [
+                        "Martin Scorsese",
+                        "Quentin Tarantino",
+                        "Guy Ritchie",
+                        "David Fincher"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pulp Fiction blev instrueret af Quentin Tarantino."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film vandt Oscar for bedste billede i 2020-ceremonien?",
+        "answers":  [
+                        "1917",
+                        "Parasite",
+                        "Joker",
+                        "Ford v Ferrari"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Parasite blev den første ikke-engelsksprogede film til at vinde Best Picture."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvad er navnet på planeten, hvor Avatar finder sted?",
+        "answers":  [
+                        "Pandora",
+                        "Vulcan",
+                        "Arrakis",
+                        "Endor"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Avatar finder sted på månen Pandora."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film indeholder linjen \"Her er Johnny!\"?",
+        "answers":  [
+                        "Psycho",
+                        "The Shining",
+                        "Halloween",
+                        "Misery"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jack Nicholson råber den berømte linje i The Shining."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem komponerede musikken til Star Wars?",
+        "answers":  [
+                        "Hans Zimmer",
+                        "John Williams",
+                        "Howard Shore",
+                        "James Horner"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "John Williams har komponeret musikken til Star Wars filmene."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken filmserie handler om en arkæolog med pisk og hat?",
+        "answers":  [
+                        "National Treasure",
+                        "Indiana Jones",
+                        "The Mummy",
+                        "Tomb Raider"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Indiana Jones er den berømte arkæolog spillet af Harrison Ford."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvad hedder cowboyen i Toy Story?",
+        "answers":  [
+                        "Buzz",
+                        "Woody",
+                        "Jessie",
+                        "Rex"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Woody er sherif og hovedperson i Toy Story."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken film handler om en blå fisk kaldet Dory?",
+        "answers":  [
+                        "Mission Nemo",
+                        "Luca",
+                        "Vaiana",
+                        "Rio"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Dory er en af hovedpersonerne i Mission Nemo."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken filmserie har karakter Jack Sparrow?",
+        "answers":  [
+                        "Pirates of the Caribbean",
+                        "Master and Commander",
+                        "The Hobbit",
+                        "Peter Pan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Kaptajn Jack Sparrow spilles af Johnny Depp."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken superhelt bruger hammeren Mjølner?",
+        "answers":  [
+                        "Loki",
+                        "Thor",
+                        "Odin",
+                        "Hulk"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Thor er gud torden i Marvel universet."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvem instruerede Ringenes Herre?",
+        "answers":  [
+                        "Peter Jackson",
+                        "James Cameron",
+                        "Ridley Scott",
+                        "George Lucas"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Peter Jackson instruerede alle tre film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad er navnet på den første film i Marvel Cinematic Universe?",
+        "answers":  [
+                        "Iron Man",
+                        "The Incredible Hulk",
+                        "Captain America",
+                        "Thor"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "2008 \u0027s Iron Man startede MCU."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film vandt Oscar for bedste billede ved ceremonien i 1995?",
+        "answers":  [
+                        "Pulp Fiction",
+                        "Forrest Gump",
+                        "The Shawshank Redemption",
+                        "Braveheart"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Forrest Gump vandt seks Academy Awards."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad er navnet på den fremmede gemmer sig i en cykelkurv?",
+        "answers":  [
+                        "Yoda",
+                        "E.T.",
+                        "Elf",
+                        "Chewbacca"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "E.T. Extra-Terrestrial kom i 1982."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvem stjerner i Top Gun: Maverick?",
+        "answers":  [
+                        "Brad Pitt",
+                        "Tom Cruise",
+                        "Matt Damon",
+                        "George Clooney"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tom Cruise spiller Pete \u0027Maverick\u0027 Mitchell."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken Pixar-film finder primært sted i Mexico under De Dødes Dag?",
+        "answers":  [
+                        "Soul",
+                        "Coco",
+                        "Luca",
+                        "Encanto"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Coco handler om Miguel og vigtigheden af musik."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad hedder troldmanden, der styrer Hogwarts?",
+        "answers":  [
+                        "Snape",
+                        "Dumbledore",
+                        "Lupus",
+                        "Hufflepuff"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Albus Dumbledore er rektor på Hogwarts."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film har karakter Neo?",
+        "answers":  [
+                        "Blade Runner",
+                        "The Matrix",
+                        "Tron",
+                        "Minority Report"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Neo er hovedpersonen i The Matrix."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvem spiller Joker i filmen The Dark Knight?",
+        "answers":  [
+                        "Joaquin Phoenix",
+                        "Heath Ledger",
+                        "Jared Leto",
+                        "Jack Nicholson"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Heath Ledger vandt en Oscar posthumt for rollen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film handler om drømme i drømme?",
+        "answers":  [
+                        "Tenet",
+                        "Inception",
+                        "Interstellar",
+                        "Memento"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Inception blev instrueret af Christopher Nolan."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem instruerede Schindlers liste?",
+        "answers":  [
+                        "Steven Spielberg",
+                        "Martin Scorsese",
+                        "Roman Polanski",
+                        "Oliver Stone"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Schindlers liste vandt Oscar for bedste billede i 1994."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvad hedder planeten, hvor Luke Skywalker vokser op?",
+        "answers":  [
+                        "Naboo",
+                        "Tatooine",
+                        "Hoth",
+                        "Alderaan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Luke vokser op på Tatooine \u0027ørkenplanet."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film vandt Oscar for bedste billede i 2004 ceremonien?",
+        "answers":  [
+                        "Mystic River",
+                        "The Lord of the Rings: The Return of the King",
+                        "Master and Commander",
+                        "Lost in Translation"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kongens tilbagevenden vandt alle 11 af sine Oscar nomineringer."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem komponerede musikken til Ringenes Herre trilogi?",
+        "answers":  [
+                        "Hans Zimmer",
+                        "John Williams",
+                        "Howard Shore",
+                        "Danny Elfman"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Howard Shore komponerede musikken til trilogien."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvad er navnet på byen Batman beskytter?",
+        "answers":  [
+                        "Star City",
+                        "Central City",
+                        "Gotham City",
+                        "Metropolis"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Batman beskytter Gotham City."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem instruerede Interstellar?",
+        "answers":  [
+                        "Denis Villeneuve",
+                        "Christopher Nolan",
+                        "James Cameron",
+                        "Ridley Scott"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Interstellar premierede i 2014."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film har tegnet Maximus Decimus Meridius?",
+        "answers":  [
+                        "Troy",
+                        "Gladiator",
+                        "Kingdom of Heaven",
+                        "Ben-Hur"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Russell Crowe spiller Maximus i Gladiator."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvad er navnet på den første film i Ringenes Herre trilogi?",
+        "answers":  [
+                        "Two Towers",
+                        "Another King",
+                        "The Fellowship of the Ring",
+                        "The Hobbit"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "The Fellowship of the Ring premierede i 2001."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken skuespiller spiller Wolverine i X-Men-film?",
+        "answers":  [
+                        "Hugh Jackman",
+                        "Ryan Reynolds",
+                        "Chris Hemsworth",
+                        "Ben Affleck"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hugh Jackman er stærkt forbundet med Wolverines rolle."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvad er navnet på instruktøren bag Dune film fra 2021 og 2024?",
+        "answers":  [
+                        "Ridley Scott",
+                        "Denis Villeneuve",
+                        "Christopher Nolan",
+                        "David Fincher"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Denis Villeneuve dirigerede de moderne Dune film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken film handler om en klovn ved navn Pennywise?",
+        "answers":  [
+                        "The Conjuring",
+                        "IT",
+                        "Saw",
+                        "Insidious"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pennywise er skurken i IT, baseret på Stephen Kings roman."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvad er navnet på det talende æsel i Shrek?",
+        "answers":  [
+                        "Donkey",
+                        "Mule",
+                        "Jack",
+                        "Burro"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Æslet hedder simpelthen Donkey."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken Disney film har karakter Bambi?",
+        "answers":  [
+                        "Dumbo",
+                        "Bambi",
+                        "Pinocchio",
+                        "Tarzan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bambi kom ud i 1942."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvad er navnet på snemanden i Frost?",
+        "answers":  [
+                        "Kristoff",
+                        "Olaf",
+                        "Sven",
+                        "Hans"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Olaf er den populære snemand."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken filmserie handler om Optimus Prime?",
+        "answers":  [
+                        "Pacific Rim",
+                        "Transformers",
+                        "Terminator",
+                        "Robocop"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Optimus Prime leder autobotterne i Transformers."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvem er Forrest Gump?",
+        "answers":  [
+                        "Tom Hanks",
+                        "Robin Williams",
+                        "Kevin Costner",
+                        "Mel Gibson"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Tom Hanks vandt Oscar for rollen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad hedder hotellet i Home Alone?",
+        "answers":  [
+                        "The Plaza Hotel",
+                        "Hilton",
+                        "Ritz",
+                        "Grand Hotel"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "The Plaza Hotel i New York er centralt i hjemmet alene 2."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film har tegnet Jack Skellington?",
+        "answers":  [
+                        "Corpse Bride",
+                        "The Nightmare Before Christmas",
+                        "Coraline",
+                        "Frankenweenie"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jack Skellington er hovedpersonen i filmen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad hedder den kunstige intelligens i 2001?",
+        "answers":  [
+                        "HAL 9000",
+                        "Skynet",
+                        "Jarvis",
+                        "Mother"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "HAL 9000 er computeren om bord."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film handler om bokseren Rocky Balboa?",
+        "answers":  [
+                        "Creed",
+                        "Rocky",
+                        "Southpaw",
+                        "Raging Bull"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sylvester Stallone skabt tegnet Rocky."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken skuespiller spiller Kaptajn Jack Sparrow?",
+        "answers":  [
+                        "Orlando Bloom",
+                        "Johnny Depp",
+                        "Javier Bardem",
+                        "Geoffrey Rush"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Johnny Depp gjorde rolleverdenen berømt."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad er navnet på bilen i Tilbage til fremtiden?",
+        "answers":  [
+                        "Mustang",
+                        "DeLorean",
+                        "Corvette",
+                        "Camaro"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tidsmaskinen er en DeLorean DMC- 12."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film handler om Pandora og Na \u0027vi folk?",
+        "answers":  [
+                        "John Carter",
+                        "Avatar",
+                        "Valerian",
+                        "Interstellar"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Avatar finder sted på Pandora."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad hedder løven, der er Simbas far?",
+        "answers":  [
+                        "Scar",
+                        "Mufasa",
+                        "Zazu",
+                        "Rafiki"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Mufasa er kongen i The Lion King."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvem instruerede Oppenheimer?",
+        "answers":  [
+                        "Christopher Nolan",
+                        "Steven Spielberg",
+                        "Denis Villeneuve",
+                        "Martin Scorsese"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Christopher Nolan instruerede 2023-filmen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film vandt Oscar for Bedste Billede i 2024 ceremonien?",
+        "answers":  [
+                        "Oppenheimer",
+                        "Barbie",
+                        "Poor Things",
+                        "Killers of the Flower Moon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Oppenheimer vandt Oscar for bedste billede."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem instruerede Fight Club?",
+        "answers":  [
+                        "David Fincher",
+                        "Guy Ritchie",
+                        "Quentin Tarantino",
+                        "Christopher Nolan"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Fight Club blev instrueret af David Fincher."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvad er navnet på rumskibet i Alien?",
+        "answers":  [
+                        "Prometheus",
+                        "Nostromo",
+                        "Discovery",
+                        "Sulaco"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Alien finder sted om bord på Nostromo."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film har rollen Travis Bickle?",
+        "answers":  [
+                        "Heat",
+                        "Taxi Driver",
+                        "Goodfellas",
+                        "Casino"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Robert De Niro spiller Travis Bickle."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem stjerner i Gladiator?",
+        "answers":  [
+                        "Russell Crowe",
+                        "Joaquin Phoenix",
+                        "Mel Gibson",
+                        "Gerard Butler"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Russell Crowe spiller Maximus."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film vandt den første Oscar til Bedste Animerede Feature?",
+        "answers":  [
+                        "Toy Story 2",
+                        "Shrek",
+                        "Monsters, Inc.",
+                        "Finding Nemo"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Shrek vandt den første Academy Award i denne kategori."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvad er navnet på direktøren bag Psycho?",
+        "answers":  [
+                        "Stanley Kubrick",
+                        "Alfred Hitchcock",
+                        "Orson Welles",
+                        "Francis Ford Coppola"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Alfred Hitchcock instrueret Psycho i 1960."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film indeholder linjen \"Må Kraften være med dig\"?",
+        "answers":  [
+                        "Star Trek",
+                        "Star Wars",
+                        "Guardians of the Galaxy",
+                        "Dune"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Dette er en af de mest berømte linjer fra Star Wars."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvad hedder fængslet i The Shawshank Redemption?",
+        "answers":  [
+                        "Alcatraz",
+                        "Shawshank State Penitentiary",
+                        "Sing Sing",
+                        "San Quentin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Historien finder sted i Shawshank State Penitentiary."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken skuespiller spiller Neo i The Matrix?",
+        "answers":  [
+                        "Keanu Reeves",
+                        "Tom Cruise",
+                        "Brad Pitt",
+                        "Matt Damon"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Keanu Reeves spiller Neo."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvad er navnet på det gule væsen, der hjælper Gru i Foragtelige Mig?",
+        "answers":  [
+                        "Smurf",
+                        "Minion",
+                        "Gremlin",
+                        "Goblin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Minions er Grus trofaste hjælpere."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken filmserie handler om legetøj, der bliver levende?",
+        "answers":  [
+                        "Cars",
+                        "Toy Story",
+                        "Shrek",
+                        "Madagascar"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Toy Story var Pixars første fuldlange animerede film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvad hedder prinsessen i Aladdin?",
+        "answers":  [
+                        "Ariel",
+                        "Jasmin",
+                        "Belle",
+                        "Elsa"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Princess Jasmin er en af hovedpersonerne i Aladdin."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken superhelt kan klatre på vægge?",
+        "answers":  [
+                        "Batman",
+                        "Spider-Man",
+                        "Flash",
+                        "Superman"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Spider-Man har spider- lignende evner."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Lett",
+        "question":  "Hvilken film handler om en grøn kæmpe med et æsel som ven?",
+        "answers":  [
+                        "Monsters Inc.",
+                        "Shrek",
+                        "Hercules",
+                        "Rio"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Shrek og Donkey er hovedpersonerne i filmserien."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvem instruerede Jaws?",
+        "answers":  [
+                        "Steven Spielberg",
+                        "James Cameron",
+                        "George Lucas",
+                        "Ridley Scott"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Jaws premierede i 1975 og blev instrueret af Steven Spielberg."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad er navnet på den første Harry Potter film?",
+        "answers":  [
+                        "Harry Potter and the Chamber of Secrets",
+                        "Harry Potter and the Philosopher\u0027s Stone",
+                        "Harry Potter and the Prisoner of Azkaban",
+                        "Harry Potter and the Goblet of Fire"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Den første film udkom i 2001."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvem spiller Captain America i Marvel film?",
+        "answers":  [
+                        "Chris Pratt",
+                        "Chris Evans",
+                        "Chris Hemsworth",
+                        "Sebastian Stan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Chris Evans spiller Steve Rogers."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film handler om en kæmpehaj, der terroriserer en badeby?",
+        "answers":  [
+                        "Deep Blue Sea",
+                        "Jaws",
+                        "The Meg",
+                        "Open Water"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jaws betragtes som en af historiens mest indflydelsesrige thrillere."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad hedder rumvæsnet, der er venner med Elliot?",
+        "answers":  [
+                        "Yoda",
+                        "E.T.",
+                        "Alf",
+                        "Wall-E"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "E.T. er hovedpersonen i Steven Spielberg \u0027s film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film vandt Oscar for Bedste Billede i 2023 ceremonien?",
+        "answers":  [
+                        "Top Gun: Maverick",
+                        "Everything Everywhere All at Once",
+                        "Avatar: The Way of Water",
+                        "Elvis"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Filmen vandt syv Academy Awards."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvad er navnet på rumskibet i Alien efterfølger Aliens?",
+        "answers":  [
+                        "Nostromo",
+                        "Sulaco",
+                        "Discovery",
+                        "Prometheus"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "USS Sulaco transporterer marinesoldaterne til LV- 426."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvem spiller Deadpool?",
+        "answers":  [
+                        "Ryan Reynolds",
+                        "Hugh Jackman",
+                        "Chris Pratt",
+                        "Paul Rudd"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Ryan Reynolds er stærkt forbundet med rollen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken film handler om en robot, der renser en forladt planet?",
+        "answers":  [
+                        "Big Hero 6",
+                        "WALL-E",
+                        "Robots",
+                        "Astro Boy"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Pixars WALL-E kom i 2008."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Middels",
+        "question":  "Hvilken skuespiller spiller James Bond i Casino Royale (2006)?",
+        "answers":  [
+                        "Pierce Brosnan",
+                        "Daniel Craig",
+                        "Timothy Dalton",
+                        "Roger Moore"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Casino Royale var Daniel Craig \u0027første Bond-film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem instruerede Blade Runner (1982)?",
+        "answers":  [
+                        "Ridley Scott",
+                        "James Cameron",
+                        "Stanley Kubrick",
+                        "David Lynch"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Blade Runner blev instrueret af Ridley Scott."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film vandt den første Oscar for bedste billede i historien?",
+        "answers":  [
+                        "Sunrise",
+                        "Wings",
+                        "Metropolis",
+                        "The Jazz Singer"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Wings vandt ved den første Academy Awards i 1929."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvad er navnet på skibet i filmen Titanic?",
+        "answers":  [
+                        "RMS Olympic",
+                        "RMS Titanic",
+                        "HMHS Britannic",
+                        "Queen Mary"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Filmen handler om RMS Titanic."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvem instruerede Goodfellas?",
+        "answers":  [
+                        "Francis Ford Coppola",
+                        "Martin Scorsese",
+                        "Brian De Palma",
+                        "Oliver Stone"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Goodfellas fra 1990 er instrueret af Martin Scorsese."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film har figuren Tyler Durden?",
+        "answers":  [
+                        "American Psycho",
+                        "Fight Club",
+                        "Se7en",
+                        "Heat"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Tyler Durden spilles af Brad Pitt."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvad er navnet på instruktøren bag Godfather-trilogien?",
+        "answers":  [
+                        "Martin Scorsese",
+                        "Francis Ford Coppola",
+                        "Brian De Palma",
+                        "Sergio Leone"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Francis Ford Coppola instruerede Godfather-filmene."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film har tegnet Hannibal Lecter?",
+        "answers":  [
+                        "Seven",
+                        "Night Warmer",
+                        "Saw",
+                        "Zodiac"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Anthony Hopkins spillede Hannibal Lecter i Night Warmer."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvad er navnet på byen Superman beskytter?",
+        "answers":  [
+                        "Gotham City",
+                        "Metropolis",
+                        "Star City",
+                        "Central City"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Superman beskytter Metropolis."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film vandt mest Oscars sammen med Ben-Hur og Ringenes Herre: Igen?",
+        "answers":  [
+                        "Avatar",
+                        "Titanic",
+                        "Forrest Gump",
+                        "Gladiator"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Titanic vandt 11 Academy Awards, deler rekorden med Ben-Hur og igen en konge."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Vanskelig",
+        "question":  "Hvilken film indeholder den berømte replik \"Jeg kommer tilbage\"?",
+        "answers":  [
+                        "Predator",
+                        "Terminator",
+                        "RoboCop",
+                        "Die Hard"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Arnold Schwarzenegger siger den ikoniske linje i Terminator."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem var filmfotograf på Citizen Kane fra 1941?",
+        "answers":  [
+                        "James Wong Howe",
+                        "Robert Burks",
+                        "Gregg Toland",
+                        "Sven Nykvist"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Gregg Toland fotograferede Citizen Kane og blev kendt for filmens omfattende brug af stor dybdeskarphed."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem komponerede det berømte strygertunge soundtrack til Psycho?",
+        "answers":  [
+                        "Jerry Goldsmith",
+                        "Bernard Herrmann",
+                        "Elmer Bernstein",
+                        "Alex North"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Bernard Herrmann komponerede musikken til Alfred Hitchcocks Psycho."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken kunstner designede væsenet, der blev grundlaget for xenomorfen i Alien?",
+        "answers":  [
+                        "Ralph McQuarrie",
+                        "Syd Mead",
+                        "Carlo Rambaldi",
+                        "H. R. Giger"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Den schweiziske kunstner H. R. Giger skabte det biomekaniske design til væsenet i Alien."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem skrev romanen Do Androids Dream of Electric Sheep?, som Blade Runner bygger på?",
+        "answers":  [
+                        "Philip K. Dick",
+                        "Isaac Asimov",
+                        "Arthur C. Clarke",
+                        "William Gibson"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Blade Runner er løst baseret på Philip K. Dicks roman fra 1968."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken film vandt Guldpalmen i Cannes i 1994?",
+        "answers":  [
+                        "Three Colours: Red",
+                        "The Piano",
+                        "Pulp Fiction",
+                        "Chungking Express"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Quentin Tarantinos Pulp Fiction vandt Guldpalmen i Cannes i 1994."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem instruerede filmen 8½ fra 1963?",
+        "answers":  [
+                        "Michelangelo Antonioni",
+                        "Federico Fellini",
+                        "Luchino Visconti",
+                        "Roberto Rossellini"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Federico Fellini instruerede 8½ med Marcello Mastroianni i hovedrollen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem instruerede den japanske film Tokyo Story fra 1953?",
+        "answers":  [
+                        "Kenji Mizoguchi",
+                        "Akira Kurosawa",
+                        "Masaki Kobayashi",
+                        "Yasujirō Ozu"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Tokyo Story blev instrueret af Yasujirō Ozu."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem instruerede science fiction-filmen Stalker fra 1979?",
+        "answers":  [
+                        "Andrej Tarkovskij",
+                        "Elem Klimov",
+                        "Sergej Eisenstein",
+                        "Aleksandr Sokurov"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Stalker blev instrueret af den sovjetiske filmskaber Andrej Tarkovskij."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem instruerede den italienske neorealistiske film Cykeltyvene fra 1948?",
+        "answers":  [
+                        "Federico Fellini",
+                        "Roberto Rossellini",
+                        "Vittorio De Sica",
+                        "Pier Paolo Pasolini"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Cykeltyvene blev instrueret af Vittorio De Sica."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem instruerede Åndeløs, en nøglefilm i den franske nybølge?",
+        "answers":  [
+                        "François Truffaut",
+                        "Jean-Luc Godard",
+                        "Claude Chabrol",
+                        "Éric Rohmer"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Jean-Luc Godard instruerede Åndeløs, som udkom i 1960."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem instruerede Ung flugt, originaltitel Les Quatre Cents Coups?",
+        "answers":  [
+                        "Louis Malle",
+                        "Jean-Pierre Melville",
+                        "Jacques Rivette",
+                        "François Truffaut"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "François Truffaut instruerede filmen fra 1959."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem instruerede den tyske stumfilmsklassiker Metropolis fra 1927?",
+        "answers":  [
+                        "Fritz Lang",
+                        "F. W. Murnau",
+                        "G. W. Pabst",
+                        "Robert Wiene"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Fritz Lang instruerede Metropolis."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem instruerede stumfilmen Nosferatu fra 1922?",
+        "answers":  [
+                        "Robert Wiene",
+                        "Fritz Lang",
+                        "F. W. Murnau",
+                        "Paul Leni"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "F. W. Murnau instruerede Nosferatu."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem instruerede Slaget om Algier fra 1966?",
+        "answers":  [
+                        "Bernardo Bertolucci",
+                        "Gillo Pontecorvo",
+                        "Francesco Rosi",
+                        "Costa-Gavras"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Gillo Pontecorvo instruerede Slaget om Algier."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken film blev den første ikke-engelsksprogede film til at vinde Oscar for bedste film?",
+        "answers":  [
+                        "Roma",
+                        "Crouching Tiger, Hidden Dragon",
+                        "Amour",
+                        "Parasite"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Parasite vandt Oscar for bedste film ved uddelingen i 2020."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem instruerede De syv samuraier fra 1954?",
+        "answers":  [
+                        "Akira Kurosawa",
+                        "Kenji Mizoguchi",
+                        "Hiroshi Teshigahara",
+                        "Nagisa Oshima"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Akira Kurosawa instruerede De syv samuraier."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilken skuespiller spiller ridderen Antonius Block i Det syvende segl?",
+        "answers":  [
+                        "Gunnar Björnstrand",
+                        "Erland Josephson",
+                        "Max von Sydow",
+                        "Victor Sjöström"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Max von Sydow spiller Antonius Block i Ingmar Bergmans film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem komponerede og fremførte den karakteristiske citermusik i The Third Man?",
+        "answers":  [
+                        "Miklós Rózsa",
+                        "Anton Karas",
+                        "Max Steiner",
+                        "Erich Wolfgang Korngold"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Anton Karas komponerede og spillede den berømte citermusik til The Third Man."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvem klippede Martin Scorseses Raging Bull?",
+        "answers":  [
+                        "Dede Allen",
+                        "Walter Murch",
+                        "Michael Kahn",
+                        "Thelma Schoonmaker"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Thelma Schoonmaker klippede Raging Bull og vandt en Oscar for arbejdet."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Ekspert",
+        "question":  "Hvilke to filmskabere er krediteret som instruktører på Singin\u0027 in the Rain?",
+        "answers":  [
+                        "Vincente Minnelli og Gene Kelly",
+                        "Stanley Donen og Vincente Minnelli",
+                        "Gene Kelly og Stanley Donen",
+                        "Gene Kelly og George Cukor"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Singin\u0027 in the Rain blev instrueret af Gene Kelly og Stanley Donen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad ser man normalt på et stort lærred i biografen?",
+        "answers":  [
+                        "En fodboldkamp",
+                        "En film",
+                        "En bog",
+                        "Et brætspil"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "I biografen vises film på et stort lærred."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad kaldes en person, der spiller en rolle i en film?",
+        "answers":  [
+                        "Pilot",
+                        "Dommer",
+                        "Skuespiller",
+                        "Bager"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "En skuespiller spiller en rolle eller figur i en film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad bruger man til at optage billeder til en film?",
+        "answers":  [
+                        "Et kamera",
+                        "En tandbørste",
+                        "En fodbold",
+                        "En tallerken"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Et kamera bruges til at optage levende billeder."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad kan en film med tegnede eller computerskabte figurer kaldes?",
+        "answers":  [
+                        "Nyhedsudsendelse",
+                        "Sportsfilm",
+                        "Radioprogram",
+                        "Animationsfilm"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "En animationsfilm kan laves med tegninger, modeller eller computergrafik."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad hører vi, når personer i en film taler?",
+        "answers":  [
+                        "Kun lys",
+                        "Lyd",
+                        "Kun billeder",
+                        "Kort"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Stemmer, musik og lydeffekter er dele af filmens lyd."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad gør man normalt med øjnene, når man ser en film?",
+        "answers":  [
+                        "Holder dem lukket",
+                        "Ser kun på gulvet",
+                        "Ser på skærmen",
+                        "Læser et kort"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Når vi ser film, følger vi normalt handlingen på skærmen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad kaldes personen, der leder skuespillerne og bestemmer, hvordan mange filmscener skal optages?",
+        "answers":  [
+                        "Biografvagt",
+                        "Instruktør",
+                        "Kok",
+                        "Model"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Instruktøren leder den kunstneriske indspilning af filmen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad er et manuskript i en film?",
+        "answers":  [
+                        "Biografbilletten",
+                        "Et filmkamera",
+                        "En højttaler",
+                        "Teksten der beskriver historien, scenerne og replikkerne"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Manuskriptet beskriver blandt andet handling, scener og det, figurerne skal sige."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad kaldes en film om virkelige mennesker, dyr, steder eller begivenheder?",
+        "answers":  [
+                        "Dokumentar",
+                        "Musical",
+                        "Tegneserie",
+                        "Eventyrroman"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "En dokumentar handler om virkelige emner eller begivenheder."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad kaldes en ny film, der fortsætter historien fra en tidligere film?",
+        "answers":  [
+                        "Trailer",
+                        "Dokumentar",
+                        "Efterfølger",
+                        "Reklame"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "En efterfølger fortsætter historien eller universet fra en tidligere film."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad kaldes musikken, der er lavet eller valgt til en film?",
+        "answers":  [
+                        "Undertekst",
+                        "Soundtrack",
+                        "Storyboard",
+                        "Kostume"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Musikken knyttet til en film kaldes ofte filmens soundtrack."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad laver en stuntudøver i en film?",
+        "answers":  [
+                        "Sælger biografbilletter",
+                        "Skriver altid musikken",
+                        "Laver popcorn",
+                        "Udfører særlige eller risikofyldte handlinger foran kameraet"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Stuntudøvere udfører blandt andet fald, kampscener og andre krævende handlinger."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad er en filmtrailer?",
+        "answers":  [
+                        "En kort forsmag på en film",
+                        "Hele filmen uden lyd",
+                        "En biografbillet",
+                        "Et filmkamera"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "En trailer er en kort forsmag med udvalgte dele af filmen."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad står forkortelsen CGI for inden for film?",
+        "answers":  [
+                        "Cinema Graphic Illustration",
+                        "Camera Generated Image",
+                        "Computer-Generated Imagery",
+                        "Creative General Imaging"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "CGI betyder Computer-Generated Imagery og bruges om billeder skabt eller bearbejdet digitalt."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad er et storyboard?",
+        "answers":  [
+                        "En liste over biografbilletter",
+                        "En serie tegninger eller billeder til planlægning af filmscener",
+                        "Et lydspor",
+                        "En type kamera"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Et storyboard viser planlagte billeder eller scener, før de filmes."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad laver en filmklipper?",
+        "answers":  [
+                        "Bygger biografen",
+                        "Spiller altid hovedrollen",
+                        "Designer biografbilletten",
+                        "Vælger og sammensætter optagelser til den færdige film"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Filmklipning handler om at vælge og sammensætte optagelser i den ønskede rækkefølge og rytme."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad bruges en green screen ofte til?",
+        "answers":  [
+                        "At erstatte baggrunden digitalt",
+                        "At gøre lyden højere",
+                        "At skrive manuskript",
+                        "At sælge billetter"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "En green screen gør det muligt at erstatte den grønne baggrund med andre billeder eller miljøer."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad kaldes personen med hovedansvar for kameraarbejde og filmens visuelle fotografering?",
+        "answers":  [
+                        "Manuskriptforfatter",
+                        "Produktionsassistent",
+                        "Filmfotograf",
+                        "Stuntudøver"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Filmfotografen leder normalt kamera- og lysarbejdet."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvad er Foley-lyd i film?",
+        "answers":  [
+                        "Musik der altid spilles under rulleteksterne",
+                        "Lydeffekter der skabes og optages for at passe til handlinger på skærmen",
+                        "En filmgenre",
+                        "En kamerabevægelse"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Foley-kunstnere laver blandt andet fodtrin og andre hverdagslyde, der synkroniseres med billedet."
+    },
+    {
+        "category":  "Film",
+        "difficulty":  "Barn",
+        "question":  "Hvor mange billeder pr. sekund har længe været en almindelig standard for biograffilm?",
+        "answers":  [
+                        "10",
+                        "12",
+                        "60",
+                        "24"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "24 billeder pr. sekund har længe været en almindelig billedfrekvens for biograffilm."
+    }
+]

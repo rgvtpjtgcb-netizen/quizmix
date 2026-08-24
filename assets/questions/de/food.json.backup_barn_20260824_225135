@@ -1,0 +1,1042 @@
+[
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Mit welchem Land ist Pizza am stärksten verbunden?",
+        "answers":  [
+                        "Italien",
+                        "Japan",
+                        "Mexiko",
+                        "Indien"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die moderne Pizza entwickelte sich vor allem in Neapel, Italien."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Aus welchem Land kommt Sushi?",
+        "answers":  [
+                        "Spanien",
+                        "Japan",
+                        "Brasilien",
+                        "Griechenland"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sushi ist eine japanische Essenstradition, die auf gewürztem Reis basiert."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Was ist der Hauptbestandteil in Guacamole?",
+        "answers":  [
+                        "Kartoffel",
+                        "Gurken",
+                        "Avocado",
+                        "Apple"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Guacamole wird hauptsächlich aus pürierter Avocado hergestellt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Was ist der Hauptbestandteil von Hummus?",
+        "answers":  [
+                        "Linsen",
+                        "Mais",
+                        "Reis",
+                        "Kichererbsen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Hummus wird normalerweise aus Kichererbsen, Tahini, Zitrone und Knoblauch hergestellt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Welcher Rohstoff wird zur Herstellung von Schokolade verwendet?",
+        "answers":  [
+                        "Cocoa Bohnen",
+                        "Kaffeebohnen",
+                        "Vanillewurzeln",
+                        "Teeblätter"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Schokolade wird aus den Samen in der Kakaofrucht hergestellt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Woraus wird traditioneller Käse hauptsächlich hergestellt?",
+        "answers":  [
+                        "Mehl",
+                        "Milch",
+                        "Fruchtsaft",
+                        "Kaffee"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Käse entsteht, wenn Proteine und Fette in der Milch gerinnt und verarbeitet werden."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Was sind Rosinen?",
+        "answers":  [
+                        "Pflaumen, getrocknet",
+                        "geröstete Nüsse",
+                        "Getrocknete Trauben",
+                        "Eingelegte Beeren"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Rosinen sind Trauben, die getrocknet wurden."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Was ist der Hauptbestandteil in einem Omelett?",
+        "answers":  [
+                        "Reis",
+                        "Kartoffeln",
+                        "Hafer",
+                        "Eier"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Ein Omelett wird aus geschlagenen Eiern hergestellt, die gebraten werden."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Woraus wird Tofu hergestellt?",
+        "answers":  [
+                        "Sojabohnen",
+                        "Coconut",
+                        "Weizen",
+                        "Mandeln"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Tofu wird durch Koagulation von Sojamilch hergestellt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Welches Getreide wird für Popcorn verwendet?",
+        "answers":  [
+                        "Weizen",
+                        "Mais",
+                        "Gerste",
+                        "Roggen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Popcorn ist eine Art Mais, der platzt, wenn sich das Wasser im Kern in Dampf verwandelt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Was sind Kaffeebohnen botanisch gesprochen?",
+        "answers":  [
+                        "Wurzeln",
+                        "Blätter",
+                        "Samen",
+                        "Rinde"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Kaffeebohne ist der Samen in der Kaffeefrucht."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Von welcher Pflanze kommt normaler schwarzer und grüner Tee?",
+        "answers":  [
+                        "Coffea arabica",
+                        "Mentha spicata",
+                        "Theobromcacao",
+                        "Camellia sinensis"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Schwarzer, grüner und weißer Tee stammen aus derselben Teepflanze, werden aber unterschiedlich verarbeitet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Welchen Teil der Karottenpflanze essen wir normalerweise?",
+        "answers":  [
+                        "Die Wurzel",
+                        "Die Blume",
+                        "Der Seedcoat",
+                        "Die Rinde"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Karotte ist eine geschwollene Speicherwurzel."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Ist Tomate botanisch ein Obst oder Gemüse?",
+        "answers":  [
+                        "Wurzelgemüse",
+                        "Obst",
+                        "Nüsse",
+                        "Getreide"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Tomate entwickelt sich aus dem Fruchtknoten der Blume und enthält Samen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Von welchem Teil der Pflanze kommt Zimt?",
+        "answers":  [
+                        "Die Blätter",
+                        "Die Wurzeln",
+                        "Die Rinde",
+                        "Die Blumen"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Zimt ist getrocknete Rinde von Bäumen der Gattung Cinnamomum."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Was wird gepresst, um Olivenöl herzustellen?",
+        "answers":  [
+                        "Trauben",
+                        "Zitronen",
+                        "Mandeln",
+                        "Oliven"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Olivenöl wird aus der Frucht des Olivenbaums gewonnen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Welche Säure gibt Zitrone viel von seinem sauren Geschmack?",
+        "answers":  [
+                        "Zitronensäure",
+                        "Milchsäure",
+                        "Essigsäure",
+                        "Buttersäure"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Zitronensäure wird natürlich in Zitrusfrüchten gefunden."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Was macht Hefe in normalem Brotteig?",
+        "answers":  [
+                        "Der Teig wird gefroren",
+                        "Produziert Gas, das den Teig zum Steigen bringt",
+                        "Entfernt alles Wasser",
+                        "Farben das Brot blau"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Hefe wandelt Zucker um und bildet unter anderem Kohlendioxid."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Welches Milchprodukt wird durch Sahne hergestellt?",
+        "answers":  [
+                        "Joghurt",
+                        "Käse",
+                        "Butter",
+                        "Eiscreme"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Chinning sammelt die Fettkügelchen in der Creme zu Butter."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Lett",
+        "question":  "Was ist ein Smoothie normalerweise?",
+        "answers":  [
+                        "Ein getrocknetes Brot",
+                        "Eine klare Brühe",
+                        "Eine Art von Käse",
+                        "Ein dickes Getränk aus püriertem Obst oder Gemüse"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Smoothies werden oft mit Obst, Beeren, Gemüse und Flüssigkeit gemischt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Wie heißt der fünfte Grundgeschmack neben süß, sauer, salzig und bitter?",
+        "answers":  [
+                        "Umami",
+                        "Aroma",
+                        "stark",
+                        "Gewürz"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Umami wird besonders mit Glutamat assoziiert und verleiht einen reichen Geschmack."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Was bedeutet al dente für Pasta?",
+        "answers":  [
+                        "vollständig aufgelöst gekocht",
+                        "Gekocht mit ein wenig Kauwiderstand",
+                        "Eis serviert",
+                        "gebraten"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Al dente bedeutet wörtlich ungefähr zum Zahn."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Was ist Fermentation?",
+        "answers":  [
+                        "Lebensmittel werden sehr schnell eingefroren",
+                        "Lebensmittel werden ohne chemische Veränderungen getrocknet",
+                        "Mikroorganismen wandeln Stoffe in Lebensmitteln um",
+                        "Essen wird in Würfel geschnitten"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Hefe oder Bakterien können Zucker umwandeln und Geschmack, Säure oder Alkohol entwickeln."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Was ist Gluten?",
+        "answers":  [
+                        "Ein Zucker in der Milch",
+                        "Fett in Oliven",
+                        "Ein Mineral in Salz",
+                        "Proteine in, unter anderem, Weizen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Gluten gibt Teigelastizität und Struktur."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Was ist Laktose?",
+        "answers":  [
+                        "Milchzucker",
+                        "Fruchtsäure",
+                        "A Pflanzenprotein",
+                        "Koffein"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Laktose ist ein Kohlenhydrat, das natürlich in der Milch vorkommt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Was ist der Zweck der Pasteurisierung?",
+        "answers":  [
+                        "Um das Essen einzufrieren",
+                        "Um schädliche Mikroorganismen mit kontrollierter Hitze zu reduzieren",
+                        "Um das Essen stärker zu machen",
+                        "Alle Nährstoffe entfernen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Die Pasteurisierung erhöht die Lebensmittelsicherheit und Haltbarkeit ohne vollständige Sterilisation."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Welche Art von Reis wird oft für Risotto verwendet?",
+        "answers":  [
+                        "Basmati-Reis",
+                        "Jasmine Reis",
+                        "Arborioris",
+                        "Wildreis"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Arborioris setzt Stärke frei und verleiht dem Risotto eine cremige Konsistenz."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Mit welchem Land ist Paella assoziiert?",
+        "answers":  [
+                        "Deutschland",
+                        "Thailand",
+                        "Kanada",
+                        "Spanien"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Paella stammt aus der Region Valencia in Spanien."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Wie wird Fisch traditionell in Ceviche zubereitet?",
+        "answers":  [
+                        "Es ist mariniert in Zitrussaft",
+                        "Es wird in Brot gebacken",
+                        "Es wird mehrere Monate geraucht",
+                        "Es wird in Milch gekocht"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Säure verändert die Proteine und verleiht dem Fisch eine feste, gekochte Textur."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Mit welchem Land ist Kimchi verbunden?",
+        "answers":  [
+                        "Italien",
+                        "Südkorea",
+                        "Ägypten",
+                        "Peru"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kimchi ist eine koreanische Tradition von fermentiertem Gemüse."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Welches Kraut ist zentral für klassische Pesto Genuese?",
+        "answers":  [
+                        "Petersilie",
+                        "Dill",
+                        "Basilikum",
+                        "Rosmarin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Pesto genovese wird unter anderem aus Basilikum, Kiefernkernen, Käse und Olivenöl hergestellt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Woraus besteht traditionelles Miso hauptsächlich?",
+        "answers":  [
+                        "Gekochte Kartoffeln",
+                        "Cocoa Bohnen",
+                        "Mais, getrocknet",
+                        "Fermentierte Sojabohnen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Miso ist eine japanische fermentierte Paste, die oft aus Soja und Koji hergestellt wird."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Woraus wird Couscous traditionell hergestellt?",
+        "answers":  [
+                        "Kleine Körner von Hartweizengrütze",
+                        "Reis, zerkleinert",
+                        "Kartoffelmehl",
+                        "Sojabohnen"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Couscous wird normalerweise aus Hartweizengrieß hergestellt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Was ist ein Roux?",
+        "answers":  [
+                        "Eine rohe Fischschale",
+                        "Eine Mischung aus Fett und Mehl zur Verdickung",
+                        "Eine Art von Käse",
+                        "Süßes Fruchtpüree"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Roux wird gekocht und als Basis für viele Saucen und Suppen verwendet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Was bedeutet es, einen Rohstoff zu blanchieren?",
+        "answers":  [
+                        "Frittieren für mehrere Stunden",
+                        "Trocknen im Sonnenlicht",
+                        "Kochen Sie es kurz und oft schnell abkühlen",
+                        "Salzen für einen Monat"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Blanching wird unter anderem für Gemüse vor der Weiterverarbeitung verwendet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Welche Art von Mischung ist Mayonnaise?",
+        "answers":  [
+                        "Eine trockene Gewürzmischung",
+                        "Gelee ohne Flüssigkeit",
+                        "Hefeteig",
+                        "Eine Emulsion"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Mayonnaise hält das Öl in einer Wasserphase mit Hilfe von Emulgatoren im Eigelb fein verteilt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Was bedeutet Steigen eines Hefeteigs?",
+        "answers":  [
+                        "Dieses Gas dehnt den Teig vor dem Backen aus",
+                        "Dass der Teig eingefroren ist",
+                        "Dass das ganze Mehl entfernt wird",
+                        "Dass das Brot geschnitten wird"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Kohlendioxid der Hefe wird in der Teigstruktur eingeschlossen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Was produziert die Maillard-Reaktion oft?",
+        "answers":  [
+                        "Blaue Farbe in rohen Lebensmitteln",
+                        "Bräunung und komplexe Aromen",
+                        "Einfrieren ohne Kälte",
+                        "Nur saurer Geschmack"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Aminosäuren und reduzierende Zucker reagieren mit Hitze, um Geschmack und Farbe zu bilden."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Welche Substanz gibt Chili viel von seiner Stärke?",
+        "answers":  [
+                        "Koffein",
+                        "Gluten",
+                        "Capsaicin",
+                        "Pektin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Capsaicin aktiviert Wärmerezeptoren im Mund."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Middels",
+        "question":  "Was ist der Unterschied zwischen Backpulver und Backpulver?",
+        "answers":  [
+                        "Backpulver enthält immer Hefe",
+                        "Backpulver ist nur Zucker",
+                        "Es gibt keinen Unterschied",
+                        "Backpulver enthält sowohl eine Base als auch eine Säurekomponente"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Backpulver braucht Säure im Rezept, während Backpulver normalerweise Säure eingebaut hat."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Woraus besteht eine klassische Hollandaise-Sauce hauptsächlich?",
+        "answers":  [
+                        "Eigelb und geklärte Butter",
+                        "Tomaten und Basilikum",
+                        "Milch und Mehl",
+                        "Sojasauce und Reisessig"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Hollandaise ist eine warme Emulsion aus Eigelb, Butter und Säure."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Was bedeutet Sous Vide?",
+        "answers":  [
+                        "Rösten direkt in einer Flamme",
+                        "Zubereitung vakuumverpackt bei sorgfältig kontrollierter Temperatur",
+                        "Trocknen in der Sonne",
+                        "Rohling ohne Temperaturregelung"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Sous vide bietet eine gleichmäßige Temperatur und präzise Vorbereitung."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Was bedeutet Confit im klassischen Kochen?",
+        "answers":  [
+                        "Schnelles Grillen ohne Fett",
+                        "Sieden in sauberem Wasser",
+                        "Langsames Kochen und Konservieren in Fett- oder Zuckersole",
+                        "Gefriertrocknung"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Duck Confit ist ein bekanntes Beispiel für langsames Kochen in Fett."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Woher kommt Gelatine hauptsächlich?",
+        "answers":  [
+                        "Stärke",
+                        "Gluten",
+                        "Zitronensäure",
+                        "Kollagen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Gelatine entsteht, wenn Kollagen aus tierischem Bindegewebe verarbeitet wird."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Welcher Teil des Safran-Krokus wird als Gewürz verwendet?",
+        "answers":  [
+                        "Die Narben in der Blume",
+                        "Die Wurzeln",
+                        "Die Blätter",
+                        "Der Seedcoat"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Safran besteht aus getrockneten roten Narben und muss von Hand geerntet werden."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Art von Algen ist in japanischer Dashi wichtig?",
+        "answers":  [
+                        "Nori allein",
+                        "Kombi",
+                        "Wakame allein",
+                        "Spirulina"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Kombu trägt viel natürlichen Glutamat und Umami-Geschmack bei."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Mikroorganismen werden typischerweise in einer Sauerteigkultur gefunden?",
+        "answers":  [
+                        "Nur Viren",
+                        "Nur Formen",
+                        "Hefe und Milchsäurebakterien",
+                        "Keine Mikroorganismen"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Wechselwirkung zwischen Wildhefe und Milchsäurebakterien ergibt Entstehung und Säure."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Warum wird Schokolade temperiert?",
+        "answers":  [
+                        "Um den ganzen Kakao zu entfernen",
+                        "Um es salzig zu machen",
+                        "Beginn der Fermentation",
+                        "Zur Bildung stabiler Kakaobutterkristalle"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Die richtige Temperung gibt Glanz, Crunch und Stabilität."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Was bedeutet Denaturierung von Proteinen in Lebensmitteln?",
+        "answers":  [
+                        "Die Proteinstruktur wird beispielsweise durch Hitze oder Säure verändert",
+                        "Protein verwandelt sich in Zucker",
+                        "Alle Atome verschwinden",
+                        "Das Essen friert automatisch ein"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Denaturierung trägt unter anderem zur Verhärtung der Eier bei."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist der Rauchpunkt eines Speiseöls?",
+        "answers":  [
+                        "Die Temperatur, bei der das Öl gefriert",
+                        "Die Temperatur, bei der das Öl klar zu rauchen beginnt",
+                        "Der Siedepunkt des Öls im Vakuum",
+                        "Wenn das Öl süß wird"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Am Rauchpunkt bricht das Öl schneller zusammen und bildet sichtbaren Rauch."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Was bedeutet Brunoise in der klassischen Messertechnik?",
+        "answers":  [
+                        "Lange, dicke Streifen",
+                        "Ganzes ungeschältes Gemüse",
+                        "Sehr kleine, sogar Würfel",
+                        "Gewürze, zerkleinert"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Brunoise ist eine präzise Schneidmethode für kleine Würfel."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Woraus besteht ein klassisches französisches Mirepoix normalerweise?",
+        "answers":  [
+                        "Tomaten, Chilis und Limetten",
+                        "Kartoffeln, Kohl und Porree",
+                        "Reis, Weizen und Gerste",
+                        "Zwiebeln, Karotten und Sellerie"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Mirepoix wird als aromatische Base in Lagerbeständen, Suppen und Eintöpfen verwendet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist Agar-Agar?",
+        "answers":  [
+                        "Geliermittel aus Rotalgen",
+                        "Ein Milcheiweiß",
+                        "Ein tierisches Fett",
+                        "Eine Art Essig"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Agar wird als pflanzliche Alternative zu Gelatine verwendet."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist Aquafaba?",
+        "answers":  [
+                        "Traubensaft",
+                        "Kochflüssigkeit aus Kichererbsen oder anderen Hülsenfrüchten",
+                        "Geschmolzene Butter",
+                        "Coconutöl"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Aquafaba kann gepeitscht und als Eiweißersatz in einigen Rezepten verwendet werden."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Was macht Løipe in der Käseproduktion?",
+        "answers":  [
+                        "Farben den Käse blau",
+                        "Entfernen Sie alle Fette",
+                        "Koaguliert die Milchproteine",
+                        "macht die Milch süßer"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Enzyme in der Spur verursachen die Milch zu Quark bilden."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Bakterien sind mit Botulismus verbunden?",
+        "answers":  [
+                        "Lactobacillus bulgaricus",
+                        "Rhizob",
+                        "Streptococcus thermophilus CAS-Nr.",
+                        "Clostridium botulinum"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Die Bakterien können während der ungünstigen Lagerung von Lebensmitteln ein sehr starkes Toxin produzieren."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist Nixtamalisierung?",
+        "answers":  [
+                        "Behandlung von Mais in alkalischer Lösung",
+                        "Fermentation von Milch",
+                        "Rauchen von Fisch",
+                        "Einfrieren von Früchten"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Das Verfahren verbessert die Teigeigenschaften und macht unter anderem Niacin verfügbarer."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Was ist Beurre Manie?",
+        "answers":  [
+                        "Eine kalte Tomatensauce",
+                        "Eine geknetete Mischung aus Butter und Mehl zur Glätte",
+                        "Ein französischer Käse",
+                        "Peitschenwild"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Beurre manié wird gegen Ende eingerührt, um Saucen und Eintöpfe einzudicken."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Welche Substanz ist besonders mit Umami-Geschmack verbunden?",
+        "answers":  [
+                        "Saccharose",
+                        "Capsaicin",
+                        "Glutamat",
+                        "Menthol"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Glutamat bindet an Rezeptoren, die zur Umami-Erfahrung beitragen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Vanskelig",
+        "question":  "Warum wurde der Michelin Guide ursprünglich erstellt?",
+        "answers":  [
+                        "Küchenmesser verkaufen",
+                        "Nur französischen Wein bewerten",
+                        "Ausbildung von Köchen",
+                        "Um Autofahrer zu ermutigen, zu reisen und Reifen zu benutzen"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Der Reifenhersteller Michelin schuf den Guide als Hilfe und Inspiration für Roadtrips."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Stoffgruppen reagieren hauptsächlich bei der Maillard-Reaktion miteinander?",
+        "answers":  [
+                        "Fett und Wasser",
+                        "Stärke und Salz",
+                        "Reduzierende Zucker und Aminogruppen",
+                        "Alkohol und Mineralstoffe"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Die Maillard-Reaktion findet zwischen reduzierenden Zuckern und Aminogruppen aus Aminosäuren und Proteinen statt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Enzym ist hauptsächlich für die enzymatische Bräunung eines angeschnittenen Apfels verantwortlich?",
+        "answers":  [
+                        "Amylase",
+                        "Polyphenoloxidase",
+                        "Laktase",
+                        "Pepsin"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Polyphenoloxidase katalysiert die Oxidation phenolischer Verbindungen, wenn Pflanzengewebe verletzt und Sauerstoff ausgesetzt wird."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Welches proteolytische Enzym im Lab wird traditionell zur Gerinnung von Milch bei der Käseherstellung verwendet?",
+        "answers":  [
+                        "Laktase",
+                        "Lipase",
+                        "Amylase",
+                        "Chymosin"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Chymosin spaltet unter anderem Kappa-Kasein und ermöglicht dadurch die Gerinnung der Caseinmizellen."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Was beschreibt die Wasseraktivität, aw, eines Lebensmittels?",
+        "answers":  [
+                        "Wie verfügbar das Wasser für chemische Reaktionen und mikrobielles Wachstum ist",
+                        "Nur die gesamte Wassermasse",
+                        "Wie viel das Lebensmittel nach dem Kochen wiegt",
+                        "Den Siedepunkt des Wassers"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Die Wasseraktivität beschreibt die Verfügbarkeit von Wasser und nicht nur den Gesamtwassergehalt und ist wichtig für die Haltbarkeit."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Welche beiden Hauptproteingruppen bilden das Glutennetzwerk im Weizenteig?",
+        "answers":  [
+                        "Casein und Albumin",
+                        "Myosin und Aktin",
+                        "Gliadin und Glutenin",
+                        "Kollagen und Elastin"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Gliadin trägt zur Dehnbarkeit bei, während Glutenin wesentlich Elastizität und Festigkeit liefert."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Welcher Stoff im Eigelb wirkt als wichtiger Emulgator in Mayonnaise?",
+        "answers":  [
+                        "Koffein",
+                        "Lecithin",
+                        "Pektin",
+                        "Gluten"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Phospholipide wie Lecithin im Eigelb helfen, die Emulsion zwischen Öl- und Wasserphase zu stabilisieren."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Was geschieht bei der Gelatinierung von Stärke?",
+        "answers":  [
+                        "Die Stärke wird zu Protein",
+                        "Alles Wasser verdampft sofort",
+                        "Die Stärke wird immer vollständig zu Glukose abgebaut",
+                        "Stärkekörner nehmen Wasser auf, quellen und verlieren beim Erhitzen einen Großteil ihrer geordneten Struktur"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Beim Erhitzen von Stärke in Wasser quellen die Stärkekörner und die Viskosität steigt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Verbindung ist besonders dafür bekannt, Chilischoten ihre Schärfe zu verleihen?",
+        "answers":  [
+                        "Capsaicin",
+                        "Menthol",
+                        "Vanillin",
+                        "Chinin"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Capsaicin aktiviert unter anderem TRPV1-Rezeptoren, die normalerweise auf Hitze und schmerzhafte Reize reagieren."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Aus welchem Stoff des tierischen Bindegewebes wird Gelatine hauptsächlich gewonnen?",
+        "answers":  [
+                        "Keratin",
+                        "Hämoglobin",
+                        "Kollagen",
+                        "Stärke"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Gelatine entsteht durch teilweise Aufspaltung von Kollagen aus Bindegewebe."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Enzym spaltet Laktose in Glukose und Galaktose?",
+        "answers":  [
+                        "Maltase",
+                        "Laktase",
+                        "Pepsin",
+                        "Lipase"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Laktase hydrolysiert Milchzucker, also Laktose, zu Glukose und Galaktose."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "In was wird Äpfelsäure bei der malolaktischen Gärung im Wein hauptsächlich umgewandelt?",
+        "answers":  [
+                        "Essigsäure",
+                        "Citronensäure",
+                        "Schwefelsäure",
+                        "Milchsäure"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Bei der malolaktischen Gärung wird die kräftigere Äpfelsäure zu milderer Milchsäure und Kohlendioxid umgewandelt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Was messen Grad Brix hauptsächlich in einer Flüssigkeit wie Fruchtsaft?",
+        "answers":  [
+                        "Die Konzentration löslicher Feststoffe, häufig überwiegend Zucker",
+                        "Nur die Proteinmenge",
+                        "Die Sauerstoffmenge",
+                        "Die Anzahl der Bakterien"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Brix wird häufig als Maß für lösliche Feststoffe verwendet und liefert bei vielen Fruchtprodukten eine gute Abschätzung des Zuckergehalts."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Was unterscheidet Karamellisierung von der Maillard-Reaktion?",
+        "answers":  [
+                        "Karamellisierung benötigt immer Protein",
+                        "Karamellisierung findet nur beim Gefrieren statt",
+                        "Karamellisierung ist die thermische Umwandlung von Zucker ohne notwendige Aminogruppen",
+                        "Beide Prozesse sind identisch"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Karamellisierung betrifft hauptsächlich die thermische Umwandlung von Zucker, während die Maillard-Reaktion zusätzlich Aminoverbindungen benötigt."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Welche Aminosäure ist über Glutamat besonders mit dem Umami-Geschmack verbunden?",
+        "answers":  [
+                        "Glycin",
+                        "Glutaminsäure",
+                        "Leucin",
+                        "Tryptophan"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Glutamat, die ionisierte Form der Glutaminsäure, trägt wesentlich zum Umami-Geschmack bei."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Was ist der Hauptzweck des Temperierens von Schokolade?",
+        "answers":  [
+                        "Die gesamte Kakaobutter zu entfernen",
+                        "Den Wassergehalt zu erhöhen",
+                        "Den gesamten Zucker abzubauen",
+                        "Eine stabile Kristallform der Kakaobutter zu fördern"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Richtiges Temperieren fördert stabile Kakaobutterkristalle und sorgt für Glanz, guten Bruch und höhere Beständigkeit gegen Fettreif."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Was geschieht mit der Proteinstruktur bei Hitzedenaturierung?",
+        "answers":  [
+                        "Die höhere Proteinstruktur verändert oder entfaltet sich, ohne dass Peptidbindungen zwangsläufig gespalten werden",
+                        "Alle Aminosäuren werden zu Zucker",
+                        "Das Protein verdampft",
+                        "Alle Peptidbindungen brechen sofort"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Bei der Denaturierung verändert sich die dreidimensionale Struktur eines Proteins, was Textur und Funktion in Lebensmitteln beeinflussen kann."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Was ist die Hauptaufgabe von Hefe in normalem Brotteig?",
+        "answers":  [
+                        "Gluten zu produzieren",
+                        "Den Teig kälter zu machen",
+                        "Zucker zu vergären und dabei unter anderem Kohlendioxid zu bilden",
+                        "Alles Wasser zu entfernen"
+                    ],
+        "correctAnswer":  2,
+        "explanation":  "Hefe produziert bei der Gärung Kohlendioxid, das dazu beiträgt, dass der Teig aufgeht."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Was beschreibt der HACCP-Begriff kritischer Kontrollpunkt?",
+        "answers":  [
+                        "Ein zufälliger Ort in der Küche",
+                        "Ein Prozessschritt, an dem eine wesentliche Lebensmittelsicherheitsgefahr verhindert, beseitigt oder auf ein akzeptables Maß reduziert werden kann",
+                        "Die Gefriertemperatur unabhängig vom Risiko",
+                        "Ein Punkt, an dem Lebensmittel immer serviert werden müssen"
+                    ],
+        "correctAnswer":  1,
+        "explanation":  "Ein kritischer Kontrollpunkt ist ein Prozessschritt, an dem eine wesentliche Lebensmittelsicherheitsgefahr entscheidend beherrscht werden kann."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Welches Pigment ist besonders wichtig für die rote Farbe von frischem Fleisch?",
+        "answers":  [
+                        "Chlorophyll",
+                        "Carotin",
+                        "Melanin",
+                        "Myoglobin"
+                    ],
+        "correctAnswer":  3,
+        "explanation":  "Myoglobin ist das wichtigste sauerstoffbindende Pigment, das die Fleischfarbe beeinflusst."
+    },
+    {
+        "category":  "Mat og drikke",
+        "difficulty":  "Ekspert",
+        "question":  "Was bewirkt Transglutaminase bei Lebensmittelproteinen?",
+        "answers":  [
+                        "Katalysiert Quervernetzungen zwischen bestimmten Aminosäureresten in Proteinen",
+                        "Baut alle Proteine zu Glukose ab",
+                        "Macht Proteine radioaktiv",
+                        "Entfernt sämtlichen Stickstoff"
+                    ],
+        "correctAnswer":  0,
+        "explanation":  "Transglutaminase kann Proteine quervernetzen und dadurch unter anderem Struktur und Textur verändern."
+    }
+]
