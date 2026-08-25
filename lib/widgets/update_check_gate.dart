@@ -1,6 +1,8 @@
-import 'package:flutter/material.dart';
-import 'package:url_launcher/url_launcher.dart';
+﻿import 'dart:io';
 
+import 'package:dio/dio.dart';
+import 'package:flutter/material.dart';
+import 'package:open_filex/open_filex.dart';
 import '../services/update_service.dart';
 
 class UpdateCheckGate extends StatefulWidget {
@@ -42,11 +44,43 @@ class _UpdateCheckGateState extends State<UpdateCheckGate> {
     }
   }
 
+
+  Future<void> downloadAndInstallApk(String url) async {
+    try {
+      final directory = Directory('/storage/emulated/0/Download');
+
+      final filePath = '${directory.path}/Quizmix-update.apk';
+
+      await Dio().download(
+        url,
+        filePath,
+        onReceiveProgress: (received, total) {
+          if (total != -1) {
+            debugPrint(
+              'APK download: ${(received / total * 100).toStringAsFixed(0)}%',
+            );
+          }
+        },
+      );
+
+      await OpenFilex.open(filePath);
+    } catch (e) {
+      debugPrint('APK update failed: $e');
+
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text('Kunne ikke installere oppdatering: $e'),
+          ),
+        );
+      }
+    }
+  }
   Future<void> showUpdateDialog(QuizmixUpdateInfo update) async {
     final url = update.updateUrl.trim();
 
-    // Ikke lås brukeren ute dersom
-    // Firebase ikke har en butikklenke ennå.
+    // Ikke lÃ¥s brukeren ute dersom
+    // Firebase ikke har en butikklenke ennÃ¥.
     final trulyRequired = update.updateRequired && url.isNotEmpty;
 
     await showDialog<void>(
@@ -105,20 +139,14 @@ class _UpdateCheckGateState extends State<UpdateCheckGate> {
 
                     ScaffoldMessenger.of(context).showSnackBar(
                       const SnackBar(
-                        content: Text('Oppdateringslenken er ikke satt ennå.'),
+                        content: Text('Oppdateringslenken er ikke satt ennÃ¥.'),
                       ),
                     );
 
                     return;
                   }
 
-                  final uri = Uri.tryParse(url);
-
-                  if (uri == null) {
-                    return;
-                  }
-
-                  await launchUrl(uri);
+                  await downloadAndInstallApk(url);
                 },
                 icon: const Icon(Icons.download),
                 label: const Text('Oppdater'),
@@ -135,3 +163,4 @@ class _UpdateCheckGateState extends State<UpdateCheckGate> {
     return widget.child;
   }
 }
+

@@ -1,4 +1,4 @@
-﻿name: quizmix
+name: quizmix
 description: Quizmix - Quiz App
 publish_to: "none"
 
@@ -20,6 +20,8 @@ dependencies:
   image: ^4.9.2
   package_info_plus: ^10.2.1
   url_launcher: ^6.3.2
+  dio: ^5.11.0
+  open_filex: ^4.7.0
 
 dev_dependencies:
   flutter_test:
