@@ -379,6 +379,63 @@ class OnlineService {
     }
   }
 
+
+  static Future<void> readyForNextQuestion() async {
+    if (currentRoom == null || currentPlayer == null) {
+      return;
+    }
+
+    final ref = _rooms.doc(currentRoom!.roomCode);
+
+    final updatedRoom = await _db.runTransaction<GameRoom?>(
+      (transaction) async {
+        final snapshot = await transaction.get(ref);
+
+        if (!snapshot.exists) {
+          return null;
+        }
+
+        final room = GameRoom.fromJson(snapshot.data()!);
+
+        final players = room.players.map((player) {
+          if (player.id == currentPlayer!.id) {
+            return player.copyWith(
+              answeredQuestion: room.currentQuestion,
+            );
+          }
+
+          return player;
+        }).toList();
+
+        final everyoneReady = players.every(
+          (player) =>
+              player.answeredQuestion >= room.currentQuestion,
+        );
+
+        final updates = <String, dynamic>{
+          "players": players.map((p) => p.toMap()).toList(),
+        };
+
+        if (everyoneReady &&
+            room.currentQuestion < room.questions.length - 1) {
+          updates["currentQuestion"] = room.currentQuestion + 1;
+          updates["secondsLeft"] =
+              room.blitzMode ? 10 : 20;
+          updates["questionStartedAtMs"] =
+              DateTime.now().millisecondsSinceEpoch;
+        }
+
+        transaction.update(ref, updates);
+
+        return room.copyWith(players: players);
+      },
+    );
+
+    if (updatedRoom != null) {
+      currentRoom = updatedRoom;
+      _syncCurrentPlayer(updatedRoom);
+    }
+  }
   static Future<void> updateQuestion({
     required int question,
     required int secondsLeft,
@@ -405,6 +462,64 @@ class OnlineService {
     );
   }
 
+
+  static Future<void> setReadyForNext() async {
+    if (currentRoom == null || currentPlayer == null) {
+      return;
+    }
+
+    final ref = _rooms.doc(currentRoom!.roomCode);
+
+    final updatedRoom = await _db.runTransaction<GameRoom?>(
+      (transaction) async {
+        final snapshot = await transaction.get(ref);
+
+        if (!snapshot.exists) {
+          return null;
+        }
+
+        final room = GameRoom.fromJson(snapshot.data()!);
+
+        final players = room.players.map((player) {
+          if (player.id == currentPlayer!.id) {
+            return player.copyWith(
+              readyForNext: true,
+            );
+          }
+
+          return player;
+        }).toList();
+
+        final allReady = players.every(
+          (player) => player.readyForNext,
+        );
+
+        transaction.update(ref, {
+          "players": players.map((p) => p.toMap()).toList(),
+        });
+
+        if (allReady) {
+          final nextQuestion = room.currentQuestion + 1;
+
+          transaction.update(ref, {
+            "currentQuestion": nextQuestion,
+            "secondsLeft": room.blitzMode ? 10 : 20,
+            "questionStartedAtMs":
+                DateTime.now().millisecondsSinceEpoch,
+          });
+        }
+
+        return room.copyWith(
+          players: players,
+        );
+      },
+    );
+
+    if (updatedRoom != null) {
+      currentRoom = updatedRoom;
+      _syncCurrentPlayer(updatedRoom);
+    }
+  }
   static Future<void> nextQuestion() async {
     if (currentRoom == null) {
       return;
@@ -650,3 +765,6 @@ class OnlineService {
     ).join();
   }
 }
+
+
+

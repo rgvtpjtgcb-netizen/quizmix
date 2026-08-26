@@ -38,6 +38,7 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
   bool submittingAnswer = false;
   bool openingResult = false;
   bool timedOut = false;
+  bool handlingTimeout = false;
 
   // Spilleren går videre uavhengig av andre spillere.
   bool movingToNext = false;
@@ -90,6 +91,21 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
     }
 
     room = updatedRoom;
+
+    if (currentQuestion != updatedRoom.currentQuestion) {
+      setState(() {
+        currentQuestion = updatedRoom.currentQuestion;
+        answered = false;
+        timedOut = false;
+        selectedAnswer = -1;
+        earnedPoints = 0;
+        speedBonus = 0;
+        submittingAnswer = false;
+        secondsLeft = totalSeconds;
+        localQuestionStartedAtMs =
+            DateTime.now().millisecondsSinceEpoch;
+      });
+    }
 
     if (leavingGame) {
       return;
@@ -296,31 +312,25 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
     }
   }
 
-  void _nextQuestionForMe() {
-    if (!answered ||
-        movingToNext ||
-        currentQuestion >= widget.questions.length - 1) {
-      return;
-    }
-
-    setState(() {
-      movingToNext = true;
-
-      currentQuestion++;
-
-      answered = false;
-      timedOut = false;
-      selectedAnswer = -1;
-      earnedPoints = 0;
-      speedBonus = 0;
-      submittingAnswer = false;
-
-      secondsLeft = totalSeconds;
-      localQuestionStartedAtMs = DateTime.now().millisecondsSinceEpoch;
-
-      movingToNext = false;
-    });
+  Future<void> _nextQuestionOnline() async {
+  if (movingToNext) {
+    return;
   }
+
+  setState(() {
+    movingToNext = true;
+  });
+
+  await OnlineService.readyForNextQuestion();
+
+  if (!mounted) {
+    return;
+  }
+
+  setState(() {
+    movingToNext = false;
+  });
+}
 
   void _addTimeoutLogIfNeeded(int index) {
     if (index < 0 ||
@@ -767,7 +777,7 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
                         SizedBox(
                           width: double.infinity,
                           child: ElevatedButton.icon(
-                            onPressed: movingToNext ? null : _nextQuestionForMe,
+                            onPressed: movingToNext ? null : _nextQuestionOnline,
                             icon: const Icon(Icons.arrow_forward),
                             label: Text(
                               AppText.get(
@@ -828,3 +838,9 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
     );
   }
 }
+
+
+
+
+
+

@@ -1,8 +1,8 @@
-﻿import 'dart:io';
 
 import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
 import 'package:open_filex/open_filex.dart';
+import 'package:path_provider/path_provider.dart';
 import '../services/update_service.dart';
 
 class UpdateCheckGate extends StatefulWidget {
@@ -46,25 +46,71 @@ class _UpdateCheckGateState extends State<UpdateCheckGate> {
 
 
   Future<void> downloadAndInstallApk(String url) async {
+    final progress = ValueNotifier<double>(0.0);
+    var progressDialogOpen = false;
+
     try {
-      final directory = Directory('/storage/emulated/0/Download');
+      final directory = await getExternalStorageDirectory();
+      if (directory == null) {
+        throw Exception('Kunne ikke finne lagringsmappe.');
+      }
 
       final filePath = '${directory.path}/Quizmix-update.apk';
+
+      if (!mounted) {
+        return;
+      }
+
+      progressDialogOpen = true;
+
+      showDialog<void>(
+        context: context,
+        barrierDismissible: false,
+        builder: (dialogContext) {
+          return PopScope(
+            canPop: false,
+            child: AlertDialog(
+              title: const Text('Laster ned oppdatering'),
+              content: ValueListenableBuilder<double>(
+                valueListenable: progress,
+                builder: (context, value, child) {
+                  return Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      LinearProgressIndicator(value: value),
+                      const SizedBox(height: 12),
+                      Text('${(value * 100).toStringAsFixed(0)} %'),
+                    ],
+                  );
+                },
+              ),
+            ),
+          );
+        },
+      );
 
       await Dio().download(
         url,
         filePath,
         onReceiveProgress: (received, total) {
-          if (total != -1) {
-            debugPrint(
-              'APK download: ${(received / total * 100).toStringAsFixed(0)}%',
-            );
+          if (total > 0) {
+            progress.value = received / total;
           }
         },
       );
 
+      if (mounted && progressDialogOpen) {
+        Navigator.of(context, rootNavigator: true).pop();
+        progressDialogOpen = false;
+      }
+
       await OpenFilex.open(filePath);
     } catch (e) {
+      if (mounted && progressDialogOpen) {
+        Navigator.of(context, rootNavigator: true).pop();
+        progressDialogOpen = false;
+      }
+
       debugPrint('APK update failed: $e');
 
       if (mounted) {
@@ -74,13 +120,15 @@ class _UpdateCheckGateState extends State<UpdateCheckGate> {
           ),
         );
       }
+    } finally {
+      progress.dispose();
     }
   }
   Future<void> showUpdateDialog(QuizmixUpdateInfo update) async {
     final url = update.updateUrl.trim();
 
-    // Ikke lÃ¥s brukeren ute dersom
-    // Firebase ikke har en butikklenke ennÃ¥.
+    // Ikke lÃƒÂ¥s brukeren ute dersom
+    // Firebase ikke har en butikklenke ennÃƒÂ¥.
     final trulyRequired = update.updateRequired && url.isNotEmpty;
 
     await showDialog<void>(
@@ -139,7 +187,7 @@ class _UpdateCheckGateState extends State<UpdateCheckGate> {
 
                     ScaffoldMessenger.of(context).showSnackBar(
                       const SnackBar(
-                        content: Text('Oppdateringslenken er ikke satt ennÃ¥.'),
+                        content: Text('Oppdateringslenken er ikke satt ennÃƒÂ¥.'),
                       ),
                     );
 

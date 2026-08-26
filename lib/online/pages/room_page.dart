@@ -42,7 +42,7 @@ class _RoomPageState extends State<RoomPage> {
         room = updatedRoom;
       });
 
-      if (updatedRoom.status == GameStatus.countdown) {
+      if (updatedRoom.status == GameStatus.countdown || updatedRoom.status == GameStatus.playing) {
         startCountdown();
       }
     });

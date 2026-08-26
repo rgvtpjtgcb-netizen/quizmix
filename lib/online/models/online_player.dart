@@ -7,6 +7,7 @@ class OnlinePlayer {
   final int score;
   final bool ready;
   final bool host;
+  final bool readyForNext;
 
   // Hvilket spørsmål spilleren sist svarte på.
   // -1 betyr at spilleren ikke har svart ennå.
@@ -21,6 +22,7 @@ class OnlinePlayer {
     this.score = 0,
     this.ready = false,
     this.host = false,
+    this.readyForNext = false,
     this.answeredQuestion = -1,
   });
 
@@ -33,6 +35,7 @@ class OnlinePlayer {
     int? score,
     bool? ready,
     bool? host,
+    bool? readyForNext,
     int? answeredQuestion,
   }) {
     return OnlinePlayer(
@@ -44,6 +47,7 @@ class OnlinePlayer {
       score: score ?? this.score,
       ready: ready ?? this.ready,
       host: host ?? this.host,
+      readyForNext: readyForNext ?? this.readyForNext,
       answeredQuestion: answeredQuestion ?? this.answeredQuestion,
     );
   }
@@ -58,6 +62,7 @@ class OnlinePlayer {
       "score": score,
       "ready": ready,
       "host": host,
+      "readyForNext": readyForNext,
       "answeredQuestion": answeredQuestion,
     };
   }
@@ -76,6 +81,7 @@ class OnlinePlayer {
       score: (map["score"] as num?)?.toInt() ?? 0,
       ready: map["ready"] ?? false,
       host: map["host"] ?? false,
+      readyForNext: map["readyForNext"] ?? false,
       answeredQuestion: (map["answeredQuestion"] as num?)?.toInt() ?? -1,
     );
   }
@@ -84,3 +90,6 @@ class OnlinePlayer {
     return OnlinePlayer.fromMap(json);
   }
 }
+
+
+

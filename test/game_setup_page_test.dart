@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:quizmix/data/question_repository.dart';
-import 'package:quizmix/pages/game_setup_page.dart';
-import 'package:quizmix/services/language_service.dart';
+import 'package:quizmix_challenge/data/question_repository.dart';
+import 'package:quizmix_challenge/pages/game_setup_page.dart';
+import 'package:quizmix_challenge/services/language_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -14,9 +14,7 @@ void main() {
     expect(QuestionRepository.categoryFiles, hasLength(10));
   });
 
-  testWidgets('the repository mixes only the selected categories', (
-    tester,
-  ) async {
+  test('the repository mixes only the selected categories', () async {
     SharedPreferences.setMockInitialValues(<String, Object>{});
 
     final questions = await QuestionRepository.getQuizForCategories(

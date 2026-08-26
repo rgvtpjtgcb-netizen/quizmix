@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:quizmix/models/quiz_history.dart';
-import 'package:quizmix/pages/quiz_history_detail_page.dart';
-import 'package:quizmix/services/language_service.dart';
-import 'package:quizmix/services/quiz_history_service.dart';
+import 'package:quizmix_challenge/models/quiz_history.dart';
+import 'package:quizmix_challenge/pages/quiz_history_detail_page.dart';
+import 'package:quizmix_challenge/services/language_service.dart';
+import 'package:quizmix_challenge/services/quiz_history_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {

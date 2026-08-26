@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-import 'package:quizmix/models/question.dart';
-import 'package:quizmix/services/custom_question_service.dart';
-import 'package:quizmix/services/language_service.dart';
+import 'package:quizmix_challenge/models/question.dart';
+import 'package:quizmix_challenge/services/custom_question_service.dart';
+import 'package:quizmix_challenge/services/language_service.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

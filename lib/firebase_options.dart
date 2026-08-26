@@ -57,7 +57,6 @@ class DefaultFirebaseOptions {
     projectId: 'quizmix-online',
     storageBucket: 'quizmix-online.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyBj3fJYEcwYJisyq8YMdmKx2R8uUEV8LS8',
     appId: '1:209413360774:ios:146aac37119d68dff4d507',
@@ -66,7 +65,6 @@ class DefaultFirebaseOptions {
     storageBucket: 'quizmix-online.firebasestorage.app',
     iosBundleId: 'com.example.quizmix',
   );
-
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyBj3fJYEcwYJisyq8YMdmKx2R8uUEV8LS8',
     appId: '1:209413360774:ios:146aac37119d68dff4d507',

@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.quizmix"
+    namespace = "com.quizmix.challenge"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -15,7 +15,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.quizmix"
+        applicationId = "com.quizmix.challenge"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

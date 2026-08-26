@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:quizmix/services/app_text.dart';
-import 'package:quizmix/services/language_service.dart';
+import 'package:quizmix_challenge/services/app_text.dart';
+import 'package:quizmix_challenge/services/language_service.dart';
 
 void main() {
   tearDown(() {
