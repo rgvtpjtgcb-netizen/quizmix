@@ -60,14 +60,21 @@ Oppdateringssystemet bruker blant annet informasjon om:
 
 ## 4. Analyse og reklame
 
-Den nåværende versjonen av Quizmix-Challenge bruker ikke Firebase Analytics eller AdMob.
+Quizmix-Challenge har støtte for Google AdMob gjennom Google Mobile Ads SDK.
 
-Hvis analyse eller annonser blir lagt til i en senere versjon, vil denne personvernerklæringen bli oppdatert før funksjonen tas i offentlig bruk.
+Under utvikling og testing brukes kun Googles offisielle testannonser. Produksjonsannonser er ikke aktivert ennå.
+
+Før ekte annonser aktiveres vil nødvendige løsninger for personvern, samtykke og annonseinnstillinger bli konfigurert.
+
+Google AdMob kan behandle tekniske opplysninger for å levere og måle annonser. Hvordan dette skjer avhenger blant annet av brukerens samtykke og annonseinnstillinger.
 
 ## 5. Tredjepartstjenester
 
+
+
 Quizmix-Challenge bruker tjenester fra:
 
+- Google AdMob / Google Mobile Ads
 - Google Firebase / Cloud Firestore
 - GitHub Releases for distribusjon av Android-oppdateringer
 

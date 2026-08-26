@@ -10,6 +10,7 @@ import 'online/pages/lobby_page.dart';
 import 'services/daily_reward_service.dart';
 import 'services/app_text.dart';
 import 'widgets/daily_reward_dialog.dart';
+import 'widgets/admob_banner.dart';
 
 class MainNavigation extends StatefulWidget {
   const MainNavigation({super.key});
@@ -59,7 +60,12 @@ class _MainNavigationState extends State<MainNavigation> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: pages[currentIndex],
+      body: Column(
+      children: [
+        Expanded(child: pages[currentIndex]),
+        const AdMobBanner(),
+      ],
+    ),
 
       bottomNavigationBar: NavigationBar(
         selectedIndex: currentIndex,

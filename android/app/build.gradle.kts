@@ -26,6 +26,7 @@ android {
         release {
             signingConfig =
                 signingConfigs.getByName("debug")
+        proguardFiles("proguard-rules.pro")
         }
     }
 }
