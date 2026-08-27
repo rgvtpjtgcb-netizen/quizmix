@@ -11,11 +11,64 @@ class AdMobBanner extends StatefulWidget {
 class _AdMobBannerState extends State<AdMobBanner> {
   BannerAd? _bannerAd;
   bool _loaded = false;
+  bool _adsStarted = false;
 
   @override
   void initState() {
     super.initState();
+    _requestConsent();
+  }
 
+  void _requestConsent() {
+    final params = ConsentRequestParameters();
+
+    ConsentInformation.instance.requestConsentInfoUpdate(
+      params,
+      () {
+        ConsentForm.loadAndShowConsentFormIfRequired((formError) async {
+          if (formError != null) {
+            debugPrint(
+              'UMP form error ${formError.errorCode}: ${formError.message}',
+            );
+          }
+
+          await _startAdsIfAllowed();
+        });
+      },
+      (FormError error) async {
+        debugPrint(
+          'UMP consent error ${error.errorCode}: ${error.message}',
+        );
+
+        await _startAdsIfAllowed();
+      },
+    );
+  }
+
+  Future<void> _startAdsIfAllowed() async {
+    if (_adsStarted) {
+      return;
+    }
+
+    final canRequestAds =
+        await ConsentInformation.instance.canRequestAds();
+
+    if (!canRequestAds || !mounted) {
+      return;
+    }
+
+    _adsStarted = true;
+
+    await MobileAds.instance.initialize();
+
+    if (!mounted) {
+      return;
+    }
+
+    _loadBanner();
+  }
+
+  void _loadBanner() {
     final banner = BannerAd(
       adUnitId: 'ca-app-pub-3940256099942544/6300978111',
       size: AdSize.banner,

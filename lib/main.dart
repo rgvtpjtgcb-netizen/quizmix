@@ -1,6 +1,5 @@
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
-import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 import 'firebase_options.dart';
 import 'main_navigation.dart';
@@ -17,8 +16,6 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
-
-  await MobileAds.instance.initialize();
 
   await Future.wait([themeService.loadTheme(), LanguageService.getLanguage()]);
 
@@ -81,7 +78,7 @@ class QuizmixApp extends StatelessWidget {
                 );
 
                 return MaterialApp(
-                  title: 'Quizmix',
+                  title: 'Quizmix-Challenge',
                   debugShowCheckedModeBanner: false,
 
                   theme: QuizTheme.lightTheme.copyWith(
