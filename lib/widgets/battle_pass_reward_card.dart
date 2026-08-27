@@ -95,7 +95,7 @@ class BattlePassRewardCard extends StatelessWidget {
                 child: Text(
                   reward.claimed
                       ? AppText.get("Hentet", "Claimed")
-                      : AppText.get("Hent belønning", "Claim reward"),
+                      : AppText.get("Hent bel\u00F8nning", "Claim reward"),
                 ),
               ),
             ),

@@ -7,6 +7,7 @@ class BattlePassReward {
   final String description;
   final BattleRewardType type;
   final int rewardXp;
+  final String? rewardId;
   final bool claimed;
 
   const BattlePassReward({
@@ -16,6 +17,7 @@ class BattlePassReward {
     required this.description,
     required this.type,
     required this.rewardXp,
+    this.rewardId,
     required this.claimed,
   });
 
@@ -27,6 +29,7 @@ class BattlePassReward {
       description: description,
       type: type,
       rewardXp: rewardXp,
+      rewardId: rewardId,
       claimed: claimed ?? this.claimed,
     );
   }
