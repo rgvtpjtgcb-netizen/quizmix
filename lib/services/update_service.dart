@@ -77,7 +77,7 @@ class UpdateService {
       minimumVersion: minimumVersion,
       message:
           data['updateMessage']?.toString() ??
-          'En ny versjon av Quizmix er tilgjengelig.',
+          'En ny versjon av Quizmix-Challenge er tilgjengelig.',
       androidUrl: data['androidUrl']?.toString() ?? '',
       iosUrl: data['iosUrl']?.toString() ?? '',
       forceUpdate: forceUpdate,

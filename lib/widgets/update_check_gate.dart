@@ -55,7 +55,7 @@ class _UpdateCheckGateState extends State<UpdateCheckGate> {
         throw Exception('Kunne ikke finne lagringsmappe.');
       }
 
-      final filePath = '${directory.path}/Quizmix-update.apk';
+      final filePath = '${directory.path}/Quizmix-Challenge-update.apk';
 
       if (!mounted) {
         return;
@@ -127,8 +127,8 @@ class _UpdateCheckGateState extends State<UpdateCheckGate> {
   Future<void> showUpdateDialog(QuizmixUpdateInfo update) async {
     final url = update.updateUrl.trim();
 
-    // Ikke lÃƒÂ¥s brukeren ute dersom
-    // Firebase ikke har en butikklenke ennÃƒÂ¥.
+    // Ikke lÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¥s brukeren ute dersom
+    // Firebase ikke har en butikklenke ennÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¥.
     final trulyRequired = update.updateRequired && url.isNotEmpty;
 
     await showDialog<void>(
@@ -148,7 +148,7 @@ class _UpdateCheckGateState extends State<UpdateCheckGate> {
               mainAxisSize: MainAxisSize.min,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Quizmix ${update.latestVersion} er tilgjengelig.'),
+                Text('Quizmix-Challenge ${update.latestVersion} er tilgjengelig.'),
 
                 const SizedBox(height: 12),
 
@@ -187,7 +187,7 @@ class _UpdateCheckGateState extends State<UpdateCheckGate> {
 
                     ScaffoldMessenger.of(context).showSnackBar(
                       const SnackBar(
-                        content: Text('Oppdateringslenken er ikke satt ennÃƒÂ¥.'),
+                        content: Text('Oppdateringslenken er ikke satt ennÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¥.'),
                       ),
                     );
 

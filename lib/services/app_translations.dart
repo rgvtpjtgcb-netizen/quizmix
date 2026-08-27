@@ -1,4 +1,4 @@
-﻿// Generated locally from the English Quizmix interface.
+// Generated locally from the English Quizmix-Challenge interface.
 class AppTranslations {
   static String? translate(String language, String english) {
     return _translations[language]?[english];
@@ -12,7 +12,7 @@ class AppTranslations {
       "30 sec": "30 sek",
       "5 sec": "5 sek",
       "60 sec": "60 sek",
-      "About Quizmix": "Om Quizmix",
+      "About Quizmix-Challenge": "Om Quizmix-Challenge",
       "Accuracy": "Träffsäkerhet",
       "Achievement unlocked!": "Prestation upplåst!",
       "Achievements": "Prestationer",
@@ -163,7 +163,7 @@ class AppTranslations {
       "Statistics": "Statistik",
       "THE GAME IS STARTING!": "Spelet börjar!",
       "Technology": "Teknik",
-      "Thank you for using Quizmix!": "Tack för att du använder Quizmix!",
+      "Thank you for using Quizmix-Challenge!": "Tack för att du använder Quizmix-Challenge!",
       "The answer choices must be different.":
           "Svarsvalen måste vara annorlunda.",
       "The question is saved and can now appear in a quiz!":
@@ -212,7 +212,7 @@ class AppTranslations {
       "30 sec": "30 sek.",
       "5 sec": "5 sek.",
       "60 sec": "60 sek.",
-      "About Quizmix": "Om Quizmix",
+      "About Quizmix-Challenge": "Om Quizmix-Challenge",
       "Accuracy": "Træfsikkerhed",
       "Achievement unlocked!": "Præstation låst op!",
       "Achievements": "Præstationer",
@@ -365,7 +365,7 @@ class AppTranslations {
       "Statistics": "Statistik",
       "THE GAME IS STARTING!": "SPILLET STARTER!",
       "Technology": "Teknologi",
-      "Thank you for using Quizmix!": "Tak fordi du brugte Quizmix!",
+      "Thank you for using Quizmix-Challenge!": "Tak fordi du brugte Quizmix-Challenge!",
       "The answer choices must be different.": "Svaret må være anderledes.",
       "The question is saved and can now appear in a quiz!":
           "Spørgsmålet er gemt og kan nu vises i en quiz!",
@@ -413,7 +413,7 @@ class AppTranslations {
       "30 sec": "30 Sekunden",
       "5 sec": "5 Sekunden",
       "60 sec": "60 Sekunden",
-      "About Quizmix": "Über Quizmix",
+      "About Quizmix-Challenge": "Über Quizmix-Challenge",
       "Accuracy": "Genauigkeit",
       "Achievement unlocked!": "Erfolg freigeschaltet!",
       "Achievements": "Erfolge",
@@ -564,8 +564,8 @@ class AppTranslations {
       "Statistics": "Statistik",
       "THE GAME IS STARTING!": "Das Spiel beginnt!",
       "Technology": "Technologie",
-      "Thank you for using Quizmix!":
-          "Vielen Dank für die Verwendung von Quizmix!",
+      "Thank you for using Quizmix-Challenge!":
+          "Vielen Dank für die Verwendung von Quizmix-Challenge!",
       "The answer choices must be different.":
           "Die Antwortmöglichkeiten müssen unterschiedlich sein.",
       "The question is saved and can now appear in a quiz!":

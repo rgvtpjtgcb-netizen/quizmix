@@ -1,4 +1,4 @@
-﻿import 'package:flutter/material.dart';
+import 'package:flutter/material.dart';
 
 import '../../data/question_repository.dart';
 
@@ -644,7 +644,7 @@ class _LobbyPageState extends State<LobbyPage> {
                   Icon(Icons.public, size: 40, color: Colors.blue),
                   SizedBox(height: 10),
                   Text(
-                    "Quizmix Online",
+                    "Quizmix-Challenge Online",
                     style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
                   ),
                   SizedBox(height: 8),

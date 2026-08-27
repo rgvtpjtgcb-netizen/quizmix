@@ -239,7 +239,7 @@ class _QuizPageState extends State<QuizPage> {
         body: Center(
           child: Text(
             AppText.get(
-              "Ingen spørsmål ble lastet inn.",
+              "Ingen spÃ¸rsmÃ¥l ble lastet inn.",
               "No questions were loaded.",
             ),
             style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
@@ -253,7 +253,7 @@ class _QuizPageState extends State<QuizPage> {
     final progress = (currentQuestion + 1) / widget.questions.length;
 
     return Scaffold(
-      appBar: AppBar(title: const Text("Quizmix"), centerTitle: true),
+      appBar: AppBar(title: const Text("Quizmix-Challenge"), centerTitle: true),
       body: Stack(
         children: [
           SingleChildScrollView(
@@ -265,7 +265,7 @@ class _QuizPageState extends State<QuizPage> {
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
                     Text(
-                      "${AppText.get("Spørsmål", "Question")} ${currentQuestion + 1}/${widget.questions.length}",
+                      "${AppText.get("SpÃ¸rsmÃ¥l", "Question")} ${currentQuestion + 1}/${widget.questions.length}",
                       style: const TextStyle(
                         fontSize: 22,
                         fontWeight: FontWeight.bold,
@@ -470,7 +470,7 @@ class _QuizPageState extends State<QuizPage> {
                                 child: Text(
                                   currentQuestion < widget.questions.length - 1
                                       ? AppText.get(
-                                          "Neste spørsmål",
+                                          "Neste spÃ¸rsmÃ¥l",
                                           "Next question",
                                         )
                                       : AppText.get(

@@ -38,15 +38,15 @@ class AppText {
   static String get danish => "Dansk";
   static String get german => "Deutsch";
   static String get level =>
-      get("Nivå", "Level", swedish: "Nivå", danish: "Niveau", german: "Level");
+      get("NivÃƒÂ¥", "Level", swedish: "NivÃƒÂ¥", danish: "Niveau", german: "Level");
   static String get coins => get(
     "Mynter",
     "Coins",
     swedish: "Mynt",
-    danish: "Mønter",
-    german: "Münzen",
+    danish: "MÃƒÂ¸nter",
+    german: "MÃƒÂ¼nzen",
   );
-  static String get aboutQuizmix => get("Om Quizmix", "About Quizmix");
+  static String get aboutQuizmix => get("Om Quizmix-Challenge", "About Quizmix-Challenge");
 
   static String get soloGame => get("Spill alene", "Play Solo");
   static String get soloGameSubtitle =>
@@ -79,7 +79,7 @@ class AppText {
   );
 
   static String get settingsSubtitle =>
-      get("Tilpass Quizmix", "Customize Quizmix");
+      get("Tilpass Quizmix-Challenge", "Customize Quizmix-Challenge");
 
   static String get homeSubtitle =>
       get("Test kunnskapen din", "Test your knowledge");

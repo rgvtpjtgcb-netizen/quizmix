@@ -185,7 +185,7 @@ class _SettingsPageState extends State<SettingsPage> {
               children: [
                 ListTile(
                   leading: const Icon(Icons.info),
-                  title: const Text("Quizmix"),
+                  title: const Text("Quizmix-Challenge"),
                   subtitle: FutureBuilder<PackageInfo>(
                     future: PackageInfo.fromPlatform(),
                     builder: (context, snapshot) {
@@ -202,8 +202,8 @@ class _SettingsPageState extends State<SettingsPage> {
                   leading: const Icon(Icons.favorite, color: Colors.red),
                   title: Text(
                     AppText.get(
-                      "Takk for at du bruker Quizmix!",
-                      "Thank you for using Quizmix!",
+                      "Takk for at du bruker Quizmix-Challenge!",
+                      "Thank you for using Quizmix-Challenge!",
                     ),
                   ),
                 ),

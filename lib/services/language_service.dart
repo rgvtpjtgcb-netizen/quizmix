@@ -17,17 +17,17 @@ class LanguageService {
   };
 
   static final ValueNotifier<String> notifier = ValueNotifier<String>(
-    norwegian,
+    english,
   );
 
   static String get currentLanguage => notifier.value;
 
   static Future<String> getLanguage() async {
     final prefs = await SharedPreferences.getInstance();
-    final savedLanguage = prefs.getString(_languageKey) ?? norwegian;
+    final savedLanguage = prefs.getString(_languageKey) ?? english;
     final language = supportedLanguages.contains(savedLanguage)
         ? savedLanguage
-        : norwegian;
+        : english;
 
     if (notifier.value != language) {
       notifier.value = language;

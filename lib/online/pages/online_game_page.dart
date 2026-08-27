@@ -40,7 +40,7 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
   bool timedOut = false;
   bool handlingTimeout = false;
 
-  // Spilleren går videre uavhengig av andre spillere.
+  // Spilleren gÃ¥r videre uavhengig av andre spillere.
   bool movingToNext = false;
   bool leavingGame = false;
 
@@ -112,8 +112,8 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
     }
 
     if (updatedRoom.status == GameStatus.finished) {
-      // Hvis eget siste svar fortsatt lagres, lar vi answer() fullføre
-      // loggen før resultatsiden åpnes.
+      // Hvis eget siste svar fortsatt lagres, lar vi answer() fullfÃ¸re
+      // loggen fÃ¸r resultatsiden Ã¥pnes.
       if (submittingAnswer) {
         return;
       }
@@ -376,7 +376,7 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
       return;
     }
 
-    // Solo har ingen motspiller som kan få automatisk seier.
+    // Solo har ingen motspiller som kan fÃ¥ automatisk seier.
     if (room.gameMode == OnlineGameMode.solo) {
       leavingGame = true;
 
@@ -402,21 +402,21 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
             AppText.get(
               "Forlate kampen?",
               "Leave the match?",
-              swedish: "Lämna matchen?",
+              swedish: "LÃ¤mna matchen?",
               danish: "Forlade kampen?",
               german: "Spiel verlassen?",
             ),
           ),
           content: Text(
             AppText.get(
-              "Hvis du forlater kampen nå, taper du automatisk. Motspilleren vinner.",
+              "Hvis du forlater kampen nÃ¥, taper du automatisk. Motspilleren vinner.",
               "If you leave the match now, you automatically lose. Your opponent wins.",
               swedish:
-                  "Om du lämnar matchen nu förlorar du automatiskt. Motspelaren vinner.",
+                  "Om du lÃ¤mnar matchen nu fÃ¶rlorar du automatiskt. Motspelaren vinner.",
               danish:
                   "Hvis du forlader kampen nu, taber du automatisk. Modspilleren vinder.",
               german:
-                  "Wenn du das Spiel jetzt verlässt, verlierst du automatisch. Dein Gegner gewinnt.",
+                  "Wenn du das Spiel jetzt verlÃ¤sst, verlierst du automatisch. Dein Gegner gewinnt.",
             ),
           ),
           actions: [
@@ -438,7 +438,7 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
                 AppText.get(
                   "Forlat og tap",
                   "Leave and lose",
-                  swedish: "Lämna och förlora",
+                  swedish: "LÃ¤mna och fÃ¶rlora",
                   danish: "Forlad og tab",
                   german: "Verlassen und verlieren",
                 ),
@@ -457,8 +457,8 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
       leavingGame = true;
     });
 
-    // Stopp streamen på denne telefonen først, slik at spilleren
-    // som trekker seg ikke sendes til resultatsiden før vi går hjem.
+    // Stopp streamen pÃ¥ denne telefonen fÃ¸rst, slik at spilleren
+    // som trekker seg ikke sendes til resultatsiden fÃ¸r vi gÃ¥r hjem.
     await roomSubscription?.cancel();
     roomSubscription = null;
 
@@ -539,7 +539,7 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
         body: Center(
           child: Text(
             AppText.get(
-              "Ingen spørsmål ble lastet inn.",
+              "Ingen spÃ¸rsmÃ¥l ble lastet inn.",
               "No questions were loaded.",
             ),
             style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
@@ -552,7 +552,7 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
       return _withLeaveGuard(
         Scaffold(
           appBar: AppBar(
-            title: const Text("Quizmix Online"),
+            title: const Text("Quizmix-Challenge Online"),
             centerTitle: true,
           ),
           body: const Center(
@@ -562,7 +562,7 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
                 CircularProgressIndicator(),
                 SizedBox(height: 20),
                 Text(
-                  "Gjør deg klar...",
+                  "GjÃ¸r deg klar...",
                   style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
                 ),
               ],
@@ -580,7 +580,7 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
       Scaffold(
         appBar: AppBar(
           title: Text(
-            "${AppText.get("Spørsmål", "Question")} "
+            "${AppText.get("SpÃ¸rsmÃ¥l", "Question")} "
             "${currentQuestion + 1}/${widget.questions.length}",
           ),
           centerTitle: true,
@@ -736,8 +736,8 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
                             ? AppText.get(
                                 "Tiden er ute!",
                                 "Time is up!",
-                                swedish: "Tiden är ute!",
-                                danish: "Tiden er gået!",
+                                swedish: "Tiden Ã¤r ute!",
+                                danish: "Tiden er gÃ¥et!",
                                 german: "Die Zeit ist abgelaufen!",
                               )
                             : selectedAnswer == question.correctIndex
@@ -781,11 +781,11 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
                             icon: const Icon(Icons.arrow_forward),
                             label: Text(
                               AppText.get(
-                                "Neste spørsmål",
+                                "Neste spÃ¸rsmÃ¥l",
                                 "Next question",
-                                swedish: "Nästa fråga",
-                                danish: "Næste spørgsmål",
-                                german: "Nächste Frage",
+                                swedish: "NÃ¤sta frÃ¥ga",
+                                danish: "NÃ¦ste spÃ¸rgsmÃ¥l",
+                                german: "NÃ¤chste Frage",
                               ),
                             ),
                           ),
@@ -793,10 +793,10 @@ class _OnlineGamePageState extends State<OnlineGamePage> {
                       else
                         Text(
                           AppText.get(
-                            "Du er ferdig! Venter på motspilleren...",
+                            "Du er ferdig! Venter pÃ¥ motspilleren...",
                             "You are finished! Waiting for your opponent...",
-                            swedish: "Du är klar! Väntar på motspelaren...",
-                            danish: "Du er færdig! Venter på modspilleren...",
+                            swedish: "Du Ã¤r klar! VÃ¤ntar pÃ¥ motspelaren...",
+                            danish: "Du er fÃ¦rdig! Venter pÃ¥ modspilleren...",
                             german:
                                 "Du bist fertig! Warte auf deinen Gegner...",
                           ),
